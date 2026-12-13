@@ -6,7 +6,7 @@
 
 **Registry 1.0.0-rc.2.** Open the [public catalog](https://tenzyu.github.io/awesome-osu-dev/), or the generated `site/catalog.html` directly in a browser (offline). Agents can query `node scripts/osu-index.mjs search replay`. See [public repository operations](docs/operations.md), [current quality status](docs/status.md) and the [architecture RFC](docs/architecture/registry-v3.md). Not a certified census or LLM-verified release.
 
-Development: `nix develop` (or use the pinned Python requirements and Node 22), then `python scripts/verify.py`. Scheduled [Registry maintenance](https://github.com/tenzyu/awesome-osu-dev/actions/workflows/maintenance.yml) prepares bounded updates for review. See [candidate triage](docs/triage.md) for evidence-backed admission and [usage](docs/usage.md) for manual recovery and query examples.
+Development: `nix develop` (or use the pinned Python requirements and Node 22), then `python scripts/verify.py`. Scheduled [Registry maintenance](https://github.com/tenzyu/awesome-osu-dev/actions/workflows/maintenance.yml) prepares bounded updates for review. See [candidate triage](docs/triage.md) for evidence-backed admission.
 
 Selection means documented technical relevance, not independent execution, endorsement, maintenance assurance, or permission to reuse. Experimental and historical entries are explicitly marked. Use alternative clients and input experiments only in isolated offline environments; broadcasting integrations must not give competitive assistance.
 
