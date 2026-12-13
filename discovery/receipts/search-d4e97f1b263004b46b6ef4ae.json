@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:true created:2017-06-23..2022-03-18",
+  "page": 8,
+  "observed_at": "2026-12-13T17:07:59Z",
+  "status": 200,
+  "total_count": 909,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "OSU-Sustainability-Office/energy-dashboard-legacy",
+      "id": "132943909",
+      "description": "The energy dashboard software for OSU.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "roquej/CS362-F2019",
+      "id": "213275268",
+      "description": "OSU CS362 Software Engineering II Fall 2019",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Cristian-Sknz/Ou-su",
+      "id": "257333361",
+      "description": "Ou!su bot, é um bot de discord que possibilitar coletar dados do banco de dados do jogo Osu!.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "cscosu/auth-old",
+      "id": "365159109",
+      "description": "Small dockerized web application for linking Ohio State SSO to Discord",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "cl8n/scorewatch",
+      "id": "171077139",
+      "description": "generates announcements for osu!'s \"scorewatch\" project",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Flat/momo-2",
+      "id": "146520613",
+      "description": "Fork of momo-2 discord bot",
+      "stars": 4,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "rsvarma/CS362-F2019",
+      "id": "211272390",
+      "description": "OSU CS362 Software Engineering II Fall 2019",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "MichaelZiHuang/Assignment-1",
+      "id": "104430674",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "hodgiwabi/CS362-F2019",
+      "id": "211950418",
+      "description": "OSU CS362 F2019",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "colbertz2/PH-431",
+      "id": "158763230",
+      "description": "For the final project.  OSU Fall 2018.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "JiaYiLiJayee/CS362-W2020",
+      "id": "232413612",
+      "description": "OSU, CS362, Software Engineering II, Repository for Winter 2020",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-cass/personapi",
+      "id": "207896255",
+      "description": "An example ASP.NET Core Web Api implementing Swashbuckle/Swagger, MOQ, repository pattern, Serilog, and versioning.",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "viraj325/ACLPKotlin",
+      "id": "414319825",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/AP-CSE-APP",
+      "id": "141202914",
+      "description": "React SPA for Content Specification Explorer",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "HART-Avionics/2018-19_CS",
+      "id": "312347629",
+      "description": "CS Capstone Team repository for 2018-19 OSU HART",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-cascades/talent-roster",
+      "id": "130747980",
+      "description": "Presenting OSU Cascades computer science students to potential employers.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Yohan460/CSE5901-Voyager",
+      "id": "121780301",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "illiaocean/osu-cs467-web2",
+      "id": "139952645",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "noesya/coop.noesya.lab-without-osuny",
+      "id": "444859428",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "noesya/coop.noesya.histoires-without-osuny",
+      "id": "424745961",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "NoozAbooz/bongocat-osu",
+      "id": "321552678",
+      "description": "Fork of https://github.com/kuroni/bongocat-osu for Raspberry Pi.",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "allietir/CS362-F2019",
+      "id": "212437490",
+      "description": "OSU CS362 Software Engineering II Fall 2019",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "tgpholly/Binato-Website",
+      "id": "346172030",
+      "description": "The frontend for the Binato osu! private server",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jasonjuenger/Dating-App-for-Animal-Adoption",
+      "id": "373212983",
+      "description": "For OSU CS467",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "NiceAesth/catch-the-pp",
+      "id": "170176745",
+      "description": "An osu ctb gamemode star/pp calculator made in python",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "LouisMach/StretchReminderDiscord",
+      "id": "122647370",
+      "description": "Bot that manages the osu! Stretch reminders discord server",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "EXtremeExploit/GHCtoMania",
+      "id": "179158351",
+      "description": "a Guitar Hero Controller input to osu!mania",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "christopher-dG/catch-the-pp",
+      "id": "118391203",
+      "description": "An osu ctb gamemode star/pp calculator made in python",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "blobnom/gosu-pp",
+      "id": "454616043",
+      "description": "Port of osu! lazer's difficulty and performance calculator in go (modified for personal use)",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Kotoki1337/osu-tag-player",
+      "id": "445788009",
+      "description": "原osu回放可视化工具。计划改造成osu回放同屏对比工具。",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "rsvarma/cs361lookup",
+      "id": "174801607",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "AJ-Protzel/Team-Baja-OSU-CS361-Copy",
+      "id": "331158051",
+      "description": "Archived — team web application built for OSU CS 361 (software engineering).",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "StawaDev/EstraJS",
+      "id": "450372354",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_gazebo_gui",
+      "id": "293604608",
+      "description": "GUI for interfacing with the team's simulator.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jacobpa/password-validator",
+      "id": "214721751",
+      "description": "A password validator written in VueJS",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "polarboi-archive/Yamashiro-rewrite",
+      "id": "245711789",
+      "description": "TypeScript version (v0.3.0+) of Yamashiro. I found the source code a while ago, so I'll keep it here for historical purposes.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "yo-ru/old-gulag-web",
+      "id": "337775921",
+      "description": "A partially finished, depreciated frontend PHP instance for a gulag based osu! private server.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "simonglob/ragnarok.v",
+      "id": "428834845",
+      "description": "An osu! server emulator, in V!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "codefz840/840MT-old",
+      "id": "260215729",
+      "description": "840月賽網頁程式",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "RESFOR/quantitative_genetics_R",
+      "id": "370883212",
+      "description": null,
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "IceDynamix/skinIniParser",
+      "id": "230268443",
+      "description": "Parses the skin.ini file of an osu! skin",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "puregarlic/talk-js-intro",
+      "id": "105053495",
+      "description": "Keynotes for an introduction to JavaScript presentation at OSU.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "DD-Channel/OSUplayer",
+      "id": "138742542",
+      "description": "A Player 4 All Osuers!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "mempler/Opi",
+      "id": "153496161",
+      "description": "Yet another osu! api wrapper. O(su A)pi",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cascades/intouch-web",
+      "id": "107340886",
+      "description": "The web server and application component of Abilitree InTouch, for client/staff schedule notifications.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/darknet_ros",
+      "id": "173262309",
+      "description": "YOLO ROS: Real-Time Object Detection for ROS",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "111116/osuweb",
+      "id": "218918085",
+      "description": "moved to 111116/osu",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-uwrt/auv_gnc",
+      "id": "211685750",
+      "description": "Guidance, Navigation, and Control library for AUVs",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "digital-york/osullivan",
+      "id": "286274109",
+      "description": "IIIF Presentation API for Ruby",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "unibo-oop-projects/Student-Project-OOP20-Luzietti-Santoro-Savarese-uso",
+      "id": "436572614",
+      "description": "2021 OOP laboratory Project",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Miku-Network/old-guweb",
+      "id": "444090445",
+      "description": "a frontend continue in gulag-web project from modern stack, gulag 🧶",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "whatdahopper-archive/kaede",
+      "id": "213497186",
+      "description": "A magical osu!Bancho custom server running under Node.js!",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "AHerridge/HSHack2019",
+      "id": "177302668",
+      "description": "Android App entry for the OSU Hack I/O Hackathon",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "EmerickGrimm/neeko-ds-bot",
+      "id": "248522893",
+      "description": "Discord bot on node js",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Aimarekin/Nano",
+      "id": "150906958",
+      "description": "A multi-purpose Discord bot",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "jrg94/lisp-interpreter",
+      "id": "151182039",
+      "description": "CSE6341's Lisp Interpreter Project",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ShaddyDC/rippleapi",
+      "id": "178251563",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OPEnSLab-OSU/Loom-Max",
+      "id": "162623550",
+      "description": "MaxMSP interfaces for Loom interactivity",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jfiliceatcsumb/macOSUpgrade",
+      "id": "286808998",
+      "description": "Workflow for doing in-place upgrades.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-uwrt/riptide_gazebo",
+      "id": "237363311",
+      "description": "Models and scripts to use with the Gazebo simulator",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "hankshill/osr2mp4-app",
+      "id": "279423922",
+      "description": "Convert osu replay to video",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "gabrielesh/workshop_intro_to_git",
+      "id": "206602357",
+      "description": "OSU workshop: Introduction to Git",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-cass/AP_ItemReviewViewer",
+      "id": "119091761",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Exsper/node-osu",
+      "id": "240301682",
+      "description": "A library for interacting with the osu api.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "ChisanaKita/AIWAZ-Legacy",
+      "id": "104514695",
+      "description": "SYSTEM Project · DRAGON AIwaz #1858 (エイワズ)",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "we3lab/water-ahead",
+      "id": "163204716",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ItsShamed/zip-to-collection",
+      "id": "392821827",
+      "description": "osu! beatmap parser to convert beatmap packs into a collection file",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ffffffff0x/Dork-Admin",
+      "id": "183978036",
+      "description": "盘点近年来的数据泄露、供应链污染事件",
+      "stars": 1909,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "MewX/osu-crawler-plowshare",
+      "id": "137664843",
+      "description": "The Crawler for osu beatmaps based on a mediafire downloader - plowshare",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "MawKKe/banking.statements.osuuspankki",
+      "id": "283810810",
+      "description": "Plugin for ofxstatement to read CSV files exported from the online banking service of the Finnish Osuuspankki bank.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "FrostGit/AmusingKeypad",
+      "id": "197480885",
+      "description": "AmusingKeypad",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "TrustMe777/Gait-Recognition",
+      "id": "411792285",
+      "description": "Released caffe model of ICASSP2016 on siamese network based gait recognition",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "AlmogAmiga/Gait-Recognition",
+      "id": "411784431",
+      "description": "Released caffe model of ICASSP2016 on siamese network based gait recognition",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "michaelulm/galera_innoptimizer",
+      "id": "300987281",
+      "description": "InnoDB online (hot) optimize tables solution for Galera",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "C0D3-M4513R/twitch-static",
+      "id": "346759017",
+      "description": "static (frontend) folder for gosumemory ",
+      "stars": 2,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "OSU-Sustainability-Office/sustainability-office-api-documentation",
+      "id": "230999805",
+      "description": "API Documentation for the OSU Sustainability Office",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "HART-Avionics/2017-18_ECE",
+      "id": "312347507",
+      "description": "public repository of OSU HART firmware 2018",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "HART-Avionics/2019-20_CS_GUI",
+      "id": "312347571",
+      "description": "Repo for the GUI developed by the OSU HART rocketry team for CS capstone.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "BARASOAP/IRCAutoHost",
+      "id": "134204146",
+      "description": "IRC Version of osu-auto-host. It will be usable by anyone and will host multiple lobbies. ",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-itis/lgtostuff",
+      "id": "159713228",
+      "description": "Networker related scripts",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/exchanger",
+      "id": "138343781",
+      "description": "script to install exchange 2010 pre-reqs",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "cj81499/hackOHI.O",
+      "id": "219242889",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-wams/map",
+      "id": "221025838",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "thomasst-osu/CS290",
+      "id": "117495895",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/scylla",
+      "id": "275289373",
+      "description": "Cloud-based in-house image labeling application built in Electron. Integrates with Box (soon to be OneDrive) to streamline team-wide labeling.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OPEnSLab-OSU/CellularShieldDriver",
+      "id": "207370548",
+      "description": "A re-written library for the Sparkfun LTE Cat M1/NB-IoT Shield (archived in favor of TinyGSM)",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-AIMS/DeepPoseRobot",
+      "id": "340788773",
+      "description": "An adaptation of DeepPoseKit to predict joint angles of a 6-axis robotic arm.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-Sakuru/sakuro",
+      "id": "402056467",
+      "description": "Our kawaii-bot for discord with sakuru integrations!",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-archive/news",
+      "id": "316974665",
+      "description": "news stuff for archive",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/ContentConfigurations",
+      "id": "107318329",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Steve2312/amusingkeypad_old",
+      "id": "179810214",
+      "description": "amusingkeypad is a product website made for the 2-key osu! gamepad provided by Antecer. ",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Steve2312/amusingkeypad",
+      "id": "211192387",
+      "description": "amusingkeypad is a product website made for the 2-key osu! gamepad provided by Antecer. ",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "itekiosu/gulag-web",
+      "id": "333524342",
+      "description": "The frontend service for the osu! private server, Iteki",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "tylertitsworth/cs340_website",
+      "id": "327687732",
+      "description": "This project is used for OSU CS340 W21 coursework. For developer insights, visit the website below",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "circleguard/circleparse",
+      "id": "165139974",
+      "description": "Parser for osr files and lzma replay streams for osu!",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-cass/AP-CSE-API",
+      "id": "143040840",
+      "description": "API for Content Specification Explorer",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "sk-zk/TabletDriver",
+      "id": "241902164",
+      "description": "TabletDriver Download: http://hwk.fi/TabletDriver/TabletDriverV0.2.3.zip",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "toto6038/rocky",
+      "id": "321305128",
+      "description": "Rocky Linux is a community enterprise Operating System designed to be 100% bug-for-bug compatible with Enterprise Linux created in response to the effective discontinuation of CentOS.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "nickstarform/Star-Bot",
+      "id": "143694841",
+      "description": "Discord Bot written in Java using JDA, soon to be python",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuthailand/Sunhapan",
+      "id": "275399363",
+      "description": "Discord Relay Chat (Forwards messages from discord to irc (osu game))",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    }
+  ],
+  "error": null
+}

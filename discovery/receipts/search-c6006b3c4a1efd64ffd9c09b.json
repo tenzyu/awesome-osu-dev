@@ -1,0 +1,83 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:true created:2017-06-23..2022-03-18",
+  "page": 10,
+  "observed_at": "2026-12-13T17:07:59Z",
+  "status": 200,
+  "total_count": 909,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "florianjs/awesome-for-beginners",
+      "id": "316958438",
+      "description": "A list of awesome beginners-friendly projects.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Sabreen-Parveen/awesome-for-beginners",
+      "id": "300428421",
+      "description": "A list of awesome beginners-friendly projects.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "nghiemria/awesome-for-beginners",
+      "id": "391881375",
+      "description": "A list of awesome beginners-friendly projects.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Dhruv3sood/awesome-for-beginners",
+      "id": "440089381",
+      "description": "A list of awesome beginners-friendly projects.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "ksu-is/NFL-draft-research",
+      "id": "181571403",
+      "description": "Side project, building NFL draft model using combine measurements, college statistics",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "baiatacah/awesome-for-beginners",
+      "id": "461881443",
+      "description": "A list of awesome beginners-friendly projects.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "vintagesucks/awesome-stars",
+      "id": "214907134",
+      "description": ":star: A curated list of my GitHub stars",
+      "stars": 12,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Bobthe3/Learn-Data-Science-For-Free",
+      "id": "338446194",
+      "description": "This repositary is a combination of different resources lying scattered all over the internet. The reason for making such an repositary is to combine all the valuable resources in a sequential manner, so that it helps every beginners who are in a search of free and structured learning resource for Data Science. For Constant Updates Follow me in Twitter.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "iosconstantine/open-source-ios-apps",
+      "id": "457096363",
+      "description": ":iphone: Collaborative List of Open-Source iOS Apps",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    }
+  ],
+  "error": null
+}
