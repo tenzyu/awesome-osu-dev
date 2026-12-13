@@ -1,0 +1,44 @@
+{
+  "id": "editor-modded-test-play",
+  "name": "EditorModdedTestPlay",
+  "url": "https://github.com/fuyukiSmkw/osu-EditorModdedTestPlay",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Experimental custom ruleset for editor test play with mod selection",
+  "tags": [
+    "editor",
+    "mods",
+    "test-play",
+    "ruleset"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author warns of account risk and advises against online/release use and score submission; catalog-only offline research reference Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-c75feedbff4ed3b28bda",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-a0ebec98ef2ea605b5b5bc4f"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

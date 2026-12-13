@@ -1,0 +1,80 @@
+{
+  "id": "epsilorne-osureplayparser",
+  "name": "OsuReplayParser (epsilorne)",
+  "url": "https://github.com/epsilorne/OsuReplayParser",
+  "category": "parsing",
+  "kind": "library",
+  "description": "C# .NET 8 OSR reader exposing replay metadata, mods and frames",
+  "tags": [
+    "csharp",
+    "osr",
+    "replay",
+    "parser"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README demonstrates ParseReplay; writing is planned, not supported by this evidence; stable versus lazer version coverage unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-c879532cbbcacb3b8ab9",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-da9240663a2dafca4d9870bf"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-da9240663a2dafca4d9870bf"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "README demonstrates ParseReplay; writing is planned, not supported by this evidence; stable versus lazer version coverage unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-fb6122c5f590f834f38c72f1"
+    }
+  ]
+}

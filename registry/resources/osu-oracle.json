@@ -1,0 +1,51 @@
+{
+  "id": "osu-oracle",
+  "name": "osu!oracle",
+  "url": "https://github.com/token03/osu_oracle",
+  "category": "ml",
+  "kind": "model",
+  "description": "Beatmap classifier for aim, alternate, tech and stream patterns using collection and tournament pool labels",
+  "tags": [
+    "classification",
+    "beatmap",
+    "skill",
+    "aim",
+    "streams",
+    "tech"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "related-to",
+      "target": "bobert"
+    }
+  ],
+  "limitations": "Archived; trained principally on roughly 5 to 9 star maps; label noise and out-of-range degradation documented; standard only; model weights and data terms unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-121630fa2ba677b289f3",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-7672d88d8b29c679ffbe57bf"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

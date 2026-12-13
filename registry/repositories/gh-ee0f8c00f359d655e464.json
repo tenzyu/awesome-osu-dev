@@ -1,0 +1,71 @@
+{
+  "id": "gh-ee0f8c00f359d655e464",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1464223610",
+  "path": "MedeiaBeliar/osu-lazer-to-stable",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-cbf86ceaa25c58fcbe8189fa"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-cbf86ceaa25c58fcbe8189fa"
+    },
+    "created_at": {
+      "value": "2026-11-19T14:03:01Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-cbf86ceaa25c58fcbe8189fa"
+    },
+    "pushed_at": {
+      "value": "2026-11-23T15:36:05Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-cbf86ceaa25c58fcbe8189fa"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-cbf86ceaa25c58fcbe8189fa"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-cbf86ceaa25c58fcbe8189fa"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-cbf86ceaa25c58fcbe8189fa"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-cbf86ceaa25c58fcbe8189fa"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/MedeiaBeliar/osu-lazer-to-stable",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

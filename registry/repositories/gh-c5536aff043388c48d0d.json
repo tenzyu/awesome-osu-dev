@@ -1,0 +1,71 @@
+{
+  "id": "gh-c5536aff043388c48d0d",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "713722077",
+  "path": "notjagan/vibrio-python",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84f2af4faee563fd529a8380"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84f2af4faee563fd529a8380"
+    },
+    "created_at": {
+      "value": "2023-11-03T05:30:09Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84f2af4faee563fd529a8380"
+    },
+    "pushed_at": {
+      "value": "2024-02-26T23:47:08Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84f2af4faee563fd529a8380"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84f2af4faee563fd529a8380"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84f2af4faee563fd529a8380"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84f2af4faee563fd529a8380"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84f2af4faee563fd529a8380"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/notjagan/vibrio-python",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

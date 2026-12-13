@@ -1,0 +1,65 @@
+{
+  "id": "gh-121630fa2ba677b289f3",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "614877680",
+  "path": "token03/osu_oracle",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 8,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-161cad4acba6c6153043c91e"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-161cad4acba6c6153043c91e"
+    },
+    "created_at": {
+      "value": "2023-03-16T13:56:55Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-161cad4acba6c6153043c91e"
+    },
+    "pushed_at": {
+      "value": "2023-07-13T04:50:48Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-161cad4acba6c6153043c91e"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-161cad4acba6c6153043c91e"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-161cad4acba6c6153043c91e"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-161cad4acba6c6153043c91e"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/token03/osu_oracle",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

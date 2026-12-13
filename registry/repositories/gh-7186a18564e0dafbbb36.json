@@ -1,0 +1,71 @@
+{
+  "id": "gh-7186a18564e0dafbbb36",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "707931818",
+  "path": "notjagan/vibrio",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3be3c406efb3200528284ae7"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3be3c406efb3200528284ae7"
+    },
+    "created_at": {
+      "value": "2023-10-21T02:40:14Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3be3c406efb3200528284ae7"
+    },
+    "pushed_at": {
+      "value": "2023-12-12T12:13:31Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3be3c406efb3200528284ae7"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3be3c406efb3200528284ae7"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3be3c406efb3200528284ae7"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3be3c406efb3200528284ae7"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3be3c406efb3200528284ae7"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/notjagan/vibrio",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

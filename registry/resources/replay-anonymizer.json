@@ -1,0 +1,194 @@
+{
+  "id": "replay-anonymizer",
+  "name": "Replay Anonymizer",
+  "url": "https://github.com/srryabouthemess/ReplayAnonymizer",
+  "category": "replay",
+  "kind": "project",
+  "description": "Batch anonymizes stable and lazer OSR files including identifiers in lazer score information while preserving gameplay frames by default",
+  "tags": [
+    "replay",
+    "privacy",
+    "anonymization",
+    "osr"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Windows WPF; output copies only; de-identification completeness not audited; use offline copies, never submit altered replays Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-c4b7dd73d53579463231",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-3e141b4df62e41b24cada2e4"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "replay.decode",
+      "scope": {
+        "target": "stable",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "constraints": [
+          "Offline anonymization; not proof of irreversible de-identification"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-3e141b4df62e41b24cada2e4"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Windows WPF; output copies only; de-identification completeness not audited; use offline copies, never submit altered replays Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-824969e91ffc79b4513c31e9"
+    },
+    {
+      "capability": "replay.decode",
+      "scope": {
+        "target": "lazer",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "constraints": [
+          "Offline anonymization; not proof of irreversible de-identification"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-3e141b4df62e41b24cada2e4"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Windows WPF; output copies only; de-identification completeness not audited; use offline copies, never submit altered replays Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-de1fd13e18360987aee4b3fa"
+    },
+    {
+      "capability": "replay.encode",
+      "scope": {
+        "target": "stable",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "constraints": [
+          "Offline anonymization; not proof of irreversible de-identification"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-3e141b4df62e41b24cada2e4"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Windows WPF; output copies only; de-identification completeness not audited; use offline copies, never submit altered replays Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-a5535666f83cc2a860b83af0"
+    },
+    {
+      "capability": "replay.encode",
+      "scope": {
+        "target": "lazer",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "constraints": [
+          "Offline anonymization; not proof of irreversible de-identification"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-3e141b4df62e41b24cada2e4"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Windows WPF; output copies only; de-identification completeness not audited; use offline copies, never submit altered replays Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-bc1729e23ff1737daed78387"
+    }
+  ]
+}

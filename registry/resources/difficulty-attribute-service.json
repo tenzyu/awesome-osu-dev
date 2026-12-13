@@ -1,0 +1,82 @@
+{
+  "id": "difficulty-attribute-service",
+  "name": "Difficulty Attribute Service",
+  "url": "https://github.com/SunnyCord/DifficultyAttributeService",
+  "category": "difficulty",
+  "kind": "project",
+  "description": "HTTP difficulty attribute service using lazer and Redis with osu! APIv2-style responses",
+  "tags": [
+    "difficulty",
+    "http",
+    "redis",
+    "mod-settings"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README gives an osu!standard example with custom DT rate; exact package version and parity not established Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-0dfd917b7b979f09ca76",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-27e4a7bf2d8bcc7671717101"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "difficulty.calculate",
+      "scope": {
+        "target": "lazer",
+        "facet": "semantic-reference",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Version and API parity unverified"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-27e4a7bf2d8bcc7671717101"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "README gives an osu!standard example with custom DT rate; exact package version and parity not established Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-61ebea1bcf39924e52d732da"
+    }
+  ]
+}

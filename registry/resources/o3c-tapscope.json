@@ -1,0 +1,128 @@
+{
+  "id": "o3c-tapscope",
+  "name": "O3C Tapscope",
+  "url": "https://github.com/trytodupe/o3c-tapscope",
+  "category": "input",
+  "kind": "project",
+  "description": "Records SayoDevice O3C Hall-sensor depth and host key events on a common clock and aligns the capture with osu! replays",
+  "tags": [
+    "sayodevice",
+    "o3c",
+    "hall-effect",
+    "rapid-trigger",
+    "replay",
+    "input",
+    "latency"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "related-to",
+      "target": "replayviewer-js"
+    }
+  ],
+  "limitations": "Windows only; author reports read-only polling and approximate sampling rate; no independent hardware timing verification; offline measurement, not gameplay assistance Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-9a676f5081f7e03e65d5",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-a5562137372042aec3b57cb3"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "replay.decode",
+      "scope": {
+        "target": "stable",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "constraints": [
+          "Replay alignment and offline analysis"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-a5562137372042aec3b57cb3"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Windows only; author reports read-only polling and approximate sampling rate; no independent hardware timing verification; offline measurement, not gameplay assistance Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-5af1106e894a5c58496eb6e9"
+    },
+    {
+      "capability": "replay.decode",
+      "scope": {
+        "target": "lazer",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "constraints": [
+          "Replay alignment and offline analysis"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-a5562137372042aec3b57cb3"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Windows only; author reports read-only polling and approximate sampling rate; no independent hardware timing verification; offline measurement, not gameplay assistance Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-f34bc18283976da16733c1d2"
+    }
+  ]
+}

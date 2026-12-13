@@ -1,0 +1,79 @@
+{
+  "id": "vibrio-core",
+  "name": "vibrio",
+  "url": "https://github.com/notjagan/vibrio",
+  "category": "sdk",
+  "kind": "library",
+  "description": "Exposes an API for internal osu!lazer functionality including performance point calculation",
+  "tags": [
+    "lazer",
+    "pp",
+    "api"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README does not establish the supported lazer version or complete API surface Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-7186a18564e0dafbbb36",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-b69b8ce099b48b7efbadc6aa"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "difficulty.calculate",
+      "scope": {
+        "target": "lazer",
+        "facet": "other",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-b69b8ce099b48b7efbadc6aa"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "README does not establish the supported lazer version or complete API surface Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-18541104f5c73cc79189fc82"
+    }
+  ]
+}

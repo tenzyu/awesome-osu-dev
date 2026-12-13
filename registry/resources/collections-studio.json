@@ -1,0 +1,190 @@
+{
+  "id": "collections-studio",
+  "name": "Collections Studio",
+  "url": "https://github.com/TheAussie/collections-studio",
+  "category": "storage",
+  "kind": "project",
+  "description": "Desktop collection editor for stable collection.db and lazer client.realm with migration and verified backup support",
+  "tags": [
+    "collection",
+    "realm",
+    "collection-db",
+    "migration"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Windows and Linux releases documented; close game and test on disposable copies; download rights and compatibility versions not independently verified Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-fbe03ab33a3b93f6f0e8",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-aed33e0cc808f62f3abc643b"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "storage.collection",
+      "scope": {
+        "target": "stable",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows",
+          "linux"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-aed33e0cc808f62f3abc643b"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Windows and Linux releases documented; close game and test on disposable copies; download rights and compatibility versions not independently verified Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-f017b5a7768a7aadcf90861e"
+    },
+    {
+      "capability": "storage.collection",
+      "scope": {
+        "target": "stable",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows",
+          "linux"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-aed33e0cc808f62f3abc643b"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Windows and Linux releases documented; close game and test on disposable copies; download rights and compatibility versions not independently verified Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-36e9114750ddcfe37fb9f936"
+    },
+    {
+      "capability": "storage.collection",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows",
+          "linux"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-aed33e0cc808f62f3abc643b"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Windows and Linux releases documented; close game and test on disposable copies; download rights and compatibility versions not independently verified Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-a977c16bacbd68a02dd189f6"
+    },
+    {
+      "capability": "storage.collection",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows",
+          "linux"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-aed33e0cc808f62f3abc643b"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Windows and Linux releases documented; close game and test on disposable copies; download rights and compatibility versions not independently verified Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-e1afaca4835e9c43afe4ec69"
+    }
+  ]
+}

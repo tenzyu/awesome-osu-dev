@@ -1,0 +1,84 @@
+{
+  "id": "perfcho-pp",
+  "name": "perfcho.pp",
+  "url": "https://github.com/TrueRou/perfcho.pp",
+  "category": "difficulty",
+  "kind": "project",
+  "description": "HTTP difficulty and PP calculator using pinned official lazer ruleset packages with mod settings and classic score migration",
+  "tags": [
+    "difficulty",
+    "pp",
+    "http",
+    "mod-settings",
+    "classic"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README specifies 2026.702.1 packages and four standard rulesets; official implementation is referenced, not independent parity evidence Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-225769be4bc291e4f1b9",
+  "legacy_clients": [
+    "lazer",
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-17b0f000239898f13558ad99"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "difficulty.calculate",
+      "scope": {
+        "target": "lazer",
+        "facet": "semantic-reference",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "exact",
+          "value": "2026.702.1",
+          "scheme": "literal"
+        },
+        "rulesets": [
+          "all"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Official package pin; no current-version parity assertion"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-17b0f000239898f13558ad99"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "README specifies 2026.702.1 packages and four standard rulesets; official implementation is referenced, not independent parity evidence Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-0a1817fc880efcbe866e170b"
+    }
+  ]
+}

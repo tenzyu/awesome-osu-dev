@@ -1,0 +1,49 @@
+{
+  "id": "collection-downgrader-icedynamix",
+  "name": "CollectionDowngrader (IceDynamix fork)",
+  "url": "https://github.com/IceDynamix/CollectionDowngrader",
+  "category": "storage",
+  "kind": "project",
+  "description": "Fork of CollectionDowngrader for conversion from lazer Realm to stable collection.db",
+  "tags": [
+    "realm",
+    "collection",
+    "fork"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "fork-of",
+      "target": "collection-downgrader"
+    }
+  ],
+  "limitations": "README blob identical to upstream; distinct functional changes not established; catalog only Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-78b7d6175b91beb143ff",
+  "legacy_clients": [
+    "lazer",
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-1433bef3bccc76ef492b824f"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

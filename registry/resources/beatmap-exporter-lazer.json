@@ -1,0 +1,115 @@
+{
+  "id": "beatmap-exporter-lazer",
+  "name": "BeatmapExporter",
+  "url": "https://github.com/kabiiQ/BeatmapExporter",
+  "category": "storage",
+  "kind": "project",
+  "description": "Filtered bulk export from lazer hashed storage and Realm into OSZ archives and other documented resource formats",
+  "tags": [
+    "realm",
+    "osz",
+    "export",
+    "library"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Export formats include replay, collections, skins, images and audio; use only content you have rights to; exact Realm schema versions unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-41eb98c76e628afe9035",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-618aea6d01a3b6cdf08d16d1"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "storage.realm.read",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-618aea6d01a3b6cdf08d16d1"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Export formats include replay, collections, skins, images and audio; use only content you have rights to; exact Realm schema versions unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-f363f6f939220f42bfb497a1"
+    },
+    {
+      "capability": "storage.export",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-618aea6d01a3b6cdf08d16d1"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Export formats include replay, collections, skins, images and audio; use only content you have rights to; exact Realm schema versions unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-932a7495598c96901a9a5727"
+    }
+  ]
+}

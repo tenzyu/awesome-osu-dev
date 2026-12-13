@@ -1,0 +1,150 @@
+{
+  "id": "collection-downgrader",
+  "name": "CollectionDowngrader",
+  "url": "https://github.com/PinNaCode/CollectionDowngrader",
+  "category": "storage",
+  "kind": "project",
+  "description": "Converts lazer Realm collection data to stable collection.db",
+  "tags": [
+    "realm",
+    "collection",
+    "migration"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Migration is unofficial; do not overwrite an existing collection database; backup required Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-cf9dbefc809d8d953b12",
+  "legacy_clients": [
+    "lazer",
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-6cb77a735322fcf588caa4a5"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "storage.realm.read",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-6cb77a735322fcf588caa4a5"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Migration is unofficial; do not overwrite an existing collection database; backup required Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-d493a9a0d50d4111df81cdd8"
+    },
+    {
+      "capability": "storage.collection",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-6cb77a735322fcf588caa4a5"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Migration is unofficial; do not overwrite an existing collection database; backup required Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-3af901c37e0ac2fba281cd5d"
+    },
+    {
+      "capability": "storage.collection",
+      "scope": {
+        "target": "stable",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-6cb77a735322fcf588caa4a5"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Migration is unofficial; do not overwrite an existing collection database; backup required Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-7411f731704cfe20ef8d9489"
+    }
+  ]
+}

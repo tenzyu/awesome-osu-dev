@@ -1,0 +1,44 @@
+{
+  "id": "pinkysmile-osureplay-parser",
+  "name": "osureplay-parser (PinkySmile)",
+  "url": "https://github.com/PinkySmile/osureplay-parser",
+  "category": "parsing",
+  "kind": "library",
+  "description": "C library for parsing osu! replays",
+  "tags": [
+    "c",
+    "replay",
+    "parser",
+    "osr"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "One-line README; concrete parser behavior and client format support unverified Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-d941f028bc79713d7641",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-183e568bcb0db9eb7253992d"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}
