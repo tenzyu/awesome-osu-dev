@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ef903a38bd9cf2b4863f4034"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ef903a38bd9cf2b4863f4034"
+    },
+    "created_at": {
+      "value": "2026-07-12T11:17:27Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ef903a38bd9cf2b4863f4034"
+    },
+    "pushed_at": {
+      "value": "2026-07-15T16:42:17Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ef903a38bd9cf2b4863f4034"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ef903a38bd9cf2b4863f4034"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ef903a38bd9cf2b4863f4034"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ef903a38bd9cf2b4863f4034"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ef903a38bd9cf2b4863f4034"
+    },
+    "default_branch_head": {
+      "value": "e16313cea5d41c6959dac5be3f4b0764dd814934",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-c88d4bd4b61241e93d8388fa"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-07-15T16:42:04Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-c88d4bd4b61241e93d8388fa"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Yaetrna/osu-collection-downloader",
+      "etag": "\"e563b9711dd5840033447dae66175b7cc4f778e93232e15495d38c3c22bca557\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Yaetrna/osu-collection-downloader/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Yaetrna/osu-collection-downloader/commits/master",
+      "etag": "\"68a4bfc963f5ea757d6a4be7d0953211097ab2b7b357db81daf51b10a0a33df9\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -47,6 +47,24 @@
       "value": "main",
       "observed_at": "2026-12-13",
       "receipt": "ev-47de976c7d1f5637913cd01b"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.3.0",
+        "published_at": "2026-12-07T11:24:58Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-5b1a45032f5826537f481f33"
+    },
+    "default_branch_head": {
+      "value": "80442988630c851334081c75063816df9e7f5fe7",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2660770ad2433620e1f2f373"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-07T11:43:11Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2660770ad2433620e1f2f373"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/RiaLnN/lazer2stable/releases/latest",
+      "etag": "\"a3f4628400070f89d73f6258fbb19e73b2ecf00ca7e93e041a2898460552eaa5\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/RiaLnN/lazer2stable/commits/main",
+      "etag": "\"59d82071e9258364857c4d006701a2fa24f134b8ffd5033351af15a5370af002\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

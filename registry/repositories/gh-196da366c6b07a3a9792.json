@@ -47,6 +47,16 @@
       "value": "2025-08-09T22:31:17Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-4c92c592ba1e715817aab442"
+    },
+    "default_branch_head": {
+      "value": "546f2e2fb8cfbd868b4228e1881a3f39c168999f",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f66ce693e55ec3bb7153b524"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-01-30T20:45:14Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f66ce693e55ec3bb7153b524"
     }
   },
   "attempts": {
@@ -65,6 +75,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/OliBomby/CM3P/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/OliBomby/CM3P/commits/master",
+      "etag": "\"cf0186fe541b41a53fa2652f8f79ded322decfbba8b4c17a5caf58c89128fc5e\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

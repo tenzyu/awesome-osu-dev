@@ -47,6 +47,24 @@
       "value": "main",
       "observed_at": "2026-12-13",
       "receipt": "ev-ad2675b88002f2880dd772fb"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.1.1",
+        "published_at": "2026-10-18T11:19:59Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-63b0e072b825ff88c2f8ed6b"
+    },
+    "default_branch_head": {
+      "value": "a712b95f41fe27ca03482c006f5b0ce7dea05998",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f35ce4dff4f60ec939ef51d0"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-18T11:08:58Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f35ce4dff4f60ec939ef51d0"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/X4vi3/osu-collector-lazer/releases/latest",
+      "etag": "\"95d4252d5185893a56309b193507c8d444277120a6f62355f1a8938ca26175a7\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/X4vi3/osu-collector-lazer/commits/main",
+      "etag": "\"90e99160fadc20a692cf44a596a30fd1a94dde1eb6f259e4f1f681c2df10aadf\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

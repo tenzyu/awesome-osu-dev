@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-b8906b89e6df5821093872a1"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v2.6.1",
+        "published_at": "2026-12-04T22:32:43Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e57141e25233216928ee896d"
+    },
+    "default_branch_head": {
+      "value": "02aa0982242107ff8241bf05e814ffea397663be",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3d17a5d9c2e6078ee1d5eef0"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-08T20:39:02Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3d17a5d9c2e6078ee1d5eef0"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/GameTechDev/PresentMon/releases/latest",
+      "etag": "\"bccd78d322b2b4d9d75e1228ddb4e36aa5d1a3d30e0b1597a7edb7b44d88437b\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/GameTechDev/PresentMon/commits/main",
+      "etag": "\"afb079b457f462f29356a943bc8cd2e9bdcba5e62c3824ab5ce4e5943ae74d4e\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

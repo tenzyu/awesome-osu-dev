@@ -47,6 +47,24 @@
       "value": "AGPL-3.0",
       "observed_at": "2026-12-13",
       "receipt": "ev-4a069542333e810d4cef7ff5"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "1.0.0",
+        "published_at": "2026-11-30T07:14:01Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-483bfab5c0c3c0b2b36a0a46"
+    },
+    "default_branch_head": {
+      "value": "a1c493d84303385a34496667721fe7869b851742",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ae1a5227343ca26536d0eae1"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-30T07:08:03Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ae1a5227343ca26536d0eae1"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/sumiyuki727/O2Lazer/releases/latest",
+      "etag": "\"a2870cc3d783610015c128bf97fbc29cfa8c98cac3cbf48042a01fac9d7662bb\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/sumiyuki727/O2Lazer/commits/master",
+      "etag": "\"68fb2fdfa5a363f860633cba9eeb1ff17a42ed48cb1c65b2bbe54c836816743c\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-051ffc8e3cb975fd019e0814"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v7.0.1",
+        "published_at": "2024-10-09T20:04:09Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-4a0be68cd257c88793e9bd30"
+    },
+    "default_branch_head": {
+      "value": "dc47136bb3742b792e944b1be602a2fa525ff7d0",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-078c345af59f0b2a20dd50c9"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-11-06T15:06:59Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-078c345af59f0b2a20dd50c9"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/kszlim/osu-replay-parser/releases/latest",
+      "etag": "\"98f7b5bad101bc0f37e728fb345a55edece1c1ea4c6b53bfa48fed52eebc4a7c\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/kszlim/osu-replay-parser/commits/master",
+      "etag": "\"e0004f038f6da37d6a4cb895c0fc893014af3ac928d9379477d63945be0c34be\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

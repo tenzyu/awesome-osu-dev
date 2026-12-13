@@ -1,0 +1,643 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:true created:2008-01-01..2017-06-22",
+  "page": 3,
+  "observed_at": "2026-12-13T16:59:41Z",
+  "status": 200,
+  "total_count": 279,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "jacoyutorius/coding-dojo",
+      "id": "11330064",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "ViolentSempie/userbot",
+      "id": "88973717",
+      "description": "More than just an osu! bot.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-cascades/cascadestech.club-flask",
+      "id": "76411823",
+      "description": "A web application for the Cascades Tech Club. Built using Flask.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "anish-94/project0",
+      "id": "78900079",
+      "description": "Repository for Project Stage 0 assignment",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-uwrt/viso2",
+      "id": "65169729",
+      "description": "A ROS wrapper for libviso2, a library for visual odometry",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osulp/valley-rails-generator",
+      "id": "9900192",
+      "description": "Rails generator with OSU L&P preferred defaults.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "WomenWhoCode/FoodFinder_ruby",
+      "id": "16755997",
+      "description": "A simple ruby project used to teach a beginner developers about the great magic of ruby",
+      "stars": 2,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "NekoShinobi/KoyomiBot",
+      "id": "90690795",
+      "description": "A Simple Discord Bot with Simple Features",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "vmware-archive/osusume-ios-without-libs",
+      "id": "70675898",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Art1xFX/osuElements",
+      "id": "80226337",
+      "description": "A .net framework for osu! (osu.ppy.sh) applications",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "cheahengsoon/osu_wp8_app",
+      "id": "16300358",
+      "description": "A Windows Pone 8 app written for a school project. Allows the user to upload a photo taken from their phone to the cloud. Another view is provided which allows others to see previously uploaded photoss geographically near them.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "smoogipoo/osu-Twitch-Relay-Public",
+      "id": "15897534",
+      "description": "Public release of the osu!TwitchBot Client and Server",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "keeakita/OSU-ResNet-Ruby",
+      "id": "9421714",
+      "description": "A script for logging into ResNet in Ruby",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "tomeon/cloudendar",
+      "id": "18350583",
+      "description": "Code for OSU's CS419 capstone course",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "LossyDragon/osuAutoBot",
+      "id": "67915286",
+      "description": "Forked osu!auto bot, converted to mania.",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "OTELO-OSU/carto_istex",
+      "id": "69860093",
+      "description": "Cartographics developments about Istex Repository for Researcher",
+      "stars": 3,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cascades/iot-lab-inventory",
+      "id": "89495923",
+      "description": "IoT Lab inventory management system. ",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS419/viewmydb",
+      "id": "38086348",
+      "description": null,
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/OSDII",
+      "id": "25982265",
+      "description": null,
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "MECU/OSU_Tools",
+      "id": "22620052",
+      "description": "List of Oregon State University Tools to use in C++",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "IceRaptor/osu_cse670_sp2010",
+      "id": "622236",
+      "description": "Personal project for CSE 670 at Ohio State University for the Spring 2010 quarter",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "DallasCarraher/OSU-CS290-Final-Project",
+      "id": "76622448",
+      "description": "CS 290 - Final Project \"Skycore Website\"",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "xenoputtss/iOSUIWebViewPerformanceIssue",
+      "id": "45200858",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jperryhouts/FEM-Final",
+      "id": "14967891",
+      "description": "Final project for OSU MATH 654 -- Numerical Analysis",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "mrdave-dev/CS290_Fall_2015",
+      "id": "43093779",
+      "description": "A repository for OSU's CS290 - Web Development",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ladnir/cs534",
+      "id": "70082956",
+      "description": "repo for code produced for CS534 at OSU",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/old-terms-api",
+      "id": "63448744",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "yyc12345/bus_rode",
+      "id": "67796792",
+      "description": "This is a convenient application which can monitor bus and show city's public traffic.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "roryhardy/PJFP",
+      "id": "3733560",
+      "description": "Picasa JSON Feed Parser (PJFP) is a tool to parse Picasa RSS feeds for image and caption data.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "LiveRamp/osutil",
+      "id": "75759858",
+      "description": "Access to operating system functionality dependent of every platform.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "myano/osucabs",
+      "id": "11356338",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "hewenbin/OSUFlow",
+      "id": "13253621",
+      "description": "Flow visualization library of OSU.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "kamocat/iarc",
+      "id": "7175634",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "albeanth/osu-transport",
+      "id": "65434315",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "keeakita/OSU-ResNet-Login",
+      "id": "6235143",
+      "description": "A simple Python script to let those students at OSU who are lucky enough to live in the dorms automate the process of logging in to ResNet.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-sig/ansible-playbook-splunk",
+      "id": "51791755",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "s-mcf/Ballcenter",
+      "id": "26785475",
+      "description": "OSU Collaboratory project for finding the center of a ball with OpenCV",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "mrdave-dev/Capricornus---Catalyst",
+      "id": "89554519",
+      "description": "Production repository for OSU Khon & Capricornus project teams work for Catalyst Partnerships NW",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "yuriy-bezrukov/js_ConcentrationInTheIndustry",
+      "id": "57976909",
+      "description": "Work for OSU, showing the concentration of firms in the industry for Economics classes",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "archietram/OsteoEngineering",
+      "id": "15244323",
+      "description": "Website for Dean Osteo Engineering Lab at OSU",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-cascades/ppp",
+      "id": "76305957",
+      "description": "Web site for the Pair Programming Partnership.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/pac12",
+      "id": "43099243",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/jaws",
+      "id": "15848386",
+      "description": "2013-2014 ROV",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/relaytest",
+      "id": "70088115",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/avr1634",
+      "id": "65169905",
+      "description": "ATtiny1634",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "3ygun/esiSiteV2",
+      "id": "28622454",
+      "description": "ESI site version 2 in HTML only",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CodyRay/custom-orders",
+      "id": "27005171",
+      "description": "Project for OSU's CS 275 Database and Web Design Course by Cody Hoeft and Kyle Nichols",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-master",
+      "id": "52988063",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/template-scripts",
+      "id": "50871274",
+      "description": "Misc scripts for creating or bootstrapping VMware templates",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/citrixcc-taskmaster",
+      "id": "52397847",
+      "description": "Create custom tasks in Citrix Command Center",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-saslauthd",
+      "id": "76404323",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/seagrant-wiki",
+      "id": "83347669",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/seagrant-tsunami",
+      "id": "92875649",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/rbl-check",
+      "id": "90193754",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/softdev-io",
+      "id": "83355856",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-amavisd",
+      "id": "75775242",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-snmpd",
+      "id": "64326918",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-postfix",
+      "id": "73964400",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/miq-automation",
+      "id": "35516005",
+      "description": "Custom automation engine scripts for ManageIQ",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "valeth/apex-sigma",
+      "id": "71159234",
+      "description": "Sigma API-Giant Discord Bot",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "OPEnSLab-OSU/Water-Sampler_old",
+      "id": "79963661",
+      "description": "water sampler project",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-common-proxy",
+      "id": "53527364",
+      "description": "Configures proxy on CentOS and Debian machines",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-disable-selinux",
+      "id": "52986791",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-common-yum",
+      "id": "51036005",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-epel-repository",
+      "id": "52987319",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-common-yum",
+      "id": "52986218",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/working-waterfronts-api",
+      "id": "24165030",
+      "description": "Django implementation of Working Waterfronts API",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-common-apt",
+      "id": "52986073",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-common-apt",
+      "id": "51035618",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-postfix-client",
+      "id": "52987671",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/working-waterfronts-mobile",
+      "id": "27733835",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-postfix-client",
+      "id": "51032033",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/arbotix",
+      "id": "65169655",
+      "description": "Drivers and hardware definitions for the arbotix",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "myano/OSCEnforcer",
+      "id": "939702",
+      "description": "This is a stripped down version of phenny. It's main purpose is to replace 'OSUBot' in the #osu_osc channel. This project has been abandoned.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "b-luu/awesome-public-datasets",
+      "id": "52490981",
+      "description": "An awesome list of high-quality open datasets in public domains (on-going).",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "ashwinv11/awesome-public-datasets",
+      "id": "92220787",
+      "description": "An awesome list of high-quality open datasets in public domains (on-going). By everyone, for everyone!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "fullofinspiration/awesome-public-datasets",
+      "id": "51521287",
+      "description": "An awesome list of high-quality open datasets in public domains (on-going).",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "arifpz/awesome-deep-learning",
+      "id": "73770865",
+      "description": "A curated list of awesome Deep Learning tutorials, projects and communities.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "gehrhorn/awesome-public-datasets",
+      "id": "34262864",
+      "description": "An awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    }
+  ],
+  "error": null
+}

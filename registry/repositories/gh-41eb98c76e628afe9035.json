@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-d4d792410bf14a0112268a59"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v2.8.0",
+        "published_at": "2026-09-20T08:29:41Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-d93b3e5b3fe2855234bce61e"
+    },
+    "default_branch_head": {
+      "value": "718acc03c9a63232be6c943eb87e1212e3454b88",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-4c8d06ef42f51f624e01fdbf"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-09-20T07:56:16Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-4c8d06ef42f51f624e01fdbf"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/kabiiQ/BeatmapExporter/releases/latest",
+      "etag": "\"83955d24dea1c30fc9d9d37f98bdf264aa687b1b42a28602c39f15cf466974cd\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/kabiiQ/BeatmapExporter/commits/main",
+      "etag": "\"40be58002528070e2d05092ecb24e563aa30e41eb2b4b1f830c31bfcda791f35\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

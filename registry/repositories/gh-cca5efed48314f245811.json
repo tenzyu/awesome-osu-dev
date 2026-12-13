@@ -55,6 +55,16 @@
       },
       "observed_at": "2026-12-13",
       "receipt": "ev-3b9daeddeb470641bc7a6b0a"
+    },
+    "default_branch_head": {
+      "value": "61bd8e47bf9120f374b6ecdec6a800e5759003be",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-fdf911ecc0679f0c5261a222"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-09T20:33:52Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-fdf911ecc0679f0c5261a222"
     }
   },
   "attempts": {
@@ -83,6 +93,17 @@
       "detail": null,
       "fields": [
         "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Naxesss/MapsetVerifier/commits/main",
+      "etag": "\"7a47f18e4c15c1cff75d76f5a7e4ddf2a5b4c9fb8ec8e460568b1378d3e1b887\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

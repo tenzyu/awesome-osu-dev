@@ -2,11 +2,111 @@
   "id": "gh-e4bc67937819d2d5dc23",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
-  "path": "maxohn/rosu",
-  "aliases": [],
-  "resolution": "provisional",
+  "provider_id": "234214343",
+  "path": "MaxOhn/rosu",
+  "aliases": [
+    "maxohn/rosu"
+  ],
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 3,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7964f8b4c539f4517b2c371d"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7964f8b4c539f4517b2c371d"
+    },
+    "created_at": {
+      "value": "2020-01-16T02:09:14Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7964f8b4c539f4517b2c371d"
+    },
+    "pushed_at": {
+      "value": "2023-07-08T15:56:41Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7964f8b4c539f4517b2c371d"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7964f8b4c539f4517b2c371d"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7964f8b4c539f4517b2c371d"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7964f8b4c539f4517b2c371d"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7964f8b4c539f4517b2c371d"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.6.0",
+        "published_at": "2023-07-08T15:58:02Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-174c195101310a5cf0f518ab"
+    },
+    "default_branch_head": {
+      "value": "0ac431ce2c16f497af5dd8fe613a4dd946aef0af",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e654c65efdf3ba2fa47bfe8a"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-07-08T15:56:36Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e654c65efdf3ba2fa47bfe8a"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/maxohn/rosu",
+      "etag": "\"41ef951b7bdc0a6096c83b9371dd31296ad22da003089b89fd2961a025b838b1\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/MaxOhn/rosu/releases/latest",
+      "etag": "\"e7c5850a658072726be60288bd3800aca095139c9198fafb883313cdb5c59456\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/MaxOhn/rosu/commits/main",
+      "etag": "\"66c4a0030d9f0d67d7bb3f85b7933e0d78225933226a257bb2bef4a9ffb1e1d8\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

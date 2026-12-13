@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-07b26ca8c9e3ce783627fe80"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "4.1.7",
+        "published_at": "2024-04-27T05:47:52Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-524a612becbcb6c5556e78b7"
+    },
+    "default_branch_head": {
+      "value": "4e6f37b9cf5c3d3ccfc20d1b3e0fe107ea5466a5",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-adaa2f699350ce382dfb26b3"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-06-14T00:40:04Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-adaa2f699350ce382dfb26b3"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/kionell/osu-parsers/releases/latest",
+      "etag": "\"b588198c3b002806f9874545eb7c136f261722bb74aca82bacdf6bb40489bf24\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/kionell/osu-parsers/commits/master",
+      "etag": "\"5c730a9d8e3ab0b4c08c6808d01ba7ac786595510759b3652bb325ee52971730\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

@@ -55,6 +55,16 @@
       },
       "observed_at": "2026-12-13",
       "receipt": "ev-685697f986239c8489aa113e"
+    },
+    "default_branch_head": {
+      "value": "c6c283c28dfa59c02fdc359deaf73d23ec0fee76",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f0328d2a52bc3039521c2dd2"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-13T02:51:51Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f0328d2a52bc3039521c2dd2"
     }
   },
   "attempts": {
@@ -83,6 +93,17 @@
       "detail": null,
       "fields": [
         "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/OpenTabletDriver/OpenTabletDriver/commits/0.6.x",
+      "etag": "\"ba73dfad42d1677c6b59dd054c2e927de0381728e69f3216267653bd5e08470f\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

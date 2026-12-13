@@ -47,6 +47,24 @@
       "value": "2022-01-06T07:13:52Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-1a7841ef15b2d69f6cadef30"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v2025.04.26",
+        "published_at": "2025-04-26T19:59:31Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3df5189d8746ad6ec6617365"
+    },
+    "default_branch_head": {
+      "value": "e1064d148fc8df265b7b07db10de0cea99254550",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-dbba7328e5759767c70ed531"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-04-22T02:19:43Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-dbba7328e5759767c70ed531"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/abraker-osu/osu-play-analyzer/releases/latest",
+      "etag": "\"bee295e5f3e9b100fec0b4e43e10009df53c60c4d14df1ffd2ecb4d5e5b86121\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/abraker-osu/osu-play-analyzer/commits/master",
+      "etag": "\"d5cf13cc3c954fe2c211f8ed8772f3172f2a5802f7384a2f4392422818b4dede\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

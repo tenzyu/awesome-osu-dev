@@ -42,6 +42,24 @@
       "value": "master",
       "observed_at": "2026-12-13",
       "receipt": "ev-a82bc7f3b43e426680752273"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.1.25",
+        "published_at": "2026-12-13T10:15:25Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7444fd880d1ea11377921072"
+    },
+    "default_branch_head": {
+      "value": "8df12d515a61c2849a082268b7e4f0bc25def0fa",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-607fc61cdbc87f62873b0e04"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-13T10:16:40Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-607fc61cdbc87f62873b0e04"
     }
   },
   "attempts": {
@@ -59,6 +77,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Yon-Luc/Roxysu/releases/latest",
+      "etag": "\"8784a491e447bde489479ee9f5fda011be7bd6689a1940103f4b9595bce4f93b\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Yon-Luc/Roxysu/commits/master",
+      "etag": "\"19d4038bae15784373a5a21144f5ff143eef2a1b0320342273598e6b29bb7589\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2008-01-01..2012-09-26",
+  "page": 2,
+  "observed_at": "2026-12-13T16:59:41Z",
+  "status": 200,
+  "total_count": 201,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "OSU-Android-PHP-Group/CollageOSUBundles",
+      "id": "4276126",
+      "description": "Our custom bundles for the Collage webapp.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/osu_header",
+      "id": "2556319",
+      "description": "A wordpress plugin that adds the OSU navbar to sites",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "uberj/derp",
+      "id": "1685934",
+      "description": "herp",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dperzanowski/osu_tabbed",
+      "id": "2196824",
+      "description": "An OSU styled theme based off of the Drupal 7 Bartik theme",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "peppy/sgl4cs",
+      "id": "2439430",
+      "description": "Port of the SGL for .NET 2.0 and an osu! storyboard code editor",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "appwhiz101/iOSURLShortener",
+      "id": "1697864",
+      "description": "This is an iOS Category to shorten your long URLS.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/drupasc-osugeneric",
+      "id": "3317132",
+      "description": "Drupal dot asc osugeneric theme.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jasonlttl/OSU-Courses",
+      "id": "747370",
+      "description": "Used to power course listings on some department sites at Ohio State.  Might not be up to date/current.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "stevenharman/osu-cis",
+      "id": "5223027",
+      "description": "A rediscovered archive of my time in the Computer Science & Engineering program at The Ohio State University (circa 1999-2004).",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/ohio_state_person",
+      "id": "2430007",
+      "description": "a Ruby gem that provides an ActiveRecord mixin specific to people at OSU",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dmoses/availability-map",
+      "id": "5638105",
+      "description": "A computer availabilty map application for computer labs.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "maxwellE/LikeBomb",
+      "id": "4942389",
+      "description": "A nifty Ruby gem that will like and/or comment \"Cool!\" every one of your friend's statuses and/or photos and even more!",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jfriedly/fprintf",
+      "id": "1473802",
+      "description": "Adds an \"fprintf()\" line to your C programs beneath every \"printf()\" statement.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/biology.osu.edu",
+      "id": "3074937",
+      "description": "CLSE's website",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "embolalia/OSU-ResNet-Login",
+      "id": "3107536",
+      "description": "A simple Python script to let those students at OSU who are lucky enough to live in the dorms automate the process of logging in to ResNet.",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ASCTech/drupasc-osu_squares",
+      "id": "3345923",
+      "description": "Drupal dot asc osu_squares theme.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuritz/osuritz.github.com",
+      "id": "3326456",
+      "description": "Main Repo Page",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ziggythehamster/osuit-avisynth-scripts",
+      "id": "282262",
+      "description": "AVISynth scripts that I use to clean up and deinterlace videos. License: CC-by-SA",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "victoryee/OSU-PHP-Codes",
+      "id": "2492239",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/design",
+      "id": "3390233",
+      "description": "Drupal theme for design.osu.edu.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nanashiRei/osumirror-childv2",
+      "id": "4245942",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "benlk/OSU-ResNet-Login",
+      "id": "5517518",
+      "description": "A simple Python script to let those students at OSU who are lucky enough to live in the dorms automate the process of logging in to ResNet.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "PsrNate/iReport",
+      "id": "5375234",
+      "description": "Generating an osu! multiplayer match report.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/english",
+      "id": "3390121",
+      "description": "Drupal theme for english.osu.edu",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/ASC-Math",
+      "id": "4044479",
+      "description": "Drupal theme for math.osu.edu",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "devlinjunker/design-junkie",
+      "id": "5305387",
+      "description": "Personal Website hosted on OSU Webspace",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "W7OSU/w7osu-website",
+      "id": "3213696",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osulibraries/xmlui-webapp",
+      "id": "966718",
+      "description": "Ohio State University - Knowledge Bank - XMLUI. Includes a book-reader and an image gallery. Replaces JSPUI / http://kb.osu.edu by Jan 2011",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "grondo/mvapich-cce",
+      "id": "3432285",
+      "description": "Common Computing Environment branch of MVAPICH",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ngokevin/reglib",
+      "id": "1817226",
+      "description": "Python API (via HTTP requests) for Oregon State University's class registration system",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "peppy/pTransl",
+      "id": "1021173",
+      "description": "collaborative translation engine used primarily for osu!",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jenmei/whats_up",
+      "id": "1469026",
+      "description": "Class project for RoR training at OSU",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tjhei/burnman_old",
+      "id": "5290805",
+      "description": null,
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "leweyk/CS440-Final-Project",
+      "id": "3585980",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-underwater/underwaterflorida2012",
+      "id": "2678205",
+      "description": null,
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "smdabdoub/ProkaryMetrics",
+      "id": "3887153",
+      "description": "Visualize and analyze 3D biofilm data from fluorescent micrographs",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osulibraries/DSpace",
+      "id": "5751242",
+      "description": "Fork of DSpace Institutional Repository for Ohio State University Library, to power the OSU Knowledge Bank",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "alexj92/osu-public",
+      "id": "1377856",
+      "description": "Open Source components of osu!.",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "emr4378/Basic-Renderman-Shading",
+      "id": "4316549",
+      "description": "Some basic Renderman Shading implementation.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rohangpatil/iOSOsuEventsApp",
+      "id": "3805724",
+      "description": "CSE OSU The Great Hackathon iOS 5 Application",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nielsonm/extension",
+      "id": "2789573",
+      "description": "OSU Extension theme",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "junosw/Custom-Map-Server",
+      "id": "5782291",
+      "description": "OSU collaboration on a custom map server implementation",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jirwin/hackabot",
+      "id": "668011",
+      "description": "This is a fork of hackabot. It is manifested as Mirwinbot on irc.freenode.net",
+      "stars": 3,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "noblethrasher/OKEY",
+      "id": "1852754",
+      "description": "Maps OSU user Active Directory Schema to .NET object",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osulibraries/accessible-jquery-tree",
+      "id": "5786082",
+      "description": "An accessible HTML tree component",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-Android-PHP-Group/Collage-Web",
+      "id": "4275395",
+      "description": "The webapp/API for Collage.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "andrewkrieger/robot",
+      "id": "1577566",
+      "description": "OSU FEH robot project",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "casual-will/OSU_ECE151_WNTR2012_Assignment3",
+      "id": "3734182",
+      "description": "Assignment3",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chrisyuska/tripd",
+      "id": "3596392",
+      "description": "OSU Code Jam App",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MostAwesomeDude/osuchan",
+      "id": "1109283",
+      "description": "image board",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ngokevin/reggit",
+      "id": "1808748",
+      "description": "Django frontend for reglib (OSU class registration API)",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-cws/Kaltura-Scripts",
+      "id": "4044345",
+      "description": "Scripts for Kaltura",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "silasb/phenny_osu",
+      "id": "426749",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "strogo/OSULUG-Website",
+      "id": "5470821",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mythmon/OSULUG-Website",
+      "id": "2574652",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "headrick/OSU-Registration",
+      "id": "1524266",
+      "description": "API to work with Oregon State's online registration",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "suhailpatel/iOSUtilities",
+      "id": "5892184",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hardyoyo/DSpaceOSUKB",
+      "id": "4716380",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bonz0/OSUEvents-Server",
+      "id": "3873401",
+      "description": "Server for APIs to get a list of events in and around OSU.",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ngokevin/OSULUG-Website",
+      "id": "3188385",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "aemgtz/iOSUtilities",
+      "id": "5887479",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osulibraries/ohio_state_person",
+      "id": "5678292",
+      "description": "ActiveRecord mixin specific to people at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jordane/hackabot",
+      "id": "794193",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 2,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cs411-group8/group8",
+      "id": "981805",
+      "description": "The main repository for Group 8 in CS411 at OSU, Fall 2010",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jbmertens/LiveCubeResults",
+      "id": "2167709",
+      "description": "Jim Mertens' live results for official Rubik's Cube competitions via spreadsheet upload.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "meisam/Sub-Lisp-Interpreter",
+      "id": "2647534",
+      "description": "An Interpreter for a subset of the Lisp Language",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Erkan-Yilmaz/iOSUnitTestingMadeEasyFramework",
+      "id": "3659391",
+      "description": "Tool kit to guide you through the complex process of unit testing iOS apps",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "dohoang1102/iOS",
+      "id": "5860497",
+      "description": "An objective-c library for making iPhone & iPad development easier and less redundant.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eesc/handbook_announcement",
+      "id": "2514697",
+      "description": "Announcements feature for use with PNW sites",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/site_announcement",
+      "id": "2790431",
+      "description": "Used for adding and displaying site announcements",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/jplayer_block",
+      "id": "5427959",
+      "description": "creates blocks for playing video and audio using the jPlayer plugin",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_settings",
+      "id": "2393829",
+      "description": "Configuration/helper module for Extension Drupal sites. Required for the extension theme.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/ask_expert",
+      "id": "2417455",
+      "description": "Simple module for adding eXtension Ask An Expert widget to websites",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/eesc_custom",
+      "id": "2936191",
+      "description": "used for migrating to new theme and configuration",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_roles",
+      "id": "3373062",
+      "description": "Set roles and permissions for EESC managed sites",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/photo_gallery",
+      "id": "2805635",
+      "description": "Drupal 6 module for creating and displaying photo galleries",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_catalog",
+      "id": "3175258",
+      "description": "Drupal 7 version of the Extension theme customized for the Extension catalog",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_fusion",
+      "id": "1768793",
+      "description": "Drupal 6 theme for PNW handbooks",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dzlobin/hackabot",
+      "id": "2703865",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Unnebulous/hackabot",
+      "id": "5374497",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ramereth/hackabot",
+      "id": "592800",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "limed/hackabot",
+      "id": "2164565",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "griggsk/Library-a-la-Carte",
+      "id": "475813",
+      "description": "Official Source for Library a la Carte Publishing System. Library a la Carte is a CMS built specifically for Libraries by Librarians. ",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_print_friendly",
+      "id": "3021904",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/handbook_article_images",
+      "id": "3709625",
+      "description": "used for attaching images to pages",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cws/Redmine-Estimate-Tracking",
+      "id": "3813328",
+      "description": "Redmine Plugin to track estimate changes in a project",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-web-dev/inspire-cup",
+      "id": "940670",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/page_images_videos",
+      "id": "2885560",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/aes_context_blocks",
+      "id": "3389623",
+      "description": "provides default blocks to regions for AES sites",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/social_media_link",
+      "id": "2775871",
+      "description": "Use for adding social media links to to Extension/AES sites",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cws/Redmine-Project-Tracking",
+      "id": "3822576",
+      "description": "A Redmine Plugin to Track Project against Estimates",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/ext_context_blocks",
+      "id": "3389675",
+      "description": "Sets Extension/Combined site blocks to regions",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_find_people",
+      "id": "2668265",
+      "description": "creates extension find us functionality",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "erwink/akka-meetup-sthlm",
+      "id": "5726700",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "philleonard/MPICH2-Armel-Raspberry-Pi",
+      "id": "4707058",
+      "description": "Raspberry Pi - MPICH2 for parallel processing, including .deb build and Python installation scripts",
+      "stars": 15,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wjdix/akka-meetup-sthlm",
+      "id": "5880584",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "stask/akka-meetup-sthlm",
+      "id": "5967744",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "infynyxx/akka-kata-java",
+      "id": "5843708",
+      "description": "The Akka kata implemented in Java",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "grondo/mvapich2-cce",
+      "id": "3507737",
+      "description": "Common Computing Environment branch of MVAPICH2",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Library-a-la-Carte/Library-a-la-Carte",
+      "id": "4117708",
+      "description": "This is the new official site for the Library a la Carte Publishing System. Library a la Carte is a open source tool to allow librarians to make a wide variety of resources and instructional tools available to library end-users.  More information can be found at the link below:",
+      "stars": 3,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}

@@ -47,6 +47,24 @@
       "value": "2020-08-09T21:38:24Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-1d5197ebb5397112635af356"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "1.2.0",
+        "published_at": "2022-04-13T20:55:15Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f605ea72ff16dc6d778725fc"
+    },
+    "default_branch_head": {
+      "value": "fdd3e3682b9de339eecad93e4cf05a8ce3ce8181",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-d699602a2d49440caebe6bdb"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-09-26T13:17:53Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-d699602a2d49440caebe6bdb"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/MiraiSubject/passport-osu/releases/latest",
+      "etag": "\"bc8f9bdba85d1fa2ed627483d3af74ed27122bc5762ebfd7123d8718d0532b83\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/MiraiSubject/passport-osu/commits/master",
+      "etag": "\"16f1aa94d266d5eeb1d543a5b6f60b37690cd334ddd143ce74b85123d5a4d85f\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

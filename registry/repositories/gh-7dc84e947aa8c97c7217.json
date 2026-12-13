@@ -42,6 +42,24 @@
       "value": "GPL-3.0",
       "observed_at": "2026-12-13",
       "receipt": "ev-be077be2a2009e42a63aa6f6"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v3.4",
+        "published_at": "2022-04-27T15:28:28Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-df44cc50c7b24be691ee5546"
+    },
+    "default_branch_head": {
+      "value": "85beb958681ba46fb93edc1e7498b656c640aab7",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-94fa801f99bf376a1737688c"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-02-13T00:04:44Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-94fa801f99bf376a1737688c"
     }
   },
   "attempts": {
@@ -59,6 +77,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/RoanH/osuSkinChecker/releases/latest",
+      "etag": "\"25ad3c8b8719aa3955c5127713be9256223c1137de7ce2a1a2a7b87a1e983290\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/RoanH/osuSkinChecker/commits/master",
+      "etag": "\"bf067fd3265173fe8b945cbb941b524d3a6c68689a2299048d12faa3cd0d932e\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

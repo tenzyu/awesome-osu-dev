@@ -2,11 +2,93 @@
   "id": "gh-f5319a75c47e399dbc2c",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "373942795",
   "path": "emily-halina/TaikoNationV1",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 20,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-9ff592eacedfe90c2766f16b"
+    },
+    "forks": {
+      "value": 3,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-9ff592eacedfe90c2766f16b"
+    },
+    "created_at": {
+      "value": "2021-06-04T19:36:21Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-9ff592eacedfe90c2766f16b"
+    },
+    "pushed_at": {
+      "value": "2021-06-04T19:41:35Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-9ff592eacedfe90c2766f16b"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-9ff592eacedfe90c2766f16b"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-9ff592eacedfe90c2766f16b"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-9ff592eacedfe90c2766f16b"
+    },
+    "default_branch_head": {
+      "value": "5d810bb9c73b3a4b9d503170c441a1734c36853d",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3c21cd578d193245386032e4"
+    },
+    "default_branch_commit_at": {
+      "value": "2021-06-04T19:38:19Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3c21cd578d193245386032e4"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/emily-halina/TaikoNationV1",
+      "etag": "\"89b168ce1cd8ddd0b21f8457308a99eede5b73f449dd715bd3cb05be145bda9c\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/emily-halina/TaikoNationV1/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/emily-halina/TaikoNationV1/commits/main",
+      "etag": "\"9637ce424d34c6523d0a2228bedbb937c23c5bf333cbce1cfc7c8ccf8d19ceb5\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

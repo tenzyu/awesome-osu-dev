@@ -2,11 +2,99 @@
   "id": "gh-f3de8d2b1524314a491c",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1208888854",
   "path": "grish11/osutop",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 6,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-399ea94919d771fa5b7ac183"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-399ea94919d771fa5b7ac183"
+    },
+    "created_at": {
+      "value": "2026-04-12T21:48:45Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-399ea94919d771fa5b7ac183"
+    },
+    "pushed_at": {
+      "value": "2026-08-25T17:45:38Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-399ea94919d771fa5b7ac183"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-399ea94919d771fa5b7ac183"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-399ea94919d771fa5b7ac183"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-399ea94919d771fa5b7ac183"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-399ea94919d771fa5b7ac183"
+    },
+    "default_branch_head": {
+      "value": "ab6196801a8b935d53d7f573201fa259a76d8f04",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cf16185bc0cc16d567b3eb7f"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-08-25T17:44:19Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cf16185bc0cc16d567b3eb7f"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/grish11/osutop",
+      "etag": "\"bc749786899f0d752852f99ef3ba1744aa5ccb885c5dcb5f8fade8518de24b0d\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/grish11/osutop/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/grish11/osutop/commits/main",
+      "etag": "\"a8463c15f81fed88cf9afca197248d09f71375846eb5c5bc407c2620bcdc6209\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

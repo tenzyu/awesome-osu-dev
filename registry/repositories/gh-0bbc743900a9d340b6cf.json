@@ -50,6 +50,16 @@
       },
       "observed_at": "2026-12-13",
       "receipt": "ev-26369f439fa28810993eaadf"
+    },
+    "default_branch_head": {
+      "value": "1126a8623a05cb0448331f190082126f518a3c01",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-033e5ad81906252f749c4f62"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-04T01:36:54Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-033e5ad81906252f749c4f62"
     }
   },
   "attempts": {
@@ -77,6 +87,17 @@
       "detail": null,
       "fields": [
         "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/veryCrunchy/aimmod/commits/main",
+      "etag": "\"5fad162b7c20f3c0c60d24c1d110d0c5069f36305a9d3c33786cf18574fb9282\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

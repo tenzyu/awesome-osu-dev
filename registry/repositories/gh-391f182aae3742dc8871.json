@@ -42,6 +42,16 @@
       "value": "master",
       "observed_at": "2026-12-13",
       "receipt": "ev-5f10a6e9d285a44ccc0edbd4"
+    },
+    "default_branch_head": {
+      "value": "3c71d4ce2931c0a5e05e454bbdd3de1973ead8b4",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-4897d340ecd9c74a9c02e125"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-09T16:23:24Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-4897d340ecd9c74a9c02e125"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/dani211e/ML-OsuDataFormatter/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/dani211e/ML-OsuDataFormatter/commits/master",
+      "etag": "\"6840f7dcf4343ad6ddcd38dd4d26e5c432a756df742bd70d5ca75c10ccf070f1\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

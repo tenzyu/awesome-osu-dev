@@ -2,11 +2,109 @@
   "id": "gh-fa3eac68c892524ee1eb",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "667921494",
   "path": "rgbeing/osu-aim-analyzer",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 27,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7bc97a35fc35d72190bda718"
+    },
+    "forks": {
+      "value": 3,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7bc97a35fc35d72190bda718"
+    },
+    "created_at": {
+      "value": "2023-07-18T15:46:59Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7bc97a35fc35d72190bda718"
+    },
+    "pushed_at": {
+      "value": "2023-08-14T08:55:38Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7bc97a35fc35d72190bda718"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7bc97a35fc35d72190bda718"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7bc97a35fc35d72190bda718"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7bc97a35fc35d72190bda718"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7bc97a35fc35d72190bda718"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "1.2.2",
+        "published_at": "2023-08-09T15:54:29Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-6dd1389222ac0703dba745a5"
+    },
+    "default_branch_head": {
+      "value": "3c0faf4e8d4073b455b93a95096dead0d523554f",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e9530ec65e0bab13165bf1af"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-08-14T08:55:30Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e9530ec65e0bab13165bf1af"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/rgbeing/osu-aim-analyzer",
+      "etag": "\"b642f3097df3bbd25001e27e485d9b19e0b18c1660df9db0bee4129cca6e099c\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/rgbeing/osu-aim-analyzer/releases/latest",
+      "etag": "\"d3c5db7bd66b79b80562d1afaaa7d4c441b8e7fee7ba04c7cc15a7dfb014261a\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/rgbeing/osu-aim-analyzer/commits/main",
+      "etag": "\"780e2c5162dde36d68bb1013bf3c09d526e32fd3669b034f1950cd34dce82e53\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

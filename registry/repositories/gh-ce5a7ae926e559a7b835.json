@@ -50,6 +50,16 @@
       },
       "observed_at": "2026-12-13",
       "receipt": "ev-a5be34b3a968fef44ae611a6"
+    },
+    "default_branch_head": {
+      "value": "7cd903284017cb216fde596993dfa81dafca7af6",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-5ee2b0dc0ef133cf1cb3c105"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-11T19:22:52Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-5ee2b0dc0ef133cf1cb3c105"
     }
   },
   "attempts": {
@@ -77,6 +87,17 @@
       "detail": null,
       "fields": [
         "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Wieku/danser-go/commits/master",
+      "etag": "\"570e8d0d7a451aa3c1133d72f76b6c2dcc244a4b45324f8bd9bac33e5d2300f2\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

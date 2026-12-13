@@ -42,6 +42,24 @@
       "value": "master",
       "observed_at": "2026-12-13",
       "receipt": "ev-16cac9e0228bd86e769a8aa8"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.1.7",
+        "published_at": "2024-01-30T13:13:41Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-5ebad63fbf2af9e4826ec99b"
+    },
+    "default_branch_head": {
+      "value": "0af3ca80545d368aab66c54af291a0ae04f05e5f",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-35778475f7210ecce77d2ae9"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-01-30T13:17:29Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-35778475f7210ecce77d2ae9"
     }
   },
   "attempts": {
@@ -59,6 +77,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Curstantine/osu_helper_script/releases/latest",
+      "etag": "\"1aa10a8363b727caf77e5aaead81ea475ac1b28604911ee71851568dd83deb99\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Curstantine/osu_helper_script/commits/master",
+      "etag": "\"64b9979959150174f8e38fa905b0084ce54c001ac55d3997351c2e2a04d7fd3e\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

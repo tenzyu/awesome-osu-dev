@@ -42,6 +42,16 @@
       "value": "dev",
       "observed_at": "2026-12-13",
       "receipt": "ev-645c5b4c210b557d9cd78ca8"
+    },
+    "default_branch_head": {
+      "value": "cd7736cceca7ca979436093416203f8a4e166866",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3f98a7476b29fc4f2ee90a20"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-06-01T08:40:06Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3f98a7476b29fc4f2ee90a20"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/minetoblend/osucad/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/minetoblend/osucad/commits/dev",
+      "etag": "\"9e444abbd98a78573801471cb4841fcfe4c4d1cec87d0c039a86bcbe98dcf75a\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

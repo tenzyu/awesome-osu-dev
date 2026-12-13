@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-4560507393b61777684a6581"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "1.98",
+        "published_at": "2026-10-24T09:24:49Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2a69651f6fb3ce1083d3224f"
+    },
+    "default_branch_head": {
+      "value": "15367cc7dd9d556f2b3113cc196afea99778a760",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-c0257244b7c23cdd274e3855"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-24T09:20:16Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-c0257244b7c23cdd274e3855"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Damnae/storybrew/releases/latest",
+      "etag": "\"4761d55f5928070cf4a3fc2fa2455fe6b763fe0efc886c0cb82d24879291851e\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Damnae/storybrew/commits/master",
+      "etag": "\"0f3636bf78172210e2b11d506f44e102864f373339b9c8f5812f66aa80736b5a\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

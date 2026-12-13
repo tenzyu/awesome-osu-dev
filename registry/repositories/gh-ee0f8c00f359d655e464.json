@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-cbf86ceaa25c58fcbe8189fa"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.1.0",
+        "published_at": "2026-11-23T15:36:05Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3f9f6162edcb4330908317a1"
+    },
+    "default_branch_head": {
+      "value": "86bc13c8605f66e52b320c500886bfa03c6a5757",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-5ca6181b034acd136aa62c78"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-23T15:35:32Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-5ca6181b034acd136aa62c78"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/MedeiaBeliar/osu-lazer-to-stable/releases/latest",
+      "etag": "\"dd2b0b39447971d2044cf821ed43261c061012fef0491885ed3e533f14bada40\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/MedeiaBeliar/osu-lazer-to-stable/commits/main",
+      "etag": "\"fdb477e7085e8ef1183b35b16673a2f6a78cc72137af9c1fd0dc13a81fa34ef2\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

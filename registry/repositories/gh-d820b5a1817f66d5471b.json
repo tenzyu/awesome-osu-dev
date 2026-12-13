@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 87,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1a3e5b98310ca0f3935f1cc2"
+    },
+    "forks": {
+      "value": 19,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1a3e5b98310ca0f3935f1cc2"
+    },
+    "created_at": {
+      "value": "2018-05-22T17:46:26Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1a3e5b98310ca0f3935f1cc2"
+    },
+    "pushed_at": {
+      "value": "2025-01-11T12:06:40Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1a3e5b98310ca0f3935f1cc2"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1a3e5b98310ca0f3935f1cc2"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1a3e5b98310ca0f3935f1cc2"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1a3e5b98310ca0f3935f1cc2"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1a3e5b98310ca0f3935f1cc2"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.7.2",
+        "published_at": "2025-01-11T12:06:40Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ad1bc147888cf4415a5a29d1"
+    },
+    "default_branch_head": {
+      "value": "5657dcbfb4a58ea1d636cfcc8491dd8dacf8614d",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-b8c8a76025895f947c120e0f"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-01-11T12:03:38Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-b8c8a76025895f947c120e0f"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/mrflashstudio/OsuParsers",
+      "etag": "\"ebb2d4e72863a5ab5437afe85f7892fb88a3a7c9f6a684c8a06a512a69d6a4a0\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/mrflashstudio/OsuParsers/releases/latest",
+      "etag": "\"6d0d585f076427cd67e5a05a18e5907277168df79a6eda3ca16e106c62bdbae9\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/mrflashstudio/OsuParsers/commits/master",
+      "etag": "\"208b9279c3aea9cc341c699ff3674b354bf396cf4f3ec54b4d27ba946d577abf\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

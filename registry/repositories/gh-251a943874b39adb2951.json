@@ -55,6 +55,16 @@
       },
       "observed_at": "2026-12-13",
       "receipt": "ev-7da77d52ade15874d6c656f6"
+    },
+    "default_branch_head": {
+      "value": "b0296b5a11282e1a29b9275e59170789982a9399",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-d1b4d06d9432aac75f82105d"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-10T00:46:46Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-d1b4d06d9432aac75f82105d"
     }
   },
   "attempts": {
@@ -83,6 +93,17 @@
       "detail": null,
       "fields": [
         "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/token03/bobert/commits/master",
+      "etag": "\"ae8e96ddf3c2b920c7e6a0cc81810717d95b17856747926262b209ccce5fcd01\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

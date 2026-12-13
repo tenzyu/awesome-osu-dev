@@ -42,6 +42,16 @@
       "value": "master",
       "observed_at": "2026-12-13",
       "receipt": "ev-8c12a301f53dd867931927b3"
+    },
+    "default_branch_head": {
+      "value": "a04ef452dd75a0fd2c48fceb3765532103cb7f0a",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-049336cb1b34390d023c2060"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-11-04T14:54:31Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-049336cb1b34390d023c2060"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/SunnyCord/DifficultyAttributeService/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/SunnyCord/DifficultyAttributeService/commits/master",
+      "etag": "\"21c119fddea2f4b5003674b17c0944981a4191f1308ecf85b9308b694e704dc7\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

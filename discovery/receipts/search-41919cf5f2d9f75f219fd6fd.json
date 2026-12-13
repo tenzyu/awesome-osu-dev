@@ -1,0 +1,19 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2008-01-01..2012-09-26",
+  "page": 3,
+  "observed_at": "2026-12-13T16:59:41Z",
+  "status": 200,
+  "total_count": 201,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "cake-walk/Library-a-la-Carte",
+      "id": "2022148",
+      "description": "Official Source for Library a la Carte Publishing System. Library a la Carte is a CMS built specifically for Libraries by Librarians. ",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}

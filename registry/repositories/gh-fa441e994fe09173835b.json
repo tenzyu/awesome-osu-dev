@@ -2,11 +2,93 @@
   "id": "gh-fa441e994fe09173835b",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "95939958",
   "path": "jamuwu/osu-strain",
   "aliases": [],
-  "resolution": "provisional",
-  "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "resolution": "resolved",
+  "fork_of": "gh-f521d55cefe283b7ae53",
+  "observations": {
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f7679fcbc4c4f290f2273005"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f7679fcbc4c4f290f2273005"
+    },
+    "created_at": {
+      "value": "2017-07-01T03:37:13Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f7679fcbc4c4f290f2273005"
+    },
+    "pushed_at": {
+      "value": "2017-12-19T01:31:58Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f7679fcbc4c4f290f2273005"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f7679fcbc4c4f290f2273005"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f7679fcbc4c4f290f2273005"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f7679fcbc4c4f290f2273005"
+    },
+    "default_branch_head": {
+      "value": "26a15aa05eb7ea0ed3720b55a724c0cb7ba419b9",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-89a91040b70ec01b6b9cac23"
+    },
+    "default_branch_commit_at": {
+      "value": "2017-12-18T05:06:44Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-89a91040b70ec01b6b9cac23"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/jamuwu/osu-strain",
+      "etag": "\"db7781613eee8ffd505c1751b7cfd938ec37693ca29d7baa6e4486092f7d11fa\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/jamuwu/osu-strain/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/jamuwu/osu-strain/commits/master",
+      "etag": "\"fdab5e4bf081d3c671f03ca21d11e75699f575e378be941ff0e3dc31f19d28f9\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

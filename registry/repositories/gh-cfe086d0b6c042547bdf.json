@@ -47,6 +47,24 @@
       "value": "2021-10-23T10:29:30Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "4.0.1",
+        "published_at": "2025-04-06T19:20:04Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cbc386656b512b27e21bb148"
+    },
+    "default_branch_head": {
+      "value": "bb0cd9b62ebdbd2e4500ab81c7e7c4268090dda7",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cff00d7992aba03456419572"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-04-06T19:17:10Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cff00d7992aba03456419572"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/kionell/osu-catch-stable/releases/latest",
+      "etag": "\"fef83658d537d129e57b6e399090db00e4064b7aa7d1b9c365383ab2692a9cb9\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/kionell/osu-catch-stable/commits/master",
+      "etag": "\"590e717dbedc99bbd27f2a7cb04d6f589f2b6f458d21738e8ba7147fe9482535\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

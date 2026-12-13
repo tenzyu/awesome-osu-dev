@@ -2,11 +2,99 @@
   "id": "gh-e71bb5cdc755128d5820",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1332267278",
   "path": "Setsukou727/osu-beatmap-unpredictability",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cad8284f4b813807765ea310"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cad8284f4b813807765ea310"
+    },
+    "created_at": {
+      "value": "2026-08-12T17:07:05Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cad8284f4b813807765ea310"
+    },
+    "pushed_at": {
+      "value": "2026-08-13T08:18:38Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cad8284f4b813807765ea310"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cad8284f4b813807765ea310"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cad8284f4b813807765ea310"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cad8284f4b813807765ea310"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cad8284f4b813807765ea310"
+    },
+    "default_branch_head": {
+      "value": "d2769b303f615bcfcbfa3602cd78c76cb81c74a5",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e545769863b4e55c6b8d6587"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-08-13T08:18:37Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e545769863b4e55c6b8d6587"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Setsukou727/osu-beatmap-unpredictability",
+      "etag": "\"67309b653b962d2b839b0ba61aea2f441fce9c271c7662c259ef06ba423603a0\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Setsukou727/osu-beatmap-unpredictability/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Setsukou727/osu-beatmap-unpredictability/commits/main",
+      "etag": "\"3e58e2563addacf97b3c3effcc7e41c5d4638adb478edfbd06a4f0368e885957\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

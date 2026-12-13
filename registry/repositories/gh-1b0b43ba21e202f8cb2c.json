@@ -42,6 +42,16 @@
       "value": "2022-08-08T18:46:03Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-9bb5971aaeaa4cef3313cf14"
+    },
+    "default_branch_head": {
+      "value": "05335f3261e856414a0cb1f632222835f0b8a670",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cb68cf81e9c45b76b688e89b"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-03-02T01:21:34Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cb68cf81e9c45b76b688e89b"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/SailorSnoW/osr-parser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/SailorSnoW/osr-parser/commits/master",
+      "etag": "\"311accdebdf5f7e7790044fd877e9dd01ace6198a823c24bcf631c168a76b1e8\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

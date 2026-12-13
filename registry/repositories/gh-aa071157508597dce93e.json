@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-f071f01af9ee4e0d0a66dbf7"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "4.0.0",
+        "published_at": "2023-10-26T20:41:09Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-24ad975b94495afe3f453ec3"
+    },
+    "default_branch_head": {
+      "value": "4958b993052e9bd001363cf5cac92ee757976308",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-5ff75e6a081b3522ca69daa9"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-10-26T20:40:25Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-5ff75e6a081b3522ca69daa9"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/kionell/osu-pp-calculator/releases/latest",
+      "etag": "\"c67ac4ca5b655c8e69009e9cc47ce8700bee01e2102e11e81089d2d537b9ae89\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/kionell/osu-pp-calculator/commits/master",
+      "etag": "\"863c9925c9301a3a94d0bad8bb63034ea9ea653923a197fa0df78d64ffe8a59d\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

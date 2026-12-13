@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-0f383d41aaddd248b5aedc45"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v3.4",
+        "published_at": "2026-10-12T14:05:26Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-fc4f9dfab9f855ee44168eea"
+    },
+    "default_branch_head": {
+      "value": "091fb50e91b89e2b28e45f3190b093192ba113ed",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-759dd93422e665966b67687e"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-12T13:58:13Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-759dd93422e665966b67687e"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/rednir/OsuSkinMixer/releases/latest",
+      "etag": "\"197f52ee8360f522a8bf2a6424900fd5460b7cb7ceb9508a4a696e4b39dd65b3\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/rednir/OsuSkinMixer/commits/master",
+      "etag": "\"1291a3c3a4f52ec68a674cfab24c3cb6981ab0147fd6e1509a016c577744851e\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

@@ -2,32 +2,103 @@
   "id": "gh-ffad2e9794b16107b172",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1482048984",
   "path": "vysedevs/osuhelper",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
   "observations": {
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c723c54009c0580b403f0ee3"
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ab5a769d4f5d9785ff0a03a6"
     },
     "pushed_at": {
-      "value": "2026-12-03",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c723c54009c0580b403f0ee3"
+      "value": "2026-12-03T13:06:19Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ab5a769d4f5d9785ff0a03a6"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c723c54009c0580b403f0ee3"
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ab5a769d4f5d9785ff0a03a6"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c723c54009c0580b403f0ee3"
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ab5a769d4f5d9785ff0a03a6"
+    },
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ab5a769d4f5d9785ff0a03a6"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ab5a769d4f5d9785ff0a03a6"
+    },
+    "created_at": {
+      "value": "2026-12-03T11:32:40Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-ab5a769d4f5d9785ff0a03a6"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.0.0",
+        "published_at": "2026-12-03T12:31:29Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-028c7a39376d7d98038fb0a8"
+    },
+    "default_branch_head": {
+      "value": "aa578be7a3f95a36a3be06a8c45f850d0bc0af0d56f7c4e717510af21a5b18f8",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-8ec502afe8553b7365cfc44b"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-03T13:06:15Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-8ec502afe8553b7365cfc44b"
     }
   },
-  "attempts": {}
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/vysedevs/osuhelper",
+      "etag": "\"a0e2d6510f9955d068126c5c24720a5c1a398202a8e13b408b23dc41d90a8517\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/vysedevs/osuhelper/releases/latest",
+      "etag": "\"a51703ceb4f8bb365fb1f0a7ca7e67e6ed23ac89903b4394faf9265bc694babf\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/vysedevs/osuhelper/commits/main",
+      "etag": "\"8d40dd32dc7ab11dd62f152a7159ac996fd836fcdf1214f6d4fe28c34fc55ddb\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

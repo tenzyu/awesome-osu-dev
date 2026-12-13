@@ -47,6 +47,24 @@
       "value": "GPL-3.0",
       "observed_at": "2026-12-13",
       "receipt": "ev-3065458b67137c1b947e97bf"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "2026.08.16",
+        "published_at": "2026-08-16T17:49:59Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-059678572fdb2481ed81922d"
+    },
+    "default_branch_head": {
+      "value": "8c59235bcf6f733086e85d25157b716c71dabaeb",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-88cd6cc90054e2d3fb46de6b"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-05T21:29:13Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-88cd6cc90054e2d3fb46de6b"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/osu-tournament-rating/otr-processor/releases/latest",
+      "etag": "\"591f7a4869b3364b66bb369b09cf2087cad4e29eda2754a8f2cf2f1c6d06c397\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/osu-tournament-rating/otr-processor/commits/master",
+      "etag": "\"7e12c8a6d3dccd483b97c8f40b6adeaffdc16068ea326b6b3f3bf885d37558ed\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

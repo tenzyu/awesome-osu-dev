@@ -42,6 +42,24 @@
       "value": "main",
       "observed_at": "2026-12-13",
       "receipt": "ev-e666f4ea5e57465a2479f844"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.1.0",
+        "published_at": "2026-09-10T15:22:20Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-5c2d4f9217c1dc17b3e067f5"
+    },
+    "default_branch_head": {
+      "value": "ed04bc6a21fef6a6bab910e749e136a0cf794d3c",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-dfbf6d07d188abf77a0601ba"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-09-10T15:24:11Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-dfbf6d07d188abf77a0601ba"
     }
   },
   "attempts": {
@@ -59,6 +77,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/useruuuu925/osu-song-manager/releases/latest",
+      "etag": "\"58dee08bdc419d4caaa60214d9b2550785b76c5c5c37d00869110014961a19da\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/useruuuu925/osu-song-manager/commits/main",
+      "etag": "\"997053e3beb67d3311e7f3bd9d2768b6f0611ea647880bf8a7b918523278dc89\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

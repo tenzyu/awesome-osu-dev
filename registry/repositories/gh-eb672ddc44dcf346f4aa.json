@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 53,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1466079206a71b7630f810be"
+    },
+    "forks": {
+      "value": 7,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1466079206a71b7630f810be"
+    },
+    "created_at": {
+      "value": "2020-04-27T21:07:00Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1466079206a71b7630f810be"
+    },
+    "pushed_at": {
+      "value": "2021-11-22T20:13:14Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1466079206a71b7630f810be"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1466079206a71b7630f810be"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1466079206a71b7630f810be"
+    },
+    "default_branch": {
+      "value": "dev-rework",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1466079206a71b7630f810be"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1466079206a71b7630f810be"
+    },
+    "default_branch_head": {
+      "value": "e0f783b4c9dcaf400b0c9339034a7c3e4427be3e",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-70585c6531de899e8fda64c6"
+    },
+    "default_branch_commit_at": {
+      "value": "2021-09-28T16:13:10Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-70585c6531de899e8fda64c6"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/GSculerlor/Cytosu",
+      "etag": "\"798b72448934bfa08de99b8764ef3761376330e1e016c0a59c9b11d82423d7ff\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/GSculerlor/Cytosu/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/GSculerlor/Cytosu/commits/dev-rework",
+      "etag": "\"bc937649ebfa62affd241ef75829ebcf71e21d5136be616cf84e0867a00f2100\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

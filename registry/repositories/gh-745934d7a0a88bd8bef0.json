@@ -47,6 +47,24 @@
       "value": "2021-09-19T23:30:53Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-7c14819312afbf17e27cb35e"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v2022.05.01",
+        "published_at": "2022-05-01T17:52:03Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-9469c9f3ce5df1c5e9cf1691"
+    },
+    "default_branch_head": {
+      "value": "f48507fd4a56c2496c1dbe24648d707423909913",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7e0ad9235b8a601f7c425cf1"
+    },
+    "default_branch_commit_at": {
+      "value": "2022-10-30T20:05:28Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7e0ad9235b8a601f7c425cf1"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/abraker-osu/osu_aim_tool/releases/latest",
+      "etag": "\"34f14b4e53dd1ab7224b5f6bd1877a81983dd0183d988abc2ff5cf895ec09c60\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/abraker-osu/osu_aim_tool/commits/master",
+      "etag": "\"dd55495ca3f3bc348d4c7b53ed5e35ec840a0040774a2407e0c962f2f3abcdde\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

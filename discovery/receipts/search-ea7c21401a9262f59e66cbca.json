@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2008-01-01..2012-09-26",
+  "page": 1,
+  "observed_at": "2026-12-13T16:59:41Z",
+  "status": 200,
+  "total_count": 201,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "rainmeter/rainmeter",
+      "id": "3887375",
+      "description": "Desktop customization tool for Windows",
+      "stars": 6232,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "aritter/twitter_nlp",
+      "id": "2059351",
+      "description": "Twitter NLP Tools",
+      "stars": 893,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pictuga/osu-web",
+      "id": "4351322",
+      "description": null,
+      "stars": 32,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSULUG/OSULUG-Website",
+      "id": "2264860",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 18,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mm201/osu-sdk",
+      "id": "3814446",
+      "description": "Open source framework to allow extensibility of osu!",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "psastras/osu",
+      "id": "3336663",
+      "description": "a version of osu ... because why not?",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "halbekanne/osu-sgl",
+      "id": "1719227",
+      "description": "Port of the SGL for .NET 2.0 and an osu! storyboard code editor",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wbroek/iOSUtilities",
+      "id": "5802208",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "thedjpetersen/reglib",
+      "id": "1488411",
+      "description": "API to work with Oregon State's online registration",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "smaret/astrochem",
+      "id": "1229389",
+      "description": "A code to compute the abundances of chemical species in the interstellar medium",
+      "stars": 24,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osulibraries/DSpaceOSUKB",
+      "id": "3695938",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 10,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osuar/iarc",
+      "id": "2587581",
+      "description": "Code for 2012 IARC competition (6th mission)",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "andrewkrieger/OSU-ResNet-Login",
+      "id": "1651488",
+      "description": "A simple Python script to let those students at OSU who are lucky enough to live in the dorms automate the process of logging in to ResNet.",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "henrikengstrom/akka-meetup-sthlm",
+      "id": "5574604",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 43,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bendytree/iOS",
+      "id": "2302277",
+      "description": "An objective-c library for making iPhone & iPad development easier and less redundant.",
+      "stars": 21,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "marineam/hackabot",
+      "id": "374007",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 13,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "henrikengstrom/akka-kata-java",
+      "id": "5792976",
+      "description": "The Akka kata implemented in Java",
+      "stars": 38,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "griggsk/availability-map",
+      "id": "955043",
+      "description": "A computer availabilty map application for computer labs.",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osurb/osurb.github.com",
+      "id": "1333090",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "semillastan/osu",
+      "id": "4155954",
+      "description": "An online document storage for the Office of the Secretary of the University.",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "halbekanne/sgl-Editor",
+      "id": "1533009",
+      "description": "A storyboard editor for osu!",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hotsh/osub",
+      "id": "1474102",
+      "description": "OStatus subscriber implementation in ruby",
+      "stars": 17,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bkero/osuchan",
+      "id": "1107808",
+      "description": "image board",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "akrolsmir/AIBat",
+      "id": "3851552",
+      "description": "Checks osu! maps for issues",
+      "stars": 11,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "btemperton/OSU",
+      "id": "3675475",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osue-tuwien/osue-tuwien.github.com",
+      "id": "5296201",
+      "description": "OSUE Wiki and GitHub Page of osue-tuwien",
+      "stars": 15,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jfriedly/OSU-ResNet-Login",
+      "id": "1683759",
+      "description": "A simple Python script to let those students at OSU who are lucky enough to live in the dorms automate the process of logging in to ResNet.",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "adamvduke/ADiOSUtilities",
+      "id": "5793842",
+      "description": "A collection of static libraries with re-useable iOS awesomeness",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "extrem3/osuplayer",
+      "id": "1978087",
+      "description": "Helps you play osu",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "brimr/CS440-Final-Project",
+      "id": "3501351",
+      "description": null,
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tarunrs/osu-events-server",
+      "id": "2711672",
+      "description": "Server for APIs to get a list of events in and around OSU.",
+      "stars": 4,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "esteil/osupdate",
+      "id": "61909",
+      "description": "Apple TV OS Updater",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DanAlbert/osugdswww",
+      "id": "1737347",
+      "description": "Oregon State University Game Design Studios Web Site",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cws/Redmine-Bulk-User-Assignments",
+      "id": "4180665",
+      "description": "Redmine Bulk User Assignments",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Android-PHP-Group/Collage",
+      "id": "3932070",
+      "description": "An android application for the collage api.",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "csolapurkar/OSUEvents",
+      "id": "3815528",
+      "description": null,
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tonywok/osurb",
+      "id": "572645",
+      "description": "The Ohio State University's Ruby on Rails student user group",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mbklein/availability-server",
+      "id": "548000",
+      "description": "Thin availability layer for OSU Library's OPAC",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emacsmirror/ohio-archive",
+      "id": "2365017",
+      "description": "Copy of the final state of the Ohio State University Emacs Lisp Archive",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "KarthikTunga/IMDB-Movie-Search",
+      "id": "3935985",
+      "description": "Interactive IMDB search",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "uberj/ECE375",
+      "id": "3168287",
+      "description": "ece stuff",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "paulcook/tripd",
+      "id": "3595797",
+      "description": "OSU Code Jam App",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "agrif/osubus",
+      "id": "727220",
+      "description": "an iPhone client for Ohio State University TRIP bus data",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MostAwesomeDude/osuchan2",
+      "id": "2561367",
+      "description": null,
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "atheken/SQLExtensions",
+      "id": "402302",
+      "description": "Some useful functions for use with the SQL Server (using CLR integration)",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension",
+      "id": "2395109",
+      "description": "OSU Extension theme",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "evands/iOSUtilities",
+      "id": "5835204",
+      "description": "Snippets and Scripts Collection",
+      "stars": 6,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "GameDevWannabe/iOSUpdateChecker",
+      "id": "3689232",
+      "description": "Sample code of how to check for updates using the App Store Search API",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuushi/osuushi.github.com",
+      "id": "3743931",
+      "description": null,
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Tydus/osudl",
+      "id": "3914085",
+      "description": "Osu! Reverse Proxy and Beatmap Offline Downloader",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ngokevin/chili",
+      "id": "5939998",
+      "description": "Django DNS/DHCP network web manager (moved to OSU-Net/cyder)",
+      "stars": 3,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jfriedly/robot",
+      "id": "1539130",
+      "description": "OSU FEH robot project",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Dykam/osudom",
+      "id": "151293",
+      "description": "Open Source Unified Data Object Management",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mythmon/hackabot",
+      "id": "764131",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 4,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sargas/autolycus",
+      "id": "1138753",
+      "description": "Autolycus is a simple program for viewing Chicago Transit Authority (CTA), Ohio State University (TRIPS), and New York City Transit (MTA) bus stop predictions from the Android home screen. MTA has only rolled out support for M16 and M34 routes so far.",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kusold/ShiftReader-iOS",
+      "id": "4035206",
+      "description": "A QR Reader for OSU's Shift Initiative",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "skswbwt/ACM-OSU",
+      "id": "1262374",
+      "description": null,
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "semillastan/eOSU",
+      "id": "4809261",
+      "description": null,
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sampumon/osuuspankki-csv",
+      "id": "3324094",
+      "description": "Converts your op.fi csv files to google docs tsv",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "iberaki/oSurvey",
+      "id": "3693370",
+      "description": "Ein einfacher Testprojekt mit Rails 3.2",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mythmon/HelloDave",
+      "id": "1290680",
+      "description": "An AVR assembly choose-your-own-adventure engine and story.",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "thetwoj/Meadows",
+      "id": "2587982",
+      "description": "Senior Capstone",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/osu_calendar_feed",
+      "id": "2310784",
+      "description": "Drupal 6 - creates feed ( import/update) and display of OSU calendar events for use on County/AES sites",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "KarthikTunga/osu-events-server",
+      "id": "3801521",
+      "description": "Server for APIs to get a list of events in and around OSU.",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "KarthikTunga/OSU-Events-App",
+      "id": "3819306",
+      "description": "A Windows 8 metro app",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ryanstocker/shibboleth_ohio_state_example",
+      "id": "1901684",
+      "description": "Simple example of using Authlogic and Shibboleth at OSU",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "joelburget/benchmarks",
+      "id": "733154",
+      "description": "OSU RSRG benchmarks website",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bhourigan/hackabot",
+      "id": "2700336",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 2,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ZoomDomain/OSUGame1",
+      "id": "5643216",
+      "description": "OpenSourceUnityGamePart1",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "howet/OSUActivityTracker",
+      "id": "3194450",
+      "description": "accelerometer tracking app",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "TheOhioStateUniversity/OSUWebTemplates",
+      "id": "943480",
+      "description": "A common set of OSU HTML/CSS/Media for navigation bar, graphics, and templates",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "vrthra/gopinatr-public",
+      "id": "642726",
+      "description": "osu repo",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kielfriedt/Web_Scrapper",
+      "id": "1667864",
+      "description": "OSU scrapper",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "PsrNate/Fail",
+      "id": "5376794",
+      "description": "FAIL Team's osu! Section Gate.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gcoliadis/osu758ebook",
+      "id": "1036625",
+      "description": "CODEZ",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "davekilian/cs195n-osu",
+      "id": "1670554",
+      "description": "osu! For cs195-N!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "theBillyZheng/sase",
+      "id": "4337951",
+      "description": "For SASE at OSU",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "markirby/iOSUnitTestingMadeEasyFramework",
+      "id": "3137668",
+      "description": "Tool kit to guide you through the complex process of unit testing iOS apps",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Android-PHP-Group/osu-android-php-group.github.com",
+      "id": "5798935",
+      "description": "Our stub page which contains information on all aspects of Android",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "no-reply/lotnd",
+      "id": "5066564",
+      "description": "Linked Open thesis and dissertation browser",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "smdabdoub/find",
+      "id": "3901160",
+      "description": "Flow Investigation using N-Dimensions (FIND) is a program designed for analysis and visualization of Flow Cytometry data. FIND focuses specifically on automated population discovery (clustering) methods. The project targets both users and developers.",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "droundy/formula-sheet",
+      "id": "520956",
+      "description": "Formula sheet for OSU Physics comprehensive exam",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "KarthikTunga/OSUEvents",
+      "id": "3816118",
+      "description": null,
+      "stars": 2,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "strassek/torus",
+      "id": "3684654",
+      "description": "OSU Shaders Torus Poster Entry",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RelativeRon/rideboard",
+      "id": "738915",
+      "description": "Get some rides, yo. Example Rails app for the OSU CWD WebDev group.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rohangpatil/osuaccadnet",
+      "id": "4329755",
+      "description": "CSE 769 Project",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wcspromoteam/osutil",
+      "id": "1719650",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "crazy2be/osutil",
+      "id": "1986635",
+      "description": "Utility functions for things you might expect to find in the os package.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bonz0/OSUEvents",
+      "id": "3863343",
+      "description": "Ohio State Events App - Android Platform (This is part of a larger project that includes Android, iOS and Metro style applications. The server is in the repository named: OSUEvents-Server)",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "geckogates/osumacro",
+      "id": "1933049",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "thedjpetersen/reggit",
+      "id": "1779336",
+      "description": "Frontend for OSU Registration Library",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tweirick/spreadsheetSigFigs",
+      "id": "1640999",
+      "description": "A group of functions for preforming arithmetic with hard science style significant figures.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jeffreymorlan/akx-specializer",
+      "id": "2437727",
+      "description": "Communication-avoiding matrix powers specializer",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_staff_directory",
+      "id": "2145371",
+      "description": "Drupal 6 module for creating nodes/view from extension find people database",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ramereth/presentation-osuosl-hosting",
+      "id": "2170118",
+      "description": "Talk on OSUOSL Hosting",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "meisam/cse-osu-pages",
+      "id": "2863563",
+      "description": "MY web page at OSU",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lukefor/osu-sdk",
+      "id": "4434250",
+      "description": "Open source framework to allow extensibility of osu!",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Nyquill/sgl-Editor",
+      "id": "3120063",
+      "description": "A storyboard editor for osu!",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "akrolsmir/osu-sdk",
+      "id": "3914683",
+      "description": "Open source framework to allow extensibility of osu!",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mbuzzi/OSU-pro",
+      "id": "819336",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

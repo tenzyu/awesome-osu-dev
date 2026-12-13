@@ -2,11 +2,99 @@
   "id": "gh-e915a1806b26d3345989",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "79452501",
   "path": "instr3/osu-dataset",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 15,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e603d6ae07cb165806fd4744"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e603d6ae07cb165806fd4744"
+    },
+    "created_at": {
+      "value": "2017-01-19T12:47:46Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e603d6ae07cb165806fd4744"
+    },
+    "pushed_at": {
+      "value": "2026-09-07T22:16:30Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e603d6ae07cb165806fd4744"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e603d6ae07cb165806fd4744"
+    },
+    "language": {
+      "value": "Arc",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e603d6ae07cb165806fd4744"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e603d6ae07cb165806fd4744"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e603d6ae07cb165806fd4744"
+    },
+    "default_branch_head": {
+      "value": "d41ff227021db0c60c67cd797331374e5c1400e1",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e05364ebd4525e8e475165fc"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-09-07T22:16:19Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-e05364ebd4525e8e475165fc"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/instr3/osu-dataset",
+      "etag": "\"9176c0ce3ef61e44106091c92c05c5e21c0b3c4b152275e06ddaac57ea3c3caa\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/instr3/osu-dataset/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/instr3/osu-dataset/commits/master",
+      "etag": "\"8216a4f24dfd9d6c73b0b34f98b671a40df9c4125b45971ad5e41a8ddba56588\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

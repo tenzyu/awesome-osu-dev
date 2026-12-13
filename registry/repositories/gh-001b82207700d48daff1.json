@@ -42,6 +42,24 @@
       "value": "main",
       "observed_at": "2026-12-13",
       "receipt": "ev-6c3f61a75f7c164e44186633"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v2.0.0",
+        "published_at": "2026-09-02T10:51:27Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f36d3339f0aa6ce420f1a562"
+    },
+    "default_branch_head": {
+      "value": "a7159195009f6efeb829ee05f32493dc524199f9",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-4956d9de1ce647f16da91cd3"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-09-02T12:07:16Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-4956d9de1ce647f16da91cd3"
     }
   },
   "attempts": {
@@ -59,6 +77,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/xuan-yuan159/osulazer-collection-view/releases/latest",
+      "etag": "\"19a5438aed3f092ac6a412072e6048f2fa3a416190cd552b7d4c0b621105ee5f\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/xuan-yuan159/osulazer-collection-view/commits/main",
+      "etag": "\"7a6f4d4b363059d0b33f978c9b13685ae0369a14f729a2f83c53a6202ee0daf6\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

@@ -78,7 +78,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2023-08-14",
+        "language": "Python",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "aim-tool",
@@ -552,7 +559,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2025-06-20",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "bathbot",
@@ -3693,7 +3707,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-07-15",
+        "language": "Rust",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "gh-resource-f1300134db764133",
@@ -3802,7 +3823,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": true,
+        "pushed_at": "2020-12-22",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "goct",
@@ -4816,7 +4844,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-10-29",
+        "language": "JavaScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-arnidagur-osuparse",
@@ -5288,7 +5323,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-06-24",
+        "language": "JavaScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-devdrx-osu-mania-renderer",
@@ -5873,7 +5915,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": true,
+        "pushed_at": "2021-11-22",
+        "language": "C#",
+        "branch": "dev-rework",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-hburn7-brigitta",
@@ -6346,7 +6395,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2017-12-19",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-jerryzhu99-osu-preview",
@@ -7336,7 +7392,7 @@
       "origins": [
         "directory:circlepeople"
       ],
-      "repository": "maxohn/rosu",
+      "repository": "MaxOhn/rosu",
       "clients": [
         "unknown"
       ],
@@ -7352,7 +7408,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2023-07-08",
+        "language": "Rust",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-mchecah-maniacheck",
@@ -7744,7 +7807,7 @@
       "origins": [
         "directory:circlepeople"
       ],
-      "repository": "niceaesth/aiordr",
+      "repository": "NiceAesth/aiordr",
       "clients": [
         "unknown"
       ],
@@ -7760,7 +7823,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-12-07",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-nico69lmao-osu-mania-replay-renderer",
@@ -8128,7 +8198,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-05-15",
+        "language": null,
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-osu-translate-zh-awesome-osu",
@@ -8354,7 +8431,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-11-03",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-paladynee-osu-beatmap-parser",
@@ -8481,7 +8565,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-11-05",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-ppy-osu-api",
@@ -8875,7 +8966,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-10-10",
+        "language": "Rust",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-shikkesorasim-anti-mindblock",
@@ -9077,7 +9175,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "Apache-2.0",
+        "archived": false,
+        "pushed_at": "2021-12-14",
+        "language": null,
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-spartanplume-tosurnament",
@@ -9533,7 +9638,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-12-11",
+        "language": "C++",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-uyitroa-osr2mp4-app",
@@ -9762,7 +9874,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": true,
+        "pushed_at": "2025-05-19",
+        "language": "JavaScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-xcuri0-ic901-firmware-tool",
@@ -13815,7 +13934,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2024-07-29",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "osu-web",
@@ -14007,7 +14133,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-09-07",
+        "language": "Arc",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "osu2mir",
@@ -14635,7 +14768,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2025-01-11",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "osut5",
@@ -14746,7 +14886,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-08-25",
+        "language": "Python",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "otr-processor",
@@ -17784,7 +17931,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2021-06-04",
+        "language": "Python",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "tapweave",
@@ -18730,7 +18884,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-08-13",
+        "language": "Python",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "vibrio-core",

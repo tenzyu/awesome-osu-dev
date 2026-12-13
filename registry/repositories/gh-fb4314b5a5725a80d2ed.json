@@ -2,11 +2,109 @@
   "id": "gh-fb4314b5a5725a80d2ed",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "545695175",
   "path": "hburn7/BanchoSharp",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 14,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a8dfe90ee6ae57ad91d6f12f"
+    },
+    "forks": {
+      "value": 3,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a8dfe90ee6ae57ad91d6f12f"
+    },
+    "created_at": {
+      "value": "2022-10-04T20:29:15Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a8dfe90ee6ae57ad91d6f12f"
+    },
+    "pushed_at": {
+      "value": "2025-06-20T18:02:05Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a8dfe90ee6ae57ad91d6f12f"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a8dfe90ee6ae57ad91d6f12f"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a8dfe90ee6ae57ad91d6f12f"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a8dfe90ee6ae57ad91d6f12f"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a8dfe90ee6ae57ad91d6f12f"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.5.0",
+        "published_at": "2025-06-20T18:02:06Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1eb4476a6c490e6c5421de55"
+    },
+    "default_branch_head": {
+      "value": "dbb886741a2a04fd77e7f7967c8e5c9cd5a45492",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7f44ac6ad555f39404fa6fd1"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-06-20T18:00:55Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7f44ac6ad555f39404fa6fd1"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/hburn7/BanchoSharp",
+      "etag": "\"983fc93110d2c998fc51eed1f1dabfe684eaccc85dca895b169650616b7abf12\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/hburn7/BanchoSharp/releases/latest",
+      "etag": "\"2633af1be9ddf84b696c45a43274e2f3975341486b285acd3d23938f4c2cbe42\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/hburn7/BanchoSharp/commits/master",
+      "etag": "\"1e710762018b1255b6f07ccd20527d95850a893eb7f6d4a38db17f0099a498f8\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

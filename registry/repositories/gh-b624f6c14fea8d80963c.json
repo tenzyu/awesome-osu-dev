@@ -47,6 +47,24 @@
       "value": "2017-08-15T16:26:31Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-c763a61a00d2f7b34a9074f9"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "4.1.0",
+        "published_at": "2021-03-05T09:07:00Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cf479a7dd77d702fbe350461"
+    },
+    "default_branch_head": {
+      "value": "bc12393212366237ce8bea2aebf9e834b4bff3a7",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f1b2f29839941dd171d3d07f"
+    },
+    "default_branch_commit_at": {
+      "value": "2021-03-29T08:34:33Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f1b2f29839941dd171d3d07f"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Francesco149/oppai-ng/releases/latest",
+      "etag": "\"8c169e4b6e01f65cee73a6d4f3166e25bde0e8c1c65c98613cd6ce2601bd358c\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Francesco149/oppai-ng/commits/master",
+      "etag": "\"2a6322c19574a45b922d2f79dfb3b4c2ae44f81c25f15a8805d3bfed0554bf0d\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

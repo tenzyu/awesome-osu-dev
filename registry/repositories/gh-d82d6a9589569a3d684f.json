@@ -2,11 +2,93 @@
   "id": "gh-d82d6a9589569a3d684f",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "805267170",
   "path": "darkchii/score-inspector-extension",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 41,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-eae9fd053529ea1e5ed31a66"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-eae9fd053529ea1e5ed31a66"
+    },
+    "created_at": {
+      "value": "2024-05-24T08:13:50Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-eae9fd053529ea1e5ed31a66"
+    },
+    "pushed_at": {
+      "value": "2026-06-24T16:31:38Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-eae9fd053529ea1e5ed31a66"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-eae9fd053529ea1e5ed31a66"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-eae9fd053529ea1e5ed31a66"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-eae9fd053529ea1e5ed31a66"
+    },
+    "default_branch_head": {
+      "value": "969b587dad730d03b1d56ec92fc35de7ee014234",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a24e33851289d7a3ada19c0e"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-06-24T16:31:37Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a24e33851289d7a3ada19c0e"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/darkchii/score-inspector-extension",
+      "etag": "\"0d2a524eb797e70310af308b2f27b6f4aa18fb7377cf020c23c3b4774809f200\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/darkchii/score-inspector-extension/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/darkchii/score-inspector-extension/commits/main",
+      "etag": "\"79d88fc8f206ae160747f137d6cc5a7b3b883ac6979707f15da62ca03e08d807\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

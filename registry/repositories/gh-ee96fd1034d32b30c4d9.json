@@ -2,11 +2,99 @@
   "id": "gh-ee96fd1034d32b30c4d9",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "804518994",
   "path": "vncommunityleague/vcl-tournament-overlay-tosu",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-94f8268ba5dae4d94525bd7a"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-94f8268ba5dae4d94525bd7a"
+    },
+    "created_at": {
+      "value": "2024-05-22T18:34:26Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-94f8268ba5dae4d94525bd7a"
+    },
+    "pushed_at": {
+      "value": "2025-05-19T04:35:15Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-94f8268ba5dae4d94525bd7a"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-94f8268ba5dae4d94525bd7a"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-94f8268ba5dae4d94525bd7a"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-94f8268ba5dae4d94525bd7a"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-94f8268ba5dae4d94525bd7a"
+    },
+    "default_branch_head": {
+      "value": "371d136c64e73d8864bd33892af04cab7427adfe",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3c7ce19009dbcd7b456346b5"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-05-19T04:35:15Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3c7ce19009dbcd7b456346b5"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/vncommunityleague/vcl-tournament-overlay-tosu",
+      "etag": "\"c2b5ddbd946b61967a065067d5c2ed0f9992e3d60bbde5d1f476017737339cc1\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/vncommunityleague/vcl-tournament-overlay-tosu/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/vncommunityleague/vcl-tournament-overlay-tosu/commits/master",
+      "etag": "\"2e8b103f02d7101074a66ab730d39fc4401373643538d4f2351037828e3f37c7\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

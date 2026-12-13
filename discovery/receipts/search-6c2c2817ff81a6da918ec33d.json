@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:true created:2008-01-01..2017-06-22",
+  "page": 2,
+  "observed_at": "2026-12-13T16:59:41Z",
+  "status": 200,
+  "total_count": 279,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "osulp/osulp-primo-classicui",
+      "id": "25001512",
+      "description": "HTML and CSS files for Primo/1Search",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "myano/osue",
+      "id": "11299689",
+      "description": "DEPRECATED: Backup of The Ohio State University's Emergency Page",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "frizz925/osuautorecent",
+      "id": "11782636",
+      "description": "Twitter application that posts user's recent activities automatically",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/whats-fresh-mobile",
+      "id": "27733585",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Synthian/osu-status",
+      "id": "51729979",
+      "description": "osu! monitoring program",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "holly-hacker/osu-api-wrapper",
+      "id": "63908035",
+      "description": "A small osu!api wrapper in C#",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Hextical/osu-skin",
+      "id": "67912014",
+      "description": "Original osu! skin.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "myano/pyloggystats",
+      "id": "2686960",
+      "description": "This generates a webpage from IRC logs taken by loggy.py ( http://inamidst.com/code/loggy.py )",
+      "stars": 3,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osumionline/Osumi-Framework",
+      "id": "25348321",
+      "description": "Framework PHP de Osumi para aplicaciones web",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "emersion/rust-osu-mania",
+      "id": "86722532",
+      "description": "Minimalist osu! mania implementation in Rust",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "just-maik/OsuApi-Decoded",
+      "id": "66761641",
+      "description": "My own PHP scripts that give you the out put from the osu api",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Nigh/osu_keyboard_arduino",
+      "id": "50641796",
+      "description": "a keyboard for osu! based on arduino pro micro",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "DanAlbert/whdsched",
+      "id": "2894230",
+      "description": "Scheduling and temp shift web application for OSU CoE Wireless Help Desk.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "naoey/slash-bot",
+      "id": "68016938",
+      "description": "~rip~",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CryZe/NecroDancer.OsuConverter",
+      "id": "22212033",
+      "description": "Automatically converts osu! beatmaps to beatdowns for The Crypt of the NecroDancer.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "vmware-archive/osusume-rails-old",
+      "id": "47227725",
+      "description": null,
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Erinaaaaaaa/osu-api",
+      "id": "71654601",
+      "description": ".NET DLL library to use the osu! public api in .NET programs",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "myano/OSU-ResNet-Login",
+      "id": "1745193",
+      "description": "A simple Python script to let those students at OSU who are lucky enough to live in the dorms automate the process of logging in to ResNet.",
+      "stars": 2,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "grzesjam/osuMusCopAndTag",
+      "id": "85243249",
+      "description": "Simple python script to copy music from Osu! and change TagID and name of file to correct one.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "wokalek/osu-watch",
+      "id": "93859284",
+      "description": "Watching after your recent plays in real-time",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "brandonbooth/OSUCIS",
+      "id": "28623333",
+      "description": "OSU",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "HiruNya/NyaBot",
+      "id": "61547220",
+      "description": "Discord Bot that has multipurpose funcionality",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "rurigk/rippleswitcher",
+      "id": "81801691",
+      "description": "Linux ripple switcher",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "dreanor/OsuExtractor",
+      "id": "56100374",
+      "description": "Extracts mp3 files from .osz",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "sugtao4423/osuNotification",
+      "id": "40053290",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Fezalion/osuSongFecther",
+      "id": "41745401",
+      "description": "Song Fetcher for osu!",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "sensorlab/OsuSmartphoneApp",
+      "id": "43747223",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "firedigger/osuWatcherBot",
+      "id": "48930780",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jxu/osu-analyzer",
+      "id": "76323604",
+      "description": "Analyze replays and beatmaps",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-conf-dns",
+      "id": "52986281",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Machine-X-/Ardina",
+      "id": "66408044",
+      "description": "Creating A Billing System App for Ardina",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-conf-dns",
+      "id": "51036105",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-conf-ntp",
+      "id": "52986454",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ren-/score-whisperer",
+      "id": "61068291",
+      "description": "Discord bot for osu! plays tracking",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-conf-ntp",
+      "id": "51036250",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Swanoo/BriocheBot",
+      "id": "34538878",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osulp/RailsTutorial",
+      "id": "19380373",
+      "description": "OSULP's supporting files for Rails tutorials targeted at students.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "denniseigner/OsuRandomMapGenerator",
+      "id": "47278414",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "EdrowsLuo/osu-whathelper",
+      "id": "82808600",
+      "description": "一个android端的osu工具",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Alipoodle/osu-info",
+      "id": "62248101",
+      "description": ":notes: Windows program to get available osu! information using some elements of Material Design",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "slawkis/xp-pen",
+      "id": "76017456",
+      "description": "xp-pen g540 tablet driver",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "da1nerd/CyberSecurity",
+      "id": "3541712",
+      "description": "OSU CS 419",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "nicjay/osu-shuttle-android",
+      "id": "23196506",
+      "description": "Beaver Bus Tracker",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jamuwu/pippy-json",
+      "id": "89024482",
+      "description": "don't use. Leaving for memory.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "minacle/osu-iPhone",
+      "id": "59932169",
+      "description": "A dated iPhone port by nuudles",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "irondoge/speed-mines",
+      "id": "48008549",
+      "description": "Repo moved to https://github.com/irondoge/speed-mines-2",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/imu_3dm_gx4",
+      "id": "70353640",
+      "description": "Driver for Lord Corporation Microstrain 3DM GX4 25",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "sabihoshi/osu-wiki",
+      "id": "78629457",
+      "description": "future home of osu! wiki",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "pronoespro/osu-web",
+      "id": "67309198",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Ballasi/storygen",
+      "id": "76785172",
+      "description": "open-source and simple storyboard manager for osu! in C#",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "gooselinux/mvapich2",
+      "id": "2864999",
+      "description": "OSU MVAPICH2 MPI package",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-master",
+      "id": "47646177",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "0x7c13/3-B_Bookstore_Project",
+      "id": "9046138",
+      "description": "OSU_CSE3241 Database Project",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "siketyan/osu-Downloader",
+      "id": "85373596",
+      "description": "(Deprecated) osu! Beatmap Downloader",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "gooselinux/osutil",
+      "id": "3063014",
+      "description": "Operating System Utilities JNI Package",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "bnch/osubinary",
+      "id": "52900800",
+      "description": "read stuff from an osu! binary file",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "zoul/Osudy",
+      "id": "60029200",
+      "description": "Neoficiální podcast feed pro pořad Osudy z ČRo Vltava",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "keeakita/OSUQDB",
+      "id": "8756802",
+      "description": "A quote database for The Ohio State University",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "yas-online/osu-mirror",
+      "id": "10825157",
+      "description": "Osu!Mirror",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "BLumia/ShadowPlayer-BLumia-HistoryRepo",
+      "id": "27628045",
+      "description": "Shadow Player - BLumia's fork",
+      "stars": 5,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/id-images-api",
+      "id": "64254174",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "bramwelt/gitolite",
+      "id": "14439695",
+      "description": "A cookbook to install/configure gitolite.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osulp/Primo-Testing",
+      "id": "47856443",
+      "description": "Automated regression testing for Primo",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "vmware-archive/osusume-android",
+      "id": "52058259",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "GravityJack/iOSUtilities",
+      "id": "29271150",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Art1xFX/osu-chat",
+      "id": "53364777",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "travtarr/osu-scheduler",
+      "id": "21981445",
+      "description": "OSU CS Senior Project - Group Scheduler",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "nicjay/osu-workorders-ios",
+      "id": "22125313",
+      "description": "Work order tracking app @ OSU",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "mobisoftinfotech/iOSUtilities",
+      "id": "19242027",
+      "description": "Some general classes and utilities to help with iOS programming",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Eve-ning/pattern-generator",
+      "id": "86683823",
+      "description": "Creates osu!mania patterns randomly",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "kitware-data-solutions/osumo-ansible",
+      "id": "85855863",
+      "description": "A Vagrant/Ansible deployment for OSUMO",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "vmware-archive/osusume-rails",
+      "id": "69324269",
+      "description": "rails 5",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "NCMBMania/NCMBiOSUser",
+      "id": "61814963",
+      "description": "ニフティクラウド mobile backendを使ったユーザログイン、ログアウトのデモアプリです。",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "darzouras/OSU-Assignments",
+      "id": "61648325",
+      "description": "Collection of Assignments completed as a Computer Science student with Oregon State University",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "JTM-rootstorm/Osu-Stats",
+      "id": "53295465",
+      "description": "an ios osu stats tracker coded in swift",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "nicjay/osu-utilities",
+      "id": "43316612",
+      "description": "Utility management web app @ OSU",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "hewenbin/web-osuflow",
+      "id": "12794121",
+      "description": "Web-osuflow provides interactive web interface to the osuflow library.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "hewenbin/node-osuflow",
+      "id": "11202022",
+      "description": "Node-osuflow provides native bindings to the osuflow library as a node.js addon.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "kitware-data-solutions/osumo-sumobot",
+      "id": "57334765",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "kitware-data-solutions/osumo-project",
+      "id": "50440111",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osulp/OSU-Hackathon",
+      "id": "58216878",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "vmware-archive/osusume-js",
+      "id": "59535368",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jpeddicord/mmcbox",
+      "id": "3756340",
+      "description": "this project is no longer being maintained. forks are welcome under the original license terms.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "nicjay/osu-workorders-android",
+      "id": "23006506",
+      "description": "Work order tracking app @ OSU",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "iamgreggarcia/RateMyOSUProfessor",
+      "id": "61332864",
+      "description": "RateMyProfessors.com Chrome extension for Ohio State University",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "illuminist/osu-melodious-ifuudoudou",
+      "id": "11763662",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Zman840/discordOsuBot",
+      "id": "46255066",
+      "description": "Planning specifically for a rewards systems bot",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "yas-online/osumirror-data-api",
+      "id": "9719488",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "PadraigGillen/bus",
+      "id": "64285909",
+      "description": "a simple project to quickly display the status of a bus",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "enrimilan/OSUE-WS2015",
+      "id": "50255478",
+      "description": "Course \"Betriebssysteme\" at Vienna University of Technology",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "vmware-archive/osusume-spring-react",
+      "id": "54009888",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Kamariw95/howToOSU",
+      "id": "46810818",
+      "description": "A website i wrote for class in PHP",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "vmware-archive/osusume-java-spring",
+      "id": "55109218",
+      "description": "Osusume back-end in Java Spring Boot.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "kitware-data-solutions/osumo-sumo_io",
+      "id": "85024003",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "rafaelmfonseca/osu-Mirc-Bot",
+      "id": "59717958",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "kitware-data-solutions/osumo.github.io",
+      "id": "49953277",
+      "description": "OSUMO website",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "vmware-archive/osusume-lunch-ios",
+      "id": "69836998",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "glowstone/osupport-chrome-ext",
+      "id": "9583850",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "vmware-archive/osusume_lunch_rails",
+      "id": "69831534",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/meal-card-api",
+      "id": "91391073",
+      "description": "API to get meal plan balances and orange reward balances for a student.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    }
+  ],
+  "error": null
+}

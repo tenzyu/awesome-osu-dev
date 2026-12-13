@@ -42,6 +42,16 @@
       "value": "2016-08-26T10:27:36Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-de21d7c3ea604bc6c6264923"
+    },
+    "default_branch_head": {
+      "value": "1f8b90d0b1fb33c1938c1f048dd5c45738112243",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1626a465981fa36e7c5b2fd1"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-13T08:37:25Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1626a465981fa36e7c5b2fd1"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/ppy/osu-wiki/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/ppy/osu-wiki/commits/master",
+      "etag": "\"7d70ed749b25bdc9ea744b6cabb5e932e88757c6ec5dde2d7f14c75d6a4f671d\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

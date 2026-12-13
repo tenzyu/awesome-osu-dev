@@ -2,11 +2,111 @@
   "id": "gh-e3ff333e7142383f7175",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
-  "path": "niceaesth/aiordr",
-  "aliases": [],
-  "resolution": "provisional",
+  "provider_id": "606717389",
+  "path": "NiceAesth/aiordr",
+  "aliases": [
+    "niceaesth/aiordr"
+  ],
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2f4586986b5aae8af8f6c61c"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2f4586986b5aae8af8f6c61c"
+    },
+    "created_at": {
+      "value": "2023-02-26T11:01:38Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2f4586986b5aae8af8f6c61c"
+    },
+    "pushed_at": {
+      "value": "2026-12-07T20:56:11Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2f4586986b5aae8af8f6c61c"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2f4586986b5aae8af8f6c61c"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2f4586986b5aae8af8f6c61c"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2f4586986b5aae8af8f6c61c"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2f4586986b5aae8af8f6c61c"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.3.0",
+        "published_at": "2024-03-23T18:32:44Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-19de03f64d87be8e4945460f"
+    },
+    "default_branch_head": {
+      "value": "f715fddbc105b308de38f5592404e02e176c31c5",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3b2e5b7a7d22e174523e9357"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-05T22:20:44Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3b2e5b7a7d22e174523e9357"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/niceaesth/aiordr",
+      "etag": "\"beae3555a3893263f3fc46f5f019755437912945dfb833cd40200c14dd8c6fce\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/NiceAesth/aiordr/releases/latest",
+      "etag": "\"ffa0bdecbf140e06f99be11f673ec31b6c43f565c4170524a5e2f0a6ab620806\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/NiceAesth/aiordr/commits/master",
+      "etag": "\"aaed686a8b79e30252f5cadf374c486a82c4ae3448521d720b288dc4cdd276a7\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }
