@@ -78,7 +78,14 @@ GitHub documentation: [Pages publishing source](https://docs.github.com/en/pages
 
 All `uses:` actions are pinned to resolved upstream commit IDs (see the workflow
 comments for major versions). Dependencies still require normal supply-chain
-review. The advisory `awesome-lint` step does not gate publication, and it is not
+review. Dependabot groups monthly version updates into at most one open PR
+per ecosystem (GitHub Actions or pip); security updates are not suppressed by
+that limit. Review combined changes and validate on the actual hosted runner.
+After changing Actions, verify default-branch Pages deployment and dispatch
+maintenance; its artifact transfer and review-PR job cannot be certified by
+the PR's catalog tests alone. Python requirements and the Nix lock are separate
+dependency sources; validate both when upgrading their shared runtime.
+The advisory `awesome-lint` step does not gate publication, and it is not
 an indication of inclusion in the upstream awesome list. Fork PR jobs have no
 write permission or secrets from this workflow. No discovered third-party code
 is executed. Do not approve workflows from untrusted contributors without review.
