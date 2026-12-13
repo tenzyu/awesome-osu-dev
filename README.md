@@ -2,7 +2,7 @@
 
 > Curated resources for developing and studying the osu! ecosystem, with an emphasis on reusable implementations and offline research.
 
-168 selected resources across 25 categories. See the [complete discovery catalog](docs/catalog.md), [machine-readable index](docs/catalog-index.json), [coverage and evidence policy](docs/coverage.md), and [index usage examples](docs/usage.md).
+163 selected resources across 25 categories. See the [complete discovery catalog](docs/catalog.md), [machine-readable index](docs/catalog-index.json), [coverage and evidence policy](docs/coverage.md), and [index usage examples](docs/usage.md).
 
 **Registry 1.0.0-rc.2.** Open the generated `site/catalog.html` directly in a browser (offline), or serve [the static catalog](site/index.html) with `python -m http.server 8000 --bind 127.0.0.1` (then open `http://127.0.0.1:8000/site/`), or `node scripts/osu-index.mjs search replay`. See [public repository operations](docs/operations.md), [quality gates](docs/research/release-validation-rc2.md) and the [architecture RFC](docs/architecture/registry-v3.md). Not a certified census or LLM-verified release.
 
@@ -81,7 +81,6 @@ Selection means documented technical relevance, not independent execution, endor
 
 ## Difficulty and Performance
 
-- [gosu-pp](https://github.com/Wieku/gosu-pp) - Go performance calculator originating from danser-go code. (Experimental.)
 - [oppai-ng](https://github.com/francesco149/oppai-ng) - C89 difficulty and performance calculator, including experimental taiko support. (Historical reference.)
 - [osu-catch-stable](https://github.com/kionell/osu-catch-stable) - TypeScript port of catch conversion, mod application and difficulty/performance calculations based on lazer source.
 - [osu-mania-stable](https://github.com/kionell/osu-mania-stable) - TypeScript port of mania conversion, mod application and difficulty/performance calculations based on lazer source.
@@ -103,7 +102,6 @@ Selection means documented technical relevance, not independent execution, endor
 - [osu-aim-analyzer](https://github.com/rgbeing/osu-aim-analyzer) - Replay analysis using linear regression to investigate spatial aim error and tablet-range rotation.
 - [osu-critique](https://github.com/ranelb/osu-critique) - Local per-object replay metrics with spatial and temporal error, pattern classification and validation gates.
 - [osu_analysis](https://github.com/abraker-osu/osu_analysis) - Pandas-oriented Python library for beatmap, replay and score analysis in standard and mania.
-- [osuReplayAnalyzer (firedigger)](https://github.com/firedigger/osureplayanalyzer) - Offline replay analysis for identifying suspicious statistical patterns. (Historical reference.)
 - [ReplayAnalyzer](https://github.com/cmyui/ReplayAnalyzer) - C# replay simulation with hit-result counts and slider tick/end statistics.
 - [replayviewer-js](https://github.com/daladal/replayviewer-js) - TypeScript replay parser, re-judging engine and synchronized canvas renderer for all four rulesets.
 - [Rewind](https://github.com/abstrakt8/rewind) - Interactive replay inspection with scrubbing, variable speed and hit-error visualization.
@@ -137,7 +135,6 @@ Selection means documented technical relevance, not independent execution, endor
 - [osu!dreamer](https://github.com/jaswon/osu-dreamer) - Diffusion-based beatmap generation research implementation.
 - [osu-diffusion](https://github.com/OliBomby/osu-diffusion) - Transformer-backed diffusion for generating standard hit-object coordinates from rhythm and spacing. (Historical reference.)
 - [osumapper](https://github.com/kotritrona/osumapper) - TensorFlow-based automatic mapping with standard and mania examples. (Historical reference.)
-- [osuT5](https://github.com/gyataro/osuT5) - Transformer encoder-decoder mapping spectrograms to hit-object events. (Historical reference.)
 
 ## Player Modeling and Coaching
 
@@ -244,7 +241,6 @@ Selection means documented technical relevance, not independent execution, endor
 
 ## Streaming and Video Production
 
-- [bongocat-osu](https://github.com/kuroni/bongocat-osu) - C++ customizable Bongo Cat overlay with smooth animation and a documented Linux port.
 - [danser-go](https://github.com/Wieku/danser-go) - GUI and CLI visualizer that can render standard replays to video.
 - [JKPS](https://github.com/tonetfal/jkps) - Configurable keyboard and mouse state, key-rate and BPM display for rhythm games.
 - [mania2mp4](https://github.com/Flezzonkeys/mania2mp4) - Linux mania replay video rendering with stable ScoreV1 rejudgement and recorded-count comparison.
@@ -253,7 +249,6 @@ Selection means documented technical relevance, not independent execution, endor
 - [osr2mp4](https://github.com/uyitroa/osr2mp4-app) - GUI wrapper for osr2mp4-core replay video conversion. (Historical reference.)
 - [osr2mp4-core](https://github.com/uyitroa/osr2mp4-core) - Underlying replay video converter linked by osr2mp4-app, with Cython curve and FFmpeg writer extensions. (Historical reference.)
 - [osu-mania-replay-renderer (Nico69)](https://github.com/Nico69Lmao/osu-mania-replay-renderer) - GPU-first local mania replay rendering with OpenGL and hardware video encoding when available. (Experimental.)
-- [osukps](https://github.com/yugecin/osukps) - Configurable keystate and key-rate display for rhythm games.
 - [StreamCompanion](https://github.com/Piotrekol/StreamCompanion) - Broadcast overlay infrastructure for score, map metadata and key counters.
 - [tosu](https://github.com/tosuapp/tosu) - Local broadcast telemetry and overlay compatibility for stable, lazer and tourney clients.
 

@@ -2,11 +2,95 @@
   "id": "gh-ae8b0d1497ceb83f21f1",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
-  "path": "osuakatsuki/akatsuki-pp-go",
-  "aliases": [],
-  "resolution": "provisional",
+  "provider_id": "589061484",
+  "path": "osuAkatsuki/akatsuki-pp-go",
+  "aliases": [
+    "osuakatsuki/akatsuki-pp-go"
+  ],
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b2ff343ae7fafa044d2e7f75"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b2ff343ae7fafa044d2e7f75"
+    },
+    "created_at": {
+      "value": "2023-01-14T23:24:03Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b2ff343ae7fafa044d2e7f75"
+    },
+    "pushed_at": {
+      "value": "2023-01-28T21:59:21Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b2ff343ae7fafa044d2e7f75"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b2ff343ae7fafa044d2e7f75"
+    },
+    "language": {
+      "value": "Go",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b2ff343ae7fafa044d2e7f75"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b2ff343ae7fafa044d2e7f75"
+    },
+    "default_branch_head": {
+      "value": "6b841823d6085ed1becf3351e4f0e2d970a86215",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2e14c66b2d6b8c52d2b87274"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-01-28T21:59:19Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2e14c66b2d6b8c52d2b87274"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/osuakatsuki/akatsuki-pp-go",
+      "etag": "\"b909ee1913f0e71295c7fada2902589f9d55cf0709bee4e3e32fdc84fb977e26\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/osuAkatsuki/akatsuki-pp-go/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/osuAkatsuki/akatsuki-pp-go/commits/main",
+      "etag": "\"cc6fd6173f2b71adae8862e3cc928c6c76bb52d31851c2ccfd472a4c48006975\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -2,11 +2,99 @@
   "id": "gh-0439c8637613c9c6a725",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "714235967",
   "path": "stet-stet/goct_ismir2023",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 24,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-938f2eec55c5bcfdea91689d"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-938f2eec55c5bcfdea91689d"
+    },
+    "created_at": {
+      "value": "2023-11-04T10:12:16Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-938f2eec55c5bcfdea91689d"
+    },
+    "pushed_at": {
+      "value": "2024-01-29T15:51:56Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-938f2eec55c5bcfdea91689d"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-938f2eec55c5bcfdea91689d"
+    },
+    "language": {
+      "value": "Jupyter Notebook",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-938f2eec55c5bcfdea91689d"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-938f2eec55c5bcfdea91689d"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-938f2eec55c5bcfdea91689d"
+    },
+    "default_branch_head": {
+      "value": "c8df09bbfd2ac4181a69036ec85248e52776dd93",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-672323891ebbadaa621023a0"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-01-29T15:51:56Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-672323891ebbadaa621023a0"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/stet-stet/goct_ismir2023",
+      "etag": "\"eb5a3d21ed4834071dccf655f58bae07a638d4a7fdf7d66219584c0346c36120\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/stet-stet/goct_ismir2023/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/stet-stet/goct_ismir2023/commits/main",
+      "etag": "\"f05676ff0d0bf4d26070459d4bbf2e76de882b1f1b6c71b78505ea8148afeb86\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

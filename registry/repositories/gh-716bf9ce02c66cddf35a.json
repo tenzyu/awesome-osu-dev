@@ -2,11 +2,99 @@
   "id": "gh-716bf9ce02c66cddf35a",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "110076290",
   "path": "SpartanPlume/Tosurnament",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 10,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7914aa0c4bc5cb45f5961a67"
+    },
+    "forks": {
+      "value": 7,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7914aa0c4bc5cb45f5961a67"
+    },
+    "created_at": {
+      "value": "2017-11-09T06:26:14Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7914aa0c4bc5cb45f5961a67"
+    },
+    "pushed_at": {
+      "value": "2026-06-06T13:36:34Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7914aa0c4bc5cb45f5961a67"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7914aa0c4bc5cb45f5961a67"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7914aa0c4bc5cb45f5961a67"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7914aa0c4bc5cb45f5961a67"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7914aa0c4bc5cb45f5961a67"
+    },
+    "default_branch_head": {
+      "value": "8b9871edeb6fda49cdf69607047714f6b42a5992",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4d6618fbb3d482d864b64466"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-02-01T18:09:07Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4d6618fbb3d482d864b64466"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/SpartanPlume/Tosurnament",
+      "etag": "\"ec0312589ae6b7068ae680ae1977900dbb3a4795c38aeff3acbcb693bfc410d7\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/SpartanPlume/Tosurnament/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/SpartanPlume/Tosurnament/commits/master",
+      "etag": "\"6f0fd356881d5ac8d451d094467d32ec1a73717586c0ab158a5c534761b482bd\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

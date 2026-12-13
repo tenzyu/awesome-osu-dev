@@ -2,11 +2,99 @@
   "id": "gh-42bf272eedf63aa25083",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "668878355",
   "path": "Corsace/corsace-parser",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-df78c16d80ebb6d70cb4dc8a"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-df78c16d80ebb6d70cb4dc8a"
+    },
+    "created_at": {
+      "value": "2023-07-20T20:06:21Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-df78c16d80ebb6d70cb4dc8a"
+    },
+    "pushed_at": {
+      "value": "2024-08-20T14:44:30Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-df78c16d80ebb6d70cb4dc8a"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-df78c16d80ebb6d70cb4dc8a"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-df78c16d80ebb6d70cb4dc8a"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-df78c16d80ebb6d70cb4dc8a"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-df78c16d80ebb6d70cb4dc8a"
+    },
+    "default_branch_head": {
+      "value": "9aa77428bf3492d8833f7c1a086f1050f07c0709",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5dd66aeff9e30aaea81d1c4e"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-08-20T14:44:27Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5dd66aeff9e30aaea81d1c4e"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Corsace/corsace-parser",
+      "etag": "\"c07acc67bed82f791691b500d972b900fe927c260eaaf00609da855ff6deb977\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Corsace/corsace-parser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Corsace/corsace-parser/commits/master",
+      "etag": "\"b3fca6fe63099459e889634f351265ee33f103775cabd6f70ee576cf1adc6f2b\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

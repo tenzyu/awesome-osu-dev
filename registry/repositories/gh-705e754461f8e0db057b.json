@@ -2,11 +2,99 @@
   "id": "gh-705e754461f8e0db057b",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "378043792",
   "path": "ojcastaneda/osu-stamina-trainer",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 14,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2ffab0081db0576dc5a87bf"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2ffab0081db0576dc5a87bf"
+    },
+    "created_at": {
+      "value": "2021-06-18T05:28:10Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2ffab0081db0576dc5a87bf"
+    },
+    "pushed_at": {
+      "value": "2026-11-01T16:44:18Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2ffab0081db0576dc5a87bf"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2ffab0081db0576dc5a87bf"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2ffab0081db0576dc5a87bf"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2ffab0081db0576dc5a87bf"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2ffab0081db0576dc5a87bf"
+    },
+    "default_branch_head": {
+      "value": "5d1bb418b5577561b01a33c62c938f2369614f0f",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-900fd577635eab3adfba12d7"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-01T16:44:15Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-900fd577635eab3adfba12d7"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ojcastaneda/osu-stamina-trainer",
+      "etag": "\"0ec73ed6df7a6c4c9e92a46d45b6da25a4e29bd6eaaa5b92180c77075906474c\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ojcastaneda/osu-stamina-trainer/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ojcastaneda/osu-stamina-trainer/commits/main",
+      "etag": "\"ec1f19246cc8adea375818fbd409382348db284f38c95da5d626ca744aea0ffd\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

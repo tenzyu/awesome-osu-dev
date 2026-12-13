@@ -2,11 +2,103 @@
   "id": "gh-680751cfc632a2f8b7cf",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "779857154",
   "path": "maotovisk/MapWizard",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 14,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-0fa5964ac80d0a3b69042b73"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-0fa5964ac80d0a3b69042b73"
+    },
+    "created_at": {
+      "value": "2024-03-31T01:10:05Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-0fa5964ac80d0a3b69042b73"
+    },
+    "pushed_at": {
+      "value": "2026-10-16T17:47:15Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-0fa5964ac80d0a3b69042b73"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-0fa5964ac80d0a3b69042b73"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-0fa5964ac80d0a3b69042b73"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-0fa5964ac80d0a3b69042b73"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v3.1.0",
+        "published_at": "2026-10-16T17:51:08Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b7e40da06b26054597639094"
+    },
+    "default_branch_head": {
+      "value": "296e8d1e9d86ef8a2dcf8e4e4af8093e4c48bf04",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-8b34f551df6d3fa83ab4d95d"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-16T17:46:06Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-8b34f551df6d3fa83ab4d95d"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/maotovisk/MapWizard",
+      "etag": "\"8e9aa01f948830e6a992a0e4e89c43adfbe0891bb51364b2d4ba93f54e81aa43\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/maotovisk/MapWizard/releases/latest",
+      "etag": "\"f0881f1db37fc2b4b38366c0beac320875948fe2f217edf656e66decd670ec11\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/maotovisk/MapWizard/commits/main",
+      "etag": "\"71d2bef8b15a89bdd28f04088adf00db7c065f87cc5b97afefabe79c638cf2db\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

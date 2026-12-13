@@ -2,32 +2,103 @@
   "id": "gh-39fe750f69dfef7a0a4f",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "491936226",
   "path": "MChecaH/ManiaCheck",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
   "observations": {
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b3e3d185dff1fe2711cd7ab1"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-458b921ede54945a049abb8a"
     },
     "pushed_at": {
-      "value": "2026-03-25",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b3e3d185dff1fe2711cd7ab1"
+      "value": "2026-03-25T10:48:05Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-458b921ede54945a049abb8a"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b3e3d185dff1fe2711cd7ab1"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-458b921ede54945a049abb8a"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b3e3d185dff1fe2711cd7ab1"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-458b921ede54945a049abb8a"
+    },
+    "stars": {
+      "value": 4,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-458b921ede54945a049abb8a"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-458b921ede54945a049abb8a"
+    },
+    "created_at": {
+      "value": "2022-05-13T14:47:19Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-458b921ede54945a049abb8a"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.0.9",
+        "published_at": "2024-08-25T04:53:03Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-11ab902fd520f60e84e7a1be"
+    },
+    "default_branch_head": {
+      "value": "ee86499615f1d6102740e02e58568c9acaa34192",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e6efe694168554e2319c45f8"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-08-25T04:58:32Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e6efe694168554e2319c45f8"
     }
   },
-  "attempts": {}
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/MChecaH/ManiaCheck",
+      "etag": "\"8a0c479a79e3d56aa23b5b0755352ce24c271ba267b966c6aad7ab53b5d172a5\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/MChecaH/ManiaCheck/releases/latest",
+      "etag": "\"e18a81977b02308e3c761099a9706f8c5aeb8812c3d56df640374f203023aa16\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/MChecaH/ManiaCheck/commits/main",
+      "etag": "\"b7ad222251bee3a817403d8fb84606288183817c9319b4dc3aa984f2ed18a645\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

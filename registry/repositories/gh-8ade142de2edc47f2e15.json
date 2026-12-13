@@ -2,11 +2,93 @@
   "id": "gh-8ade142de2edc47f2e15",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "139766505",
   "path": "coremaze/Beatmap-Patternizer",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-384e80788cff5f392cbd3d7f"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-384e80788cff5f392cbd3d7f"
+    },
+    "created_at": {
+      "value": "2018-07-04T21:13:53Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-384e80788cff5f392cbd3d7f"
+    },
+    "pushed_at": {
+      "value": "2019-01-13T21:43:57Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-384e80788cff5f392cbd3d7f"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-384e80788cff5f392cbd3d7f"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-384e80788cff5f392cbd3d7f"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-384e80788cff5f392cbd3d7f"
+    },
+    "default_branch_head": {
+      "value": "ae765f374b2f22818033586265c88001e083c5c1",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2547c0ae36d5500fb5d519c8"
+    },
+    "default_branch_commit_at": {
+      "value": "2019-01-13T21:43:56Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2547c0ae36d5500fb5d519c8"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/coremaze/Beatmap-Patternizer",
+      "etag": "\"cff4aaf0b25ddfb599d0a2468cbcd359f88a287dbbfa1c33ea45df774e65679c\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/coremaze/Beatmap-Patternizer/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/coremaze/Beatmap-Patternizer/commits/master",
+      "etag": "\"4d5eb7c18ec42bf55aefd6946d725b52594ee6e7f64d501623b00725aaf01313\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

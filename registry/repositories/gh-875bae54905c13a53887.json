@@ -2,11 +2,99 @@
   "id": "gh-875bae54905c13a53887",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "794720541",
   "path": "Hiviexd/tournament-tracker",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 6,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd208ac82d4b3011201da15d"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd208ac82d4b3011201da15d"
+    },
+    "created_at": {
+      "value": "2024-05-01T20:10:30Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd208ac82d4b3011201da15d"
+    },
+    "pushed_at": {
+      "value": "2026-12-02T21:06:23Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd208ac82d4b3011201da15d"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd208ac82d4b3011201da15d"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd208ac82d4b3011201da15d"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd208ac82d4b3011201da15d"
+    },
+    "detected_license": {
+      "value": "Apache-2.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd208ac82d4b3011201da15d"
+    },
+    "default_branch_head": {
+      "value": "c875b7aaca36647393388e58e88d1de50ec47c6e",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f52aff90a19fca56c1c798f0"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-02T21:06:13Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f52aff90a19fca56c1c798f0"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Hiviexd/tournament-tracker",
+      "etag": "\"6ceb85ac2175cc024ef4ef2b390143f3703380efdebe25dcf4c9cb8aeba28cdd\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Hiviexd/tournament-tracker/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Hiviexd/tournament-tracker/commits/main",
+      "etag": "\"7c5ed1b8e84b2defd08775ebb9f0ad46defe9a6bca1dfef605cf46b96d9fbec0\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

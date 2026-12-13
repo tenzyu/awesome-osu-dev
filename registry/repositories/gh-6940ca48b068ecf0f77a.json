@@ -2,11 +2,109 @@
   "id": "gh-6940ca48b068ecf0f77a",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "267544483",
   "path": "cyperdark/osu-api-extended",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 63,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dbc68b914d48551291d2eb1"
+    },
+    "forks": {
+      "value": 17,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dbc68b914d48551291d2eb1"
+    },
+    "created_at": {
+      "value": "2020-05-28T09:11:34Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dbc68b914d48551291d2eb1"
+    },
+    "pushed_at": {
+      "value": "2026-06-29T12:05:05Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dbc68b914d48551291d2eb1"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dbc68b914d48551291d2eb1"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dbc68b914d48551291d2eb1"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dbc68b914d48551291d2eb1"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dbc68b914d48551291d2eb1"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "3.0.0",
+        "published_at": "2024-10-06T19:46:22Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-35771f4569c0dc2ee20eec67"
+    },
+    "default_branch_head": {
+      "value": "cdfbf4f7f965b76f587154bc17b06f8089dd90a9",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d7e968d454b1c690db2ac92a"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-06-11T07:41:20Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d7e968d454b1c690db2ac92a"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/cyperdark/osu-api-extended",
+      "etag": "\"e799c87722b0d1cbd0917a65a95398b26b4cee3b35f1ae8367db6e42e7084efa\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/cyperdark/osu-api-extended/releases/latest",
+      "etag": "\"4398566fd4d137434904fb3f1b34edcfae7f703315ce99556f89fca6767a6a61\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/cyperdark/osu-api-extended/commits/master",
+      "etag": "\"a845ede28feeb0be10ba250a6f328a6f5e1c3fc661cf3e7f5539671e6c31e07d\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

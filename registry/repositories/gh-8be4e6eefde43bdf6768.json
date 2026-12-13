@@ -6,7 +6,95 @@
   "path": "JacksonChen666/osu-lazer-room-bot",
   "aliases": [],
   "resolution": "resolved",
-  "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "fork_of": "gh-dd89cc87dfc79fe416ed",
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-82d32e3295c33002e86d2d14"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-82d32e3295c33002e86d2d14"
+    },
+    "created_at": {
+      "value": "2022-10-31T20:49:38Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-82d32e3295c33002e86d2d14"
+    },
+    "pushed_at": {
+      "value": "2024-01-18T16:59:42Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-82d32e3295c33002e86d2d14"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-82d32e3295c33002e86d2d14"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-82d32e3295c33002e86d2d14"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-82d32e3295c33002e86d2d14"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-82d32e3295c33002e86d2d14"
+    },
+    "default_branch_head": {
+      "value": "1f1c0b5daac8fb2bafb22bec13befae7367d144d",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d0677f69a2511393bec0593f"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-04-01T12:20:34Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d0677f69a2511393bec0593f"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/JacksonChen666/osu-lazer-room-bot",
+      "etag": "\"50957605f9e54a341902a29e519fb1b22fea3e35eb2b3a9d48096d4cdb04d2b6\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/JacksonChen666/osu-lazer-room-bot/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/JacksonChen666/osu-lazer-room-bot/commits/master",
+      "etag": "\"adf02b199505269bba9c4eb6bce932afda5a5cbbdbe0cf025b278d9b3601fd78\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

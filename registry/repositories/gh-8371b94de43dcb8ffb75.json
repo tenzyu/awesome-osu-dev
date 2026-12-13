@@ -2,11 +2,103 @@
   "id": "gh-8371b94de43dcb8ffb75",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "538323276",
   "path": "hburn7/Brigitta",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 23,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7f3926c5cc3ce10e94ed5ec8"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7f3926c5cc3ce10e94ed5ec8"
+    },
+    "created_at": {
+      "value": "2022-09-19T03:45:32Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7f3926c5cc3ce10e94ed5ec8"
+    },
+    "pushed_at": {
+      "value": "2025-06-20T18:39:14Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7f3926c5cc3ce10e94ed5ec8"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7f3926c5cc3ce10e94ed5ec8"
+    },
+    "language": {
+      "value": "HTML",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7f3926c5cc3ce10e94ed5ec8"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7f3926c5cc3ce10e94ed5ec8"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v2.5.0",
+        "published_at": "2025-06-20T18:39:26Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f00342a09df3e995b2dc9d2b"
+    },
+    "default_branch_head": {
+      "value": "8e78a3005ac786fcd4ae8aab23422716f34acd3b",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9c4c4e9f3f97686862de2f05"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-06-20T18:39:03Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9c4c4e9f3f97686862de2f05"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/hburn7/Brigitta",
+      "etag": "\"2e6757962c86d492bc7d4b7375e170e37e301fa36ed1911cd4bab2c7b06bb0cc\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/hburn7/Brigitta/releases/latest",
+      "etag": "\"5b72e7add7d2bcf0aa4102af489eafeba9b45ef87beafe21507bf47a11d6ad42\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/hburn7/Brigitta/commits/master",
+      "etag": "\"b9f34a891f1ac85557df09bead5795a53b7b11d6a3f4913c89587bcaf3718122\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -2,11 +2,109 @@
   "id": "gh-63397ee41fa9b21a1ac4",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "564343201",
   "path": "HelloYeew/freedom-dive",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 11,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b1a3880e7b05276948cca953"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b1a3880e7b05276948cca953"
+    },
+    "created_at": {
+      "value": "2022-11-10T14:12:47Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b1a3880e7b05276948cca953"
+    },
+    "pushed_at": {
+      "value": "2023-03-21T08:20:19Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b1a3880e7b05276948cca953"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b1a3880e7b05276948cca953"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b1a3880e7b05276948cca953"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b1a3880e7b05276948cca953"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b1a3880e7b05276948cca953"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "2023.302.0",
+        "published_at": "2023-03-02T17:44:46Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f18165f21913cb626c2af678"
+    },
+    "default_branch_head": {
+      "value": "37c1c60152046bff6f833904e83805b69d08b51e",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4ba07ce1fe9d973de5b53e9c"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-03-21T08:20:19Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4ba07ce1fe9d973de5b53e9c"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/HelloYeew/freedom-dive",
+      "etag": "\"f28882fbf391b716e932062fd36008980dca9d6d7b1b70ffb9cf6e6721e04506\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/HelloYeew/freedom-dive/releases/latest",
+      "etag": "\"bd765c23d4ca40c3dab7cb63b983fbe77ea09a07b489e58b60aa6aa62d1bc585\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/HelloYeew/freedom-dive/commits/main",
+      "etag": "\"42ae4c641774a26f377c85d068b725d82cfb4ead537add09b1f2eb38acfdc7dc\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

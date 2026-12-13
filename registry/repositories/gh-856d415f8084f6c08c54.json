@@ -2,11 +2,99 @@
   "id": "gh-856d415f8084f6c08c54",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "774565527",
   "path": "sedthh/BeatLearning",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 70,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4e84e5cfa045fc14dfdb5b12"
+    },
+    "forks": {
+      "value": 4,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4e84e5cfa045fc14dfdb5b12"
+    },
+    "created_at": {
+      "value": "2024-03-19T19:16:26Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4e84e5cfa045fc14dfdb5b12"
+    },
+    "pushed_at": {
+      "value": "2026-01-18T20:17:30Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4e84e5cfa045fc14dfdb5b12"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4e84e5cfa045fc14dfdb5b12"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4e84e5cfa045fc14dfdb5b12"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4e84e5cfa045fc14dfdb5b12"
+    },
+    "detected_license": {
+      "value": "Apache-2.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4e84e5cfa045fc14dfdb5b12"
+    },
+    "default_branch_head": {
+      "value": "e17503f8cb6c21d6d9dee6a410537a7aa9261dfb",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-52aa79520976ab4a60f06b72"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-01-18T20:17:30Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-52aa79520976ab4a60f06b72"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/sedthh/BeatLearning",
+      "etag": "\"2ed1529e9d2bce2e86b863ce5360f9c2786e3d58796f1967e652365aa6fec771\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/sedthh/BeatLearning/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/sedthh/BeatLearning/commits/main",
+      "etag": "\"883512a675ca3879a6b8624fbb9611c6bce4780ac578ce331b1f32062e15dafd\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

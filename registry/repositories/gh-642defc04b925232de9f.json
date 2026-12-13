@@ -2,11 +2,87 @@
   "id": "gh-642defc04b925232de9f",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "359601314",
   "path": "ReTablets/CustomFirmware",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-54014757b29e225b6c4d8e71"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-54014757b29e225b6c4d8e71"
+    },
+    "created_at": {
+      "value": "2021-04-19T21:19:26Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-54014757b29e225b6c4d8e71"
+    },
+    "pushed_at": {
+      "value": "2021-04-19T21:19:47Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-54014757b29e225b6c4d8e71"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-54014757b29e225b6c4d8e71"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-54014757b29e225b6c4d8e71"
+    },
+    "default_branch_head": {
+      "value": "8f43ad4efb842870c9f6138602948dcff7e4ec88",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-192837f06304692f5c997927"
+    },
+    "default_branch_commit_at": {
+      "value": "2021-04-19T21:19:27Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-192837f06304692f5c997927"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ReTablets/CustomFirmware",
+      "etag": "\"e99740ffea2b24ed06a399e794dba629e53b570cb0958744ce69f535e75efac8\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ReTablets/CustomFirmware/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ReTablets/CustomFirmware/commits/master",
+      "etag": "\"e9c53b547b47eac67c3b59b648d1cf3ab05f7bf8e3666a035f2834a20eb0e6da\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

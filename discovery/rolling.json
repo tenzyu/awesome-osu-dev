@@ -1,0 +1,24 @@
+{
+  "active": {
+    "plan": {
+      "queries": [
+        "osu in:name,description,readme fork:true archived:false",
+        "osu in:name,description,readme fork:true archived:true",
+        "osu in:name,description stars:0 fork:true",
+        "osu lazer stars:0 fork:true",
+        "osu replay parser fork:true",
+        "osu beatmap editor fork:true",
+        "osu mapping hitsound fork:true",
+        "osu ruleset fork:true",
+        "osu tablet firmware fork:true",
+        "osu beatmap embedding fork:true",
+        "osu tournament tools fork:true"
+      ],
+      "start": "2008-01-01",
+      "end": "2026-12-12",
+      "per_page": 100
+    },
+    "checkpoint": "discovery/checkpoints/rolling-2a35cd82ab279a1906f7.json"
+  },
+  "history": []
+}

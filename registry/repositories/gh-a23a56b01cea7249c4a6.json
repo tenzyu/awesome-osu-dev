@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-027c75f33c1134a230c2bddb"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-027c75f33c1134a230c2bddb"
+    },
+    "created_at": {
+      "value": "2024-11-17T20:13:52Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-027c75f33c1134a230c2bddb"
+    },
+    "pushed_at": {
+      "value": "2025-12-19T02:42:02Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-027c75f33c1134a230c2bddb"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-027c75f33c1134a230c2bddb"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-027c75f33c1134a230c2bddb"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-027c75f33c1134a230c2bddb"
+    },
+    "default_branch_head": {
+      "value": "63a5736b54714c2766ed412b5b5edfe8fd864740",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e91f95861e093ab7a3635c02"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-12-15T02:33:56Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e91f95861e093ab7a3635c02"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/caseycapetola/osu2itg",
+      "etag": "\"3663beaae0d471fed401b044ad809fad46345c9359a983e84907606563f62c31\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/caseycapetola/osu2itg/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/caseycapetola/osu2itg/commits/main",
+      "etag": "\"bdcdd6260f60f2a6b8b76387603116becb8969a2b0a4ea126677ad66baaf4bcc\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

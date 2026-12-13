@@ -2,11 +2,109 @@
   "id": "gh-936a13fe6b16f133284c",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "245610180",
   "path": "LumpBloom7/sentakki",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 491,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-414772f9100096557eeca32e"
+    },
+    "forks": {
+      "value": 31,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-414772f9100096557eeca32e"
+    },
+    "created_at": {
+      "value": "2020-03-07T10:14:02Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-414772f9100096557eeca32e"
+    },
+    "pushed_at": {
+      "value": "2026-12-10T18:19:39Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-414772f9100096557eeca32e"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-414772f9100096557eeca32e"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-414772f9100096557eeca32e"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-414772f9100096557eeca32e"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-414772f9100096557eeca32e"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "2026.920.0",
+        "published_at": "2026-09-20T21:51:28Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-976c629e4bf6269c7c17d3d3"
+    },
+    "default_branch_head": {
+      "value": "188a7dfdde1641677968f3398a3e65da6eab91a4",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-eaf685e5960890ed2fa9221a"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-09T14:01:26Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-eaf685e5960890ed2fa9221a"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/LumpBloom7/sentakki",
+      "etag": "\"846fe8dec61d0242d4ddd1a501222f37f1d2d78b1fd700e983ccb4d0890090ff\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/LumpBloom7/sentakki/releases/latest",
+      "etag": "\"a97cd12819ec0af7e1a7e79bc13b58f0366006224149592509d17f5ce4bd588b\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/LumpBloom7/sentakki/commits/master",
+      "etag": "\"9cf0f0689fc03af7fb58d967ca3783bd056a930af906a7103ecd02507dce4f1f\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

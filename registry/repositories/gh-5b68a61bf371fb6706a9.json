@@ -2,11 +2,99 @@
   "id": "gh-5b68a61bf371fb6706a9",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1441071014",
   "path": "xCuri0/ic901_firmware_tool",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 4,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fb43ac04b012e26b64b1f241"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fb43ac04b012e26b64b1f241"
+    },
+    "created_at": {
+      "value": "2026-10-31T17:00:39Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fb43ac04b012e26b64b1f241"
+    },
+    "pushed_at": {
+      "value": "2026-11-15T17:03:18Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fb43ac04b012e26b64b1f241"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fb43ac04b012e26b64b1f241"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fb43ac04b012e26b64b1f241"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fb43ac04b012e26b64b1f241"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fb43ac04b012e26b64b1f241"
+    },
+    "default_branch_head": {
+      "value": "d661e50725b44cf56e32b117c91a016bee161bf6",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-26c85f6dce4b9aff20dfd8b2"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-15T17:02:54Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-26c85f6dce4b9aff20dfd8b2"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/xCuri0/ic901_firmware_tool",
+      "etag": "\"37ca480df5748620bd134466b9feb673f005ba552056bca40215a0bbd6bbc8e4\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/xCuri0/ic901_firmware_tool/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/xCuri0/ic901_firmware_tool/commits/master",
+      "etag": "\"f25a01a614f9a736d7231f64e4da2df7883732491476ad3d128cd625654c4612\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

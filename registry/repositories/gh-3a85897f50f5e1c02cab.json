@@ -2,11 +2,93 @@
   "id": "gh-3a85897f50f5e1c02cab",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1123971214",
   "path": "devdrx/osu-mania-renderer",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-70ab2a87c963e233d879d1c6"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-70ab2a87c963e233d879d1c6"
+    },
+    "created_at": {
+      "value": "2025-12-28T03:16:22Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-70ab2a87c963e233d879d1c6"
+    },
+    "pushed_at": {
+      "value": "2025-12-28T03:17:25Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-70ab2a87c963e233d879d1c6"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-70ab2a87c963e233d879d1c6"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-70ab2a87c963e233d879d1c6"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-70ab2a87c963e233d879d1c6"
+    },
+    "default_branch_head": {
+      "value": "7dab89be106c167e905c86f393281bf4eb3e46fd",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b8b3eeac9ac0c3e31f4fd7bc"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-12-28T03:14:22Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b8b3eeac9ac0c3e31f4fd7bc"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/devdrx/osu-mania-renderer",
+      "etag": "\"180450884ecef58b228daafb292255429be51c912b02e3707c8040d2338a0501\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/devdrx/osu-mania-renderer/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/devdrx/osu-mania-renderer/commits/main",
+      "etag": "\"2fb782a01c53165cc6212664bb7ada2b5f6a633a08453e64751e9a4a0d42aedc\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

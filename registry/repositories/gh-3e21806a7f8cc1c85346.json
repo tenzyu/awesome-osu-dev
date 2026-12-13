@@ -2,11 +2,109 @@
   "id": "gh-3e21806a7f8cc1c85346",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "442353163",
   "path": "Flutterish/rurusetto-addon",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 17,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1f995a79e0a4aa9431b19c79"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1f995a79e0a4aa9431b19c79"
+    },
+    "created_at": {
+      "value": "2021-12-28T04:57:41Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1f995a79e0a4aa9431b19c79"
+    },
+    "pushed_at": {
+      "value": "2024-01-02T16:17:28Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1f995a79e0a4aa9431b19c79"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1f995a79e0a4aa9431b19c79"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1f995a79e0a4aa9431b19c79"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1f995a79e0a4aa9431b19c79"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1f995a79e0a4aa9431b19c79"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "1.8.13-2024.01.02",
+        "published_at": "2024-01-02T16:17:28Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd029c2ae0b4ea1ad0044cfe"
+    },
+    "default_branch_head": {
+      "value": "47c7d97a249e8d4423360988dfc33655d775060e",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-97090c295d1f4c234249e225"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-01-02T16:15:30Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-97090c295d1f4c234249e225"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Flutterish/rurusetto-addon",
+      "etag": "\"8dfd57812a4e7ae5959a43d4b7922a1149083f540ae303c2fbfc67d86708761f\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Flutterish/rurusetto-addon/releases/latest",
+      "etag": "\"33969e002bea3ff731e8a42f7cf48e2946745e9c487dee20d5f1a121ff6e7682\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Flutterish/rurusetto-addon/commits/main",
+      "etag": "\"4af09025ea0c432ae902f76a82eb0a2338b4434cfbb1e45728db6965fb461ec6\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

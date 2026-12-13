@@ -1,0 +1,811 @@
+{
+  "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
+  "page": 4,
+  "observed_at": "2026-12-13T13:36:53Z",
+  "status": 200,
+  "total_count": 612,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "Ushimi/Cant-log-into-osu-lazer",
+      "id": "229759726",
+      "description": "Hi! ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "anime-kun32bot/osu-catch-stable",
+      "id": "1008239534",
+      "description": "osu!stable version of osu!catch ruleset based on osu!lazer source code.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "vifiiy/osu",
+      "id": "846253148",
+      "description": "An osu!lazer tournament client changed to stylize the National Dutch Championship 2024 ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sjakk/rush",
+      "id": "616540845",
+      "description": "Rush! custom ruleset for osu!lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tt-saku/osu-ranked-downloader",
+      "id": "1335605299",
+      "description": "osu! Ranked 谱面批量下载器（osu!lazer 专用）: 全模式支持 + 图形界面 + 独立 exe",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MlgEpicBanana69/CollectionDowngrader",
+      "id": "877642476",
+      "description": "downgrade your osu! (lazer) collection data to osu! (stable) format.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "EndDavid/osz-export-gui",
+      "id": "1454177777",
+      "description": "一个将 osu!lazer 已安装谱面导出为 .osz 文件的小工具。A tool for exporting installed osu!lazer song files as .osz files.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "evilldev/stabledeath",
+      "id": "1196514419",
+      "description": "osu! stable/lazer user ratio tracker",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "uzervlad/stabledeath",
+      "id": "1181139174",
+      "description": "osu! stable/lazer user ratio tracker",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "lagorushka/osu-render-engine",
+      "id": "1492271835",
+      "description": "Modified osu!lazer with offline RenderEngine",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "respektive/stabledeath",
+      "id": "1235835712",
+      "description": "osu! stable/lazer user ratio tracker",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "my-spoon/rush",
+      "id": "1372234813",
+      "description": "Rush! custom ruleset for osu!lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Ztvink/Leizur",
+      "id": "913321727",
+      "description": "⚡☢️ osu!lazer External Cheat",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "M4xi1m3/lazer-exporter",
+      "id": "488194882",
+      "description": "🗺 Export beatmaps from osu!lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "swoolcock/rush-dev",
+      "id": "353327527",
+      "description": "Rush! custom ruleset for osu!lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "make-42/rush",
+      "id": "281119580",
+      "description": "Rush! custom ruleset for osu!lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "EclipseEnjoyer/FPSosu-temp-fork",
+      "id": "1490616021",
+      "description": "osu! lazer ruleset for aim training.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Sunokelly/argon-alt",
+      "id": "1488748418",
+      "description": "Argon Alt — a two-variant osu!lazer skin (aim = HR/aim, flow = read/HD)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "acrylic-style/rush",
+      "id": "361160295",
+      "description": "Rush! custom ruleset for osu!lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "zzzzv/osu-mania-stable",
+      "id": "1267042248",
+      "description": "osu!stable version of osu!mania ruleset based on osu!lazer source code.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "suicidalmemoriesinmyhead/osu-lazer-mp3-exporter",
+      "id": "1419907157",
+      "description": "C# / .NET 8 / Avalonia UI desktop utility for reading osu!lazer databases, indexing local audio, and converting tracks to MP3 with metadata preservation.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Tenexxt/rush",
+      "id": "857123826",
+      "description": "Rush! custom ruleset for osu!lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nobug-project/rush",
+      "id": "1381161143",
+      "description": "Rush! custom ruleset for osu!lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Akarinnnnn/oltc",
+      "id": "1274540352",
+      "description": "oltc is osu! lazer tournament host toolset based on osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "int80x0/CollectionDowngrader",
+      "id": "1241820325",
+      "description": "downgrade your osu! (lazer) collection data to osu! (stable) format.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "auyeung6366-cell/lazer-exporter",
+      "id": "1167647288",
+      "description": "🗺 Export beatmaps from osu!lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "org-for-fork/osu-mania-stable",
+      "id": "547811499",
+      "description": "osu!stable version of osu!mania ruleset based on osu!lazer source code.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "org-for-fork/osu-standard-stable",
+      "id": "547811227",
+      "description": "osu!stable version of osu!standard ruleset based on osu!lazer source code.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "DanielPower/osu-standard-stable",
+      "id": "954310488",
+      "description": "osu!stable version of osu!standard ruleset based on osu!lazer source code.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "org-for-fork/osu-taiko-stable",
+      "id": "547811403",
+      "description": "osu!stable version of osu!taiko ruleset based on osu!lazer source code.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "WebFreak001/osu-cursor",
+      "id": "737394150",
+      "description": "✨ osu!lazer 样式的前端自定义光标 / osu!lazer style custom cursor for web",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Yaetrna/reprise-lazer",
+      "id": "1415961214",
+      "description": "Reprise Lazer: osu!lazer for reprise.pw (vanilla, no gameplay assistance)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "EatKFCinMc/osu-cursor",
+      "id": "814596987",
+      "description": "✨ osu!lazer 样式的前端自定义光标 / osu!lazer style custom cursor for web",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "alan3games/osu-xbox-rebuild",
+      "id": "1483840506",
+      "description": "Unofficial osu! lazer port for Xbox Series S/X using UWP, NativeAOT, Direct3D 11 and XAudio2. Maintained by ACTX, based on the original port by mareczek1113.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "org-for-fork/osu-catch-stable",
+      "id": "547811316",
+      "description": "osu!stable version of osu!catch ruleset based on osu!lazer source code.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "boogieLing/osu-cursor",
+      "id": "625217868",
+      "description": "✨ osu!lazer 样式的前端自定义光标 / osu!lazer style custom cursor for web",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSCUA/ppcalc",
+      "id": "1095304234",
+      "description": "A calculator made in Python that calculates the PP (performance points) of a play, both on osu!stable and osu!lazer.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "HollisMeynell/tosu",
+      "id": "911985707",
+      "description": "Memory reader and PP counters provider for osu! and osu! Lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "TakanashiHaryth/osu-library-recovery",
+      "id": "1378487037",
+      "description": "An open source tools  recovery helps osu!lazer players rebuild a useful beatmap library after a reinstall, damaged database, failed storage move, or missing local records.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dotremilie/osu-pp-standard",
+      "id": "1446315826",
+      "description": "osu!stable version of osu!standard ruleset based on osu!lazer source code.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mariopaath23/hen-referee-server",
+      "id": "1491578785",
+      "description": "Referee Server to communicate with osu!lazer for tournament referee purposes. Built on Golang,",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "anime-kun32/osu-catch-stable",
+      "id": "1008239411",
+      "description": "osu!stable version of osu!catch ruleset based on osu!lazer source code.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "1-Rasky-1/osu-cursor",
+      "id": "699195580",
+      "description": "✨ osu!lazer 样式的前端自定义光标 / osu!lazer style custom cursor for web",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Software4uu/osu-mod-score-finder",
+      "id": "1241464935",
+      "description": "Local-first beta tool for indexing, filtering, and reviewing osu! scores by mod, with support for osu!stable, osu!lazer, osu!api v2, local score history, and optional pp recalculation.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Innei/osu-cursor",
+      "id": "459594357",
+      "description": "✨ osu!lazer 样式的前端自定义光标 / osu!lazer Style Custom Cursor for Web",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Coppertine/osu-maimai",
+      "id": "257290144",
+      "description": "An attempt to recreate maimai gameplay within osu!lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "SwiftMCPro/Osu-Beatmap-Repackager",
+      "id": "409184725",
+      "description": "For use to import Osu! beatmaps to Osu!lazer without downloading",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "liangxudongsun/osu",
+      "id": "1411390409",
+      "description": "开源音乐节奏游戏 osu! 的新一代 lazer 客户端。",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "zuils/tosu",
+      "id": "898026596",
+      "description": "Memory reader and PP counters provider for osu! and osu! Lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Luskebusk/tosu",
+      "id": "1052179961",
+      "description": "Memory reader and PP counters provider for osu! and osu! Lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MizuIro-H/apl-ref-mzir",
+      "id": "1475773757",
+      "description": "apl!ref: an osu!lazer referee client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JLiveOf/osu-xbox",
+      "id": "1459323544",
+      "description": "An unofficial port of osu!lazer to Xbox UWP.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sinu789/lazer-tosu-mac-native-osu-lazer-dan-difficulty-estimator---no-wine-",
+      "id": "1239920363",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "WGSwacr/apl-ref",
+      "id": "1449544116",
+      "description": "apl!ref: an osu!lazer referee client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "xuan-yuan159/osulazer-collection-view",
+      "id": "1354640253",
+      "description": "View osu!lazer collections and export to Excel",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "breadles5/tosu",
+      "id": "1000569393",
+      "description": "Memory reader and PP counters provider for osu! and osu! Lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "L1teD/tosu",
+      "id": "909716702",
+      "description": "Memory reader and PP counters provider for osu! and osu! Lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "iiieq/tosu",
+      "id": "948836956",
+      "description": "Memory reader and PP counters provider for osu! and osu! Lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "GabuTheDev/tosu",
+      "id": "1003913142",
+      "description": "Memory reader and PP counters provider for osu! and osu! Lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "awakcon1234/tosu",
+      "id": "1018331515",
+      "description": "Memory reader and PP counters provider for osu! and osu! Lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Ushimi/Cant-log-in-to-osu-lazer",
+      "id": "229759648",
+      "description": "Hi!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "GooGuJiang/osulazer-collection-view",
+      "id": "1182448821",
+      "description": "View osu!lazer collections and export to Excel",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "AkinariHex/apl-ref",
+      "id": "1483229768",
+      "description": "apl!ref: an osu!lazer referee client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "FofoIsOnInternet/Osu-Lazer-Tournament-Client-Auto-Bracket",
+      "id": "633114545",
+      "description": "An auto bracketer for Osu!Lazer tournament client. It will create matches, place them and connect them to each other. Supports tournaments starting at up to Ro128.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "TW527E/OsuDualSync",
+      "id": "1493409557",
+      "description": "Safe, zero-redundancy bidirectional sync launcher between osu!stable and osu!lazer for Windows (NTFS)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "python0n/tsg-lazer",
+      "id": "1267685245",
+      "description": "attempt at a lazer compatible osu! server",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "R3dWolfie/R3DPP",
+      "id": "1223967347",
+      "description": "EZPP-style osu!(lazer) pp calculator — CLI + frameless desktop panel powered by rosu-pp + tosu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "KaguyaFX/apl-ref-Kfix",
+      "id": "1356723821",
+      "description": "apl!ref: an osu!lazer referee client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Decordy/apl-ref",
+      "id": "1376133334",
+      "description": "apl!ref: an osu!lazer referee client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Unversedruid/CollectionManagment",
+      "id": "1436453363",
+      "description": "Interact and modify Osu!Lazer format collections",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "yamoomd/Osu-Beatmap-SeekWoman",
+      "id": "1421485515",
+      "description": "An Eazy osu Beatmap Downloader optimize for lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Fikser0/osu-aim-analyzer",
+      "id": "1443572819",
+      "description": "Inspect and analyze osu! aim from replays (Linux & osu!lazer compatible fork)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JacksonChen666/osu-lazer-room-bot",
+      "id": "560147813",
+      "description": "Automatic public room bot for your osu lazer",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "justapieop/akatsuki-lazer",
+      "id": "1330428051",
+      "description": "attempt at a lazer compatible osu! server",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "WisteriaZy/now-playing-service",
+      "id": "1403134623",
+      "description": "osu!lazer (tosu) 与 SplayerNext 支持",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "darknessoffido/osuLazer",
+      "id": "1473177801",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kkarter401/osu-lazer-room-bot",
+      "id": "559528520",
+      "description": "Automatic public room bot for your osu lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gold-me/UnbeatableOsuEditor",
+      "id": "1170184142",
+      "description": "🟣 A custom osu!(lazer) ruleset for creating UNBEATABLE beatmaps.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sashapestrov/scorebreak",
+      "id": "1487049640",
+      "description": "mitmproxy setup for osu!lazer that blocks score submission while keeping multiplayer and spectating working",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "BloodyNoah/osu-lazer-room-bot",
+      "id": "564789847",
+      "description": "Automatic public room bot for your osu lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "yoshakami/osu-without-touch-screen",
+      "id": "870811825",
+      "description": "maimai gameplay within osu!lazer compatible with wacca",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "VrosDean/osu-stazer",
+      "id": "1310000562",
+      "description": "a fork of osu!(lazer) to act more like stable.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "DavidHusicka/aur-osu-bumper",
+      "id": "736772079",
+      "description": "Automatically bump osu-lazer-bin to the latest version.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "DutchEllie/aur-osu-bumper",
+      "id": "591915156",
+      "description": "Automatically bump osu-lazer-bin to the latest version.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JWXL19733/lilt",
+      "id": "1436617108",
+      "description": "An osu!lazer like ui framework for tinygo.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "rr789789/lilt",
+      "id": "1437057908",
+      "description": "An osu!lazer like ui framework for tinygo.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Schvis/danser-lazer",
+      "id": "1382395419",
+      "description": "Dancing visualizer of osu! standard and lazer maps and custom osu! client written in Go. Also a generator for osu! standard and lazer videos.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bariscool1247-png/osu-xbox-mouse-suppourt",
+      "id": "1469048876",
+      "description": "An unofficial port of osu!lazer to Xbox UWP.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kudasaixc/nanbeige",
+      "id": "1492630020",
+      "description": "WebAssembly osu!lazer implementation. NOT ENDORSED BY PPY (in fact, it's the entire way around)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mvased727/osu-Skin-Shuffle",
+      "id": "1364575871",
+      "description": "Automatically triggers osu!'s random skin hotkey (Ctrl+Shift+R) every time you get a miss while playing osu!lazer (or stable). 100s and 50s do not trigger it — only actual misses.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "7gups/GD-lazer",
+      "id": "1402790405",
+      "description": "GD! lazer: an osu!lazer-style menu overhaul for Geometry Dash (Geode mod)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Patata-gif/GD-lazer",
+      "id": "1488954273",
+      "description": "GD! lazer: an osu!lazer-style menu overhaul for Geometry Dash (Geode mod)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "PulseDravo/Nearly-invisible-skins-on-osu-lazer-mobile",
+      "id": "719284185",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Mamestagram/tazer",
+      "id": "871042554",
+      "description": "a osu!lazer bancho implementation made in typescript",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Lekuruu/difficalcy",
+      "id": "1205157138",
+      "description": "Lazer powered osu! difficulty and performance calculation API",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "souplyy/GD-lazer",
+      "id": "1398876163",
+      "description": "GD! lazer: an osu!lazer-style menu overhaul for Geometry Dash (Geode mod)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Panflami/Osu-ModeManager",
+      "id": "463944732",
+      "description": "A WPF-based osu!lazer gamemode update-checker utilising GitHub",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "FigarelloMellow/osuLazerFigarello",
+      "id": "554322778",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "andy840119/Osu-ModeManager",
+      "id": "294691480",
+      "description": "A WPF-based osu!lazer gamemode update-checker utilising GitHub",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "minetoblend/osu-logoanimation-generator",
+      "id": "1124783913",
+      "description": "utility for generating textures to be used in osu lazer's logo animation shader",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

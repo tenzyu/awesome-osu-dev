@@ -2,11 +2,109 @@
   "id": "gh-9bf8f4a36da2f244068e",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1389289426",
   "path": "lukecupr/osu-wacom-pen-toggle",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 3,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-146158bec8fe847864fcd059"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-146158bec8fe847864fcd059"
+    },
+    "created_at": {
+      "value": "2026-09-26T13:53:04Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-146158bec8fe847864fcd059"
+    },
+    "pushed_at": {
+      "value": "2026-10-17T17:33:32Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-146158bec8fe847864fcd059"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-146158bec8fe847864fcd059"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-146158bec8fe847864fcd059"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-146158bec8fe847864fcd059"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-146158bec8fe847864fcd059"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.1.2",
+        "published_at": "2026-10-17T17:28:23Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d9670de2b9db14f60836a392"
+    },
+    "default_branch_head": {
+      "value": "72e4fad677f843be7dd88b86d36080a9e4869d92",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ebf704a5f3889ec5d32ff7fb"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-17T17:33:31Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ebf704a5f3889ec5d32ff7fb"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/lukecupr/osu-wacom-pen-toggle",
+      "etag": "\"595f70e09d33e683f288e24048996d1a9273478ceff0a0a83d4b633960a3518f\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/lukecupr/osu-wacom-pen-toggle/releases/latest",
+      "etag": "\"432769eb586d8c6b478995c6c6b033574c248288197c3ce829cb0ae3452224dd\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/lukecupr/osu-wacom-pen-toggle/commits/master",
+      "etag": "\"6bba2944d57ea46ff68b3c3f4e5aaee7e2f5bf0519464bac334a90393ac8d2b0\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

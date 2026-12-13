@@ -2,11 +2,105 @@
   "id": "gh-ba1022752d9507eef96a",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
-  "path": "miraisubject/cosette-lite",
-  "aliases": [],
-  "resolution": "provisional",
+  "provider_id": "451911742",
+  "path": "MiraiSubject/cosette-lite",
+  "aliases": [
+    "miraisubject/cosette-lite"
+  ],
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 4,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-75369b8dce390f709e327b68"
+    },
+    "forks": {
+      "value": 5,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-75369b8dce390f709e327b68"
+    },
+    "created_at": {
+      "value": "2022-01-25T14:33:13Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-75369b8dce390f709e327b68"
+    },
+    "pushed_at": {
+      "value": "2026-06-03T19:25:23Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-75369b8dce390f709e327b68"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-75369b8dce390f709e327b68"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-75369b8dce390f709e327b68"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-75369b8dce390f709e327b68"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "2.2",
+        "published_at": "2023-05-03T12:45:00Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-373e62d2539815d8dcedb6f4"
+    },
+    "default_branch_head": {
+      "value": "f9c33e7553d3b2ad9c813641495221afa19571c8",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-76e5334955bbbe4b1f480ab2"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-06-01T19:32:56Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-76e5334955bbbe4b1f480ab2"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/miraisubject/cosette-lite",
+      "etag": "\"6c7bd423de2ed32cb389e783fef283a48cae77c194f0d629f9a9b2383a830dd5\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/MiraiSubject/cosette-lite/releases/latest",
+      "etag": "\"43d7b9690b33515eae251bd577cc26f25bedc6a78ae40cf4f4172c1d2df98ac0\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/MiraiSubject/cosette-lite/commits/master",
+      "etag": "\"71fd8bfd873477803514e775e0dfd434a930cd0bfa40fd8f9c8afa1d88f8dcb5\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -2,37 +2,99 @@
   "id": "gh-6594775c29fb64c81083",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "158480783",
   "path": "eltrufas/osuparse",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
   "observations": {
     "detected_license": {
       "value": "GPL-3.0",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-3627cc0df3da89766cd2d92d"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-83d78aeb414619bf247f3879"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-3627cc0df3da89766cd2d92d"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-83d78aeb414619bf247f3879"
     },
     "pushed_at": {
-      "value": "2020-06-04",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-3627cc0df3da89766cd2d92d"
+      "value": "2020-06-04T04:21:52Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-83d78aeb414619bf247f3879"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-3627cc0df3da89766cd2d92d"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-83d78aeb414619bf247f3879"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-3627cc0df3da89766cd2d92d"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-83d78aeb414619bf247f3879"
+    },
+    "stars": {
+      "value": 4,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-83d78aeb414619bf247f3879"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-83d78aeb414619bf247f3879"
+    },
+    "created_at": {
+      "value": "2018-11-21T02:42:28Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-83d78aeb414619bf247f3879"
+    },
+    "default_branch_head": {
+      "value": "ad8f6e5e7771e7cbaa2ec96c376558f9731139af",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-822280c921db06011159551f"
+    },
+    "default_branch_commit_at": {
+      "value": "2020-06-04T04:21:51Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-822280c921db06011159551f"
     }
   },
-  "attempts": {}
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/eltrufas/osuparse",
+      "etag": "\"8ce7b60a404e0c3c5bc7b49913ceff0f7202f6f23051ee9d7f50554340f28907\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/eltrufas/osuparse/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/eltrufas/osuparse/commits/master",
+      "etag": "\"5fe8851d6841fcc195b439ad35021a628287257030acc0c9477cb6757b6cbd56\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

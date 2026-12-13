@@ -2,11 +2,109 @@
   "id": "gh-92119bd1368d733dd034",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1081961264",
   "path": "SK-la/LAsOsuBeatmapParser",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a5ef39555db8c279e85e7d32"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a5ef39555db8c279e85e7d32"
+    },
+    "created_at": {
+      "value": "2025-10-23T14:34:23Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a5ef39555db8c279e85e7d32"
+    },
+    "pushed_at": {
+      "value": "2026-11-24T04:35:16Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a5ef39555db8c279e85e7d32"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a5ef39555db8c279e85e7d32"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a5ef39555db8c279e85e7d32"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a5ef39555db8c279e85e7d32"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a5ef39555db8c279e85e7d32"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "1.0.4",
+        "published_at": "2025-12-03T15:31:11Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c927d749cbbd273e428ede41"
+    },
+    "default_branch_head": {
+      "value": "b7cc84c0c69b5430a135e9be05fd7c4b63edcffb",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5e206eaa796340ef62d34e92"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-24T04:34:38Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5e206eaa796340ef62d34e92"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/SK-la/LAsOsuBeatmapParser",
+      "etag": "\"24d922124d9c5d6e7c6ee34001adc350459793a67e9379e76f02fdfe353d7ef1\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/SK-la/LAsOsuBeatmapParser/releases/latest",
+      "etag": "\"65355d71a042274531e9a9d611c002ec0400eb882f5a076d682204cf2729a45e\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/SK-la/LAsOsuBeatmapParser/commits/master",
+      "etag": "\"aea30bcd45307ad18cfb2df076dae3df6cbab60ece8b207cf6a3c6ba53ab9a6a\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

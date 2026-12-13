@@ -2,11 +2,99 @@
   "id": "gh-2e62760bdf8afb0ff117",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "112031373",
   "path": "ThePooN/bancho.js",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 65,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c0c1b24b3cc5f3a3daae16"
+    },
+    "forks": {
+      "value": 7,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c0c1b24b3cc5f3a3daae16"
+    },
+    "created_at": {
+      "value": "2017-11-25T20:09:46Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c0c1b24b3cc5f3a3daae16"
+    },
+    "pushed_at": {
+      "value": "2026-10-07T16:01:06Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c0c1b24b3cc5f3a3daae16"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c0c1b24b3cc5f3a3daae16"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c0c1b24b3cc5f3a3daae16"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c0c1b24b3cc5f3a3daae16"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c0c1b24b3cc5f3a3daae16"
+    },
+    "default_branch_head": {
+      "value": "041fde20d1d8de0f0ade4418064a72e035a42dac",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3900916246dbfddd818eeade"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-07T15:58:12Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3900916246dbfddd818eeade"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ThePooN/bancho.js",
+      "etag": "\"b6515fd51c180562ffdc7f039ed9e2c2e782243397607c2a6d2076dfae365eee\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ThePooN/bancho.js/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ThePooN/bancho.js/commits/master",
+      "etag": "\"f2447675cc75243491529952429fe1d1ecbdd3024ad09d137b123aee2e59a577\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

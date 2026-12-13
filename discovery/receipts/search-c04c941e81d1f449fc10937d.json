@@ -1,0 +1,27 @@
+{
+  "query": "osu mapping hitsound fork:true created:2008-01-01..2026-12-12",
+  "page": 1,
+  "observed_at": "2026-12-13T13:36:53Z",
+  "status": 200,
+  "total_count": 2,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "maotovisk/MapWizard",
+      "id": "779857154",
+      "description": "A toolset of utilities for osu! standard mappers",
+      "stars": 14,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "maotovisk/map-wizard",
+      "id": "658824032",
+      "description": "Yet another hitsound copier for the osu! game.",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    }
+  ],
+  "error": null
+}

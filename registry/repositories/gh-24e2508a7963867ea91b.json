@@ -2,11 +2,93 @@
   "id": "gh-24e2508a7963867ea91b",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "384737563",
   "path": "mappingtools/osu-collaboration-bot",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b45edca07198f3eb7d8f53e4"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b45edca07198f3eb7d8f53e4"
+    },
+    "created_at": {
+      "value": "2021-07-10T16:04:03Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b45edca07198f3eb7d8f53e4"
+    },
+    "pushed_at": {
+      "value": "2026-11-21T00:29:44Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b45edca07198f3eb7d8f53e4"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b45edca07198f3eb7d8f53e4"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b45edca07198f3eb7d8f53e4"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b45edca07198f3eb7d8f53e4"
+    },
+    "default_branch_head": {
+      "value": "840ebb2dd500eeb6223e517162b346a811f29f98",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b175ece9256b5df8e3925f21"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-21T00:29:40Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b175ece9256b5df8e3925f21"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/mappingtools/osu-collaboration-bot",
+      "etag": "\"2af9d22538f2d6fb1a01733b27c1e03cf1852dca680a268a47ba39e01abddcea\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/mappingtools/osu-collaboration-bot/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/mappingtools/osu-collaboration-bot/commits/master",
+      "etag": "\"3813db35c45719c8b6dd750ef5078bb21a0ac15d50da5576426a96ea1a8cb358\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

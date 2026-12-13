@@ -2,11 +2,93 @@
   "id": "gh-73b38c6c20357d5bb3f4",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "172385085",
   "path": "JerryZhu99/osu-preview",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 20,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-59e8995ece9f6f2f06484fe6"
+    },
+    "forks": {
+      "value": 4,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-59e8995ece9f6f2f06484fe6"
+    },
+    "created_at": {
+      "value": "2019-02-24T20:14:39Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-59e8995ece9f6f2f06484fe6"
+    },
+    "pushed_at": {
+      "value": "2022-01-23T09:34:52Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-59e8995ece9f6f2f06484fe6"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-59e8995ece9f6f2f06484fe6"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-59e8995ece9f6f2f06484fe6"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-59e8995ece9f6f2f06484fe6"
+    },
+    "default_branch_head": {
+      "value": "3b693e2918d45b1c7b1447d10a50ab055a4a17ee",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cb1b7d49adf632904919b350"
+    },
+    "default_branch_commit_at": {
+      "value": "2022-01-23T09:34:52Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cb1b7d49adf632904919b350"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/JerryZhu99/osu-preview",
+      "etag": "\"d21dcb6a7608938be40a6a75373baa2a5d9d232a31783df17424939e3475f2a2\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/JerryZhu99/osu-preview/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/JerryZhu99/osu-preview/commits/master",
+      "etag": "\"2ba043f0a26502c5ce059227a108810107942f897ad16ad1612d7215f8a21082\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

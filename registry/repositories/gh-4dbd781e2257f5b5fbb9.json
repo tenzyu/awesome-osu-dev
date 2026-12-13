@@ -2,11 +2,109 @@
   "id": "gh-4dbd781e2257f5b5fbb9",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "359272950",
   "path": "kionell/osu-classes",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 22,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2763b7e474ecf4b0f0b09c7b"
+    },
+    "forks": {
+      "value": 4,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2763b7e474ecf4b0f0b09c7b"
+    },
+    "created_at": {
+      "value": "2021-04-18T23:17:50Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2763b7e474ecf4b0f0b09c7b"
+    },
+    "pushed_at": {
+      "value": "2025-06-14T00:42:32Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2763b7e474ecf4b0f0b09c7b"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2763b7e474ecf4b0f0b09c7b"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2763b7e474ecf4b0f0b09c7b"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2763b7e474ecf4b0f0b09c7b"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2763b7e474ecf4b0f0b09c7b"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "3.1.0",
+        "published_at": "2024-04-26T22:07:53Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e60f24fe027fcd8d42302045"
+    },
+    "default_branch_head": {
+      "value": "803457403666b9f849ff7df228616d013a6f99eb",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-375f836eeef176194cbdd3cc"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-06-14T00:33:01Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-375f836eeef176194cbdd3cc"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/kionell/osu-classes",
+      "etag": "\"0a1572f0730a4318f3526e7cdc2b5b6c4be993598cd2401ca9d50a64fb02646d\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/kionell/osu-classes/releases/latest",
+      "etag": "\"1d8f59ec7ccd4c4d03335e8e424dac4ce601975019c4dd593b9d457b9ffa886e\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/kionell/osu-classes/commits/master",
+      "etag": "\"7c521566cce7516b0de850f3a6bae059c49faaebaf776ca739672e3846423219\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

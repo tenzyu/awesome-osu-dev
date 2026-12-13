@@ -2,37 +2,109 @@
   "id": "gh-49590d4c6ebd4260c923",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1465789728",
   "path": "sk1pti/osu_studio",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-e228193b6895b74bd1d53644"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9843f58cbb550593a9608161"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-e228193b6895b74bd1d53644"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9843f58cbb550593a9608161"
     },
     "pushed_at": {
-      "value": "2026-11-28",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-e228193b6895b74bd1d53644"
+      "value": "2026-11-28T01:03:56Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9843f58cbb550593a9608161"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-e228193b6895b74bd1d53644"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9843f58cbb550593a9608161"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-e228193b6895b74bd1d53644"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9843f58cbb550593a9608161"
+    },
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9843f58cbb550593a9608161"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9843f58cbb550593a9608161"
+    },
+    "created_at": {
+      "value": "2026-11-20T18:50:29Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9843f58cbb550593a9608161"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v4.9.1",
+        "published_at": "2026-11-28T01:06:54Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6e2112862be24a2010629d6c"
+    },
+    "default_branch_head": {
+      "value": "a73133041eb87dbb4c178f2cc6911a0cbe7dcc6d",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2fd7d25ff6f179c203790918"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-28T01:03:56Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2fd7d25ff6f179c203790918"
     }
   },
-  "attempts": {}
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/sk1pti/osu_studio",
+      "etag": "\"614d6912561bc3e4da5608cb81e9c894da73bc44133a11163230a2de2c53c1b5\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/sk1pti/osu_studio/releases/latest",
+      "etag": "\"10580ab42e3e088bb0fba7cfb41bb5f287e59df1c3b7c7f3d096cbcaa34768df\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/sk1pti/osu_studio/commits/main",
+      "etag": "\"374434b2f8ef7313cc7664babdc905d46e7489d8da783969c0cbd13411f1a1f4\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

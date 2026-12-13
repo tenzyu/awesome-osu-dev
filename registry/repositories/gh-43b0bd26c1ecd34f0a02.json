@@ -2,11 +2,87 @@
   "id": "gh-43b0bd26c1ecd34f0a02",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "11120888",
   "path": "ppy/osu-api",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 336,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af35bb303f94d2e71efba7dd"
+    },
+    "forks": {
+      "value": 17,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af35bb303f94d2e71efba7dd"
+    },
+    "created_at": {
+      "value": "2013-07-02T08:56:27Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af35bb303f94d2e71efba7dd"
+    },
+    "pushed_at": {
+      "value": "2020-10-07T06:20:45Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af35bb303f94d2e71efba7dd"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af35bb303f94d2e71efba7dd"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af35bb303f94d2e71efba7dd"
+    },
+    "default_branch_head": {
+      "value": "c61c1238131352bfb6a07dbc1ed1f6a930cfe5fe",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-8e7e3a97dae096fd69b7603e"
+    },
+    "default_branch_commit_at": {
+      "value": "2018-03-08T12:01:26Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-8e7e3a97dae096fd69b7603e"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ppy/osu-api",
+      "etag": "\"1b76a787e597272e49bc07b9dc45e78457a5bf53ec41697885b1c6a27693be1a\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ppy/osu-api/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ppy/osu-api/commits/master",
+      "etag": "\"61c37e695a54f879adbadb653cfbd847a7797885d1af5006a3aad3b1d6e53f4a\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

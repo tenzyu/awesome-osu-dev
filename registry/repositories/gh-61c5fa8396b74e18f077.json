@@ -2,11 +2,99 @@
   "id": "gh-61c5fa8396b74e18f077",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "296986809",
   "path": "longnguyen2004/ManiaReplayRenderer",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e4f697e4a07952bb2ba1bc9b"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e4f697e4a07952bb2ba1bc9b"
+    },
+    "created_at": {
+      "value": "2020-09-20T02:23:44Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e4f697e4a07952bb2ba1bc9b"
+    },
+    "pushed_at": {
+      "value": "2021-04-04T13:53:26Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e4f697e4a07952bb2ba1bc9b"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e4f697e4a07952bb2ba1bc9b"
+    },
+    "language": {
+      "value": "C++",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e4f697e4a07952bb2ba1bc9b"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e4f697e4a07952bb2ba1bc9b"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e4f697e4a07952bb2ba1bc9b"
+    },
+    "default_branch_head": {
+      "value": "dbe58a9a90ac7d0833d1eb1a2c129d32cb6ec6d7",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6476a87cf202ef9df0ad12ed"
+    },
+    "default_branch_commit_at": {
+      "value": "2021-04-04T13:53:03Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6476a87cf202ef9df0ad12ed"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/longnguyen2004/ManiaReplayRenderer",
+      "etag": "\"49cb926d6c3e9cb188ba2001230736d3f52466cc2ee681b9dd30519b9d101fac\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/longnguyen2004/ManiaReplayRenderer/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/longnguyen2004/ManiaReplayRenderer/commits/master",
+      "etag": "\"00477b0f59da1858abfb35554d2aebeff21debcc36cb01f3c7fbce0dd9211bc9\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

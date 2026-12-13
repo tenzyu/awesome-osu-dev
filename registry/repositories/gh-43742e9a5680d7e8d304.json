@@ -2,37 +2,99 @@
   "id": "gh-43742e9a5680d7e8d304",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1471048869",
   "path": "Flezzonkeys/mania2mp4",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-81519f1f7b52fd03a5b2220c"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b7f000c499918d3c4e64ded4"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-81519f1f7b52fd03a5b2220c"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b7f000c499918d3c4e64ded4"
     },
     "pushed_at": {
-      "value": "2026-11-25",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-81519f1f7b52fd03a5b2220c"
+      "value": "2026-11-25T01:05:43Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b7f000c499918d3c4e64ded4"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-81519f1f7b52fd03a5b2220c"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b7f000c499918d3c4e64ded4"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-81519f1f7b52fd03a5b2220c"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b7f000c499918d3c4e64ded4"
+    },
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b7f000c499918d3c4e64ded4"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b7f000c499918d3c4e64ded4"
+    },
+    "created_at": {
+      "value": "2026-11-25T01:01:28Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b7f000c499918d3c4e64ded4"
+    },
+    "default_branch_head": {
+      "value": "04e7ca152913c08712af6b56c7b47d0b4c27c6e3",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-57914000468f6a86bde82159"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-25T01:05:42Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-57914000468f6a86bde82159"
     }
   },
-  "attempts": {}
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Flezzonkeys/mania2mp4",
+      "etag": "\"dfe8965f0ae9f183de220e9b6cd20f22d1335e1e10c97616506380cf45d1e3f8\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Flezzonkeys/mania2mp4/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Flezzonkeys/mania2mp4/commits/main",
+      "etag": "\"2dfaa1135680cb23db7fe3f3e400e5800b32168e0cb13cc0eaa04c190903272d\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

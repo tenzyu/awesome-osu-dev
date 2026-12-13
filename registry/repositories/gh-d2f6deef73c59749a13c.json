@@ -2,11 +2,78 @@
   "id": "gh-d2f6deef73c59749a13c",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "177542766",
   "path": "Kiritsu/OsuSharp",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 22,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3e0e755e7309289763324efc"
+    },
+    "forks": {
+      "value": 6,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3e0e755e7309289763324efc"
+    },
+    "created_at": {
+      "value": "2019-03-25T08:14:30Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3e0e755e7309289763324efc"
+    },
+    "pushed_at": {
+      "value": "2023-12-30T18:35:13Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3e0e755e7309289763324efc"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3e0e755e7309289763324efc"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3e0e755e7309289763324efc"
+    },
+    "default_branch": {
+      "value": "dev",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3e0e755e7309289763324efc"
+    },
+    "detected_license": {
+      "value": "Apache-2.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3e0e755e7309289763324efc"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Kiritsu/OsuSharp",
+      "etag": "\"d4999a9c9e6caa024894bcfe2587d466f4f91f1c03ef38cab81007d1703c8515\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Kiritsu/OsuSharp/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    }
+  }
 }

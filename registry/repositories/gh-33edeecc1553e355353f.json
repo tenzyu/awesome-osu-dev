@@ -2,11 +2,93 @@
   "id": "gh-33edeecc1553e355353f",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "49128106",
   "path": "limjeck/osuplus",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 189,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f8625a8f5b7a26397482a36b"
+    },
+    "forks": {
+      "value": 40,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f8625a8f5b7a26397482a36b"
+    },
+    "created_at": {
+      "value": "2016-01-06T10:13:25Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f8625a8f5b7a26397482a36b"
+    },
+    "pushed_at": {
+      "value": "2026-08-11T09:24:17Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f8625a8f5b7a26397482a36b"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f8625a8f5b7a26397482a36b"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f8625a8f5b7a26397482a36b"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f8625a8f5b7a26397482a36b"
+    },
+    "default_branch_head": {
+      "value": "b143241ec202f624e58ba7326b5d0e8f5ad339ed",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a54ee55326d3d7f9b40d3f1f"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-08-11T09:24:17Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a54ee55326d3d7f9b40d3f1f"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/limjeck/osuplus",
+      "etag": "\"f6833245fba518f01fc8ef3cb0e5ab8f5ba8d685143fcf68bebf1ebb9644b152\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/limjeck/osuplus/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/limjeck/osuplus/commits/master",
+      "etag": "\"4c4d2cbcc509c2b5313aafbb11933cb59214650ec22e4f44f33c7c4b29bc67ce\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

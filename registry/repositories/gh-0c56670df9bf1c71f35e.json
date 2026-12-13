@@ -2,11 +2,95 @@
   "id": "gh-0c56670df9bf1c71f35e",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
-  "path": "osuakatsuki/akatsuki.pp",
-  "aliases": [],
-  "resolution": "provisional",
+  "provider_id": "588745197",
+  "path": "osuAkatsuki/Akatsuki.PP",
+  "aliases": [
+    "osuakatsuki/akatsuki.pp"
+  ],
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4fe589afeab56e2a52b7fb97"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4fe589afeab56e2a52b7fb97"
+    },
+    "created_at": {
+      "value": "2023-01-13T22:12:15Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4fe589afeab56e2a52b7fb97"
+    },
+    "pushed_at": {
+      "value": "2023-01-13T22:33:10Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4fe589afeab56e2a52b7fb97"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4fe589afeab56e2a52b7fb97"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4fe589afeab56e2a52b7fb97"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-4fe589afeab56e2a52b7fb97"
+    },
+    "default_branch_head": {
+      "value": "4759493558c83b11c4b0e51d55672da665602a84",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1bf0f73629482b7501c40ef0"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-01-13T22:33:07Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1bf0f73629482b7501c40ef0"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/osuakatsuki/akatsuki.pp",
+      "etag": "\"be7c626b7918ca6437d87aa3cfa7a0468fd76fde5979bcaa1006775423e3026e\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/osuAkatsuki/Akatsuki.PP/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/osuAkatsuki/Akatsuki.PP/commits/main",
+      "etag": "\"87ede98a8bc6f8c5ea9ef22ad012b48db047e3d2e69d49d81cf9bc675024d1f0\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

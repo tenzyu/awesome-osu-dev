@@ -2,11 +2,109 @@
   "id": "gh-6d0eb7430313793be00e",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "279162113",
   "path": "osufiles/OSU-STREAM-DETECTOR",
   "aliases": [],
-  "resolution": "provisional",
-  "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "resolution": "resolved",
+  "fork_of": "gh-a33046fad27e7aa6b98f",
+  "observations": {
+    "stars": {
+      "value": 5,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c876077a190c7feb827716b8"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c876077a190c7feb827716b8"
+    },
+    "created_at": {
+      "value": "2020-07-12T23:00:09Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c876077a190c7feb827716b8"
+    },
+    "pushed_at": {
+      "value": "2020-11-09T05:21:53Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c876077a190c7feb827716b8"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c876077a190c7feb827716b8"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c876077a190c7feb827716b8"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c876077a190c7feb827716b8"
+    },
+    "detected_license": {
+      "value": "MPL-2.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c876077a190c7feb827716b8"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "1.1.1",
+        "published_at": "2020-11-09T05:21:53Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1788dacf85f1b8ef9e3bf00a"
+    },
+    "default_branch_head": {
+      "value": "046427cec429b6b620f505e91bf20d273bccd4a7",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9e9acc24a52f3e217162df75"
+    },
+    "default_branch_commit_at": {
+      "value": "2020-11-09T05:07:07Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9e9acc24a52f3e217162df75"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/osufiles/OSU-STREAM-DETECTOR",
+      "etag": "\"019d2ef0ec23eaf7dfcc3a42a9e4310eb45f5678399e5c57c33e898346e9c684\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/osufiles/OSU-STREAM-DETECTOR/releases/latest",
+      "etag": "\"b017190e6500275fcf66f066b18e8a040052ef6a63c0916207f8caad094da19b\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/osufiles/OSU-STREAM-DETECTOR/commits/master",
+      "etag": "\"a7db8be4e77a534a807fd80159f7bb9f4a35c0569a9e4cde3a8d6062a5b78023\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

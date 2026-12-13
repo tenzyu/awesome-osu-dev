@@ -2,11 +2,93 @@
   "id": "gh-cc31246e97d1d2498275",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1227704517",
   "path": "northgreen/osu-map-render",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ff32e7035407b7c0c171c7e0"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ff32e7035407b7c0c171c7e0"
+    },
+    "created_at": {
+      "value": "2026-05-03T03:41:58Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ff32e7035407b7c0c171c7e0"
+    },
+    "pushed_at": {
+      "value": "2026-05-09T08:36:02Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ff32e7035407b7c0c171c7e0"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ff32e7035407b7c0c171c7e0"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ff32e7035407b7c0c171c7e0"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ff32e7035407b7c0c171c7e0"
+    },
+    "default_branch_head": {
+      "value": "5757050d3ce5b7ca0302cff1d83a96a2ee9b26e8",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6ad00b27f6b63f8fb6db2bfa"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-05-06T00:34:10Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6ad00b27f6b63f8fb6db2bfa"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/northgreen/osu-map-render",
+      "etag": "\"0c2cd9773d6d66363be2049607a8d89e1db39fdc49781870bc83a35949f9a115\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/northgreen/osu-map-render/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/northgreen/osu-map-render/commits/master",
+      "etag": "\"6d125f54ba17d2ad630a58a17620907e0c9715ce33e73d1cb39e2abd6a7695d8\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

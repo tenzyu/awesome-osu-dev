@@ -2,11 +2,99 @@
   "id": "gh-080cddd699ce7b44134b",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "427933553",
   "path": "Wieku/gosu-pp",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 4,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3b6ac43c2c145d2744bfc389"
+    },
+    "forks": {
+      "value": 4,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3b6ac43c2c145d2744bfc389"
+    },
+    "created_at": {
+      "value": "2021-11-14T13:17:03Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3b6ac43c2c145d2744bfc389"
+    },
+    "pushed_at": {
+      "value": "2021-12-02T00:59:40Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3b6ac43c2c145d2744bfc389"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3b6ac43c2c145d2744bfc389"
+    },
+    "language": {
+      "value": "Go",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3b6ac43c2c145d2744bfc389"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3b6ac43c2c145d2744bfc389"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3b6ac43c2c145d2744bfc389"
+    },
+    "default_branch_head": {
+      "value": "7ae98709eece72a354ada9ac8176c8b40d0dd64c",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-14b1475bb7d81051db600560"
+    },
+    "default_branch_commit_at": {
+      "value": "2021-12-02T00:59:32Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-14b1475bb7d81051db600560"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Wieku/gosu-pp",
+      "etag": "\"158d89e0a565ec2600ee18e05a551cc4650ee53528f2e0352810208bad59aa2e\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Wieku/gosu-pp/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Wieku/gosu-pp/commits/main",
+      "etag": "\"83bcaa0635187428b83e0b8b2d4b7ffd24b8cd6eb5c8cbe4315462f47a159d7e\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

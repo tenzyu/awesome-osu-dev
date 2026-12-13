@@ -2,11 +2,93 @@
   "id": "gh-3802ba7b07846f5c4fae",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "20339566",
   "path": "Tillerino/Tillerinobot",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 372,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f82704fc8e57f3321042d619"
+    },
+    "forks": {
+      "value": 107,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f82704fc8e57f3321042d619"
+    },
+    "created_at": {
+      "value": "2014-05-30T19:10:47Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f82704fc8e57f3321042d619"
+    },
+    "pushed_at": {
+      "value": "2026-12-07T18:37:39Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f82704fc8e57f3321042d619"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f82704fc8e57f3321042d619"
+    },
+    "language": {
+      "value": "Java",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f82704fc8e57f3321042d619"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f82704fc8e57f3321042d619"
+    },
+    "default_branch_head": {
+      "value": "40a2d51c6b7a88d96f6b9de4ed2aa871ff807dfe",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-867994d2167a4ef4acdcc3dd"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-07T18:37:34Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-867994d2167a4ef4acdcc3dd"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Tillerino/Tillerinobot",
+      "etag": "\"bf0140ccc0ba9397325e7dd31c7cc4dc71c55aa254bd864e590debfe9d9e11ef\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Tillerino/Tillerinobot/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Tillerino/Tillerinobot/commits/master",
+      "etag": "\"fbe32a590e727a4421a6faffe3c2c5746fbd8731bb86c012ad75a1e068610331\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

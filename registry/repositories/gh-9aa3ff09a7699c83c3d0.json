@@ -2,11 +2,99 @@
   "id": "gh-9aa3ff09a7699c83c3d0",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1261280491",
   "path": "monogutsy/osu-improvement-companion",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-194fe12b3b06d212c0d2c480"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-194fe12b3b06d212c0d2c480"
+    },
+    "created_at": {
+      "value": "2026-06-06T13:31:04Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-194fe12b3b06d212c0d2c480"
+    },
+    "pushed_at": {
+      "value": "2026-06-06T13:53:47Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-194fe12b3b06d212c0d2c480"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-194fe12b3b06d212c0d2c480"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-194fe12b3b06d212c0d2c480"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-194fe12b3b06d212c0d2c480"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-194fe12b3b06d212c0d2c480"
+    },
+    "default_branch_head": {
+      "value": "a0c9b18be70830a518040ea95293360cd47d0ad2",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fce861a91908cc23b01870d7"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-06-06T13:53:54Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fce861a91908cc23b01870d7"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/monogutsy/osu-improvement-companion",
+      "etag": "\"794e3102b4e3947db2897b2540bfb62d0e7979af769da6ca272376bef007978c\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/monogutsy/osu-improvement-companion/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/monogutsy/osu-improvement-companion/commits/master",
+      "etag": "\"32c9d80a0e42bd703cddde49d6e34b3119634e7a2bd853fff8bc431fb273cf33\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

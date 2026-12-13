@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a65bcba4acd90f0223406e21"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a65bcba4acd90f0223406e21"
+    },
+    "created_at": {
+      "value": "2024-03-18T08:10:21Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a65bcba4acd90f0223406e21"
+    },
+    "pushed_at": {
+      "value": "2024-03-18T08:36:33Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a65bcba4acd90f0223406e21"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a65bcba4acd90f0223406e21"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a65bcba4acd90f0223406e21"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a65bcba4acd90f0223406e21"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a65bcba4acd90f0223406e21"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "Executable",
+        "published_at": "2024-03-18T08:34:16Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-48454eb8888b8315f6a482fe"
+    },
+    "default_branch_head": {
+      "value": "0e4320611ad8494d6a97599807d3be2175e76ea2",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c9a492a7c0fe8485c942d045"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-03-18T08:36:02Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c9a492a7c0fe8485c942d045"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/NerdFleury/osu-parser",
+      "etag": "\"a3e804c5f5c0d3134950c0683bbd34e892c4d1efa75b86a7031dd252f95ee15a\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/NerdFleury/osu-parser/releases/latest",
+      "etag": "\"8139c89a4f694819a229b93b7c835bbd3d8db497f424da4ef1aff7f1c7120071\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/NerdFleury/osu-parser/commits/main",
+      "etag": "\"7fb457c22a2173cda1f181e6b72ac1b33f6c54b0155b483c814675ceaf0128db\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

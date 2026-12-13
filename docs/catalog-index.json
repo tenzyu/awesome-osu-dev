@@ -494,7 +494,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-10-07",
+        "language": "JavaScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "bancho-sharp",
@@ -597,7 +604,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "ISC",
+        "archived": false,
+        "pushed_at": "2026-11-13",
+        "language": "Rust",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "beat-learning",
@@ -649,7 +663,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "Apache-2.0",
+        "archived": false,
+        "pushed_at": "2026-01-18",
+        "language": "Python",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "beatinsight",
@@ -702,7 +723,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-10-18",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "beatmap-atlas",
@@ -812,7 +840,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2017-02-18",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "bezier-approx",
@@ -864,7 +899,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2023-11-30",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "bobert",
@@ -1178,7 +1220,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2025-05-13",
+        "language": "JavaScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "circleguard",
@@ -1790,7 +1839,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-09-20",
+        "language": "C++",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "critique",
@@ -2144,7 +2200,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "Unlicense",
+        "archived": false,
+        "pushed_at": "2026-11-14",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "framed-clock",
@@ -2681,7 +2744,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-2.0",
+        "archived": true,
+        "pushed_at": "2024-02-23",
+        "language": "Python",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "gh-resource-825a758b8d289d2c",
@@ -2791,7 +2861,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": true,
+        "pushed_at": "2024-01-18",
+        "language": "JavaScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "gh-resource-935769e15f3c4b4b",
@@ -2900,7 +2977,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2025-12-19",
+        "language": "Rust",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "gh-resource-a7c232401a39c26f",
@@ -3287,7 +3371,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2024-01-29",
+        "language": "Jupyter Notebook",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "gosu-pp",
@@ -3314,7 +3405,7 @@
       "verification": "documented",
       "last_verified": "2026-12-13",
       "last_checked": "2026-12-13",
-      "curated": true,
+      "curated": false,
       "aliases": [],
       "parent": null,
       "relations": [
@@ -3344,7 +3435,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": true,
+        "pushed_at": "2021-12-02",
+        "language": "Go",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "haruhime-osu",
@@ -3398,7 +3496,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-11-11",
+        "language": "TypeScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "henkan",
@@ -3601,7 +3706,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-06-06",
+        "language": "JavaScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "jaist-adaptive",
@@ -3904,7 +4016,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2023-11-18",
+        "language": "Rust",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-486c-osr-parser",
@@ -4081,7 +4200,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2020-06-04",
+        "language": "Rust",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-beamographic-rush",
@@ -4219,7 +4345,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2022-02-23",
+        "language": "JavaScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-catears124-tablet-ears-cat",
@@ -4266,7 +4399,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-09-24",
+        "language": "TypeScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-cavitedev-osu-subdivide-nations",
@@ -4297,7 +4437,7 @@
       "origins": [
         "directory:osucord"
       ],
-      "repository": "cavitedev/osu-subdivide-nations",
+      "repository": "Cavitedev/osu-subdivide-nations",
       "clients": [
         "unknown"
       ],
@@ -4313,7 +4453,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-11-18",
+        "language": "Jupyter Notebook",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-corsace-corsace-parser",
@@ -4370,7 +4517,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2024-08-20",
+        "language": "Rust",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-cridax-play-osu-lazer-mm-engine",
@@ -4417,7 +4571,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "AGPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-12-09",
+        "language": "TypeScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-darkchii-score-inspector-extension",
@@ -4511,7 +4672,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2025-12-28",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-fikser0-osu-wacom-pen-toggle",
@@ -4558,7 +4726,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-11-15",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-firedigger-osureplayanalyzer",
@@ -4585,7 +4760,7 @@
       "verification": "documented",
       "last_verified": "2026-12-13",
       "last_checked": "2026-12-13",
-      "curated": true,
+      "curated": false,
       "aliases": [],
       "parent": null,
       "relations": [],
@@ -4620,7 +4795,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": true,
+        "pushed_at": "2017-02-17",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-flezzonkeys-mania2mp4",
@@ -4759,7 +4941,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2024-01-02",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-francesco149-oppai-ng",
@@ -4871,7 +5060,7 @@
       "origins": [
         "directory:circlepeople"
       ],
-      "repository": "fukutotojido/beatmap-viewer-web",
+      "repository": "FukutoTojido/beatmap-viewer-web",
       "clients": [
         "unknown"
       ],
@@ -4887,7 +5076,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-10-06",
+        "language": "TypeScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-game4all-gamebosu",
@@ -4947,7 +5143,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-12-09",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-gsculerlor-cytosu",
@@ -5069,7 +5272,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2025-06-20",
+        "language": "HTML",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-helloyeew-freedom-dive",
@@ -5129,7 +5339,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": true,
+        "pushed_at": "2023-03-21",
+        "language": "Python",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-hepbep-omrdr",
@@ -5190,7 +5407,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-11-01",
+        "language": "Rust",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-hiviexd-axerbot",
@@ -5390,7 +5614,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2018-10-30",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-jamuwu-osu-strain",
@@ -5514,7 +5745,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2022-01-23",
+        "language": "JavaScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-jorolf-pippidon",
@@ -5574,7 +5812,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2022-08-07",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-kiritsu-osusharp",
@@ -5636,7 +5881,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "Apache-2.0",
+        "archived": false,
+        "pushed_at": "2023-12-30",
+        "language": "C#",
+        "branch": "dev",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-kuroni-bongocat-osu",
@@ -5663,7 +5915,7 @@
       "verification": "documented",
       "last_verified": "2026-12-13",
       "last_checked": "2026-12-13",
-      "curated": true,
+      "curated": false,
       "aliases": [],
       "parent": null,
       "relations": [],
@@ -5698,7 +5950,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": true,
+        "pushed_at": "2024-08-19",
+        "language": "C++",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-l3lackshark-gosumemory",
@@ -5831,7 +6090,7 @@
       "origins": [
         "directory:osucord"
       ],
-      "repository": "leinadix/companella",
+      "repository": "leyna64/companella",
       "clients": [
         "unknown"
       ],
@@ -5847,7 +6106,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-11-19",
+        "language": "C#",
+        "branch": "live",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-limjeck-osuplus",
@@ -5920,7 +6186,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-08-11",
+        "language": null,
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-longnguyen2004-maniareplayrenderer",
@@ -5967,7 +6240,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2021-04-04",
+        "language": "C++",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-lukecupr-osu-wacom-pen-toggle",
@@ -6014,7 +6294,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-10-17",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-lumpbloom7-hishigata",
@@ -6138,7 +6425,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-10-16",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-mappingtools-osu-collaboration-bot",
@@ -6205,7 +6499,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-11-21",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-mariopaath23-hen-referee-server",
@@ -6252,7 +6553,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-12-12",
+        "language": "Go",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-matte-ek-banchomultiplayerbot",
@@ -6327,7 +6635,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-08-26",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-maxohn-rosu",
@@ -6515,7 +6830,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2023-01-07",
+        "language": "TypeScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-miraisubject-cosette-lite",
@@ -6546,7 +6868,7 @@
       "origins": [
         "directory:tournaments"
       ],
-      "repository": "miraisubject/cosette-lite",
+      "repository": "MiraiSubject/cosette-lite",
       "clients": [
         "unknown"
       ],
@@ -6562,7 +6884,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-06-03",
+        "language": "TypeScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-miraisubject-passport-osu",
@@ -6894,7 +7223,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-05-09",
+        "language": "TypeScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-nzbasic-batch-beatmap-downloader",
@@ -6952,7 +7288,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2025-07-17",
+        "language": "TypeScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-oamaok-ezpp",
@@ -6999,7 +7342,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2023-12-29",
+        "language": "TypeScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-olibomby-image-to-anchors",
@@ -7061,7 +7411,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-04-30",
+        "language": "Python",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-osu-community-tournaments-osu-api-proxy",
@@ -7155,7 +7512,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-11-18",
+        "language": null,
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-osuakatsuki-akatsuki-pp",
@@ -7186,7 +7550,7 @@
       "origins": [
         "directory:circlepeople"
       ],
-      "repository": "osuakatsuki/akatsuki.pp",
+      "repository": "osuAkatsuki/Akatsuki.PP",
       "clients": [
         "unknown"
       ],
@@ -7202,7 +7566,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2023-01-13",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-osuakatsuki-akatsuki-pp-go",
@@ -7233,7 +7604,7 @@
       "origins": [
         "directory:circlepeople"
       ],
-      "repository": "osuakatsuki/akatsuki-pp-go",
+      "repository": "osuAkatsuki/akatsuki-pp-go",
       "clients": [
         "unknown"
       ],
@@ -7249,7 +7620,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2023-01-28",
+        "language": "Go",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-p-720-mosu",
@@ -7360,7 +7738,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2025-06-19",
+        "language": "Rust",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-piotrekol-processmemorydatafinder",
@@ -7516,7 +7901,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2020-10-07",
+        "language": null,
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-qingqiz-bmsruleset",
@@ -7641,7 +8033,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2021-04-19",
+        "language": null,
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-sailorsnow-osu-beatmap-parser",
@@ -7844,7 +8243,7 @@
       "origins": [
         "directory:osucord"
       ],
-      "repository": "shikkesorasim/anti-mindblock",
+      "repository": "ShikkesoraSIM/anti-mindblock",
       "clients": [
         "unknown"
       ],
@@ -7860,7 +8259,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2024-05-03",
+        "language": "Python",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-shockpast-akatsuki-pp-js",
@@ -7954,7 +8360,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-11-24",
+        "language": "Rust",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-sortedcord-mania-replay-master",
@@ -8063,7 +8476,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-06-06",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-speechless-10308-mania-replay-renderer",
@@ -8205,7 +8625,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2025-02-15",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-theregoesmysanity-osumissanalyzer",
@@ -8283,7 +8710,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2025-07-30",
+        "language": "C#",
+        "branch": "missAnalyzer",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-tillerino-tillerinobot",
@@ -8367,7 +8801,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-12-07",
+        "language": "Java",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-tonetfal-jkps",
@@ -8496,7 +8937,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2022-01-30",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-vncommunityleague-vcl-overlay",
@@ -8543,7 +8991,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-08-15",
+        "language": "TypeScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-vncommunityleague-vcl-tournament-overlay-gosumemory",
@@ -8590,7 +9045,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": true,
+        "pushed_at": "2024-05-22",
+        "language": "JavaScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-vncommunityleague-vcl-tournament-overlay-tosu",
@@ -8684,7 +9146,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-11-15",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-xyn0gen-wacom-tip-toggler-osu",
@@ -8731,7 +9200,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-10-24",
+        "language": "Rust",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-yugecin-osukps",
@@ -8758,7 +9234,7 @@
       "verification": "documented",
       "last_verified": "2026-12-13",
       "last_checked": "2026-12-13",
-      "curated": true,
+      "curated": false,
       "aliases": [],
       "parent": null,
       "relations": [],
@@ -8793,7 +9269,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": true,
+        "pushed_at": "2024-05-02",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "lead-zanthous-sticks",
@@ -8853,7 +9336,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-12-12",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "learning-paper",
@@ -9162,7 +9652,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-06-16",
+        "language": "JavaScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "map-analyzer-rust",
@@ -9750,7 +10247,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-08-03",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "mapset-verifier",
@@ -10111,7 +10615,14 @@
           "access": "retrieved-directory-only"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2024-03-18",
+        "language": "Rust",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "nuget-game",
@@ -10518,7 +11029,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-05-22",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "osr-rs",
@@ -10671,7 +11189,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2024-10-01",
+        "language": "C",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "osra",
@@ -11056,7 +11581,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-06-29",
+        "language": "TypeScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "osu-autotiming",
@@ -11219,7 +11751,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2025-06-14",
+        "language": "TypeScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "osu-collector",
@@ -11821,7 +12360,7 @@
       "origins": [
         "round:v2"
       ],
-      "repository": "Sheepposu/osu.py",
+      "repository": "Sheppsu/osu.py",
       "clients": [
         "agnostic"
       ],
@@ -11837,7 +12376,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-10-01",
+        "language": "Python",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "osu-research-search",
@@ -13013,7 +13559,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "Apache-2.0",
+        "archived": false,
+        "pushed_at": "2022-12-13",
+        "language": "Jupyter Notebook",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "osuparse",
@@ -13196,7 +13749,7 @@
       "verification": "documented",
       "last_verified": "2026-12-13",
       "last_checked": "2026-12-13",
-      "curated": true,
+      "curated": false,
       "aliases": [],
       "parent": null,
       "relations": [],
@@ -13220,7 +13773,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": true,
+        "pushed_at": "2023-09-19",
+        "language": "Python",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "osutop",
@@ -13574,7 +14134,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2019-01-13",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "perfetto",
@@ -14028,7 +14595,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2023-05-10",
+        "language": "JavaScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "quest-plus",
@@ -14430,7 +15004,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-04-17",
+        "language": "TypeScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "rewind",
@@ -14552,7 +15133,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-11-24",
+        "language": "HTML",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "ritsu",
@@ -15217,7 +15805,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-12-10",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "skillpicker",
@@ -15279,7 +15874,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": true,
+        "pushed_at": "2024-03-23",
+        "language": "TypeScript",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "skin-checker",
@@ -15571,7 +16173,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-11-01",
+        "language": "TypeScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "storybrew",
@@ -15736,7 +16345,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MPL-2.0",
+        "archived": false,
+        "pushed_at": "2020-11-09",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "streamcompanion",
@@ -16432,7 +17048,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "Apache-2.0",
+        "archived": false,
+        "pushed_at": "2026-12-02",
+        "language": "TypeScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "ts-catch-stable",
@@ -16831,7 +17454,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2022-06-16",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "unpredictability",

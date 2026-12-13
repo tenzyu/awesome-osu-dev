@@ -2,11 +2,99 @@
   "id": "gh-b0c145663c485c0da175",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1397418408",
   "path": "Fikser0/osu-wacom-pen-toggle",
   "aliases": [],
-  "resolution": "provisional",
-  "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "resolution": "resolved",
+  "fork_of": "gh-9bf8f4a36da2f244068e",
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ad53771b035a6f9cb06bfaa8"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ad53771b035a6f9cb06bfaa8"
+    },
+    "created_at": {
+      "value": "2026-09-30T08:43:48Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ad53771b035a6f9cb06bfaa8"
+    },
+    "pushed_at": {
+      "value": "2026-11-15T02:48:23Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ad53771b035a6f9cb06bfaa8"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ad53771b035a6f9cb06bfaa8"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ad53771b035a6f9cb06bfaa8"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ad53771b035a6f9cb06bfaa8"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ad53771b035a6f9cb06bfaa8"
+    },
+    "default_branch_head": {
+      "value": "1134eff5fb8485662a082724070e0af5637cb27d",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3fe3c1a31d34d97423d33f35"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-15T02:48:21Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3fe3c1a31d34d97423d33f35"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Fikser0/osu-wacom-pen-toggle",
+      "etag": "\"9503678c3a1d9658daad1ba59cbe39782028f6c217cde2a3166375f4bb2229c6\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Fikser0/osu-wacom-pen-toggle/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Fikser0/osu-wacom-pen-toggle/commits/master",
+      "etag": "\"2d30045a315ecfdde45c462afa22ab272ebd29a84b01b8a064203cdf1a307acb\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -2,11 +2,93 @@
   "id": "gh-8d88de367324bada9110",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "756841905",
   "path": "dxqshka/osu-skillpicker",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 3,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4a05bb1f4437b660d5d81d4"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4a05bb1f4437b660d5d81d4"
+    },
+    "created_at": {
+      "value": "2024-02-13T12:18:25Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4a05bb1f4437b660d5d81d4"
+    },
+    "pushed_at": {
+      "value": "2024-03-23T15:42:31Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4a05bb1f4437b660d5d81d4"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4a05bb1f4437b660d5d81d4"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4a05bb1f4437b660d5d81d4"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4a05bb1f4437b660d5d81d4"
+    },
+    "default_branch_head": {
+      "value": "58716c7efc02f0265c85b3b6ea551c998fb10793",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-76983eeb8b5c27d5d62df09d"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-03-23T15:42:30Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-76983eeb8b5c27d5d62df09d"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/dxqshka/osu-skillpicker",
+      "etag": "\"2dcf7eebdb50a18a7490d9c71b8bff44d53104762478883b7f163572fbe8cb88\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/dxqshka/osu-skillpicker/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/dxqshka/osu-skillpicker/commits/master",
+      "etag": "\"7b7a97c947769cd888ae7c5d76a1793dacda360f5286c3a780b8cd5621511ad6\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

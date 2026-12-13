@@ -2,11 +2,109 @@
   "id": "gh-b5f38b9d9ce785e8318b",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "60690938",
   "path": "oamaok/ezpp",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 82,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a1506ee3d9e1a99e75c7ba6c"
+    },
+    "forks": {
+      "value": 21,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a1506ee3d9e1a99e75c7ba6c"
+    },
+    "created_at": {
+      "value": "2016-06-08T10:49:24Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a1506ee3d9e1a99e75c7ba6c"
+    },
+    "pushed_at": {
+      "value": "2023-12-29T20:40:24Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a1506ee3d9e1a99e75c7ba6c"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a1506ee3d9e1a99e75c7ba6c"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a1506ee3d9e1a99e75c7ba6c"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a1506ee3d9e1a99e75c7ba6c"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a1506ee3d9e1a99e75c7ba6c"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.10.2",
+        "published_at": "2021-03-23T21:16:50Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3ae38f4f79d39f421eef7a3d"
+    },
+    "default_branch_head": {
+      "value": "4152de8b1a89b59afcb77e4c8854c8eda88a0f9a",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2edca011af6728fcf31c9809"
+    },
+    "default_branch_commit_at": {
+      "value": "2021-06-16T18:44:07Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2edca011af6728fcf31c9809"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/oamaok/ezpp",
+      "etag": "\"78eb4a1d09e6affad672b6a094a7970460c2160496f98ea5fc71a4cea2976fa2\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/oamaok/ezpp/releases/latest",
+      "etag": "\"db975b8c8009aa8c4d4578a4b12dcc7ed183b04246e81ddb384e6e944d71e011\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/oamaok/ezpp/commits/main",
+      "etag": "\"48dc1f3121db0df785c1267dc7551500f89c964ad7ab9159033787b7de326af8\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

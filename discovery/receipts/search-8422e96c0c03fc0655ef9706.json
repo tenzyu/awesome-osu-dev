@@ -1,0 +1,507 @@
+{
+  "query": "osu replay parser fork:true created:2008-01-01..2026-12-12",
+  "page": 1,
+  "observed_at": "2026-12-13T13:36:53Z",
+  "status": 200,
+  "total_count": 62,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "kszlim/osu-replay-parser",
+      "id": "50017567",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 72,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mrflashstudio/OsuParsers",
+      "id": "134453436",
+      "description": "Library for parsing/writing files associated with osu!",
+      "stars": 87,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Wieku/rplpa",
+      "id": "189684776",
+      "description": "rplpa is a Library to parse Osu! Replays.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "yar-sh/osu-parser",
+      "id": "106642660",
+      "description": "Parse any osu! related file (in theory. Right now only *.osr (replays) and *.osu (beatmaps) files are supported)",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "minhducsun2002/node-osr-parser",
+      "id": "233339681",
+      "description": "A library to read osu! replay files",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ParleStargazer/osu-replay-parser",
+      "id": "1165659512",
+      "description": null,
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "blamebutton/ORPA",
+      "id": "188128695",
+      "description": "OSU! Replay Parser",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "r10nw7fd3/libcircles",
+      "id": "632032597",
+      "description": "osu! Replay parser",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "epsilorne/OsuReplayParser",
+      "id": "814606965",
+      "description": "Library to parse osu! replay (.osr) files",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "memsdm05/replay",
+      "id": "423248113",
+      "description": "A Go library for parsing osu! replays",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "clarks03/replay-parser-testing",
+      "id": "613157510",
+      "description": "wip replay parser for osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "AfterCoffee69/osu-replay-parser",
+      "id": "669523675",
+      "description": ".osr files parser with GUI",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MuTong233/osu-replay-parser-cli",
+      "id": "710118806",
+      "description": "An osu! replay file parser CLI based on kszlim's replay parser",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kifiles/osu-replay-parser",
+      "id": "234361737",
+      "description": "Parses uploaded osu! replays and saves information.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cmyui/osu-replay-parser",
+      "id": "201512299",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "marklove5102/Osu-Replay-Parser",
+      "id": "908973294",
+      "description": "Quick replay information parser I wrote based on Osu! Documentation",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ugrend/osu_replay_parser",
+      "id": "64110217",
+      "description": "Converts osu! replay file to a python dictionary",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mertdogan12/osu-replay-parser",
+      "id": "416872882",
+      "description": "Parses .osr files",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "LarsBollmann/osu_replay_parser",
+      "id": "876856024",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Euro20179/osr.py",
+      "id": "558517869",
+      "description": "Parse osu replay files ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chudooder/osureplay",
+      "id": "56290158",
+      "description": "osu! replay parsing system",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OMetaVR/OSU-replay-playback",
+      "id": "847188646",
+      "description": "An osu replay parser and playback tool (PROOF OF CONCEPT)",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "abraker-osu/osu_replay_reader",
+      "id": "331800520",
+      "description": "Modified fork from https://github.com/kszlim/osu-replay-parser",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "BotSeira/osuParser",
+      "id": "1243696598",
+      "description": "Parse osu replay and beatmap files, calculate hit results, and so on!",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Corsace/corsace-parser",
+      "id": "668878355",
+      "description": "webassembly osu! beatmap and replay parser",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "robloxxa/go-osr",
+      "id": "431244319",
+      "description": "An osu! replay parser for Golang",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "PinkySmile/osureplay-parser",
+      "id": "154725962",
+      "description": "An osu replay parser library for C",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "NotJansel/osu-replay-parser-kotlin",
+      "id": "1347445453",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "anfogy/osu-parser",
+      "id": "1285703703",
+      "description": "An osu! replay parser written in Python 3.12",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "remeliah/osr-rs",
+      "id": "1301533412",
+      "description": "osu! replay writer/parser written in rust.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SailorSnoW/osr-parser",
+      "id": "522668421",
+      "description": "Rust library for parsing osu replay files",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sgeuthecodingcat/osr-parser",
+      "id": "876211428",
+      "description": "OSR parser written in Python for osu! replays",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ugrend/replayserver",
+      "id": "86023788",
+      "description": "Server code for https://github.com/Ugrend/osu_replay_parser",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "NerdFleury/osu-parser",
+      "id": "773687830",
+      "description": "Rust-based command line program that converts osu! standard replay data into a human readable text document.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "liumw-git2/fauzanardhz",
+      "id": "489715490",
+      "description": "Osu! Replay parser build with GO version 1.11",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ghbstart163c/fauzanardhz",
+      "id": "461365385",
+      "description": "Osu! Replay parser build with GO version 1.11",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "olamushroom/parse-osr",
+      "id": "839902879",
+      "description": "A simple parser for osu! replay (.osr) file format.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "my-angel-double-time/osu-thumb-maker",
+      "id": "757770943",
+      "description": "An osu! replay parser designed to automate the process of making a youtube thumbnail",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "blimmo/osu-replay-parser",
+      "id": "91265101",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Stedoss/osu-replay-parser",
+      "id": "751130321",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jiangmf/osu-replay-parser",
+      "id": "97890411",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cat0nis/osu-replay-parser",
+      "id": "466425086",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gajrajgchouhan/osu-replay-parser",
+      "id": "313057278",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Airkek/osu-replay-parser",
+      "id": "346475302",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "lv-zheng/osu-replay-parser",
+      "id": "305441072",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MaxKruse/osu-replay-parser",
+      "id": "228913861",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "abraker95/osu-replay-parser",
+      "id": "188121522",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "rpolley/osu-replay-parser",
+      "id": "146140742",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Adrriii/osu-replay-parser",
+      "id": "332042369",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "thomastanck/osu-replay-parser",
+      "id": "88500043",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Eve-ning/osu-replay-parser",
+      "id": "369404508",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "FeeFort/osu-replay-parser",
+      "id": "1399982530",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "asterho/osu-replay-parser",
+      "id": "825451736",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "vis256/osu-replay-parser",
+      "id": "870293434",
+      "description": "Parser for osr (osu! replays) file format",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "blobnom/OsrParser",
+      "id": "453491227",
+      "description": "Osu! Replay parser build with GO version 1.11 (modified for personal use)",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ad1107/osu-py-reader",
+      "id": "1206031235",
+      "description": "A native Python GUI parser and viewer for osu! database files, standalone beatmaps, and LZMA replay telemetry.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "486c/osr-parser",
+      "id": "941179146",
+      "description": "Rust library for parsing osu replay files",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "KonPet/osu-parser",
+      "id": "419885855",
+      "description": "Parse any osu! related file (in theory. Right now only *.osr (replays) and *.osu (beatmaps) files are supported)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "circleguard/circleparse",
+      "id": "165139974",
+      "description": "Parser for osr files and lzma replay streams for osu!",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Shynd/rplpa",
+      "id": "254222808",
+      "description": "rplpa is a Library to parse Osu! Replays.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "rankguessr/rplpa",
+      "id": "1233750687",
+      "description": "rplpa is a Library to parse Osu! Replays.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "KommToby/rplpa",
+      "id": "681459198",
+      "description": "rplpa is a Library to parse Osu! Replays. Edited to read lazer score info",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}

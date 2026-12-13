@@ -5,11 +5,11 @@ Research snapshot: **2026-12-13**. This is a bounded discovery pass, not a censu
 | Metric | Count |
 | --- | ---: |
 | Catalog records | 281 |
-| Selected for README | 168 |
-| Catalog only | 113 |
+| Selected for README | 163 |
+| Catalog only | 118 |
 | Distinct repository names (including leads) | 218 |
 | Component records | 13 |
-| Records with repository metadata | 118 |
+| Records with repository metadata | 208 |
 | Records with directory-origin evidence | 109 |
 | Records without an attached seed ID (not proof of global novelty) | 212 |
 | Original seed evidence records retained | 92 |
@@ -33,11 +33,11 @@ Research snapshot: **2026-12-13**. This is a bounded discovery pass, not a censu
 | Game Engines and Alternative Clients | 5 | 4 | 0 | 5 | 0 | 0 |
 | Custom Rulesets | 13 | 7 | 1 | 12 | 0 | 0 |
 | Parsers and Serialization | 22 | 11 | 5 | 14 | 3 | 0 |
-| Difficulty and Performance | 17 | 12 | 5 | 12 | 0 | 0 |
-| Replay Analysis and Simulation | 14 | 13 | 1 | 12 | 1 | 0 |
+| Difficulty and Performance | 17 | 11 | 5 | 12 | 0 | 0 |
+| Replay Analysis and Simulation | 14 | 12 | 1 | 12 | 1 | 0 |
 | Pattern Recognition and Retrieval | 11 | 8 | 3 | 8 | 0 | 0 |
 | Machine Learning and Foundation Models | 8 | 5 | 3 | 4 | 1 | 0 |
-| Generative Modeling | 7 | 7 | 0 | 7 | 0 | 0 |
+| Generative Modeling | 7 | 6 | 0 | 7 | 0 | 0 |
 | Player Modeling and Coaching | 12 | 7 | 2 | 10 | 0 | 0 |
 | Practice Tools | 7 | 4 | 3 | 4 | 0 | 0 |
 | Motor Learning and Experimental Methods | 3 | 3 | 0 | 3 | 0 | 0 |
@@ -51,7 +51,7 @@ Research snapshot: **2026-12-13**. This is a bounded discovery pass, not a censu
 | Datasets and Research Artifacts | 5 | 2 | 0 | 5 | 0 | 0 |
 | Networking and Multiplayer | 7 | 5 | 0 | 7 | 0 | 0 |
 | Tournament Tools | 17 | 6 | 9 | 8 | 0 | 0 |
-| Streaming and Video Production | 20 | 12 | 6 | 14 | 0 | 0 |
+| Streaming and Video Production | 20 | 10 | 6 | 14 | 0 | 0 |
 | Developer Libraries and SDKs | 20 | 12 | 3 | 17 | 0 | 0 |
 | Papers and Research | 13 | 6 | 6 | 7 | 0 | 0 |
 
@@ -167,38 +167,38 @@ Full returned lists, baseline identities, retrieval failures and reconciled IDs:
 
 ## Registry operational coverage
 
-Snapshot ID: `4360f7b797d743e2ac9163e3b0b3dedc4299b9824192ef394ee9f17394d91d5f`
+Snapshot ID: `e6e7756a73f43d8bbacae5d5c7115c7a0f696cbf18bc47d504dd6b2d725d7d06`
 
-Resolved repository identities: 101/218. Confirmed zero-star repositories: 23. Scoped assertions: 74 across 57 resources.
+Resolved repository identities: 198/218. Confirmed zero-star repositories: 44. Scoped assertions: 74 across 57 resources.
 
 | Repository metadata field | Known | Denominator |
 | --- | ---: | ---: |
-| stars | 92 | 218 |
-| forks | 92 | 218 |
-| created_at | 91 | 218 |
-| pushed_at | 103 | 218 |
-| archived | 103 | 218 |
-| language | 101 | 218 |
-| default_branch | 103 | 218 |
-| detected_license | 69 | 218 |
-| latest_release | 9 | 218 |
-| default_branch_head | 4 | 218 |
-| default_branch_commit_at | 4 | 218 |
+| stars | 191 | 218 |
+| forks | 191 | 218 |
+| created_at | 190 | 218 |
+| pushed_at | 193 | 218 |
+| archived | 193 | 218 |
+| language | 187 | 218 |
+| default_branch | 193 | 218 |
+| detected_license | 125 | 218 |
+| latest_release | 54 | 218 |
+| default_branch_head | 102 | 218 |
+| default_branch_commit_at | 102 | 218 |
 
-Freshness evaluated at the stored snapshot cutoff `2026-12-13T09:57:19Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
+Freshness evaluated at the stored snapshot cutoff `2026-12-13T13:37:26Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
 
 | Field | Fresh | Stale | Unknown |
 | --- | ---: | ---: | ---: |
-| stars | 92 | 0 | 126 |
-| forks | 92 | 0 | 126 |
-| created_at | 91 | 0 | 127 |
-| pushed_at | 103 | 0 | 115 |
-| archived | 103 | 0 | 115 |
-| language | 101 | 0 | 117 |
-| default_branch | 103 | 0 | 115 |
-| detected_license | 69 | 0 | 149 |
-| latest_release | 9 | 0 | 209 |
-| default_branch_head | 4 | 0 | 214 |
-| default_branch_commit_at | 4 | 0 | 214 |
+| stars | 191 | 0 | 27 |
+| forks | 191 | 0 | 27 |
+| created_at | 190 | 0 | 28 |
+| pushed_at | 193 | 0 | 25 |
+| archived | 193 | 0 | 25 |
+| language | 187 | 0 | 31 |
+| default_branch | 193 | 0 | 25 |
+| detected_license | 125 | 0 | 93 |
+| latest_release | 54 | 0 | 164 |
+| default_branch_head | 102 | 0 | 116 |
+| default_branch_commit_at | 102 | 0 | 116 |
 
-Candidate decision states: `{"accepted": 18, "unresolved": 76}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
+Candidate decision states: `{"accepted": 76, "unresolved": 1092}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.

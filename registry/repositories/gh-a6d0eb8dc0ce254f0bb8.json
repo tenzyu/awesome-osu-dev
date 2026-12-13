@@ -2,11 +2,99 @@
   "id": "gh-a6d0eb8dc0ce254f0bb8",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1370585299",
   "path": "catears124/tablet.ears.cat",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 10,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-38a0903d4f463e42d0ad53f6"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-38a0903d4f463e42d0ad53f6"
+    },
+    "created_at": {
+      "value": "2026-09-14T21:35:17Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-38a0903d4f463e42d0ad53f6"
+    },
+    "pushed_at": {
+      "value": "2026-09-24T01:43:35Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-38a0903d4f463e42d0ad53f6"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-38a0903d4f463e42d0ad53f6"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-38a0903d4f463e42d0ad53f6"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-38a0903d4f463e42d0ad53f6"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-38a0903d4f463e42d0ad53f6"
+    },
+    "default_branch_head": {
+      "value": "7fad8ca39c24e45003ef6b0b2bd6ca717e1d6bb4",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-25e50cda16fbe1e5545f9ac2"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-09-23T19:31:41Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-25e50cda16fbe1e5545f9ac2"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/catears124/tablet.ears.cat",
+      "etag": "\"f6e03255bf05827b25d7a4f335818b328c889a0cfc721a74830d20a48759ea64\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/catears124/tablet.ears.cat/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/catears124/tablet.ears.cat/commits/main",
+      "etag": "\"8ca85439642880894c013e03659b04817d800b27d2c05934e5f10cfb0a243c51\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

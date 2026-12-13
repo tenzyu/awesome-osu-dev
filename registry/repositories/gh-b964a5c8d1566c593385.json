@@ -2,32 +2,103 @@
   "id": "gh-b964a5c8d1566c593385",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "658824032",
   "path": "maotovisk/map-wizard",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
   "observations": {
     "archived": {
       "value": true,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a4ed8ddba8c6b2a43a77df19"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-061ca9a4cc76f34c456fab01"
     },
     "pushed_at": {
-      "value": "2024-09-21",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a4ed8ddba8c6b2a43a77df19"
+      "value": "2024-09-21T01:55:02Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-061ca9a4cc76f34c456fab01"
     },
     "language": {
       "value": "Svelte",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a4ed8ddba8c6b2a43a77df19"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-061ca9a4cc76f34c456fab01"
     },
     "default_branch": {
       "value": "dev",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a4ed8ddba8c6b2a43a77df19"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-061ca9a4cc76f34c456fab01"
+    },
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-061ca9a4cc76f34c456fab01"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-061ca9a4cc76f34c456fab01"
+    },
+    "created_at": {
+      "value": "2023-06-26T15:04:38Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-061ca9a4cc76f34c456fab01"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.0.10",
+        "published_at": "2023-07-07T16:50:26Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f6f40a09fd1866373eb16068"
+    },
+    "default_branch_head": {
+      "value": "03341b40b3eb0d07b67581a3b0ba13c53de6e0ff",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-28131c28527e737a363671c0"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-09-21T01:55:02Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-28131c28527e737a363671c0"
     }
   },
-  "attempts": {}
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/maotovisk/map-wizard",
+      "etag": "\"43505f8298ffb7a8539b46343c01785e8a02a8e089b6d46249f2eb703d44fe37\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/maotovisk/map-wizard/releases/latest",
+      "etag": "\"00fed707dfd4c6748356acb1ae63accd81e7dafd81fc4a31ed9b829bc56ede26\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/maotovisk/map-wizard/commits/dev",
+      "etag": "\"a6fdbb0995104be6603abf185583b337b264a12d8cb37d575ebb799ef467df12\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

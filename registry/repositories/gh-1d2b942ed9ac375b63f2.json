@@ -2,11 +2,93 @@
   "id": "gh-1d2b942ed9ac375b63f2",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "125067636",
   "path": "holly-hacker/osu.Game.Rulesets.HoLLy",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 9,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ddc15b6cb9f3d056baea1dc3"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ddc15b6cb9f3d056baea1dc3"
+    },
+    "created_at": {
+      "value": "2018-03-13T14:50:17Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ddc15b6cb9f3d056baea1dc3"
+    },
+    "pushed_at": {
+      "value": "2018-10-30T15:56:10Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ddc15b6cb9f3d056baea1dc3"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ddc15b6cb9f3d056baea1dc3"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ddc15b6cb9f3d056baea1dc3"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ddc15b6cb9f3d056baea1dc3"
+    },
+    "default_branch_head": {
+      "value": "bf9b957f8b181b9a87dcb22ce5863b9fd3467732",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-0f01b0ba85bc654ffabbc30d"
+    },
+    "default_branch_commit_at": {
+      "value": "2018-10-30T15:48:31Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-0f01b0ba85bc654ffabbc30d"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/holly-hacker/osu.Game.Rulesets.HoLLy",
+      "etag": "\"ba5e5408ccac331b3329ceb3262345f12b83b1d6eedd94f1b813274295baf4a5\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/holly-hacker/osu.Game.Rulesets.HoLLy/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/holly-hacker/osu.Game.Rulesets.HoLLy/commits/master",
+      "etag": "\"24bb9f344c22587848dbc36bfd633dde9236c01b2e334cda844856e44ea46b22\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

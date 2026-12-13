@@ -2,11 +2,109 @@
   "id": "gh-a700a86bd4bf1920553a",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1384324062",
   "path": "haruhimemoe/osu",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c46c85fb98a85a7b514495"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c46c85fb98a85a7b514495"
+    },
+    "created_at": {
+      "value": "2026-09-23T23:30:26Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c46c85fb98a85a7b514495"
+    },
+    "pushed_at": {
+      "value": "2026-11-11T07:24:50Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c46c85fb98a85a7b514495"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c46c85fb98a85a7b514495"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c46c85fb98a85a7b514495"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c46c85fb98a85a7b514495"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-22c46c85fb98a85a7b514495"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.10.0",
+        "published_at": "2026-10-11T13:55:41Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-54403d2e656cf14771a9daf8"
+    },
+    "default_branch_head": {
+      "value": "af4abe07c7b24a09bcaea21d3bccc1b3ac7d3199",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-dfa7a6385e9c9c71da41f2ab"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-11T11:18:37Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-dfa7a6385e9c9c71da41f2ab"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/haruhimemoe/osu",
+      "etag": "\"d1d4de2a2d2ff553a4c6931fc218e29cc3b72830ecc5189aaf5efd0f2ad76659\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/haruhimemoe/osu/releases/latest",
+      "etag": "\"54f4f3825ab85525ae9630ab01806d0a30aa8b39e0cab3d8f76eb1737065a351\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/haruhimemoe/osu/commits/main",
+      "etag": "\"14441e975edefbf655d14c13752586566f4bb0d3a5c8abfb03b2a56f647a87fa\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

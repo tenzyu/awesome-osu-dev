@@ -2,11 +2,103 @@
   "id": "gh-b0e2514c3d63f6677459",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "96036471",
   "path": "ThereGoesMySanity/osuMissAnalyzer",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 138,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d85f875e861acab90e20ccc1"
+    },
+    "forks": {
+      "value": 15,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d85f875e861acab90e20ccc1"
+    },
+    "created_at": {
+      "value": "2017-07-02T16:43:18Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d85f875e861acab90e20ccc1"
+    },
+    "pushed_at": {
+      "value": "2025-07-30T13:28:15Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d85f875e861acab90e20ccc1"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d85f875e861acab90e20ccc1"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d85f875e861acab90e20ccc1"
+    },
+    "default_branch": {
+      "value": "missAnalyzer",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d85f875e861acab90e20ccc1"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.6.2",
+        "published_at": "2025-02-04T20:53:34Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ffcd6894b03bf67728b965ee"
+    },
+    "default_branch_head": {
+      "value": "01f00e04436cd25b20124a5941a1816e5b5bc3c1",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-115627ddf5b3677dc0dc8109"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-03-14T02:22:11Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-115627ddf5b3677dc0dc8109"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ThereGoesMySanity/osuMissAnalyzer",
+      "etag": "\"0b3f70021f9bd3f419a5e4bfd949b9649f0c2d6f1ddba52b859d235e3f3f63f4\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ThereGoesMySanity/osuMissAnalyzer/releases/latest",
+      "etag": "\"a026fc2a12fab580c3d7995148bb0658dfc754d63f53df4e8d62409272fa6830\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/ThereGoesMySanity/osuMissAnalyzer/commits/missAnalyzer",
+      "etag": "\"8f5d09991f8893447180cfcac8a90ea6a3cdfd007fb0e9d00a053125882ed825\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }
