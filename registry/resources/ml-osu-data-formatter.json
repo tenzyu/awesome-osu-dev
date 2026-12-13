@@ -1,0 +1,115 @@
+{
+  "id": "ml-osu-data-formatter",
+  "name": "ML-OsuDataFormatter",
+  "url": "https://github.com/dani211e/ML-OsuDataFormatter",
+  "category": "datasets",
+  "kind": "project",
+  "description": "Exports score data from a local osu!lazer Realm database to CSV for a machine learning course project",
+  "tags": [
+    "realm",
+    "csv",
+    "score",
+    "ml"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Brief README only; schema version, field coverage and data rights unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-391f182aae3742dc8871",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-c2f90518c21e7bace1ed76e0"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "storage.realm.read",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-c2f90518c21e7bace1ed76e0"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Brief README only; schema version, field coverage and data rights unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-f96b81b63eac13cd82cb2132"
+    },
+    {
+      "capability": "storage.export",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-c2f90518c21e7bace1ed76e0"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Brief README only; schema version, field coverage and data rights unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-4ec403320df55bff76e6fe14"
+    }
+  ]
+}

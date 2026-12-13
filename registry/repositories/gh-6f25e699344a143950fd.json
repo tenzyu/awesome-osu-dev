@@ -1,0 +1,71 @@
+{
+  "id": "gh-6f25e699344a143950fd",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "135017648",
+  "path": "ppy/osu-difficulty-calculator",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 79,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-dc1247c49c1545f771acf481"
+    },
+    "forks": {
+      "value": 18,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-dc1247c49c1545f771acf481"
+    },
+    "created_at": {
+      "value": "2018-05-27T05:13:36Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-dc1247c49c1545f771acf481"
+    },
+    "pushed_at": {
+      "value": "2026-11-24T09:37:52Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-dc1247c49c1545f771acf481"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-dc1247c49c1545f771acf481"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-dc1247c49c1545f771acf481"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-dc1247c49c1545f771acf481"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-dc1247c49c1545f771acf481"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/ppy/osu-difficulty-calculator",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

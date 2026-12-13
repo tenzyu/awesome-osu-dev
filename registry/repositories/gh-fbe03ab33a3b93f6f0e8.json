@@ -1,0 +1,71 @@
+{
+  "id": "gh-fbe03ab33a3b93f6f0e8",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1435195009",
+  "path": "TheAussie/collections-studio",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f689b7c62b12dccf30b13dba"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f689b7c62b12dccf30b13dba"
+    },
+    "created_at": {
+      "value": "2026-10-27T03:21:15Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f689b7c62b12dccf30b13dba"
+    },
+    "pushed_at": {
+      "value": "2026-10-30T02:33:49Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f689b7c62b12dccf30b13dba"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f689b7c62b12dccf30b13dba"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f689b7c62b12dccf30b13dba"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f689b7c62b12dccf30b13dba"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f689b7c62b12dccf30b13dba"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/TheAussie/collections-studio",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "official-difficulty-server",
+  "name": "osu-difficulty-calculator",
+  "url": "https://github.com/ppy/osu-difficulty-calculator",
+  "category": "difficulty",
+  "kind": "project",
+  "description": "Official osu! difficulty calculation server with backend integration",
+  "tags": [
+    "difficulty",
+    "server",
+    "official"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Master tracks ongoing development; matching live values requires checking the separately published deployment versions Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-6f25e699344a143950fd",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-4d10b94e2f1847b469894574"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "difficulty.calculate",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Deployed version must be checked separately"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-4d10b94e2f1847b469894574"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Master tracks ongoing development; matching live values requires checking the separately published deployment versions Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-79569111a351e2b24eb6cb77"
+    }
+  ]
+}

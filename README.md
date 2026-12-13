@@ -2,7 +2,7 @@
 
 > Curated resources for developing and studying the osu! ecosystem, with an emphasis on reusable implementations and offline research.
 
-163 selected resources across 25 categories. See the [complete discovery catalog](docs/catalog.md), [machine-readable index](docs/catalog-index.json), [coverage and evidence policy](docs/coverage.md), and [index usage examples](docs/usage.md).
+178 selected resources across 25 categories. See the [complete discovery catalog](docs/catalog.md), [machine-readable index](docs/catalog-index.json), [coverage and evidence policy](docs/coverage.md), and [index usage examples](docs/usage.md).
 
 **Registry 1.0.0-rc.2.** Open the generated `site/catalog.html` directly in a browser (offline), or serve [the static catalog](site/index.html) with `python -m http.server 8000 --bind 127.0.0.1` (then open `http://127.0.0.1:8000/site/`), or `node scripts/osu-index.mjs search replay`. See [public repository operations](docs/operations.md), [quality gates](docs/research/release-validation-rc2.md) and the [architecture RFC](docs/architecture/registry-v3.md). Not a certified census or LLM-verified release.
 
@@ -76,19 +76,23 @@ Selection means documented technical relevance, not independent execution, endor
 - [osu_replay_parser](https://github.com/LarsBollmann/osu_replay_parser) - Pure Rust replay parser with a byte-buffer API and no declared system dependencies.
 - [osuparse](https://github.com/eltrufas/osuparse) - Rust crate for parsing osu! beatmap files with a parse_beatmap string API. (Historical reference.)
 - [OsuParsers](https://github.com/mrflashstudio/OsuParsers) - C# readers for beatmaps, storyboards, replays and database formats.
+- [OsuReplayParser (epsilorne)](https://github.com/epsilorne/OsuReplayParser) - C# .NET 8 OSR reader exposing replay metadata, mods and frames.
 - [rosu-map](https://github.com/MaxOhn/rosu-map) - Rust beatmap encoder and decoder with a DecodeBeatmap trait for selective section parsing.
 - [slider](https://pypi.org/project/slider/) - Python utilities for manipulating osu! files and data.
 
 ## Difficulty and Performance
 
+- [Difficulty Attribute Service](https://github.com/SunnyCord/DifficultyAttributeService) - HTTP difficulty attribute service using lazer and Redis with osu! APIv2-style responses.
 - [oppai-ng](https://github.com/francesco149/oppai-ng) - C89 difficulty and performance calculator, including experimental taiko support. (Historical reference.)
 - [osu-catch-stable](https://github.com/kionell/osu-catch-stable) - TypeScript port of catch conversion, mod application and difficulty/performance calculations based on lazer source.
+- [osu-difficulty-calculator](https://github.com/ppy/osu-difficulty-calculator) - Official osu! difficulty calculation server with backend integration.
 - [osu-mania-stable](https://github.com/kionell/osu-mania-stable) - TypeScript port of mania conversion, mod application and difficulty/performance calculations based on lazer source.
 - [osu-pp-calculator](https://github.com/kionell/osu-pp-calculator) - TypeScript calculation library with custom clock rate, beatmap strain and replay simulation outputs.
 - [osu-standard-stable](https://github.com/kionell/osu-standard-stable) - TypeScript port of standard conversion, mod application and difficulty/performance calculations based on lazer source.
 - [osu-strain](https://github.com/jamuwu/osu-strain) - Chunked aim and speed strain extraction using pyttanko. (Historical reference.)
 - [osu-taiko-stable](https://github.com/kionell/osu-taiko-stable) - TypeScript port of taiko conversion, mod application and difficulty/performance calculations based on lazer source.
 - [osu-tools](https://github.com/ppy/osu-tools) - Official command-line difficulty and performance tooling for reference calculations.
+- [perfcho.pp](https://github.com/TrueRou/perfcho.pp) - HTTP difficulty and PP calculator using pinned official lazer ruleset packages with mod settings and classic score migration.
 - [rosu-pp](https://github.com/MaxOhn/rosu-pp) - Rust port of upstream difficulty and performance calculations for all four game modes.
 - [rosu-pp-js](https://github.com/MaxOhn/rosu-pp-js) - WebAssembly bindings to rosu-pp for JavaScript and browser-side difficulty calculations.
 - [rosu-pp-py](https://github.com/MaxOhn/rosu-pp-py) - PyO3 bindings exposing rosu-pp calculators to Python data-analysis workflows.
@@ -102,6 +106,7 @@ Selection means documented technical relevance, not independent execution, endor
 - [osu-aim-analyzer](https://github.com/rgbeing/osu-aim-analyzer) - Replay analysis using linear regression to investigate spatial aim error and tablet-range rotation.
 - [osu-critique](https://github.com/ranelb/osu-critique) - Local per-object replay metrics with spatial and temporal error, pattern classification and validation gates.
 - [osu_analysis](https://github.com/abraker-osu/osu_analysis) - Pandas-oriented Python library for beatmap, replay and score analysis in standard and mania.
+- [Replay Anonymizer](https://github.com/srryabouthemess/ReplayAnonymizer) - Batch anonymizes stable and lazer OSR files including identifiers in lazer score information while preserving gameplay frames by default.
 - [ReplayAnalyzer](https://github.com/cmyui/ReplayAnalyzer) - C# replay simulation with hit-result counts and slider tick/end statistics.
 - [replayviewer-js](https://github.com/daladal/replayviewer-js) - TypeScript replay parser, re-judging engine and synchronized canvas renderer for all four rulesets.
 - [Rewind](https://github.com/abstrakt8/rewind) - Interactive replay inspection with scrubbing, variable speed and hit-error visualization.
@@ -171,6 +176,7 @@ Selection means documented technical relevance, not independent execution, endor
 - [osu-collaboration-bot](https://github.com/mappingtools/osu-collaboration-bot) - Discord mapping collaboration bot that assigns beatmap sections and merges submitted parts.
 - [osu-map-analyzer (Novereem)](https://github.com/Novereem/osu-map-analyzer) - Browser-side comparison of beatmap revisions, strain timelines and mapping statistics.
 - [osucad](https://osucad.com/) - Collaborative browser beatmap editor.
+- [sobe](https://github.com/sorangan1/sobe) - Standalone osu.Framework beatmap editor with direct read and write of the lazer Realm library.
 - [Taiko Editor (Alchyr)](https://osu.ppy.sh/community/forums/topics/1373230) - External taiko editor with multi-difficulty editing, collaborative mapping and function-based SV generation.
 
 ## Timing and Audio
@@ -182,12 +188,14 @@ Selection means documented technical relevance, not independent execution, endor
 ## Skinning and Rendering
 
 - [osu-preview](https://github.com/jerryzhu99/osu-preview) - Firefox and Chrome extension for beatmap gameplay previews.
+- [osu-preview-renderer](https://github.com/ZHAO20060708/osu-preview-renderer) - Containerized headless beatmap preview rendering with a pinned patched lazer build and H264 AAC video output.
 - [osuSkinChecker](https://github.com/RoanH/osuSkinChecker) - Skin asset inventory, SD/HD image checks and animation-frame detection.
 - [OsuSkinMixer](https://github.com/rednir/OsuSkinMixer) - Mixes individual skin elements and sounds through a graphical editor.
 - [storybrew](https://github.com/Damnae/storybrew) - Scriptable storyboard editor with rapid preview of code and sprite changes.
 
 ## Input Devices and Drivers
 
+- [O3C Tapscope](https://github.com/trytodupe/o3c-tapscope) - Records SayoDevice O3C Hall-sensor depth and host key events on a common clock and aligns the capture with osu! replays.
 - [OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) - Cross-platform user-mode tablet driver and configuration architecture for input-device research.
 
 ## Latency and Performance
@@ -211,8 +219,13 @@ Selection means documented technical relevance, not independent execution, endor
 
 ## Storage and Library Management
 
+- [BeatmapExporter](https://github.com/kabiiQ/BeatmapExporter) - Filtered bulk export from lazer hashed storage and Realm into OSZ archives and other documented resource formats.
+- [CollectionDowngrader](https://github.com/PinNaCode/CollectionDowngrader) - Converts lazer Realm collection data to stable collection.db.
 - [CollectionManager](https://github.com/Piotrekol/CollectionManager) - Creates, edits and exports beatmap collections for library-management workflows.
+- [Collections Studio](https://github.com/TheAussie/collections-studio) - Desktop collection editor for stable collection.db and lazer client.realm with migration and verified backup support.
+- [lazerfuse](https://github.com/clack120/lazerfuse) - Linux FUSE view of lazer hashed content and Realm metadata as stable-style Songs, Skins and Replays folders.
 - [osu!Collector](https://osucollector.com/) - Community-authored beatmap collections for map discovery and collection research.
+- [osu!lazer to stable](https://github.com/MedeiaBeliar/osu-lazer-to-stable) - Mirrors selected lazer mania beatmaps to stable Songs using copied charts and NTFS hard links for shared assets.
 - [osu-db](https://docs.rs/osu-db/latest/osu_db/) - Rust parser and serializer for stable binary databases, collections, scores and replays.
 - [osu-local-profiles attempt recovery](https://github.com/jonathant09/osu-local-profiles/blob/main/CHANGELOG.md) - Session-log ingestion recovers the existence of incomplete attempts not represented by saved replay files.
 - [TcNo osu Cleaner](https://github.com/tcnoco/tcno-osu-cleaner) - C# tool to remove or move selected unused beatmap assets.
@@ -266,6 +279,8 @@ Selection means documented technical relevance, not independent execution, endor
 - [OsuSharp](https://github.com/kiritsu/osusharp) - C# API wrapper distributed via NuGet with .NET 6 support documented.
 - [ppy.osu.Game (NuGet)](https://www.nuget.org/packages/ppy.osu.Game/) - Official packaged game assembly for building reference hosts and compatible research tooling.
 - [rosu-v2](https://github.com/MaxOhn/rosu-v2) - Rust client for osu! API v2 with typed access to online metadata.
+- [vibrio](https://github.com/notjagan/vibrio) - Exposes an API for internal osu!lazer functionality including performance point calculation.
+- [vibrio-python](https://github.com/notjagan/vibrio-python) - Python bindings to vibrio for access to lazer functionality.
 
 ## Papers and Research
 

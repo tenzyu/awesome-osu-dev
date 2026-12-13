@@ -1,0 +1,117 @@
+{
+  "id": "lazer-mania-mirror",
+  "name": "osu!lazer to stable",
+  "url": "https://github.com/MedeiaBeliar/osu-lazer-to-stable",
+  "category": "storage",
+  "kind": "project",
+  "description": "Mirrors selected lazer mania beatmaps to stable Songs using copied charts and NTFS hard links for shared assets",
+  "tags": [
+    "realm",
+    "ntfs",
+    "hardlink",
+    "mania",
+    "migration"
+  ],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Windows NTFS; hard-linked assets share underlying data; default Ranked or Loved mania; game must be closed for modifications Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-ee0f8c00f359d655e464",
+  "legacy_clients": [
+    "lazer",
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-71b7fe6531e40646e74fcfdb"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "storage.realm.read",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "mania"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-71b7fe6531e40646e74fcfdb"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Windows NTFS; hard-linked assets share underlying data; default Ranked or Loved mania; game must be closed for modifications Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-46826294fe675d4c3a784837"
+    },
+    {
+      "capability": "storage.export",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "mania"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-71b7fe6531e40646e74fcfdb"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Windows NTFS; hard-linked assets share underlying data; default Ranked or Loved mania; game must be closed for modifications Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-b782a2c993996f2577415f28"
+    }
+  ]
+}

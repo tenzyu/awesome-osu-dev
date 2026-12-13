@@ -1,0 +1,65 @@
+{
+  "id": "gh-0dfd917b7b979f09ca76",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "704704033",
+  "path": "SunnyCord/DifficultyAttributeService",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8c12a301f53dd867931927b3"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8c12a301f53dd867931927b3"
+    },
+    "created_at": {
+      "value": "2023-10-13T21:37:27Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8c12a301f53dd867931927b3"
+    },
+    "pushed_at": {
+      "value": "2023-11-04T14:54:08Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8c12a301f53dd867931927b3"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8c12a301f53dd867931927b3"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8c12a301f53dd867931927b3"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8c12a301f53dd867931927b3"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/SunnyCord/DifficultyAttributeService",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

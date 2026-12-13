@@ -1,0 +1,45 @@
+{
+  "id": "lazer-preview-renderer",
+  "name": "osu-preview-renderer",
+  "url": "https://github.com/ZHAO20060708/osu-preview-renderer",
+  "category": "rendering",
+  "kind": "project",
+  "description": "Containerized headless beatmap preview rendering with a pinned patched lazer build and H264 AAC video output",
+  "tags": [
+    "headless",
+    "rendering",
+    "video",
+    "nvenc",
+    "lazer"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Upstream commit 415ddf803b79a04d28770dff451a0a8f82911125; image includes noncommercial game resources; private unauthenticated API only; no replay fidelity claim Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-0e4cd278c0a8de0fa991",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-77036635215627e99715025d"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

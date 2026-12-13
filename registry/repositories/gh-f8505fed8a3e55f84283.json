@@ -1,0 +1,65 @@
+{
+  "id": "gh-f8505fed8a3e55f84283",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1411062652",
+  "path": "HanTongo/pmosu",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": "gh-d380292d9bebd64a5f8e",
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4e8121d67506b070fa9d0aa1"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4e8121d67506b070fa9d0aa1"
+    },
+    "created_at": {
+      "value": "2026-10-08T23:37:43Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4e8121d67506b070fa9d0aa1"
+    },
+    "pushed_at": {
+      "value": "2026-10-05T17:28:21Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4e8121d67506b070fa9d0aa1"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4e8121d67506b070fa9d0aa1"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4e8121d67506b070fa9d0aa1"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4e8121d67506b070fa9d0aa1"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/HanTongo/pmosu",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

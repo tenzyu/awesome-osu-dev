@@ -1,0 +1,71 @@
+{
+  "id": "gh-cf9dbefc809d8d953b12",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "626652392",
+  "path": "PinNaCode/CollectionDowngrader",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 10,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a51036e6757b95ab5076dac8"
+    },
+    "forks": {
+      "value": 5,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a51036e6757b95ab5076dac8"
+    },
+    "created_at": {
+      "value": "2023-04-11T22:40:50Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a51036e6757b95ab5076dac8"
+    },
+    "pushed_at": {
+      "value": "2024-05-19T09:54:18Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a51036e6757b95ab5076dac8"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a51036e6757b95ab5076dac8"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a51036e6757b95ab5076dac8"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a51036e6757b95ab5076dac8"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a51036e6757b95ab5076dac8"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/PinNaCode/CollectionDowngrader",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

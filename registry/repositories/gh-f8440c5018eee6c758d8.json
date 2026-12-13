@@ -1,0 +1,71 @@
+{
+  "id": "gh-f8440c5018eee6c758d8",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "551805738",
+  "path": "xyqyear/BeatmapRemover",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": "gh-41eb98c76e628afe9035",
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b6f89d2f20602be868b58073"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b6f89d2f20602be868b58073"
+    },
+    "created_at": {
+      "value": "2022-10-15T06:00:32Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b6f89d2f20602be868b58073"
+    },
+    "pushed_at": {
+      "value": "2022-10-15T15:02:17Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b6f89d2f20602be868b58073"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b6f89d2f20602be868b58073"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b6f89d2f20602be868b58073"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b6f89d2f20602be868b58073"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b6f89d2f20602be868b58073"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/xyqyear/BeatmapRemover",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh-0e4cd278c0a8de0fa991",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1304913076",
+  "path": "ZHAO20060708/osu-preview-renderer",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+    },
+    "created_at": {
+      "value": "2026-07-18T13:06:06Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+    },
+    "pushed_at": {
+      "value": "2026-07-18T13:20:10Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/ZHAO20060708/osu-preview-renderer",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh-d941f028bc79713d7641",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "154725962",
+  "path": "PinkySmile/osureplay-parser",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+    },
+    "created_at": {
+      "value": "2018-10-25T19:26:53Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+    },
+    "pushed_at": {
+      "value": "2020-05-20T19:09:03Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+    },
+    "language": {
+      "value": "C",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/PinkySmile/osureplay-parser",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

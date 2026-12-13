@@ -1,0 +1,48 @@
+{
+  "id": "pmosu-fork",
+  "name": "pmosu (MOsu fork)",
+  "url": "https://github.com/HanTongo/pmosu",
+  "category": "practice",
+  "kind": "project",
+  "description": "Fork of discontinued MOsu practice ruleset with local practice features",
+  "tags": [
+    "practice",
+    "ruleset",
+    "fork"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "GPL-3.0",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "discontinued",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "fork-of",
+      "target": "lead-p-720-mosu"
+    }
+  ],
+  "limitations": "Upstream author reports client blocking and discontinues project; fork support unknown; do not use in connected clients or circumvent restrictions Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-f8505fed8a3e55f84283",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-6dbce4bbf91921a6dad529cf"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

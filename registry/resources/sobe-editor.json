@@ -1,0 +1,159 @@
+{
+  "id": "sobe-editor",
+  "name": "sobe",
+  "url": "https://github.com/sorangan1/sobe",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Standalone osu.Framework beatmap editor with direct read and write of the lazer Realm library",
+  "tags": [
+    "editor",
+    "realm",
+    "mapping",
+    "hitsound",
+    "timing"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author describes AI-assisted development; database mutation requires backup and disposable test data; unsigned builds; Windows macOS Linux listed Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-be3811d6081cb0bf1efa",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-4a9537832a92830ab05fca83"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "storage.realm.read",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-4a9537832a92830ab05fca83"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Author describes AI-assisted development; database mutation requires backup and disposable test data; unsigned builds; Windows macOS Linux listed Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-8260f5d9f20c5f4ee590a876"
+    },
+    {
+      "capability": "beatmap.encode",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "constraints": [
+          "Writes game database; use backups"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-4a9537832a92830ab05fca83"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Author describes AI-assisted development; database mutation requires backup and disposable test data; unsigned builds; Windows macOS Linux listed Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-40ec784e4dbcc18ce4572d00"
+    },
+    {
+      "capability": "audio.hitsound",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-4a9537832a92830ab05fca83"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Author describes AI-assisted development; database mutation requires backup and disposable test data; unsigned builds; Windows macOS Linux listed Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-50c8a36ee044873802b26a3f"
+    }
+  ]
+}

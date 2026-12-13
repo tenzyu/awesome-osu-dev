@@ -1,0 +1,49 @@
+{
+  "id": "beatmap-remover",
+  "name": "BeatmapRemover",
+  "url": "https://github.com/xyqyear/BeatmapRemover",
+  "category": "storage",
+  "kind": "project",
+  "description": "Archived BeatmapExporter fork described as removing maps not present in any lazer collection",
+  "tags": [
+    "realm",
+    "collection",
+    "fork",
+    "cleanup"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "fork-of",
+      "target": "beatmap-exporter-lazer"
+    }
+  ],
+  "limitations": "Destructive database operation; no execution audit; catalog-only reference, not a recommendation Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-f8440c5018eee6c758d8",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-fefce311fac1075262f3c6e1"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1006,8 +1006,10 @@
     "provider": "github",
     "provider_id": "814606965",
     "name": "epsilorne/OsuReplayParser",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "epsilorne-osureplayparser"
+    ],
     "observations": [
       {
         "query": "osu replay parser stars:0 fork:true",
@@ -1022,7 +1024,7 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. README demonstrates ParseReplay; writing is planned, not supported by this evidence; stable versus lazer version coverage unknown",
     "description": "Library to parse osu! replay (.osr) files"
   },
   "github:423248113": {
@@ -1284,8 +1286,10 @@
     "provider": "github",
     "provider_id": "154725962",
     "name": "PinkySmile/osureplay-parser",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "pinkysmile-osureplay-parser"
+    ],
     "observations": [
       {
         "query": "osu replay parser stars:0 fork:true",
@@ -1300,7 +1304,7 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. One-line README; concrete parser behavior and client format support unverified",
     "description": "An osu replay parser library for C"
   },
   "github:1347445453": {
@@ -1893,8 +1897,10 @@
     "provider": "github",
     "provider_id": "551805738",
     "name": "xyqyear/BeatmapRemover",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "beatmap-remover"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 archived:true fork:true",
@@ -1909,7 +1915,7 @@
         "receipt": "discovery/receipts/search-5ca694cabcc68c1fe75f3af1.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Destructive database operation; no execution audit; catalog-only reference, not a recommendation",
     "description": "osu!lazer beatmap exporter utility."
   },
   "github:1095304234": {
@@ -2607,8 +2613,10 @@
     "provider": "github",
     "provider_id": "504740912",
     "name": "kabiiQ/BeatmapExporter",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "beatmap-exporter-lazer"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:false created:2008-01-01..2026-12-12",
@@ -2617,7 +2625,7 @@
         "receipt": "discovery/receipts/search-63a2aacb50baf330e788061a.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Export formats include replay, collections, skins, images and audio; use only content you have rights to; exact Realm schema versions unknown",
     "description": "osu! Lazer file exporter utility. Enables mass export of beatmaps from the new osu! Lazer file storage back into .osz files, in addition to replays, skins, and collections."
   },
   "github:405584559": {
@@ -3201,7 +3209,7 @@
     "provider": "github",
     "provider_id": "69068565",
     "name": "baidu-research/DeepBench",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -3211,7 +3219,7 @@
         "receipt": "discovery/receipts/search-63a2aacb50baf330e788061a.json"
       }
     ],
-    "decision": null,
+    "decision": "General deep learning hardware benchmark; no demonstrated osu! game integration. README: https://github.com/baidu-research/DeepBench/blob/master/README.md (blob 66a99b3305413898896b7a94a4a5f0282fb78c60).",
     "description": "Benchmarking Deep Learning operations on different hardware"
   },
   "github:568192153": {
@@ -3362,8 +3370,10 @@
     "provider": "github",
     "provider_id": "135017648",
     "name": "ppy/osu-difficulty-calculator",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "official-difficulty-server"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:false created:2008-01-01..2026-12-12",
@@ -3372,7 +3382,7 @@
         "receipt": "discovery/receipts/search-63a2aacb50baf330e788061a.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Master tracks ongoing development; matching live values requires checking the separately published deployment versions",
     "description": "Processes raw beatmaps and saves difficulty attributes to a database backend"
   },
   "github:315092317": {
@@ -3578,7 +3588,7 @@
     "provider": "github",
     "provider_id": "919512531",
     "name": "ASLP-lab/OSUM",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -3588,7 +3598,7 @@
         "receipt": "discovery/receipts/search-63a2aacb50baf330e788061a.json"
       }
     ],
-    "decision": null,
+    "decision": "Speech understanding and empathetic dialogue model, unrelated to osu! game. README: https://github.com/ASLP-lab/OSUM/blob/main/README.md (blob f33f90f8b38ddef768b8b13e8f11512e05cd00b7).",
     "description": "OSUM & OSUM-EChat, open speech understanding model and empathetic spoken chatbot based on it, open-sourced by ASLP@NPU."
   },
   "github:116698600": {
@@ -3680,7 +3690,7 @@
     "provider": "github",
     "provider_id": "13298933",
     "name": "c0r3dump3d/osueta",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -3690,7 +3700,7 @@
         "receipt": "discovery/receipts/search-63a2aacb50baf330e788061a.json"
       }
     ],
-    "decision": null,
+    "decision": "OpenSSH username-enumeration utility, not osu! game. README: https://github.com/c0r3dump3d/osueta/blob/master/README.md (blob 1b4d01eeadccc64a823628c8b98f046cf4b9a714).",
     "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack."
   },
   "github:149639906": {
@@ -3713,7 +3723,7 @@
     "provider": "github",
     "provider_id": "39079545",
     "name": "OpenTimer/OpenTimer",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -3723,7 +3733,7 @@
         "receipt": "discovery/receipts/search-63a2aacb50baf330e788061a.json"
       }
     ],
-    "decision": null,
+    "decision": "VLSI static timing analysis, not osu! timing. README: https://github.com/OpenTimer/OpenTimer/blob/master/README.md (blob bd6c74769ed1588b9fc2fc969573aaee14f27cf0).",
     "description": "A High-performance Timing Analysis Tool for VLSI Systems"
   },
   "github:429722156": {
@@ -4228,7 +4238,7 @@
     "provider": "github",
     "provider_id": "322586456",
     "name": "flofriday/OSUE-2020",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -4238,7 +4248,7 @@
         "receipt": "discovery/receipts/search-081b355b08911cc80a049c03.json"
       }
     ],
-    "decision": null,
+    "decision": "TU Wien operating-systems exercises, unrelated to osu! game. README: https://github.com/flofriday/OSUE-2020/blob/main/README.md (blob e838a05469816927bc2f695513d9aa1dfa9bdc53).",
     "description": "Collection of solutions for OSUE fall semester 2020 [TU Wien]"
   },
   "github:1297390798": {
@@ -5204,8 +5214,10 @@
     "provider": "github",
     "provider_id": "614877680",
     "name": "token03/osu_oracle",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "osu-oracle"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:true created:2008-01-01..2026-12-12",
@@ -5214,7 +5226,7 @@
         "receipt": "discovery/receipts/search-081b355b08911cc80a049c03.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Archived; trained principally on roughly 5 to 9 star maps; label noise and out-of-range degradation documented; standard only; model weights and data terms unknown",
     "description": "a ml model for categorizering osu beatmaps"
   },
   "github:117003937": {
@@ -5545,7 +5557,7 @@
     "provider": "github",
     "provider_id": "5802208",
     "name": "wbroek/iOSUtilities",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -5555,7 +5567,7 @@
         "receipt": "discovery/receipts/search-0f53effe27cfea23adbfddb6.json"
       }
     ],
-    "decision": null,
+    "decision": "General iOS snippets, no documented osu! game integration. README: https://github.com/wbroek/iOSUtilities/blob/main/README.md (blob 4e687ed5b88a2aecfa60895b2c249d88c9b1f633).",
     "description": "Snippets and Scripts Collection"
   },
   "github:1144961331": {
@@ -7234,8 +7246,10 @@
     "provider": "github",
     "provider_id": "1451418901",
     "name": "dani211e/ML-OsuDataFormatter",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "ml-osu-data-formatter"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -7244,7 +7258,7 @@
         "receipt": "discovery/receipts/search-21ebf643453d15a67d5be33a.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Brief README only; schema version, field coverage and data rights unknown",
     "description": "osu!lazer Realm data exporter"
   },
   "github:1319134885": {
@@ -7495,8 +7509,10 @@
     "provider": "github",
     "provider_id": "1353459648",
     "name": "srryabouthemess/ReplayAnonymizer",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "replay-anonymizer"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -7505,7 +7521,7 @@
         "receipt": "discovery/receipts/search-21ebf643453d15a67d5be33a.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Windows WPF; output copies only; de-identification completeness not audited; use offline copies, never submit altered replays",
     "description": "Batch replay anonymizer for osu!stable and osu!lazer"
   },
   "github:295023934": {
@@ -7671,8 +7687,10 @@
     "provider": "github",
     "provider_id": "1435195009",
     "name": "TheAussie/collections-studio",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "collections-studio"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -7681,7 +7699,7 @@
         "receipt": "discovery/receipts/search-21ebf643453d15a67d5be33a.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Windows and Linux releases documented; close game and test on disposable copies; download rights and compatibility versions not independently verified",
     "description": "Portable desktop editor for osu!stable and osu!lazer collections"
   },
   "github:97828977": {
@@ -8138,8 +8156,10 @@
     "provider": "github",
     "provider_id": "1304913076",
     "name": "ZHAO20060708/osu-preview-renderer",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "lazer-preview-renderer"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -8148,7 +8168,7 @@
         "receipt": "discovery/receipts/search-21ebf643453d15a67d5be33a.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Upstream commit 415ddf803b79a04d28770dff451a0a8f82911125; image includes noncommercial game resources; private unauthenticated API only; no replay fidelity claim",
     "description": "Unofficial osu!lazer headless beatmap preview renderer for containers"
   },
   "github:1254361504": {
@@ -8318,8 +8338,10 @@
     "provider": "github",
     "provider_id": "713722077",
     "name": "notjagan/vibrio-python",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "vibrio-python"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -8328,7 +8350,7 @@
         "receipt": "discovery/receipts/search-21ebf643453d15a67d5be33a.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Python 3.9+; README states package publishing on Linux macOS Windows, some platforms untested; exact binding coverage unverified",
     "description": "python library for interfacing with osu!lazer functionality"
   },
   "github:1476100504": {
@@ -8578,8 +8600,10 @@
     "provider": "github",
     "provider_id": "1464223610",
     "name": "MedeiaBeliar/osu-lazer-to-stable",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "lazer-mania-mirror"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -8588,7 +8612,7 @@
         "receipt": "discovery/receipts/search-21ebf643453d15a67d5be33a.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Windows NTFS; hard-linked assets share underlying data; default Ranked or Loved mania; game must be closed for modifications",
     "description": "Mirror official Ranked and Loved osu!lazer mania beatmaps into osu!stable safely."
   },
   "github:188784648": {
@@ -8679,8 +8703,10 @@
     "provider": "github",
     "provider_id": "1365170753",
     "name": "clack120/lazerfuse",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "lazerfuse"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -8689,7 +8715,7 @@
         "receipt": "discovery/receipts/search-21ebf643453d15a67d5be33a.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Default passthrough is documented read-only; optional symlinks can modify originals; Realm JS 20.2.0 is not a lazer compatibility version",
     "description": "(AI) Read-only FUSE view of osu!lazer storage in osu!stable layout."
   },
   "github:1157882496": {
@@ -8975,8 +9001,10 @@
     "provider": "github",
     "provider_id": "1268260085",
     "name": "sorangan1/sobe",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "sobe-editor"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -8991,7 +9019,7 @@
         "receipt": "discovery/receipts/search-f5b529af7ba6d93f7742265e.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Author describes AI-assisted development; database mutation requires backup and disposable test data; unsigned builds; Windows macOS Linux listed",
     "description": "sobe — a standalone osu! beatmap editor that reads & writes the osu!lazer library (beta)"
   },
   "github:626803375": {
@@ -9801,8 +9829,10 @@
     "provider": "github",
     "provider_id": "1411062652",
     "name": "HanTongo/pmosu",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "pmosu-fork"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -9817,7 +9847,7 @@
         "receipt": "discovery/receipts/search-474edf322d12ab654b994171.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Upstream author reports client blocking and discontinues project; fork support unknown; do not use in connected clients or circumvent restrictions",
     "description": "osu! lazer practice ruleset"
   },
   "github:1441896418": {
@@ -10089,8 +10119,10 @@
     "provider": "github",
     "provider_id": "1410677473",
     "name": "trytodupe/o3c-tapscope",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "o3c-tapscope"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -10099,7 +10131,7 @@
         "receipt": "discovery/receipts/search-ad9a66f56aa21e45923f14a8.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Windows only; author reports read-only polling and approximate sampling rate; no independent hardware timing verification; offline measurement, not gameplay assistance",
     "description": "O3C rapid-trigger tap-depth capture, host keypress tracking and osu! replay analyser for osu! (stable + lazer)"
   },
   "github:237867235": {
@@ -10344,8 +10376,10 @@
     "provider": "github",
     "provider_id": "704704033",
     "name": "SunnyCord/DifficultyAttributeService",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "difficulty-attribute-service"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -10354,7 +10388,7 @@
         "receipt": "discovery/receipts/search-5ca694cabcc68c1fe75f3af1.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. README gives an osu!standard example with custom DT rate; exact package version and parity not established",
     "description": "Minimal service to provide APIv2-like beatmap attribute calculation using osu!lazer."
   },
   "github:403851572": {
@@ -11308,8 +11342,10 @@
     "provider": "github",
     "provider_id": "1322081592",
     "name": "fuyukiSmkw/osu-EditorModdedTestPlay",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "editor-modded-test-play"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -11324,7 +11360,7 @@
         "receipt": "discovery/receipts/search-046b5afbbed9e9eb90ca554a.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. Author warns of account risk and advises against online/release use and score submission; catalog-only offline research reference",
     "description": "An osu!lazer custom ruleset that adds Mod Select into Editor so you can test play with mods"
   },
   "github:261578797": {
@@ -11523,8 +11559,10 @@
     "provider": "github",
     "provider_id": "1316983452",
     "name": "TrueRou/perfcho.pp",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "perfcho-pp"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -11539,7 +11577,7 @@
         "receipt": "discovery/receipts/search-046b5afbbed9e9eb90ca554a.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. README specifies 2026.702.1 packages and four standard rulesets; official implementation is referenced, not independent parity evidence",
     "description": "A .NET 8 service that calculates osu! performance points and difficulty attributes through the official osu!lazer ruleset packages."
   },
   "github:1345825098": {
@@ -11757,8 +11795,10 @@
     "provider": "github",
     "provider_id": "845819385",
     "name": "IceDynamix/CollectionDowngrader",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "collection-downgrader-icedynamix"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -11767,7 +11807,7 @@
         "receipt": "discovery/receipts/search-5ca694cabcc68c1fe75f3af1.json"
       }
     ],
-    "decision": null,
+    "decision": "Retrieved README and public repository metadata; relevant to developer/research index. README blob identical to upstream; distinct functional changes not established; catalog only",
     "description": "downgrade your osu! (lazer) collection data to osu! (stable) format."
   },
   "github:675763180": {

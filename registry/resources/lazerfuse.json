@@ -1,0 +1,82 @@
+{
+  "id": "lazerfuse",
+  "name": "lazerfuse",
+  "url": "https://github.com/clack120/lazerfuse",
+  "category": "storage",
+  "kind": "project",
+  "description": "Linux FUSE view of lazer hashed content and Realm metadata as stable-style Songs, Skins and Replays folders",
+  "tags": [
+    "fuse",
+    "realm",
+    "storage",
+    "linux"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "ISC",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Default passthrough is documented read-only; optional symlinks can modify originals; Realm JS 20.2.0 is not a lazer compatibility version Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+  "origins": [
+    "review:triage-2026-12-13"
+  ],
+  "repository_id": "gh-3e6bbbf95a8742eeec14",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-a9523a717d3c95efa3c25339"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "capability": "storage.realm.read",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "linux"
+        ],
+        "constraints": [
+          "Virtual view; read-only default"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-a9523a717d3c95efa3c25339"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Default passthrough is documented read-only; optional symlinks can modify originals; Realm JS 20.2.0 is not a lazer compatibility version Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review."
+      ],
+      "id": "as-f05cefa45f93cd03cadd3111"
+    }
+  ]
+}

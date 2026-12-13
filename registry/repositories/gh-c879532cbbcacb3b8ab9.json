@@ -1,0 +1,71 @@
+{
+  "id": "gh-c879532cbbcacb3b8ab9",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "814606965",
+  "path": "epsilorne/OsuReplayParser",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+    },
+    "created_at": {
+      "value": "2024-06-13T10:38:56Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+    },
+    "pushed_at": {
+      "value": "2024-12-12T03:56:22Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/epsilorne/OsuReplayParser",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

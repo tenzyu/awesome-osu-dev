@@ -850,6 +850,129 @@
       }
     },
     {
+      "id": "beatmap-exporter-lazer",
+      "name": "BeatmapExporter",
+      "url": "https://github.com/kabiiQ/BeatmapExporter",
+      "category": "storage",
+      "kind": "project",
+      "description": "Filtered bulk export from lazer hashed storage and Realm into OSZ archives and other documented resource formats",
+      "tags": [
+        "realm",
+        "osz",
+        "export",
+        "library"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Export formats include replay, collections, skins, images and audio; use only content you have rights to; exact Realm schema versions unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "kabiiQ/BeatmapExporter",
+      "clients": [
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/kabiiQ/BeatmapExporter/blob/main/README.md",
+          "claim": "Filtered bulk export from lazer hashed storage and Realm into OSZ archives and other documented resource formats; Export formats include replay, collections, skins, images and audio; use only content you have rights to; exact Realm schema versions unknown",
+          "level": "documented",
+          "blob_sha": "5cff2bb773c336607968e6fd24f7b2c67fee916b",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-12-02",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "beatmap-remover",
+      "name": "BeatmapRemover",
+      "url": "https://github.com/xyqyear/BeatmapRemover",
+      "category": "storage",
+      "kind": "project",
+      "description": "Archived BeatmapExporter fork described as removing maps not present in any lazer collection",
+      "tags": [
+        "realm",
+        "collection",
+        "fork",
+        "cleanup"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [
+        {
+          "type": "fork-of",
+          "target": "beatmap-exporter-lazer"
+        }
+      ],
+      "limitations": "Destructive database operation; no execution audit; catalog-only reference, not a recommendation Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "xyqyear/BeatmapRemover",
+      "clients": [
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/xyqyear/BeatmapRemover/blob/main/README.md",
+          "claim": "Archived BeatmapExporter fork described as removing maps not present in any lazer collection; Destructive database operation; no execution audit; catalog-only reference, not a recommendation",
+          "level": "documented",
+          "blob_sha": "eec7fd25d8fbcf2bc85bba4bae5fa5718a823118",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": true,
+        "pushed_at": "2022-10-15",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
       "id": "bezier-approx",
       "name": "Bezier Approximation",
       "url": "https://github.com/OliBomby/Bezier-Approximation",
@@ -1723,6 +1846,129 @@
       }
     },
     {
+      "id": "collection-downgrader",
+      "name": "CollectionDowngrader",
+      "url": "https://github.com/PinNaCode/CollectionDowngrader",
+      "category": "storage",
+      "kind": "project",
+      "description": "Converts lazer Realm collection data to stable collection.db",
+      "tags": [
+        "realm",
+        "collection",
+        "migration"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Migration is unofficial; do not overwrite an existing collection database; backup required Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "PinNaCode/CollectionDowngrader",
+      "clients": [
+        "lazer",
+        "stable"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/PinNaCode/CollectionDowngrader/blob/main/README.md",
+          "claim": "Converts lazer Realm collection data to stable collection.db; Migration is unofficial; do not overwrite an existing collection database; backup required",
+          "level": "documented",
+          "blob_sha": "882ccf3d7b629ef7cb7e372d732da8097077c097",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2024-05-19",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "collection-downgrader-icedynamix",
+      "name": "CollectionDowngrader (IceDynamix fork)",
+      "url": "https://github.com/IceDynamix/CollectionDowngrader",
+      "category": "storage",
+      "kind": "project",
+      "description": "Fork of CollectionDowngrader for conversion from lazer Realm to stable collection.db",
+      "tags": [
+        "realm",
+        "collection",
+        "fork"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [
+        {
+          "type": "fork-of",
+          "target": "collection-downgrader"
+        }
+      ],
+      "limitations": "README blob identical to upstream; distinct functional changes not established; catalog only Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "IceDynamix/CollectionDowngrader",
+      "clients": [
+        "lazer",
+        "stable"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/IceDynamix/CollectionDowngrader/blob/main/README.md",
+          "claim": "Fork of CollectionDowngrader for conversion from lazer Realm to stable collection.db; README blob identical to upstream; distinct functional changes not established; catalog only",
+          "level": "documented",
+          "blob_sha": "882ccf3d7b629ef7cb7e372d732da8097077c097",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2024-08-22",
+        "language": null,
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
       "id": "collection-manager",
       "name": "CollectionManager",
       "url": "https://github.com/Piotrekol/CollectionManager",
@@ -1780,6 +2026,66 @@
         "pushed_at": "2026-09-30",
         "language": "C#",
         "branch": "master",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "collections-studio",
+      "name": "Collections Studio",
+      "url": "https://github.com/TheAussie/collections-studio",
+      "category": "storage",
+      "kind": "project",
+      "description": "Desktop collection editor for stable collection.db and lazer client.realm with migration and verified backup support",
+      "tags": [
+        "collection",
+        "realm",
+        "collection-db",
+        "migration"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Windows and Linux releases documented; close game and test on disposable copies; download rights and compatibility versions not independently verified Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "TheAussie/collections-studio",
+      "clients": [
+        "stable",
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/TheAussie/collections-studio/blob/main/README.md",
+          "claim": "Desktop collection editor for stable collection.db and lazer client.realm with migration and verified backup support; Windows and Linux releases documented; close game and test on disposable copies; download rights and compatibility versions not independently verified",
+          "level": "documented",
+          "blob_sha": "5f7c0f33f07befc9657a1bc11adf179a10ef85b3",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-10-30",
+        "language": "Python",
+        "branch": "main",
         "checked_at": "2026-12-13"
       }
     },
@@ -2030,6 +2336,124 @@
       "repository_metadata": null
     },
     {
+      "id": "difficulty-attribute-service",
+      "name": "Difficulty Attribute Service",
+      "url": "https://github.com/SunnyCord/DifficultyAttributeService",
+      "category": "difficulty",
+      "kind": "project",
+      "description": "HTTP difficulty attribute service using lazer and Redis with osu! APIv2-style responses",
+      "tags": [
+        "difficulty",
+        "http",
+        "redis",
+        "mod-settings"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README gives an osu!standard example with custom DT rate; exact package version and parity not established Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "SunnyCord/DifficultyAttributeService",
+      "clients": [
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/SunnyCord/DifficultyAttributeService/blob/master/README.md",
+          "claim": "HTTP difficulty attribute service using lazer and Redis with osu! APIv2-style responses; README gives an osu!standard example with custom DT rate; exact package version and parity not established",
+          "level": "documented",
+          "blob_sha": "5b5e5f6a359172d7ead09dc6c3fb27d7b25d916b",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2023-11-04",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "editor-modded-test-play",
+      "name": "EditorModdedTestPlay",
+      "url": "https://github.com/fuyukiSmkw/osu-EditorModdedTestPlay",
+      "category": "mapping",
+      "kind": "project",
+      "description": "Experimental custom ruleset for editor test play with mod selection",
+      "tags": [
+        "editor",
+        "mods",
+        "test-play",
+        "ruleset"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "experimental",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Author warns of account risk and advises against online/release use and score submission; catalog-only offline research reference Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "fuyukiSmkw/osu-EditorModdedTestPlay",
+      "clients": [
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/fuyukiSmkw/osu-EditorModdedTestPlay/blob/main/README.md",
+          "claim": "Experimental custom ruleset for editor test play with mod selection; Author warns of account risk and advises against online/release use and score submission; catalog-only offline research reference",
+          "level": "documented",
+          "blob_sha": "5d783830bc659dca538007aef61fb8deb742fb12",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-11-21",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
       "id": "editor-patcher",
       "name": "LegacyEditorBeatmapPatcher",
       "url": "https://github.com/ppy/osu/blob/master/osu.Game/Screens/Edit/LegacyEditorBeatmapPatcher.cs",
@@ -2092,6 +2516,65 @@
         "license": "MIT",
         "archived": false,
         "pushed_at": "2026-12-11",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "epsilorne-osureplayparser",
+      "name": "OsuReplayParser (epsilorne)",
+      "url": "https://github.com/epsilorne/OsuReplayParser",
+      "category": "parsing",
+      "kind": "library",
+      "description": "C# .NET 8 OSR reader exposing replay metadata, mods and frames",
+      "tags": [
+        "csharp",
+        "osr",
+        "replay",
+        "parser"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README demonstrates ParseReplay; writing is planned, not supported by this evidence; stable versus lazer version coverage unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "epsilorne/OsuReplayParser",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/epsilorne/OsuReplayParser/blob/master/README.md",
+          "claim": "C# .NET 8 OSR reader exposing replay metadata, mods and frames; README demonstrates ParseReplay; writing is planned, not supported by this evidence; stable versus lazer version coverage unknown",
+          "level": "documented",
+          "blob_sha": "05fb927d401f4e2d63efee58806c12f7fb2d17ea",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2024-12-12",
         "language": "C#",
         "branch": "master",
         "checked_at": "2026-12-13"
@@ -3903,6 +4386,67 @@
       }
     },
     {
+      "id": "lazer-mania-mirror",
+      "name": "osu!lazer to stable",
+      "url": "https://github.com/MedeiaBeliar/osu-lazer-to-stable",
+      "category": "storage",
+      "kind": "project",
+      "description": "Mirrors selected lazer mania beatmaps to stable Songs using copied charts and NTFS hard links for shared assets",
+      "tags": [
+        "realm",
+        "ntfs",
+        "hardlink",
+        "mania",
+        "migration"
+      ],
+      "rulesets": [
+        "mania"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Windows NTFS; hard-linked assets share underlying data; default Ranked or Loved mania; game must be closed for modifications Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "MedeiaBeliar/osu-lazer-to-stable",
+      "clients": [
+        "lazer",
+        "stable"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/MedeiaBeliar/osu-lazer-to-stable/blob/main/README.md",
+          "claim": "Mirrors selected lazer mania beatmaps to stable Songs using copied charts and NTFS hard links for shared assets; Windows NTFS; hard-linked assets share underlying data; default Ranked or Loved mania; game must be closed for modifications",
+          "level": "documented",
+          "blob_sha": "d9cd31d1d8e6e7c7f6a35dda3bd9edcaed197129",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-11-23",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
       "id": "lazer-oracle",
       "name": "osu-rs lazer-oracle",
       "url": "https://github.com/nevihub/osu-rs/blob/main/tools/lazer-oracle/README.md",
@@ -3967,6 +4511,125 @@
         "archived": false,
         "pushed_at": "2026-12-13",
         "language": "Rust",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "lazer-preview-renderer",
+      "name": "osu-preview-renderer",
+      "url": "https://github.com/ZHAO20060708/osu-preview-renderer",
+      "category": "rendering",
+      "kind": "project",
+      "description": "Containerized headless beatmap preview rendering with a pinned patched lazer build and H264 AAC video output",
+      "tags": [
+        "headless",
+        "rendering",
+        "video",
+        "nvenc",
+        "lazer"
+      ],
+      "rulesets": [
+        "all"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Upstream commit 415ddf803b79a04d28770dff451a0a8f82911125; image includes noncommercial game resources; private unauthenticated API only; no replay fidelity claim Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "ZHAO20060708/osu-preview-renderer",
+      "clients": [
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/ZHAO20060708/osu-preview-renderer/blob/main/README.md",
+          "claim": "Containerized headless beatmap preview rendering with a pinned patched lazer build and H264 AAC video output; Upstream commit 415ddf803b79a04d28770dff451a0a8f82911125; image includes noncommercial game resources; private unauthenticated API only; no replay fidelity claim",
+          "level": "documented",
+          "blob_sha": "69b6baf7d41f4eecd7aeb20df482562bf7279e68",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-07-18",
+        "language": "JavaScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "lazerfuse",
+      "name": "lazerfuse",
+      "url": "https://github.com/clack120/lazerfuse",
+      "category": "storage",
+      "kind": "project",
+      "description": "Linux FUSE view of lazer hashed content and Realm metadata as stable-style Songs, Skins and Replays folders",
+      "tags": [
+        "fuse",
+        "realm",
+        "storage",
+        "linux"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "ISC",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Default passthrough is documented read-only; optional symlinks can modify originals; Realm JS 20.2.0 is not a lazer compatibility version Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "clack120/lazerfuse",
+      "clients": [
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/clack120/lazerfuse/blob/main/README.md",
+          "claim": "Linux FUSE view of lazer hashed content and Realm metadata as stable-style Songs, Skins and Replays folders; Default passthrough is documented read-only; optional symlinks can modify originals; Realm JS 20.2.0 is not a lazer compatibility version",
+          "level": "documented",
+          "blob_sha": "fc62fbf2058c216fb74fce6156c86249dcc97d8b",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "ISC",
+        "archived": false,
+        "pushed_at": "2026-09-29",
+        "language": "JavaScript",
         "branch": "main",
         "checked_at": "2026-12-13"
       }
@@ -10489,6 +11152,65 @@
       "repository_metadata": null
     },
     {
+      "id": "ml-osu-data-formatter",
+      "name": "ML-OsuDataFormatter",
+      "url": "https://github.com/dani211e/ML-OsuDataFormatter",
+      "category": "datasets",
+      "kind": "project",
+      "description": "Exports score data from a local osu!lazer Realm database to CSV for a machine learning course project",
+      "tags": [
+        "realm",
+        "csv",
+        "score",
+        "ml"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Brief README only; schema version, field coverage and data rights unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "dani211e/ML-OsuDataFormatter",
+      "clients": [
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/dani211e/ML-OsuDataFormatter/blob/master/README.md",
+          "claim": "Exports score data from a local osu!lazer Realm database to CSV for a machine learning course project; Brief README only; schema version, field coverage and data rights unknown",
+          "level": "documented",
+          "blob_sha": "11e440bd6f41605cd710ce4ef732cb56d6437ccc",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-11-09",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
       "id": "mv-custom-checks",
       "name": "Mapset Verifier custom checks",
       "url": "https://github.com/Naxesss/MapsetVerifier/blob/main/docs/CUSTOM_CHECKS.md",
@@ -10799,6 +11521,132 @@
         "license": "AGPL-3.0",
         "archived": false,
         "pushed_at": "2026-11-30",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "o3c-tapscope",
+      "name": "O3C Tapscope",
+      "url": "https://github.com/trytodupe/o3c-tapscope",
+      "category": "input",
+      "kind": "project",
+      "description": "Records SayoDevice O3C Hall-sensor depth and host key events on a common clock and aligns the capture with osu! replays",
+      "tags": [
+        "sayodevice",
+        "o3c",
+        "hall-effect",
+        "rapid-trigger",
+        "replay",
+        "input",
+        "latency"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [
+        {
+          "type": "related-to",
+          "target": "replayviewer-js"
+        }
+      ],
+      "limitations": "Windows only; author reports read-only polling and approximate sampling rate; no independent hardware timing verification; offline measurement, not gameplay assistance Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "trytodupe/o3c-tapscope",
+      "clients": [
+        "stable",
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/trytodupe/o3c-tapscope/blob/main/README.md",
+          "claim": "Records SayoDevice O3C Hall-sensor depth and host key events on a common clock and aligns the capture with osu! replays; Windows only; author reports read-only polling and approximate sampling rate; no independent hardware timing verification; offline measurement, not gameplay assistance",
+          "level": "documented",
+          "blob_sha": "7984dafd6c229b61fcfb89b378d534b98ea29d5b",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-10-08",
+        "language": "JavaScript",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "official-difficulty-server",
+      "name": "osu-difficulty-calculator",
+      "url": "https://github.com/ppy/osu-difficulty-calculator",
+      "category": "difficulty",
+      "kind": "project",
+      "description": "Official osu! difficulty calculation server with backend integration",
+      "tags": [
+        "difficulty",
+        "server",
+        "official"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Master tracks ongoing development; matching live values requires checking the separately published deployment versions Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "ppy/osu-difficulty-calculator",
+      "clients": [
+        "agnostic"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu-difficulty-calculator/blob/master/README.md",
+          "claim": "Official osu! difficulty calculation server with backend integration; Master tracks ongoing development; matching live values requires checking the separately published deployment versions",
+          "level": "documented",
+          "blob_sha": "2caad36ce1fb403af37260f273704049f88f54db",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-11-24",
         "language": "C#",
         "branch": "master",
         "checked_at": "2026-12-13"
@@ -12129,6 +12977,72 @@
         "archived": false,
         "pushed_at": "2026-12-03",
         "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "osu-oracle",
+      "name": "osu!oracle",
+      "url": "https://github.com/token03/osu_oracle",
+      "category": "ml",
+      "kind": "model",
+      "description": "Beatmap classifier for aim, alternate, tech and stream patterns using collection and tournament pool labels",
+      "tags": [
+        "classification",
+        "beatmap",
+        "skill",
+        "aim",
+        "streams",
+        "tech"
+      ],
+      "rulesets": [
+        "std"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [
+        {
+          "type": "related-to",
+          "target": "bobert"
+        }
+      ],
+      "limitations": "Archived; trained principally on roughly 5 to 9 star maps; label noise and out-of-range degradation documented; standard only; model weights and data terms unknown Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "token03/osu_oracle",
+      "clients": [
+        "agnostic"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/token03/osu_oracle/blob/main/README.md",
+          "claim": "Beatmap classifier for aim, alternate, tech and stream patterns using collection and tournament pool labels; Archived; trained principally on roughly 5 to 9 star maps; label noise and out-of-range degradation documented; standard only; model weights and data terms unknown",
+          "level": "documented",
+          "blob_sha": "25fa3a256d83d5a58fd923dc0606756754c3d853",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": true,
+        "pushed_at": "2023-07-13",
+        "language": "Python",
         "branch": "main",
         "checked_at": "2026-12-13"
       }
@@ -14144,6 +15058,67 @@
       }
     },
     {
+      "id": "perfcho-pp",
+      "name": "perfcho.pp",
+      "url": "https://github.com/TrueRou/perfcho.pp",
+      "category": "difficulty",
+      "kind": "project",
+      "description": "HTTP difficulty and PP calculator using pinned official lazer ruleset packages with mod settings and classic score migration",
+      "tags": [
+        "difficulty",
+        "pp",
+        "http",
+        "mod-settings",
+        "classic"
+      ],
+      "rulesets": [
+        "all"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README specifies 2026.702.1 packages and four standard rulesets; official implementation is referenced, not independent parity evidence Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "TrueRou/perfcho.pp",
+      "clients": [
+        "lazer",
+        "stable"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/TrueRou/perfcho.pp/blob/master/README.md",
+          "claim": "HTTP difficulty and PP calculator using pinned official lazer ruleset packages with mod settings and classic score migration; README specifies 2026.702.1 packages and four standard rulesets; official implementation is referenced, not independent parity evidence",
+          "level": "documented",
+          "blob_sha": "ea3dcf57347db846cf853748b14342b46c209c20",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-08-13",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
       "id": "perfetto",
       "name": "Perfetto Clock Sync",
       "url": "https://perfetto.dev/docs/concepts/clock-sync",
@@ -14320,6 +15295,128 @@
         }
       ],
       "repository_metadata": null
+    },
+    {
+      "id": "pinkysmile-osureplay-parser",
+      "name": "osureplay-parser (PinkySmile)",
+      "url": "https://github.com/PinkySmile/osureplay-parser",
+      "category": "parsing",
+      "kind": "library",
+      "description": "C library for parsing osu! replays",
+      "tags": [
+        "c",
+        "replay",
+        "parser",
+        "osr"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "One-line README; concrete parser behavior and client format support unverified Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "PinkySmile/osureplay-parser",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/PinkySmile/osureplay-parser/blob/master/README.md",
+          "claim": "C library for parsing osu! replays; One-line README; concrete parser behavior and client format support unverified",
+          "level": "documented",
+          "blob_sha": "3f3b2942d51a59f4869cbc304e6b3de31146f8f1",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2020-05-20",
+        "language": "C",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "pmosu-fork",
+      "name": "pmosu (MOsu fork)",
+      "url": "https://github.com/HanTongo/pmosu",
+      "category": "practice",
+      "kind": "project",
+      "description": "Fork of discontinued MOsu practice ruleset with local practice features",
+      "tags": [
+        "practice",
+        "ruleset",
+        "fork"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "GPL-3.0",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "discontinued",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [
+        {
+          "type": "fork-of",
+          "target": "lead-p-720-mosu"
+        }
+      ],
+      "limitations": "Upstream author reports client blocking and discontinues project; fork support unknown; do not use in connected clients or circumvent restrictions Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "HanTongo/pmosu",
+      "clients": [
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/HanTongo/pmosu/blob/master/README.md",
+          "claim": "Fork of discontinued MOsu practice ruleset with local practice features; Upstream author reports client blocking and discontinues project; fork support unknown; do not use in connected clients or circumvent restrictions",
+          "level": "documented",
+          "blob_sha": "5ba4d1bbc25d6efe6906d6c856c2555ba184828d",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-10-05",
+        "language": null,
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "pool-compliance-api",
@@ -14700,6 +15797,66 @@
         }
       ],
       "repository_metadata": null
+    },
+    {
+      "id": "replay-anonymizer",
+      "name": "Replay Anonymizer",
+      "url": "https://github.com/srryabouthemess/ReplayAnonymizer",
+      "category": "replay",
+      "kind": "project",
+      "description": "Batch anonymizes stable and lazer OSR files including identifiers in lazer score information while preserving gameplay frames by default",
+      "tags": [
+        "replay",
+        "privacy",
+        "anonymization",
+        "osr"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Windows WPF; output copies only; de-identification completeness not audited; use offline copies, never submit altered replays Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "srryabouthemess/ReplayAnonymizer",
+      "clients": [
+        "stable",
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/srryabouthemess/ReplayAnonymizer/blob/main/README.md",
+          "claim": "Batch anonymizes stable and lazer OSR files including identifiers in lazer score information while preserving gameplay frames by default; Windows WPF; output copies only; de-identification completeness not audited; use offline copies, never submit altered replays",
+          "level": "documented",
+          "blob_sha": "40c8c2840f494cb0c12c7678f9b450cc7acf4e79",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-09-01",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "replay-predictor",
@@ -16055,6 +17212,66 @@
         }
       ],
       "repository_metadata": null
+    },
+    {
+      "id": "sobe-editor",
+      "name": "sobe",
+      "url": "https://github.com/sorangan1/sobe",
+      "category": "mapping",
+      "kind": "project",
+      "description": "Standalone osu.Framework beatmap editor with direct read and write of the lazer Realm library",
+      "tags": [
+        "editor",
+        "realm",
+        "mapping",
+        "hitsound",
+        "timing"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Author describes AI-assisted development; database mutation requires backup and disposable test data; unsigned builds; Windows macOS Linux listed Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "sorangan1/sobe",
+      "clients": [
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/sorangan1/sobe/blob/main/README.md",
+          "claim": "Standalone osu.Framework beatmap editor with direct read and write of the lazer Realm library; Author describes AI-assisted development; database mutation requires backup and disposable test data; unsigned builds; Windows macOS Linux listed",
+          "level": "documented",
+          "blob_sha": "5fc05f098a54fb207e46378eac60a6e7030d84e2",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-07-04",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "spectator-server",
@@ -17514,6 +18731,128 @@
         }
       ],
       "repository_metadata": null
+    },
+    {
+      "id": "vibrio-core",
+      "name": "vibrio",
+      "url": "https://github.com/notjagan/vibrio",
+      "category": "sdk",
+      "kind": "library",
+      "description": "Exposes an API for internal osu!lazer functionality including performance point calculation",
+      "tags": [
+        "lazer",
+        "pp",
+        "api"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README does not establish the supported lazer version or complete API surface Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "notjagan/vibrio",
+      "clients": [
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/notjagan/vibrio/blob/master/README.md",
+          "claim": "Exposes an API for internal osu!lazer functionality including performance point calculation; README does not establish the supported lazer version or complete API surface",
+          "level": "documented",
+          "blob_sha": "94a66f0e9aed4109408e1cd42bc748da2db21a84",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2023-12-12",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "vibrio-python",
+      "name": "vibrio-python",
+      "url": "https://github.com/notjagan/vibrio-python",
+      "category": "sdk",
+      "kind": "library",
+      "description": "Python bindings to vibrio for access to lazer functionality",
+      "tags": [
+        "python",
+        "bindings",
+        "lazer",
+        "api"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "MIT",
+        "weights": "not-applicable",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "not-archived",
+      "verification": "documented",
+      "last_verified": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "curated": true,
+      "aliases": [],
+      "parent": null,
+      "relations": [
+        {
+          "type": "binds",
+          "target": "vibrio-core"
+        }
+      ],
+      "limitations": "Python 3.9+; README states package publishing on Linux macOS Windows, some platforms untested; exact binding coverage unverified Independent execution and current version compatibility not tested; code license is a README statement or GitHub detection, not a legal review.",
+      "origins": [
+        "review:triage-2026-12-13"
+      ],
+      "repository": "notjagan/vibrio-python",
+      "clients": [
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/notjagan/vibrio-python/blob/master/README.md",
+          "claim": "Python bindings to vibrio for access to lazer functionality; Python 3.9+; README states package publishing on Linux macOS Windows, some platforms untested; exact binding coverage unverified",
+          "level": "documented",
+          "blob_sha": "864fd79b9ff2c5eea0a0d86cfd4dd4189d96ff02",
+          "locator": "README.md",
+          "checked_at": "2026-12-13",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2024-02-26",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-13"
+      }
     },
     {
       "id": "waterloo-input",

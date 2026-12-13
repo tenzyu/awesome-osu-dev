@@ -1,0 +1,65 @@
+{
+  "id": "gh-78b7d6175b91beb143ff",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "845819385",
+  "path": "IceDynamix/CollectionDowngrader",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": "gh-cf9dbefc809d8d953b12",
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7091bc92d24b20576d116c3f"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7091bc92d24b20576d116c3f"
+    },
+    "created_at": {
+      "value": "2024-08-22T01:43:32Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7091bc92d24b20576d116c3f"
+    },
+    "pushed_at": {
+      "value": "2024-08-22T01:44:26Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7091bc92d24b20576d116c3f"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7091bc92d24b20576d116c3f"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7091bc92d24b20576d116c3f"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7091bc92d24b20576d116c3f"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/IceDynamix/CollectionDowngrader",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}
