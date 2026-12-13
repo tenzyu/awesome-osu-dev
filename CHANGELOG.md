@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Hosted catalog and maintenance review PRs exercised in PRs #7 and #8; current
+  counts live in the generated coverage report.
+- Added bounded public evidence preparation to maintenance, with review
+  checkpoints and no raw README publication. Semantic admission remains reviewed.
+- Shared local/CI verification gate, Nix browser environment and current-status
+  documentation. Historical release reports remain dated evidence.
+
 ## 1.0.0-rc.2
 
 - Public GitHub operations: durable rolling discovery checkpoints, read-only daily review artifact, opt-in review PR and validated Pages deployment. No default-branch auto-merge.

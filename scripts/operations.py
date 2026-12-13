@@ -6,7 +6,8 @@ import json
 from pathlib import Path
 
 from registry import ROOT, Registry, digest, read, write, now
-from maintenance import GitHub, discover, refresh
+from maintenance import GitHub, discover, refresh, load_candidates
+from triage import prepare_public
 
 FIRST_DAY = dt.date(2008, 1, 1)
 OVERLAP_DAYS = 7
@@ -54,7 +55,7 @@ def choose_window(root, queries, end):
     return state, active
 
 
-def cycle(reg, discovery_api, refresh_api, end, at=None):
+def cycle(reg, discovery_api, refresh_api, end, at=None, triage_api=None):
     state, active = choose_window(reg.root, read(reg.root/'discovery/queries.json')['queries'], end)
     write(reg.root/'discovery/rolling.json', state)
     result = None
@@ -73,8 +74,21 @@ def cycle(reg, discovery_api, refresh_api, end, at=None):
     if active:
         log=read(reg.root/active['checkpoint'])
         success += sum(r.get('status')==200 and bool(r.get('receipt')) for r in log['receipts'][before:])
+    triage = None
+    requests = {'discovery': discovery_api.used, 'refresh': refresh_api.used}
+    if triage_api is not None:
+        if discovery_api.blocked or refresh_api.blocked:
+            # The same credential/transport is shared. Do not try a fresh client
+            # to work around a rate limit, authorization or transport failure.
+            triage = {'skipped': 'earlier-api-blocked', 'attempted': 0,
+                      'prepared_this_run': 0, 'requests': 0}
+        else:
+            triage = prepare_public(reg.root, load_candidates(reg.root), triage_api,
+                                    limit=triage_api.remaining // 3, at=at)
+        requests['triage'] = triage_api.used
+        success += triage['prepared_this_run']
     return {'observed_at': at or now(), 'discovery': result, 'refresh': counts,
-            'requests': {'discovery': discovery_api.used, 'refresh': refresh_api.used},
+            'triage': triage, 'requests': requests,
             'successful_observations': success,
             'coverage': 'Bounded windows; censored partitions and unresolved candidates are not coverage.'}
 
@@ -84,11 +98,15 @@ def main():
     p.add_argument('--end', default=str(dt.datetime.now(dt.timezone.utc).date()-dt.timedelta(days=1)))
     p.add_argument('--discovery-budget', type=int, default=15)
     p.add_argument('--refresh-budget', type=int, default=300)
+    p.add_argument('--triage-budget', type=int, default=150, help='0 disables public evidence preparation')
     p.add_argument('--report', type=Path, required=True)
     a=p.parse_args()
     if not (1<=a.discovery_budget<=100 and 1<=a.refresh_budget<=900):
         p.error('budgets: discovery 1..100, refresh 1..900')
-    result=cycle(Registry(), GitHub(a.discovery_budget), GitHub(a.refresh_budget), a.end)
+    if a.triage_budget != 0 and not 3 <= a.triage_budget <= 150:
+        p.error('triage budget must be 0 or 3..150')
+    result=cycle(Registry(), GitHub(a.discovery_budget), GitHub(a.refresh_budget), a.end,
+                 triage_api=GitHub(a.triage_budget) if a.triage_budget else None)
     write(a.report, result)
     print(json.dumps(result,indent=2))
     return 0 if result['successful_observations'] else 2

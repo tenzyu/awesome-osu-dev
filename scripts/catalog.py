@@ -142,8 +142,8 @@ def markdown_readme(t, entries):
     out = ['# Awesome Osu! Developer and Research Resources [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)', '',
            '> Curated resources for developing and studying the osu! ecosystem, with an emphasis on reusable implementations and offline research.', '',
            f'{len(curated)} selected resources across {len(sections)} categories. See the [complete discovery catalog](docs/catalog.md), [machine-readable index](docs/catalog-index.json), [coverage and evidence policy](docs/coverage.md), and [index usage examples](docs/usage.md).', '',
-           f'**Registry { (ROOT / "VERSION").read_text().strip() }.** Open the generated `site/catalog.html` directly in a browser (offline), or serve [the static catalog](site/index.html) with `python -m http.server 8000 --bind 127.0.0.1` (then open `http://127.0.0.1:8000/site/`), or `node scripts/osu-index.mjs search replay`. See [public repository operations](docs/operations.md), [quality gates](docs/research/release-validation-rc2.md) and the [architecture RFC](docs/architecture/registry-v3.md). Not a certified census or LLM-verified release.', '',
-           'Quick start: `python -m pip install -r requirements-dev.txt`, `python scripts/catalog.py check`, `node scripts/osu-index.mjs coverage`. To update: `python scripts/maintenance.py discover --budget 20` and `python scripts/maintenance.py refresh --budget 60`, review the candidate ledger, then `python scripts/catalog.py build` and `python scripts/catalog.py check`. See the usage guide linked above for exact query plans, test commands and network limitations.', '',
+           f'**Registry { (ROOT / "VERSION").read_text().strip() }.** Open the [public catalog](https://tenzyu.github.io/awesome-osu-dev/), or the generated `site/catalog.html` directly in a browser (offline). Agents can query `node scripts/osu-index.mjs search replay`. See [public repository operations](docs/operations.md), [current quality status](docs/status.md) and the [architecture RFC](docs/architecture/registry-v3.md). Not a certified census or LLM-verified release.', '',
+           'Development: `nix develop` (or use the pinned Python requirements and Node 22), then `python scripts/verify.py`. Scheduled [Registry maintenance](https://github.com/tenzyu/awesome-osu-dev/actions/workflows/maintenance.yml) prepares bounded updates for review. See [candidate triage](docs/triage.md) for evidence-backed admission.', '',
            'Selection means documented technical relevance, not independent execution, endorsement, maintenance assurance, or permission to reuse. Experimental and historical entries are explicitly marked. Use alternative clients and input experiments only in isolated offline environments; broadcasting integrations must not give competitive assistance.', '', '## Contents', '']
     out += [f'- [{n}](#{anchor(n)})' for _,n in sections] + ['']
     for k,n in sections:
@@ -214,7 +214,11 @@ def offline_html(root,snap):
     return template
 
 def projections(t, entries, root=ROOT):
+    from maintenance import load_candidates
+    from triage import load_public, public_counts
     reg=Registry(root);snap=reg.snapshot();cov=snap['coverage']
+    candidates=load_candidates(root)
+    triage_counts=public_counts(candidates,load_public(root,candidates))
     # One self-contained query snapshot; compatibility JSON is generated only, never edited.
     readme=markdown_readme(t,entries)
     md=markdown_catalog(t,entries)
@@ -224,6 +228,7 @@ def projections(t, entries, root=ROOT):
     extra += ['',f"Freshness evaluated at the stored snapshot cutoff `{quality['as_of']}` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.",'','| Field | Fresh | Stale | Unknown |','| --- | ---: | ---: | ---: |']
     extra += [f"| {k} | {v['fresh']} | {v['stale']} | {v['unknown']} |" for k,v in quality['fields'].items()]
     extra += ['', 'Candidate decision states: `'+json.dumps(cov['candidate_states'],sort_keys=True)+'`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.','']
+    extra += ['Pending candidate evidence preparation: '+json.dumps(triage_counts,sort_keys=True)+'. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).','']
     out={'README.md':readme,'docs/catalog.md':md,'docs/catalog-index.json':json.dumps({'schema_version':1,'taxonomy':t,'records':sorted(entries,key=lambda x:x['id'])},ensure_ascii=False,indent=2)+'\n','docs/coverage.md':coverage(t,entries,root)+'\n'.join(extra),'site/data.json':dumps(snap),'site/catalog.html':offline_html(root,snap)}
     assets={str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((root/'site').glob('*')) if p.is_file() and p.name not in {'data.json','manifest.json','catalog.html'}}
     assets.update({k:hashlib.sha256(v.encode()).hexdigest() for k,v in out.items()})

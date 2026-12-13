@@ -4,9 +4,9 @@
 
 178 selected resources across 25 categories. See the [complete discovery catalog](docs/catalog.md), [machine-readable index](docs/catalog-index.json), [coverage and evidence policy](docs/coverage.md), and [index usage examples](docs/usage.md).
 
-**Registry 1.0.0-rc.2.** Open the generated `site/catalog.html` directly in a browser (offline), or serve [the static catalog](site/index.html) with `python -m http.server 8000 --bind 127.0.0.1` (then open `http://127.0.0.1:8000/site/`), or `node scripts/osu-index.mjs search replay`. See [public repository operations](docs/operations.md), [quality gates](docs/research/release-validation-rc2.md) and the [architecture RFC](docs/architecture/registry-v3.md). Not a certified census or LLM-verified release.
+**Registry 1.0.0-rc.2.** Open the [public catalog](https://tenzyu.github.io/awesome-osu-dev/), or the generated `site/catalog.html` directly in a browser (offline). Agents can query `node scripts/osu-index.mjs search replay`. See [public repository operations](docs/operations.md), [current quality status](docs/status.md) and the [architecture RFC](docs/architecture/registry-v3.md). Not a certified census or LLM-verified release.
 
-Quick start: `python -m pip install -r requirements-dev.txt`, `python scripts/catalog.py check`, `node scripts/osu-index.mjs coverage`. To update: `python scripts/maintenance.py discover --budget 20` and `python scripts/maintenance.py refresh --budget 60`, review the candidate ledger, then `python scripts/catalog.py build` and `python scripts/catalog.py check`. See the usage guide linked above for exact query plans, test commands and network limitations.
+Development: `nix develop` (or use the pinned Python requirements and Node 22), then `python scripts/verify.py`. Scheduled [Registry maintenance](https://github.com/tenzyu/awesome-osu-dev/actions/workflows/maintenance.yml) prepares bounded updates for review. See [candidate triage](docs/triage.md) for evidence-backed admission.
 
 Selection means documented technical relevance, not independent execution, endorsement, maintenance assurance, or permission to reuse. Experimental and historical entries are explicitly marked. Use alternative clients and input experiments only in isolated offline environments; broadcasting integrations must not give competitive assistance.
 

@@ -27,6 +27,12 @@ not a proof of global nonexistence or an execution endorsement.
 
 Canonical data: `registry/`, reviewed discoveries: `discovery/`. README, site JSON,
 manifest, HTML and `docs/catalog*.{md,json}` are generated. Follow CONTRIBUTING.
+Start with [current status](docs/status.md), [operations](docs/operations.md) and
+[triage](docs/triage.md). Use `python scripts/triage.py ready` to select scheduled preparation receipts, inspect pinned
+primary sources, and batch evidence-backed admission. Do not ask the maintainer
+to run routine collection when authorized tools can perform it. Keep raw review
+packets out of public commits and artifacts. Run `python scripts/verify.py`
+before proposing a change; update the generator rather than generated README.
 Do not execute indexed source code, expose credentials, or contribute externally
 without the maintainer's authorization. No third-party code or assets are granted
 CC0 merely by inclusion in this registry. Formal independent LLM QA is outstanding.

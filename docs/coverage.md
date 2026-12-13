@@ -202,3 +202,5 @@ Freshness evaluated at the stored snapshot cutoff `2026-12-13T13:37:26Z` (not a 
 | default_branch_commit_at | 102 | 0 | 138 |
 
 Candidate decision states: `{"accepted": 96, "rejected": 6, "unresolved": 1066}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
+
+Pending candidate evidence preparation: {"prepared": 8, "unattempted": 1058, "unresolved": 0}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).

@@ -3,6 +3,26 @@
 Discovery search hits are not products or compatibility assertions. The queue
 orders every unresolved candidate by explicit focus terms, technical keywords,
 then name and provider ID. It does not reject anything based on stars or rank.
+## Scheduled preparation
+
+Registry maintenance prepares up to 50 candidates per run (150 requests), using
+unattempted candidates before retrying oldest failures. The reviewed patch
+persists only public identity-keyed source pointers, content digests, timestamps,
+request statuses and controlled failure reasons in
+`discovery/triage-preparation.json`. No raw README or arbitrary API error text
+is stored or uploaded. Prepared pointers remain tied to their captured commit;
+recheck current source before making current-version claims. The generated
+[coverage report](coverage.md) counts preparation among unresolved candidates.
+If a review PR has not been merged, the next run may repeat work from the last
+merged checkpoint. Preparation is not admission or LLM classification.
+
+List ready-to-review candidates with `python scripts/triage.py ready --limit 20`;
+focus terms are optional. The output includes the pinned source pointer and
+integrity receipt, not raw README bytes. Fetch and inspect that source before
+creating admission decisions.
+
+## Local review fallback
+
 For example:
 
 ```sh
