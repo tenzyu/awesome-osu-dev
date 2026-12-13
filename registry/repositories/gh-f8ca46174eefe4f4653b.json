@@ -42,6 +42,24 @@
       "value": "2022-01-27T12:36:47Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-1d0320cd4c855eadf98e6cd1"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "1.5.0",
+        "published_at": "2024-02-29T17:33:28Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-dfe6050fc2b107bbc093a16f"
+    },
+    "default_branch_head": {
+      "value": "1cda8ab98ebd3edde70ba6a4597ac4b4a0667fa3",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-28b49957fafc86587602c0ac"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-07-13T00:16:44Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-28b49957fafc86587602c0ac"
     }
   },
   "attempts": {
@@ -59,6 +77,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Hiviexd/MVTaikoChecks/releases/latest",
+      "etag": "\"4d31551861e5f5a3eaeb5826e75858e7399091422e28a5c9a1a4544227d00146\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Hiviexd/MVTaikoChecks/commits/master",
+      "etag": "\"477abd099fe5f17ddc654ed9dd7327fe1b30edcdd2ee18531b4169821a65d9e5\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

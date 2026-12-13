@@ -55,6 +55,16 @@
       },
       "observed_at": "2026-12-13",
       "receipt": "ev-6c89db95f3fdcb1eafa3031b"
+    },
+    "default_branch_head": {
+      "value": "ebf3d22b36e535133ff026feded2c3730df1500d",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a8526284aa17884e476764af"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-12T14:38:32Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a8526284aa17884e476764af"
     }
   },
   "attempts": {
@@ -83,6 +93,17 @@
       "detail": null,
       "fields": [
         "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/tosuapp/tosu/commits/master",
+      "etag": "\"d5b045847ce976518dbf4073b8f4f17a5e28bb9b496ef8bc5e2ae81d5d467489\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-166b6736cf8650405ecbb65e"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-166b6736cf8650405ecbb65e"
+    },
+    "created_at": {
+      "value": "2019-08-09T17:23:41Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-166b6736cf8650405ecbb65e"
+    },
+    "pushed_at": {
+      "value": "2020-12-22T14:26:50Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-166b6736cf8650405ecbb65e"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-166b6736cf8650405ecbb65e"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-166b6736cf8650405ecbb65e"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-166b6736cf8650405ecbb65e"
+    },
+    "default_branch_head": {
+      "value": "70c7a85da68e2c95b943d43a2b222c5e77bf0216",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-294b7a0dd200a72a869cb4fd"
+    },
+    "default_branch_commit_at": {
+      "value": "2020-12-22T14:26:49Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-294b7a0dd200a72a869cb4fd"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/cmyui/osu-replay-parser",
+      "etag": "\"a66202f2ceae4ed7d568d57fef35fe1ca0839e0ae7b59511a8698a25346c69a9\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/cmyui/osu-replay-parser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/cmyui/osu-replay-parser/commits/master",
+      "etag": "\"ed8d728722caddfe09624f8f7431d842ccf3a5086d7d965e3709ee568443f7ad\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

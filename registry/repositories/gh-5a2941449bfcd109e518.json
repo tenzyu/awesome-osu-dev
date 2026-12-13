@@ -42,6 +42,24 @@
       "value": "master",
       "observed_at": "2026-12-13",
       "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.3.0",
+        "published_at": "2026-09-30T17:23:05Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a1dc9e871efc9a7c9fe0de9f"
+    },
+    "default_branch_head": {
+      "value": "d3b2bf6c080783c5d4d9d6556da215b78d88e980",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-463aa290823f9f77f882990f"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-09-30T17:05:12Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-463aa290823f9f77f882990f"
     }
   },
   "attempts": {
@@ -59,6 +77,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Piotrekol/CollectionManager/releases/latest",
+      "etag": "\"ad676ffa6457f38fd8b185a3d2531e5ef1a40597c16208933a0835d39b9d4cd1\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Piotrekol/CollectionManager/commits/master",
+      "etag": "\"b8b395c730d770cc8d7bbb00c4a60d9c1d845b0881d2f0339658c72019bacf61\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

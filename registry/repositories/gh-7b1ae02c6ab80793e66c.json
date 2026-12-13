@@ -47,6 +47,16 @@
       "value": "2023-12-08T16:44:33Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+    },
+    "default_branch_head": {
+      "value": "5a9af8abd7808a4045858653ac7225bd3ac506d2",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-de77369e2174673345b0458a"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-04-07T11:46:02Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-de77369e2174673345b0458a"
     }
   },
   "attempts": {
@@ -65,6 +75,17 @@
       "etag": null,
       "detail": "No retrievable latest release; not proof of no releases",
       "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/MaxOhn/rosu-map/commits/main",
+      "etag": "\"d338fe7ed96a08f8cf48b78415bbc6855ec016165bd3398879c86707e99d8483\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
     }
   }
 }

@@ -42,6 +42,16 @@
       "value": "main",
       "observed_at": "2026-12-13",
       "receipt": "ev-0a01e8f084b820bd8f437fe6"
+    },
+    "default_branch_head": {
+      "value": "07a2dfe50991aa6bf4e87f796d9c97e27c73c191",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-d9dc0512efa828b8a04999e5"
+    },
+    "default_branch_commit_at": {
+      "value": "2022-05-10T13:44:08Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-d9dc0512efa828b8a04999e5"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/tmokenc/osu-linux-launcher/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/tmokenc/osu-linux-launcher/commits/main",
+      "etag": "\"5ddbe75fc91bdff22f0240ce069b1f8d0517c2732dba6e5744b63747ba44ca8b\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

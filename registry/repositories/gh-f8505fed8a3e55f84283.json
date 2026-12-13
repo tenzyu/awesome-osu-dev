@@ -42,6 +42,16 @@
       "value": "GPL-3.0",
       "observed_at": "2026-12-13",
       "receipt": "ev-4e8121d67506b070fa9d0aa1"
+    },
+    "default_branch_head": {
+      "value": "2df91468c545dbc1dfe01951e6f9f8d8b991f45d",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-b09d8f2730cbd44f2fb1ed19"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-05T17:28:20Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-b09d8f2730cbd44f2fb1ed19"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "forks",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/HanTongo/pmosu/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/HanTongo/pmosu/commits/master",
+      "etag": "\"65f0dab4e11881d37ee57ce99c2a2cbe34815a212bb8b465b70961244f265c7b\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

@@ -2,11 +2,87 @@
   "id": "gh-d80bd08339acf187f0bc",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1240200562",
   "path": "osu-community-tournaments/osu-api-proxy",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 4,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-23b176fa81d23d3b878ad604"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-23b176fa81d23d3b878ad604"
+    },
+    "created_at": {
+      "value": "2026-05-15T21:48:37Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-23b176fa81d23d3b878ad604"
+    },
+    "pushed_at": {
+      "value": "2026-05-15T23:42:51Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-23b176fa81d23d3b878ad604"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-23b176fa81d23d3b878ad604"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-23b176fa81d23d3b878ad604"
+    },
+    "default_branch_head": {
+      "value": "81af72743ad207484fb38b3ab6362b307598a0d2",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3a40fdb5045b8446f12afb59"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-05-15T23:42:34Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3a40fdb5045b8446f12afb59"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/osu-community-tournaments/osu-api-proxy",
+      "etag": "\"ec4042c636795c0af93e119a94f20f1cdecae1543e0cf2b6743522d486ef14c8\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/osu-community-tournaments/osu-api-proxy/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/osu-community-tournaments/osu-api-proxy/commits/master",
+      "etag": "\"922d9308fa4284400cccdd8b528ef1f4d3e8e9f9db93965e0911006aaa9a390b\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

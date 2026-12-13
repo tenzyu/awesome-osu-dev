@@ -42,6 +42,24 @@
       "value": "master",
       "observed_at": "2026-12-13",
       "receipt": "ev-d6196fbb075b814247eebec8"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "2026.1203.0",
+        "published_at": "2026-12-03T05:47:25Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-36aa90efab7e245a92a118a0"
+    },
+    "default_branch_head": {
+      "value": "d59e825576c8458869f6d936f488916006f4cce8",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-dc0c3e4343da6e5997ed5d1e"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-04T13:27:36Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-dc0c3e4343da6e5997ed5d1e"
     }
   },
   "attempts": {
@@ -59,6 +77,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/ppy/osu-resources/releases/latest",
+      "etag": "\"521b4f8b2a2b69ab30e7b8fa0556919e096aa355948ed6dfef5b7c8ae242fd7f\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/ppy/osu-resources/commits/master",
+      "etag": "\"e6bdd0a2fb472e480a5758017c537a0615aa9ef9e4441d13ac57e32e7c2a2cc1\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

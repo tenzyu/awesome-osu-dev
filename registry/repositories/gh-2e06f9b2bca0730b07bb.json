@@ -42,6 +42,24 @@
       "value": "master",
       "observed_at": "2026-12-13",
       "receipt": "ev-eede222223292fb44688db42"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.5.0-beta",
+        "published_at": "2025-05-30T15:49:04Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-18ecdc8ddebced4fed8a15c9"
+    },
+    "default_branch_head": {
+      "value": "da50e8c74d87b9a00bc5941877348620fd9285bc",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7f093b1dd401592aa67706dd"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-07-02T19:04:37Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7f093b1dd401592aa67706dd"
     }
   },
   "attempts": {
@@ -59,6 +77,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/teamkongehund/Tempora/releases/latest",
+      "etag": "\"58cec6a99d2f030eb6298878bff4c30082f85107bc585a52507415eab181c39c\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/teamkongehund/Tempora/commits/master",
+      "etag": "\"030494cc20ed423cf13e5a327c4166636daf9ce4654f4be7c536a0e63f4a4881\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

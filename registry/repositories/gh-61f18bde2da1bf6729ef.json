@@ -42,6 +42,16 @@
       "value": "main",
       "observed_at": "2026-12-13",
       "receipt": "ev-464073a9cbe0076f7576f13e"
+    },
+    "default_branch_head": {
+      "value": "329f4ac3c05cbbee3e5ed4a7bdda5a60ad74254a",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-4ab6beb24cef524469aeacab"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-10-06T19:38:11Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-4ab6beb24cef524469aeacab"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/ziyunliu4444/osu2mir/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/ziyunliu4444/osu2mir/commits/main",
+      "etag": "\"a957b7149d95403f5b0bc3f37433e232fa182d787873bc1bc7b582741b947392\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

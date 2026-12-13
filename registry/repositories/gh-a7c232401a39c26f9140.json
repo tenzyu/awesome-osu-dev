@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-953e138e1139fd4caeeb21b2"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.0.2",
+        "published_at": "2024-10-30T22:37:54Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f439f24c639bd020acbe3f69"
+    },
+    "default_branch_head": {
+      "value": "e3a7b8248a32e3ab37bc1f1f9c53879255b14f2e",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7a869f18c1c64dce9687d840"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-10-30T22:35:01Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7a869f18c1c64dce9687d840"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Wieku/rplpa/releases/latest",
+      "etag": "\"b74ad0fb005f14c4d3139067e9eb9a365664c8bde8516db4bf8b302a5eafc631\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Wieku/rplpa/commits/master",
+      "etag": "\"13b5849904ef5f0bca0d9ee33936724bcafee3874f19b52f81879bd4fa2f1c86\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

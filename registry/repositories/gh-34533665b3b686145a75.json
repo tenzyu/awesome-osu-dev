@@ -47,6 +47,24 @@
       "value": "2024-05-22T16:17:47Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-82a5572a0be2a9d13860e853"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v32.0.0",
+        "published_at": "2026-05-23T18:04:23Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-4ba53c443c2f619b88c7177d"
+    },
+    "default_branch_head": {
+      "value": "d31a634710945d74eb8efb72d54c0ea85a6d60c2",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-85b4595dccb743d59bda7c12"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-13T22:30:27Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-85b4595dccb743d59bda7c12"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/OliBomby/Mapperatorinator/releases/latest",
+      "etag": "\"7bd4ea7e65ce0790f54bb0ec82ca4f21dcd9693ef1a78f4bdc8b20ed993c1d36\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/OliBomby/Mapperatorinator/commits/main",
+      "etag": "\"2724e0076f38007bef525d1f5caac67a2ac17c65679a911b5091a80c08fcb63b\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

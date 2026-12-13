@@ -42,6 +42,16 @@
       "value": "main",
       "observed_at": "2026-12-13",
       "receipt": "ev-f4734fd0913f4a3f6d18744c"
+    },
+    "default_branch_head": {
+      "value": "182740288e53b62525f1d58b3ba029338887922d",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3fec841438fa103c3316c19a"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-01-25T19:45:07Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3fec841438fa103c3316c19a"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/notsoli/echosu/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/notsoli/echosu/commits/main",
+      "etag": "\"1d744b0db21470f00b54677a15c9fda91052a90adf16da2fc7d553200b575837\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

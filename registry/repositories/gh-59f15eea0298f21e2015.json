@@ -42,6 +42,16 @@
       "value": "main",
       "observed_at": "2026-12-13",
       "receipt": "ev-1d6d369f8231cb4a29706815"
+    },
+    "default_branch_head": {
+      "value": "3847dc369ddb68856218f4a60b3602d1d4e5a915",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1a318ac539fa3e7351f85af9"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-09-11T02:34:04Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1a318ac539fa3e7351f85af9"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Ameobea/osu-beatmap-atlas/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Ameobea/osu-beatmap-atlas/commits/main",
+      "etag": "\"4a2172624c087ef402229e19782a8294260e441bd2acb49fef261125550b4529\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

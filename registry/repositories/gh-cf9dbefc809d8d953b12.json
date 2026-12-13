@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-a51036e6757b95ab5076dac8"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.1.6",
+        "published_at": "2024-05-19T10:09:40Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1ce60e78fac60e25df501a94"
+    },
+    "default_branch_head": {
+      "value": "a9b49fca8ab0a240488d9abecaeff9ac296cc7fb",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-c487b3d47ec67769b47604b4"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-05-19T09:53:22Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-c487b3d47ec67769b47604b4"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/PinNaCode/CollectionDowngrader/releases/latest",
+      "etag": "\"38774d6099e92ca4ef41541158e1e614ffdd95b7f2ce547883737595a90cb9ec\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/PinNaCode/CollectionDowngrader/commits/main",
+      "etag": "\"0de451d9e0570a87180dae2036723ddfb5c1b93e5279d0f8756e496b466d9c25\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

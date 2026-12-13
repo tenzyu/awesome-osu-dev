@@ -47,6 +47,24 @@
       "value": "AGPL-3.0",
       "observed_at": "2026-12-13",
       "receipt": "ev-6cc57ea9e5213c790a444b02"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v2.15.6",
+        "published_at": "2023-02-07T07:42:05Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-6e21d5ec66f216b7ccad6c7e"
+    },
+    "default_branch_head": {
+      "value": "841cc5c04ba3eb9cbcc1b5435be3842cfbc87f77",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-c5b3357d1e67cbc27551a708"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-05-31T22:28:18Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-c5b3357d1e67cbc27551a708"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/circleguard/circleguard/releases/latest",
+      "etag": "\"b4f6145645d2085e9d0db566f0301ab6fe28d718d592d5f4983d6d44bd7bebcc\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/circleguard/circleguard/commits/master",
+      "etag": "\"c9ff435e515131141b7ffafc1c65c1a4382a0547f99d5cf5f03c82ae3b976754\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

@@ -16,6 +16,14 @@
       "etag": null,
       "detail": "HTTP 404",
       "fields": []
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/shockpast/akatsuki-pp-js/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
     }
   }
 }

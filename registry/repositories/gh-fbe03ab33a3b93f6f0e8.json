@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-f689b7c62b12dccf30b13dba"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.1.5",
+        "published_at": "2026-10-30T02:40:36Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-6f62b87803d93f7adde695ff"
+    },
+    "default_branch_head": {
+      "value": "65acdc977c6dcd9e2a9c62e6fd60befc02bb6c33",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-797a11be0d6202b0eb442ce8"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-30T02:33:33Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-797a11be0d6202b0eb442ce8"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/TheAussie/collections-studio/releases/latest",
+      "etag": "\"52aede49f28a3fb0650d74ac85c2af99f5177377bc7af81b083793866bec05e6\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/TheAussie/collections-studio/commits/main",
+      "etag": "\"73a77eeb6138e9fdcf9eab24cb10341d3c9b3ab15b61cab3bb097daee26254f8\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

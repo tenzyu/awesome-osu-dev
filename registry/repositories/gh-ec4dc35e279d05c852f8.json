@@ -42,6 +42,16 @@
       "value": "master",
       "observed_at": "2026-12-13",
       "receipt": "ev-11039990a233541c8e34ad5d"
+    },
+    "default_branch_head": {
+      "value": "532dc5d3026d23bf1578e7b1ba755ee4471b8d78",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2bf53a3fcb0d76007e71e42e"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-03-16T13:38:31Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-2bf53a3fcb0d76007e71e42e"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/OliBomby/osu-diffusion/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/OliBomby/osu-diffusion/commits/master",
+      "etag": "\"6b79108366bc306ab414973c3cb564b467a79ab587b7526e9a7c3a50d7323031\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

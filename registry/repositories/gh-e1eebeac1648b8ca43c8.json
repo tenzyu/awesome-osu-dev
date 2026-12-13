@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-96c05b4fb11058d04cf5ca82"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v4.0.1",
+        "published_at": "2026-04-12T19:28:20Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-03cc8905c7b8fd8ad5ee0f94"
+    },
+    "default_branch_head": {
+      "value": "bb5bb89c763d2384ed05f8e87f6aee0d2d21f0b4",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-62d4a2206207a56b17a326a7"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-04-12T19:27:44Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-62d4a2206207a56b17a326a7"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/MaxOhn/rosu-pp-js/releases/latest",
+      "etag": "\"5e239f8d83f1555a4dbd71c642e68db287711fd553cc01e5612bfb25375f1ebd\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/MaxOhn/rosu-pp-js/commits/main",
+      "etag": "\"b07c1c7165011692ac8bbed7eba527bb0abdadc3c3ea7675082767b5b8279066\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

@@ -2,11 +2,99 @@
   "id": "gh-ee765f34180a6b6f7274",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "178686925",
   "path": "Piotrekol/ProcessMemoryDataFinder",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 84,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-30f06f77bde144e73cd5acff"
+    },
+    "forks": {
+      "value": 15,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-30f06f77bde144e73cd5acff"
+    },
+    "created_at": {
+      "value": "2019-03-31T12:45:25Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-30f06f77bde144e73cd5acff"
+    },
+    "pushed_at": {
+      "value": "2026-11-05T16:33:27Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-30f06f77bde144e73cd5acff"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-30f06f77bde144e73cd5acff"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-30f06f77bde144e73cd5acff"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-30f06f77bde144e73cd5acff"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-30f06f77bde144e73cd5acff"
+    },
+    "default_branch_head": {
+      "value": "37f67c010dc51ecab8e550ab6325d6899272bc2c",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-15da3eba7be3d75b357767be"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-05T16:16:37Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-15da3eba7be3d75b357767be"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Piotrekol/ProcessMemoryDataFinder",
+      "etag": "\"c80a1fb3a59e7c390bc1c229116411ac85c8f53f7ea2b0600ebbc69eec784e72\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Piotrekol/ProcessMemoryDataFinder/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Piotrekol/ProcessMemoryDataFinder/commits/master",
+      "etag": "\"fbc9851ec928f16621e6deb13797cb8c457aba9ca379afa09cc38bcc85884788\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

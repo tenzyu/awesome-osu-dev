@@ -47,6 +47,24 @@
       "value": "2026-08-21T22:31:32Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-fd74d01937e8946495bdb033"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.1.0",
+        "published_at": "2026-08-21T22:32:34Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-5692b5c95630b898d8716626"
+    },
+    "default_branch_head": {
+      "value": "b3e5642aa68003036562f72cb1a6d7fb31164b40",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-b0e6ad7e7d40ae58131c4bd3"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-19T20:59:53Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-b0e6ad7e7d40ae58131c4bd3"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Ayreth/OsuMapMatcher/releases/latest",
+      "etag": "\"5dd616f7cdf083044d2ee520a63bf355d73f34506bba2d512a24eda283339c27\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Ayreth/OsuMapMatcher/commits/main",
+      "etag": "\"cbb8bab731533f92d1b1c052e77a98608dcb8af61c9d67fbd731d311564590e6\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

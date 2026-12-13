@@ -42,6 +42,16 @@
       "value": "main",
       "observed_at": "2026-12-13",
       "receipt": "ev-8640dc61dcb27109f62b9bf1"
+    },
+    "default_branch_head": {
+      "value": "62bebd7154a0d69358ff27d122df030160a90212",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3e241cfd95673f35b8ba18d8"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-20T12:22:26Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3e241cfd95673f35b8ba18d8"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/toroktomi/osu-replay-analysis/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/toroktomi/osu-replay-analysis/commits/main",
+      "etag": "\"eddb8da5d7c72276892a830d4740384618dd7017bcd6c89347464824666cce84\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

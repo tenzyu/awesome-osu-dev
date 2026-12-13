@@ -47,6 +47,24 @@
       "value": "2021-10-23T10:29:09Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-6bd606d065a324199a90b629"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "5.0.0",
+        "published_at": "2023-06-18T21:25:43Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-96df8fe4a6939fec88ef0887"
+    },
+    "default_branch_head": {
+      "value": "53262824ef1cf8bf4ed54838e99ce6c5d4ebe421",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-4e82c7b4b30e8b5864e97be5"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-04-06T19:48:02Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-4e82c7b4b30e8b5864e97be5"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/kionell/osu-taiko-stable/releases/latest",
+      "etag": "\"8bf6e32b26be8515ba6f5e00fbc6cbb1123d51227b8e11c8ceb98d6d0aa23a88\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/kionell/osu-taiko-stable/commits/master",
+      "etag": "\"2773667428565de50925a21105c16f76b444c03aaa13d906be766bebeae5f261\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-efaef3126d1291c39a80ef74"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v8.0",
+        "published_at": "2026-07-27T14:45:59Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-b95df171832d3182830d519d"
+    },
+    "default_branch_head": {
+      "value": "47e65d9f52e6bfc452a13ea2f734ccdcaa7d8f06",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cdebcd217fdef7d29e6b126e"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-08-01T00:25:28Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cdebcd217fdef7d29e6b126e"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/jaswon/osu-dreamer/releases/latest",
+      "etag": "\"394e5f041e7d78ba0621a61dc538391f10b3e39b3b8a9e5bb20cd408612255cd\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/jaswon/osu-dreamer/commits/main",
+      "etag": "\"b6e636a3d21ed81424d411fe1a3845af50fb0ab386e736ba5dfc576e0b57fa63\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

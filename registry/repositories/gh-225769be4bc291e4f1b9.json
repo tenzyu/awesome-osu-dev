@@ -42,6 +42,16 @@
       "value": "master",
       "observed_at": "2026-12-13",
       "receipt": "ev-46563a68f19e0f69c172c17d"
+    },
+    "default_branch_head": {
+      "value": "de92011dca5419b83d3066d8f4e3c7493644d459",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a0e19e2d5c6059765477a2b7"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-08-13T04:06:37Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a0e19e2d5c6059765477a2b7"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/TrueRou/perfcho.pp/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/TrueRou/perfcho.pp/commits/master",
+      "etag": "\"4d1390530793d924c0bbbba41e7bff6859f81dabee83a8c5de94dcc9a63663de\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

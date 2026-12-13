@@ -42,6 +42,16 @@
       "value": "2026-07-26T09:15:43Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-2201199b86c7a88b610a0864"
+    },
+    "default_branch_head": {
+      "value": "d37df732c6b73b0c9cc6a43a504be5750f9b9c31",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-6a714705857473a156866467"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-07-23T20:01:57Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-6a714705857473a156866467"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "forks",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Apart-Studio/parsecore/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Apart-Studio/parsecore/commits/main",
+      "etag": "\"3ddb0522d3046d9ec16c7fbe1bc3120669d16a07adbd3e03620cb4b99545710b\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

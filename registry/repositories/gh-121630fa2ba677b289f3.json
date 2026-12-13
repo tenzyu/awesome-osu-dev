@@ -42,6 +42,16 @@
       "value": "main",
       "observed_at": "2026-12-13",
       "receipt": "ev-161cad4acba6c6153043c91e"
+    },
+    "default_branch_head": {
+      "value": "400b074c6fc17e0f3ca92c01ab11e6338e4df31f",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-81c04c7a44368844d170f6f8"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-07-13T04:50:45Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-81c04c7a44368844d170f6f8"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/token03/osu_oracle/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/token03/osu_oracle/commits/main",
+      "etag": "\"ad802573b59569e5ac9d58407c97267fe9554d2d0a52fa80c894b846426b18e3\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

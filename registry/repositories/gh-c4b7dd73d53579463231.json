@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-65cb6f5c1fb46d665d952311"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.3.0",
+        "published_at": "2026-09-01T19:39:59Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-b60c951d4d6fb0257baee707"
+    },
+    "default_branch_head": {
+      "value": "c5c04c9ecf7b77a6b87c7009c2d195e9678ccb68",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-959681807bd04394bb31f7c2"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-09-01T19:36:30Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-959681807bd04394bb31f7c2"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/srryabouthemess/ReplayAnonymizer/releases/latest",
+      "etag": "\"111e537b3c4da8e23c13ee68d87d7118083917db60880abfb6d01eda2c3ceeee\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/srryabouthemess/ReplayAnonymizer/commits/main",
+      "etag": "\"f38ce5bf63fa9bc508c2eb8e7ada59ca219e38d3c612bc428339b53f80e3fc04\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

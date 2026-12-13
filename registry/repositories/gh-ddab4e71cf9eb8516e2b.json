@@ -10,29 +10,101 @@
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a5fa4d8cabd8b693778f56ad"
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cd2a6cd4200d07d0a9d00374"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a5fa4d8cabd8b693778f56ad"
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cd2a6cd4200d07d0a9d00374"
     },
     "pushed_at": {
-      "value": "2026-10-12",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a5fa4d8cabd8b693778f56ad"
+      "value": "2026-10-12T14:53:05Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cd2a6cd4200d07d0a9d00374"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a5fa4d8cabd8b693778f56ad"
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cd2a6cd4200d07d0a9d00374"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a5fa4d8cabd8b693778f56ad"
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cd2a6cd4200d07d0a9d00374"
+    },
+    "stars": {
+      "value": 62,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cd2a6cd4200d07d0a9d00374"
+    },
+    "forks": {
+      "value": 6,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cd2a6cd4200d07d0a9d00374"
+    },
+    "created_at": {
+      "value": "2020-10-12T18:05:56Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-cd2a6cd4200d07d0a9d00374"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "2026.920.0",
+        "published_at": "2026-09-20T21:59:45Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-d69fb01e1a2472808827a494"
+    },
+    "default_branch_head": {
+      "value": "dced28854240188dbd840e39321a94d5e9315310",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-58031a59423606f3f56c8fc2"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-09-20T21:55:03Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-58031a59423606f3f56c8fc2"
     }
   },
-  "attempts": {}
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/LumpBloom7/hishigata",
+      "etag": "\"614c2cce0dde2ad2b68334da90f333b98a05b2b6e890828dbeebe17d8a0f9cd6\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/LumpBloom7/hishigata/releases/latest",
+      "etag": "\"3a83500cc10df11ebb02dc237ceae2d7bbd2b249bb7b1def5053f2a411cae702\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/LumpBloom7/hishigata/commits/master",
+      "etag": "\"93d688fac245b3d5eca1b6d21ab65dd38bef950624e207ebae5ac269fba78360\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -1,0 +1,75 @@
+{
+  "query": "osu tablet firmware fork:true created:2008-01-01..2026-12-12",
+  "page": 1,
+  "observed_at": "2026-12-13T16:59:41Z",
+  "status": 200,
+  "total_count": 8,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "catears124/tablet.ears.cat",
+      "id": "1370585299",
+      "description": "firmware patch for gaomon s620 ",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Sayrix/xppen-firmware",
+      "id": "1411969789",
+      "description": "Flash your XPPen tablet",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ReTablets/CustomFirmware",
+      "id": "359601314",
+      "description": "Various patches for drawing tablets. (mostly osu! related)",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lukecupr/osu-wacom-pen-toggle",
+      "id": "1389289426",
+      "description": "Automatic pen tip toggle for shavit's osu! custom tablet firmwares",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "xCuri0/ic901_firmware_tool",
+      "id": "1441071014",
+      "description": "Patch firmware on IC901/UG901 XP-Pen/Ugee drawing tablets to increase report rate and control smoothing",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "alatasnova/tablet-xppen-deco-01-v3-ic903-firmware",
+      "id": "1438657753",
+      "description": "No smoothing + high refresh rate firmware for XP Pen Deco 01 V3 (ic903) tablet. (For osu! especially)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Xyn0gen/wacom-tip-toggler-osu",
+      "id": "1432190884",
+      "description": "A simple tool to automatically enable or disable pen buttons on Wacom tablets running Shavit's custom firmware",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Fikser0/osu-wacom-pen-toggle",
+      "id": "1397418408",
+      "description": "Automatic pen tip toggle for shavit's osu! custom tablet firmwares",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}

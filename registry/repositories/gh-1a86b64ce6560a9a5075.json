@@ -47,6 +47,24 @@
       "value": "2026-09-09T21:09:33Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-be3b153b9ddf257d39bc9d10"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.38.1",
+        "published_at": "2026-12-03T07:59:57Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-1835d7967d1389bb203c9b09"
+    },
+    "default_branch_head": {
+      "value": "25f77b2b44f189437afbdf0d8e2afa776bb9499c",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-901236d2e60165fa15893b7f"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-13T11:55:07Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-901236d2e60165fa15893b7f"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/jonathant09/osu-local-profiles/releases/latest",
+      "etag": "\"a27cdf52b7285122c0aebc542781d1361efeb342fd2aaac6afd3d484226af47c\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/jonathant09/osu-local-profiles/commits/main",
+      "etag": "\"2bee8b38931e1edb5dc1bb27074cf700b12f9d7ad3f0b329fb5fafb6b3a12f50\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

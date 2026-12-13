@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-28c2884cb3fae63e021b2c0e"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v261105.18",
+        "published_at": "2026-11-05T18:06:24Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-0f61fbdb5c22b523ce95cec3"
+    },
+    "default_branch_head": {
+      "value": "0602d429bcd253450ab03bb4266780856a30ce2c",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-d194ecd38ae4ce0319118a0b"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-05T17:36:00Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-d194ecd38ae4ce0319118a0b"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Piotrekol/StreamCompanion/releases/latest",
+      "etag": "\"52e0f1ddba62f3e2b36199187b47c6d75e5e53290d3214cc12f1abac3135258c\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Piotrekol/StreamCompanion/commits/master",
+      "etag": "\"fbf2edd45f55a6bce5948182fe2afe4ac2e4d88f33c4dadf3850ac1d96bd9e45\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

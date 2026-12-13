@@ -2,11 +2,93 @@
   "id": "gh-f50740c1e78bdb03d5a8",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "434452868",
   "path": "sortedcord/Mania-Replay-Master",
   "aliases": [],
-  "resolution": "provisional",
-  "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "resolution": "resolved",
+  "fork_of": "gh-fb14e271fc6ad92ef277",
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3e3216dc471deb388d627b28"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3e3216dc471deb388d627b28"
+    },
+    "created_at": {
+      "value": "2021-12-03T03:22:58Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3e3216dc471deb388d627b28"
+    },
+    "pushed_at": {
+      "value": "2021-12-14T06:08:03Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3e3216dc471deb388d627b28"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3e3216dc471deb388d627b28"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3e3216dc471deb388d627b28"
+    },
+    "detected_license": {
+      "value": "Apache-2.0",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3e3216dc471deb388d627b28"
+    },
+    "default_branch_head": {
+      "value": "fe113f275d43307498ca5b972edbdaf17d997609",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7125a2ed99d69048e3937d8b"
+    },
+    "default_branch_commit_at": {
+      "value": "2021-11-28T09:05:13Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-7125a2ed99d69048e3937d8b"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/sortedcord/Mania-Replay-Master",
+      "etag": "\"eefc8645fcd1dbeb14b670d23a06293d28f4066dc708ddcbc5edcbce80ab2747\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/sortedcord/Mania-Replay-Master/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/sortedcord/Mania-Replay-Master/commits/master",
+      "etag": "\"01b6974dd0b193d96cb4f86c0c227d9d17e6ebfad2735edd7ef2c489aa5e910c\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

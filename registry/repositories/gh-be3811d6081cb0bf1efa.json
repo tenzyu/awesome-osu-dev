@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-bce3b07f4a80d4088774da41"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.9.69",
+        "published_at": "2026-07-04T13:01:22Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-16cde8e58fd975c08b6f3380"
+    },
+    "default_branch_head": {
+      "value": "4d5442a70a71b20943b5dbb127475bd70b0fb2b9",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-aa271023e51b650f38f38394"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-07-04T13:00:11Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-aa271023e51b650f38f38394"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/sorangan1/sobe/releases/latest",
+      "etag": "\"37742d0823eabea28cacd72bf9891913b734f80748c0194bd78cd04024fdc33d\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/sorangan1/sobe/commits/main",
+      "etag": "\"8d011fed9b5642b3339c9cbe0ee6e71dc5a6530189697b23e6c65ee2b4b92cb1\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

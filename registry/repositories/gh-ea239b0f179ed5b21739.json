@@ -6,7 +6,99 @@
   "path": "FunOrange/osu-trainer",
   "aliases": [],
   "resolution": "resolved",
-  "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "fork_of": "gh-8526b5fe06472ddb55ce",
+  "observations": {
+    "stars": {
+      "value": 451,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a1a2734c2a68ed77859d5ba7"
+    },
+    "forks": {
+      "value": 77,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a1a2734c2a68ed77859d5ba7"
+    },
+    "created_at": {
+      "value": "2020-03-25T00:48:17Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a1a2734c2a68ed77859d5ba7"
+    },
+    "pushed_at": {
+      "value": "2024-07-29T04:02:22Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a1a2734c2a68ed77859d5ba7"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a1a2734c2a68ed77859d5ba7"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a1a2734c2a68ed77859d5ba7"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a1a2734c2a68ed77859d5ba7"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "1.8.0",
+        "published_at": "2023-12-18T23:38:08Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-12af63b0f078b29deec8bc56"
+    },
+    "default_branch_head": {
+      "value": "c804554cea3f0482760db2bb36ecf7b37fc9e2a9",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-35460b13137cfc4e9ca5d144"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-12-18T23:36:16Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-35460b13137cfc4e9ca5d144"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/FunOrange/osu-trainer",
+      "etag": "\"b05114f64dd59956fa476046a0443d57dc60d8d0bef7e79ceb32d23c4d5aa4e9\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/FunOrange/osu-trainer/releases/latest",
+      "etag": "\"905b8dc2836b8fc06b243ad22ba049bf9ec44fb999ff643ee3ccff39f558bc94\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/FunOrange/osu-trainer/commits/master",
+      "etag": "\"92b8cabbbb4893073dd10839443d83d83726646b81a54eb352ef9c2ebba72448\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

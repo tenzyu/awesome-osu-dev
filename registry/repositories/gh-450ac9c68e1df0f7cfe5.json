@@ -55,6 +55,16 @@
       },
       "observed_at": "2026-12-13",
       "receipt": "ev-c549f84aa5d7e59784350ec9"
+    },
+    "default_branch_head": {
+      "value": "fe47c276c0e980b9e5eee2ac27bcf2a33ee281b3",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-d24a126507f65905d0c5171a"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-07T07:31:16Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-d24a126507f65905d0c5171a"
     }
   },
   "attempts": {
@@ -83,6 +93,17 @@
       "detail": null,
       "fields": [
         "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/ppy/osu-framework/commits/master",
+      "etag": "\"8ffddfcca249dbdd7fb6e0168675c570860d95c70e83b5d0163c7d071209960d\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

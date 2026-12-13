@@ -42,6 +42,24 @@
       "value": "master",
       "observed_at": "2026-12-13",
       "receipt": "ev-59ce4a0a48913e365e519d58"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.6.0",
+        "published_at": "2024-11-09T14:48:43Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-0f2e67ca4bed2cb99118ee95"
+    },
+    "default_branch_head": {
+      "value": "c7d2e8bbfdc119df3710e9c485a191dbb8e1135b",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f6c064ddf442252ca354723c"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-07-15T11:58:07Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f6c064ddf442252ca354723c"
     }
   },
   "attempts": {
@@ -59,6 +77,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/OliBomby/Mapping_Tools_Core/releases/latest",
+      "etag": "\"dfdd7e694ed495404522b013e11336e9f210fed5594fb8e5238a086470b3ecd3\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/OliBomby/Mapping_Tools_Core/commits/master",
+      "etag": "\"8341f40b4bb3d8a028156eea0b3152492692e760d1bf4fc54104441df325d9f0\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

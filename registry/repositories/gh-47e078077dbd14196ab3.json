@@ -47,6 +47,16 @@
       "value": "main",
       "observed_at": "2026-12-13",
       "receipt": "ev-29b1864b351546a24f283ce1"
+    },
+    "default_branch_head": {
+      "value": "765675a3614ab3c48a18298baf871e21df15f167",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f76b8a5544454f3f70067b6a"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-08T16:36:00Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-f76b8a5544454f3f70067b6a"
     }
   },
   "attempts": {
@@ -74,6 +84,17 @@
       "etag": null,
       "detail": "No retrievable latest release; not proof of no releases",
       "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/RiaLnN/SkinForge/commits/main",
+      "etag": "\"03ab9a2845c8ad52748556225d86961b38afd2acb6dafbf5f6fa03f5e8ee36b4\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
     }
   }
 }

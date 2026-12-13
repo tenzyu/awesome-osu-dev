@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:true created:2017-06-23..2026-12-12",
+  "page": 1,
+  "observed_at": "2026-12-13T16:59:41Z",
+  "status": 200,
+  "total_count": 1583,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "kuroni/bongocat-osu",
+      "id": "150550175",
+      "description": "An osu! Bongo Cat overlay",
+      "stars": 2457,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "rocky-linux/rocky",
+      "id": "319758964",
+      "description": "Rocky Linux is a community enterprise Operating System designed to be 100% bug-for-bug compatible with Enterprise Linux created in response to the effective discontinuation of CentOS.",
+      "stars": 9474,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Osumatic/FNF",
+      "id": "336649234",
+      "description": "A Friday Night Funkin' skin for all osu! modes. ",
+      "stars": 52,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "MATRIX-feather/osu",
+      "id": "222066347",
+      "description": "Archived ~> https://github.com/MATRIX-feather/LLin",
+      "stars": 66,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "hrshadhin/osums",
+      "id": "132236113",
+      "description": "Open Source University Management System",
+      "stars": 84,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Blondazz/KeyOverlay",
+      "id": "400243629",
+      "description": "A simple key overlay for osu! streaming",
+      "stars": 237,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ppy/osu-templates",
+      "id": "206301255",
+      "description": "Get up and running quickly to extend osu!",
+      "stars": 35,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "RealistikOsu/RealistikPanel",
+      "id": "240087269",
+      "description": "The modern admin panel for osu! servers.",
+      "stars": 41,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "1jz/osu-relax",
+      "id": "329171736",
+      "description": "simple relax hack for osu!",
+      "stars": 4,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "mellowagain/shiro",
+      "id": "129735086",
+      "description": "High performance, high quality osu!Bancho C++ re-implementation",
+      "stars": 40,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osupink/osu-download",
+      "id": "116673622",
+      "description": "osu! 镜像下载客户端",
+      "stars": 66,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "holly-hacker/OppaiSharp",
+      "id": "116516119",
+      "description": "A C# port of oppai-ng",
+      "stars": 18,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "puprelic/mania2fnf",
+      "id": "344527153",
+      "description": "A simple command line based osu!mania to FNF converter.",
+      "stars": 12,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "flofriday/OSUE-2020",
+      "id": "322586456",
+      "description": "Collection of solutions for OSUE fall semester 2020 [TU Wien]",
+      "stars": 19,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "kckc7887/rRanker",
+      "id": "1297390798",
+      "description": "一站式多音游查分器/数据聚合管理器，给你最好的音游数据管理体验！多音游成绩/档案一站聚合，面向中国音游玩家的优秀选择！支持IOS/Android双端，火热更新中~ QQ群：1095256997",
+      "stars": 18,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "yo-ru/gulag-web",
+      "id": "308073050",
+      "description": "The frontend appearance for the osu! server protocol, gulag!",
+      "stars": 17,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "cl8n/project-loved-web",
+      "id": "343613477",
+      "description": "Website for osu!'s \"Project Loved\"",
+      "stars": 9,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuTitanic/stern",
+      "id": "699809831",
+      "description": "The web-frontend for titanic",
+      "stars": 9,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "pinnouse/ZeroTwoBot",
+      "id": "137096303",
+      "description": "A Discord Bot based off of Discord.JS and heroine from DiTF (not to be confused with ZeroTwo-Bot from https://zerotwo.bot)",
+      "stars": 17,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "MeguminBOT/FNF-PsychEngine",
+      "id": "1240636879",
+      "description": "Continuation of Psych Engine, rewriting a lot of the logic into a more modular approach",
+      "stars": 21,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "QingQiz/MarisaBot",
+      "id": "385002155",
+      "description": "泛用型（不）音游机器人",
+      "stars": 30,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "lemoncove/osu-playground",
+      "id": "132644843",
+      "description": "osu!Playground",
+      "stars": 20,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "cl8n/awesome-osu",
+      "id": "312904778",
+      "description": "List of awesome osu! resources",
+      "stars": 19,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "rl-os/api",
+      "id": "224627665",
+      "description": ":fire: WIP | osu!lazer compatible server",
+      "stars": 35,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "holly-hacker/osu-BackgroundChanger",
+      "id": "100895250",
+      "description": "Allows you to change your osu! background without supporter status!",
+      "stars": 12,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "DevenRam/mrekk-osu-Skins",
+      "id": "276498272",
+      "description": null,
+      "stars": 22,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "InkCanvas/InkCanvasForClass",
+      "id": "828197244",
+      "description": "InkCanvasForClass 是一款开源易用的电子教鞭软件",
+      "stars": 34,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "EdrowsLuo/BeatmapService",
+      "id": "176295376",
+      "description": "简单粗暴的下图器",
+      "stars": 29,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "GSculerlor/Cytosu",
+      "id": "259455305",
+      "description": "(WIP) Cytus-like game mechanics within osu!lazer as a ruleset",
+      "stars": 53,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "YaLTeR/osu-auto-plus",
+      "id": "154460797",
+      "description": "osu! cursor dancing with highest possible scores on 2B maps.",
+      "stars": 13,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "minisbett/osu-sharp-old",
+      "id": "731687674",
+      "description": "A modern, well-documented osu! API v2 wrapper written in .NET.",
+      "stars": 5,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "project-sekai-ctf/sekaictf-2022",
+      "id": "544554430",
+      "description": "🎵 Official source code and writeups for SekaiCTF 2022!",
+      "stars": 201,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jpmcb/OSU-Auto-Mod",
+      "id": "137950172",
+      "description": "The Auto Mod bot implementation for the OSU Online CS Post bacc slack community",
+      "stars": 4,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "xjunko/Yuzumi",
+      "id": "328136786",
+      "description": "Decent osu!droid server for phone circle clickers",
+      "stars": 5,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "holly-hacker/osu-HOPE",
+      "id": "98100839",
+      "description": "osu!HOPE: HoLLy's osu! Packet Editor",
+      "stars": 23,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuTitanic/deck",
+      "id": "657704511",
+      "description": "Client API server for osu! stable clients",
+      "stars": 10,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ZnCookie/osubot-rs",
+      "id": "1242869031",
+      "description": "通过 OneBot 11 协议查询 osu! 玩家数据的 QQ 机器人。",
+      "stars": 9,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "WolfPlugs/osu",
+      "id": "391229207",
+      "description": "Search Users stats with osu api",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Jackadminx/Keyboard_nano_client",
+      "id": "427974611",
+      "description": "🌁 Keyboard nano 小键盘配置工具",
+      "stars": 12,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuthailand/LETS",
+      "id": "158406291",
+      "description": "Ainu! score server (based on ripple's lets and using osufx branch)",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "ThePridestalker/OsuBackUp",
+      "id": "162842385",
+      "description": "An app designed to backup and then download automatically all your osu! songs when needed",
+      "stars": 19,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "lucamotion/zenith",
+      "id": "443689635",
+      "description": "enhanced osu! rich presence for discord!",
+      "stars": 25,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "mellowagain/kyo-rs",
+      "id": "150988111",
+      "description": "The next generation of kyo, a fully featured and modern osu! server switcher",
+      "stars": 12,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "google/globalfoundries-pdk-libs-gf180mcu_osu_sc",
+      "id": "516084491",
+      "description": "Digital standard cells for GF180MCU provided by Oklahoma State University.",
+      "stars": 10,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "paring-chan/KeyViewer",
+      "id": "311938942",
+      "description": "Key viewer for rhythm games(ADOFAI, osu, etc..)",
+      "stars": 20,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-tournament-rating/otr-api",
+      "id": "672962019",
+      "description": "API powering osu! Tournament Rating",
+      "stars": 9,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "thnhmai06/the-floor-is-rhythm",
+      "id": "944800996",
+      "description": "🥁 A dual-side Taiko rhythm game inspired by osu!, built with C++20 and SDL3.",
+      "stars": 16,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "metkm/osu-mutual-finder",
+      "id": "410347673",
+      "description": "Easy way to find who added you in osu!",
+      "stars": 25,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Monodesu/KanonBot",
+      "id": "465494600",
+      "description": "desu.life backend",
+      "stars": 31,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Alexmitter/osu-lazer-linux-installer",
+      "id": "149807360",
+      "description": "a build/run script for osu lazer development builds on linux",
+      "stars": 23,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OregonStateHackathonClub/osu-hackathon-club-site",
+      "id": "259473860",
+      "description": "OSU Hackathon Club Website",
+      "stars": 5,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "rubegartor/PeritaBOT2",
+      "id": "131442937",
+      "description": "Discord BOT made in Python with discord.py",
+      "stars": 3,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "token03/osu_oracle",
+      "id": "614877680",
+      "description": "a ml model for categorizering osu beatmaps",
+      "stars": 8,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jewdev/NotABot",
+      "id": "117003937",
+      "description": "Multi-purpose Discord bot with moderation, fun and utility commands",
+      "stars": 7,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/eddy_software",
+      "id": "155070514",
+      "description": "The software packages which power The OSU Underwater Robotics Team's Test ROV",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuthailand/pep.py",
+      "id": "174129073",
+      "description": "osu!thailand's bancho server",
+      "stars": 4,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Yuri-YuzuChaN/osuv2",
+      "id": "360401264",
+      "description": "基于HoshinoBot V2的osu api v2版查询插件",
+      "stars": 20,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Hiviexd/MVTaikoChecks",
+      "id": "452676609",
+      "description": "A set of osu!taiko Mapset Verifier checks",
+      "stars": 5,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "xxCherry/hqosu-legacy",
+      "id": "195230123",
+      "description": "Working hqOsu",
+      "stars": 7,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "absurdisty/osu-rx",
+      "id": "279998899",
+      "description": "old timewarp/relax osu cheat",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ppy/osu-queue-mania-key-rank-processor",
+      "id": "329029697",
+      "description": null,
+      "stars": 7,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_dependencies",
+      "id": "173262710",
+      "description": "Dependencies for the Riptide AUV Software Platform",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuperu/osu-peru-bot_old",
+      "id": "512327375",
+      "description": null,
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Airkek/Chikatto",
+      "id": "351091410",
+      "description": "my osu! Bancho implementation",
+      "stars": 8,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Wieku/gosu-pp",
+      "id": "427933553",
+      "description": "Port of osu! lazer's difficulty and performance calculator in go",
+      "stars": 4,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "noelmiller/isengard",
+      "id": "748852662",
+      "description": "Custom Fedora Atomic Image for my Desktop and Laptop. This is my take on what the modern Linux Desktop should look like.",
+      "stars": 22,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "MirayaProject/miraya",
+      "id": "492020415",
+      "description": "Twitch ChatBot for \"osu!\", built with C++ & Qt6 ",
+      "stars": 19,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "accountrev/funkychart",
+      "id": "474218124",
+      "description": "A modding script for Lyte Interactive's Funky Friday",
+      "stars": 9,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Archie-osu/ZenHv",
+      "id": "911922546",
+      "description": "my first hypervisor.",
+      "stars": 31,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Nekitaw/osu-to-FNF",
+      "id": "346852356",
+      "description": "osu! beatmap to NFN",
+      "stars": 4,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "maple3142/osuplayer",
+      "id": "150759755",
+      "description": null,
+      "stars": 5,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "t3bol90/flag-of-vietnam-rplace2022",
+      "id": "477404593",
+      "description": "This work is an overnight with 84436, an overlay code forked from Osu! community but for ``flag of Vietnam`` in r/place 2022",
+      "stars": 9,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "spotlightishere/osu",
+      "id": "403506493",
+      "description": "rhythm is just a *click* away!",
+      "stars": 8,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "wysi-inc/web",
+      "id": "697274284",
+      "description": "Unofficial player statistics and song browser website for osu!",
+      "stars": 16,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CloneWith/opsu",
+      "id": "703055899",
+      "description": "[Archived] opsu! ~ an open-source osu! client",
+      "stars": 22,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "nzbasic/Collection-Helper",
+      "id": "382486834",
+      "description": "Standalone, feature-rich, beautiful collection manager for osu! ",
+      "stars": 19,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Weeaboo-Bot/discordbot",
+      "id": "266905381",
+      "description": "Discord.JS bot that I have been working on for the past 2 years.",
+      "stars": 9,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "fufexan/osu.nix",
+      "id": "368657265",
+      "description": "DEPRECATED osu! on Nix",
+      "stars": 13,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "whatdahopper-archive/osu-3ds",
+      "id": "230813321",
+      "description": "A (homebrew) port of osu! to the Nintendo 3DS.",
+      "stars": 21,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "MTsung/LINE_Notify_PHP",
+      "id": "196818948",
+      "description": "LINE Notify 範例",
+      "stars": 11,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Hazuki-san/osu-hanayo",
+      "id": "210095951",
+      "description": "Yes, hanayo in osu-web theme",
+      "stars": 4,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Nerinyan/Nerinyan-OLD-WEB",
+      "id": "327278624",
+      "description": "Nerinyan | osu! beatmap mirror",
+      "stars": 3,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "intel/eth-mpi-apps",
+      "id": "305551217",
+      "description": null,
+      "stars": 3,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Suprnova/Rhythm-Games-Converter",
+      "id": "292049615",
+      "description": "A tool that will find songs in your rhythm game's songs that is also in another rhythm game.",
+      "stars": 26,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "cmyui/cmyui_pkg",
+      "id": "281811818",
+      "description": "The 'cmyui' module on PyPI; just a bunch of tools I find myself reusing constantly (web, sql, discord & osu! utils, etc.)",
+      "stars": 9,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-capstone-cs72/cs-applied-plan-portal",
+      "id": "214601053",
+      "description": "A portal that streamlines the planning process for OSU CS Applied students and advisors",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuTitanic/patcher",
+      "id": "731695836",
+      "description": "A server url patcher for osu! clients",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "TacoTechnica/UnbeatableMods",
+      "id": "385795869",
+      "description": "Mods for Unbeatable, including custom beatmap support and mods to explore the game a bit.",
+      "stars": 3,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "T0chi/SB-Giveaway-Winner-1",
+      "id": "223749957",
+      "description": "SCROLL DOWN || Advanced storyboard for the giveaway winner of my '400 twitter followers full sb giveaway'",
+      "stars": 23,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "shellawa/r-osugame-replay",
+      "id": "649559006",
+      "description": "r/osugame replay bot",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "KuromeSama6/Autosu",
+      "id": "604729902",
+      "description": "An Autopilot for osu!, with a full UI built with CefSharp.",
+      "stars": 12,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "alivemaster/osu-score-cover-generator",
+      "id": "760623378",
+      "description": "Generate cover for osu score videos.",
+      "stars": 11,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "aeongdesu/Oauth2Join",
+      "id": "389005277",
+      "description": "Protect your discord server!",
+      "stars": 7,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Faris0520/ruka_DiscordBot",
+      "id": "298151598",
+      "description": "Discord Bot yang memiliki berbagai fitur yang menarik",
+      "stars": 5,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "HelloYeew/freedom-dive",
+      "id": "564343201",
+      "description": "A private osu!lazer server that fully support custom rulesets",
+      "stars": 11,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "LeaPhant/score-fetcher",
+      "id": "348124053",
+      "description": "fetch all osu! scores by a user",
+      "stars": 11,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "TheLeerName/mania-converter",
+      "id": "444198600",
+      "description": "Converter for FNF charts and from osu!mania to FNF, supports 1-512 key. There is a web version (link in website). UI Update 2!",
+      "stars": 24,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "VINXIS/maquiaBot",
+      "id": "173545294",
+      "description": "Bot to do a bunch of stuff",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuAkatsuki/Aika",
+      "id": "257743334",
+      "description": "osu!Akatsuki's official Discord bot",
+      "stars": 6,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "MiraiSubject/passport-osu",
+      "id": "286320844",
+      "description": "osu! authentication strategy for Passport and Node.js.",
+      "stars": 8,
+      "archived": true,
+      "fork": false
+    }
+  ],
+  "error": null
+}

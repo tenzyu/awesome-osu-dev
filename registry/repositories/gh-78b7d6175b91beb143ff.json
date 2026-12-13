@@ -42,6 +42,16 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-7091bc92d24b20576d116c3f"
+    },
+    "default_branch_head": {
+      "value": "a9b49fca8ab0a240488d9abecaeff9ac296cc7fb",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-8f52f154d425142c5882edb8"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-05-19T09:53:22Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-8f52f154d425142c5882edb8"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "forks",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/IceDynamix/CollectionDowngrader/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/IceDynamix/CollectionDowngrader/commits/main",
+      "etag": "\"9b8e452974cd3add4c55ccbd315de6c1ed77be87995c494b85df25bffce84a07\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

@@ -47,6 +47,24 @@
       "value": "MIT",
       "observed_at": "2026-12-13",
       "receipt": "ev-6d4703d9079aaeb6ec5711c4"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.2.2",
+        "published_at": "2025-02-22T16:58:59Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-27d9d2b819335bd6358d6e26"
+    },
+    "default_branch_head": {
+      "value": "d9d24182c893c192aba207ce088f55b543efec9e",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-86e17929399d45ad0fdbc323"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-02-22T16:41:35Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-86e17929399d45ad0fdbc323"
     }
   },
   "attempts": {
@@ -65,6 +83,27 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/abstrakt8/rewind/releases/latest",
+      "etag": "\"255f75c82060987947c760ae19c749afeb1585d8a6a3fa5cba60a76b3e658a18\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/abstrakt8/rewind/commits/master",
+      "etag": "\"060b1a9f5b493f353feb6f88294adfeaa667108bd9d698d511097d201b14da18\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

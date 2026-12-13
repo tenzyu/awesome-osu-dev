@@ -47,6 +47,16 @@
       "value": "Apache-2.0",
       "observed_at": "2026-12-13T13:37:26Z",
       "receipt": "ev-3e0e755e7309289763324efc"
+    },
+    "default_branch_head": {
+      "value": "8ef08a4c69ea7723e3dd754ff457a660ac4047b8",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a703db2627b78a1fad5d95b4"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-12-30T18:34:38Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-a703db2627b78a1fad5d95b4"
     }
   },
   "attempts": {
@@ -74,6 +84,17 @@
       "etag": null,
       "detail": "HTTP 404",
       "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Kiritsu/OsuSharp/commits/dev",
+      "etag": "\"d74c43360797df1d591ded2cdff733de364c9f944668ad01d9b4f20fd9e993f7\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
     }
   }
 }

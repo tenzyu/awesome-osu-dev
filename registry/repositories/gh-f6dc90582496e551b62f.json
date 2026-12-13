@@ -2,11 +2,103 @@
   "id": "gh-f6dc90582496e551b62f",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1411969789",
   "path": "Sayrix/xppen-firmware",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 3,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3aa4d561868cddd69e15f2fe"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3aa4d561868cddd69e15f2fe"
+    },
+    "created_at": {
+      "value": "2026-10-09T14:22:09Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3aa4d561868cddd69e15f2fe"
+    },
+    "pushed_at": {
+      "value": "2026-10-10T15:48:42Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3aa4d561868cddd69e15f2fe"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3aa4d561868cddd69e15f2fe"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3aa4d561868cddd69e15f2fe"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-3aa4d561868cddd69e15f2fe"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.1.0",
+        "published_at": "2026-10-10T15:48:42Z"
+      },
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-fbcc650061151acbcad0fc68"
+    },
+    "default_branch_head": {
+      "value": "87860dda79ba1db00aff91380b1b6009a44a1522",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-9a3a191ec1b6a289b0cd135b"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-10T15:36:49Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-9a3a191ec1b6a289b0cd135b"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Sayrix/xppen-firmware",
+      "etag": "\"9ae86617edb3c3650f6b209f0b445ef1d4a8c4edc3a81731af8bbd8fc0d056d0\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Sayrix/xppen-firmware/releases/latest",
+      "etag": "\"c2e2d63605101e5019c6ac497f02f1eb2815ee4122802adf69067dcb6291474e\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Sayrix/xppen-firmware/commits/main",
+      "etag": "\"b60f4295af01dfe98ad436c7f655ee2b310db88fa1b0ad486588ac7bc0115623\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

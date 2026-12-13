@@ -87,6 +87,14 @@
         "default_branch_commit_at",
         "default_branch_head"
       ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/remeliah/osr-rs/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
     }
   }
 }

@@ -42,6 +42,16 @@
       "value": "2026-01-16T21:22:27Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-54a6b10452fcdc776b565f9a"
+    },
+    "default_branch_head": {
+      "value": "dddd72789b41ac2616a45e5b4c7dd09235562f47",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-65e579d57c0dc6f093c82332"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-01-16T23:48:44Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-65e579d57c0dc6f093c82332"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/cmyui/ReplayAnalyzer/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/cmyui/ReplayAnalyzer/commits/main",
+      "etag": "\"2033ca882dd427fe2e20d67db725654718792debc75f0ee691ba4e3db8cae15c\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

@@ -2,11 +2,93 @@
   "id": "gh-d8f48ca858eb8900486d",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1438657753",
   "path": "alatasnova/tablet-xppen-deco-01-v3-ic903-firmware",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-382c9bd15a91be7c45f85f40"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-382c9bd15a91be7c45f85f40"
+    },
+    "created_at": {
+      "value": "2026-10-29T16:11:15Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-382c9bd15a91be7c45f85f40"
+    },
+    "pushed_at": {
+      "value": "2026-10-29T16:34:14Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-382c9bd15a91be7c45f85f40"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-382c9bd15a91be7c45f85f40"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-382c9bd15a91be7c45f85f40"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-382c9bd15a91be7c45f85f40"
+    },
+    "default_branch_head": {
+      "value": "400c1829129b5521b16d1fe5fb9f1824924b1609",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-125834dee5444d26aad7bb24"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-29T16:34:14Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-125834dee5444d26aad7bb24"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/alatasnova/tablet-xppen-deco-01-v3-ic903-firmware",
+      "etag": "\"97ee1d44d42332349b0a23999e787822a655fc4d3df58f157a27375e421813ca\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/alatasnova/tablet-xppen-deco-01-v3-ic903-firmware/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/alatasnova/tablet-xppen-deco-01-v3-ic903-firmware/commits/main",
+      "etag": "\"8a2aa109469d5af1fbf4adae9f5ae098bf96dcf098d2c26a85397084ff8c0303\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

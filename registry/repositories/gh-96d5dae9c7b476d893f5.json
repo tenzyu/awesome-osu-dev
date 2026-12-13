@@ -42,6 +42,16 @@
       "value": "2024-10-22T17:02:31Z",
       "observed_at": "2026-12-13",
       "receipt": "ev-32f52af49a5031eea4247569"
+    },
+    "default_branch_head": {
+      "value": "c9861ea77a8fa953574e636a02e91ed2a1c666ad",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-783ad498f016706cb7b44cb3"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-11-03T18:56:33Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-783ad498f016706cb7b44cb3"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/LarsBollmann/osu_replay_parser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/LarsBollmann/osu_replay_parser/commits/master",
+      "etag": "\"8c0b12c3c11e686ed4ad42e2170e219e5554165ed604ce672c3ff2945700f979\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

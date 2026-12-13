@@ -42,6 +42,16 @@
       "value": "main",
       "observed_at": "2026-12-13",
       "receipt": "ev-1f518b2e82ba3a03a549af10"
+    },
+    "default_branch_head": {
+      "value": "8f489d21c4d77234f7473a650f6fd2e1c2a8a9af",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-9fed6a4b78499a0b349eac7b"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-22T14:23:49Z",
+      "observed_at": "2026-12-13T17:00:30Z",
+      "receipt": "ev-9fed6a4b78499a0b349eac7b"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Dekovner/osu-autotiming/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T17:00:30Z",
+      "source": "https://api.github.com/repos/Dekovner/osu-autotiming/commits/main",
+      "etag": "\"ed8aeda1e673f5db0e265ee347e662505baf470e358e8a16dfda302488a4c9b8\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }
