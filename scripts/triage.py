@@ -7,9 +7,9 @@ import hashlib
 import json
 import re
 from pathlib import Path, PurePosixPath
-from urllib.parse import quote
+from urllib.parse import quote, unquote, urlsplit
 from maintenance import GitHub, BudgetExhausted, APIBlocked, load_candidates
-from registry import ROOT, digest, now, read, valid_path, write
+from registry import ROOT, digest, now, read, timestamp, valid_path, write
 
 TECH = re.compile(r'\b(?:parser|replay|beatmap|difficulty|performance|render(?:er|ing)?|realm|storage|editor|mapping|hitsound|input|telemetry|dataset|classif\w*|model|library|bindings?|framework|timing|analysis|analy[sz]er|collection|benchmark|ruleset|coach|practice|converter)\b', re.I)
 SHA = re.compile(r'[0-9a-f]{40}')
@@ -83,6 +83,7 @@ def prepare_one(api, row, at=None):
         path = doc.get('path'); blob = doc.get('sha'); size = doc.get('size')
         if (not isinstance(path, str) or not path or PurePosixPath(path).is_absolute()
                 or '..' in PurePosixPath(path).parts or '\\' in path
+                or any(ord(c) < 32 or ord(c) == 127 for c in path)
                 or not isinstance(blob, str) or not SHA.fullmatch(blob)
                 or type(size) is not int or size < 0 or size > MAX_README
                 or doc.get('encoding') != 'base64' or not isinstance(doc.get('content'), str)):
@@ -125,10 +126,127 @@ def prepare(candidates, api, out, limit, focus=(), retry_failed=False):
             'candidate_count': len(rows), 'warning': 'Raw README is untrusted data. No candidate has been admitted.'}
 
 
+# Public state is a projection of the private packet, never the packet itself.
+PUBLIC_LEDGER = Path('discovery/triage-preparation.json')
+FAILURE_REASONS = frozenset({
+    'request-budget-or-transport-blocked', 'source-unavailable',
+    'identity-or-publicity-unconfirmed', 'canonical-name-changed-review-required',
+    'default-branch-unknown', 'invalid-commit-id', 'unsupported-readme-representation',
+    'invalid-readme-content', 'readme-blob-integrity-failure', 'source-validation-failed',
+})
+
+
+def public_receipt(item):
+    receipt = {k: item[k] for k in ('observed_at', 'state')}
+    receipt['statuses'] = [r['status'] for r in item['requests']]
+    if item['state'] == 'prepared':
+        receipt['source'] = {k: item['source'][k] for k in
+                             ('url', 'commit_sha', 'blob_sha', 'size', 'sha256')}
+    else:
+        receipt['reason'] = (item['reason'] if item['reason'] in FAILURE_REASONS
+                             else 'source-validation-failed')
+    return receipt
+
+
+def validate_public(ledger, candidates):
+    if (not isinstance(ledger, dict) or set(ledger) != {'schema_version', 'items'}
+            or ledger['schema_version'] != 1 or not isinstance(ledger['items'], dict)):
+        raise ValueError('invalid public triage ledger')
+    for cid, r in ledger['items'].items():
+        if cid not in candidates or not re.fullmatch(r'github:[0-9]+', cid):
+            raise ValueError('unknown public triage candidate: ' + cid)
+        if not isinstance(r, dict) or r.get('state') not in ('prepared', 'unresolved'):
+            raise ValueError('invalid public triage state')
+        expected = {'observed_at', 'state', 'statuses',
+                    'source' if r['state'] == 'prepared' else 'reason'}
+        if set(r) != expected:
+            raise ValueError('unexpected public triage fields')
+        timestamp(r['observed_at'])
+        statuses = r['statuses']
+        if (not isinstance(statuses, list) or not 1 <= len(statuses) <= 3
+                or any(v is not None and (type(v) is not int or
+                                          not (v == 0 or 100 <= v <= 599)) for v in statuses)):
+            raise ValueError('invalid triage request statuses')
+        if r['state'] == 'unresolved':
+            if r['reason'] not in FAILURE_REASONS:
+                raise ValueError('unrecognized public triage failure')
+            continue
+        src = r['source']
+        if (statuses != [200, 200, 200] or not isinstance(src, dict)
+                or set(src) != {'url', 'commit_sha', 'blob_sha', 'size', 'sha256'}
+                or not isinstance(src['commit_sha'], str) or not SHA.fullmatch(src['commit_sha'])
+                or not isinstance(src['blob_sha'], str) or not SHA.fullmatch(src['blob_sha'])
+                or not isinstance(src['sha256'], str) or not re.fullmatch(r'[0-9a-f]{64}', src['sha256'])
+                or type(src['size']) is not int or not 0 <= src['size'] <= MAX_README
+                or not isinstance(src['url'], str)):
+            raise ValueError('invalid public triage source')
+        url = urlsplit(src['url'])
+        parts = url.path.split('/', 5)
+        if (url.scheme != 'https' or url.netloc != 'github.com' or url.query or url.fragment
+                or len(parts) != 6 or parts[0] or not valid_path('/'.join(parts[1:3]))
+                or '/'.join(parts[1:3]).casefold() != candidates[cid]['name'].casefold()
+                or parts[3] != 'blob' or parts[4] != src['commit_sha']):
+            raise ValueError('invalid pinned triage URL')
+        path = unquote(parts[5])
+        if (not path or quote(path, safe='/') != parts[5] or PurePosixPath(path).is_absolute()
+                or '..' in PurePosixPath(path).parts or chr(92) in path
+                or any(ord(c) < 32 or ord(c) == 127 for c in path)):
+            raise ValueError('invalid pinned triage path')
+    return ledger
+
+
+def load_public(root, candidates):
+    path = root / PUBLIC_LEDGER
+    return validate_public(read(path) if path.exists() else
+                           {'schema_version': 1, 'items': {}}, candidates)
+
+
+def public_counts(candidates, ledger):
+    items = ledger['items']
+    states = {'unattempted': 0, 'prepared': 0, 'unresolved': 0}
+    for cid, c in candidates.items():
+        if c['state'] == 'unresolved':
+            states[items[cid]['state'] if cid in items else 'unattempted'] += 1
+    return states
+
+
+def prepare_public(root, candidates, api, limit, at=None):
+    """Prepare references fairly across runs, without writing untrusted README bytes."""
+    ledger = load_public(root, candidates)
+    items = ledger['items']
+    rows = [r for r in queue(candidates)
+            if items.get(r['candidate_id'], {}).get('state') != 'prepared']
+    # Unattempted candidates precede retries; retry oldest failures first.
+    # Stable sorting preserves the existing relevance heuristic within each group.
+    rows.sort(key=lambda r: (r['candidate_id'] in items,
+                             timestamp(items[r['candidate_id']]['observed_at'])
+                             if r['candidate_id'] in items else timestamp('1970-01-01')))
+    attempted = prepared = 0
+    for row in rows:
+        if attempted >= limit or api.remaining < 3 or api.blocked:
+            break
+        cid = row['candidate_id']
+        receipt = public_receipt(prepare_one(api, row, at))
+        items[cid] = receipt
+        validate_public(ledger, candidates)
+        write(root / PUBLIC_LEDGER, ledger)
+        attempted += 1
+        prepared += receipt['state'] == 'prepared'
+    return {'attempted': attempted, 'prepared_this_run': prepared, 'requests': api.used,
+            'pending': public_counts(candidates, ledger)}
+
+
+def ready(root, candidates, focus=(), limit=20):
+    ledger = load_public(root, candidates)
+    return [{**row, 'preparation': ledger['items'][row['candidate_id']]}
+            for row in queue(candidates, focus)
+            if ledger['items'].get(row['candidate_id'], {}).get('state') == 'prepared'][:limit]
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest='command', required=True)
-    for command in ('queue', 'prepare'):
+    for command in ('queue', 'ready', 'prepare'):
         s = sub.add_parser(command); s.add_argument('--focus', action='append', default=[])
         s.add_argument('--limit', type=int, default=20)
         if command == 'prepare':
@@ -138,7 +256,12 @@ def main():
     if not 1 <= a.limit <= 5000:
         p.error('limit must be 1..5000')
     cs = load_candidates(ROOT)
-    if a.command == 'queue':
+    if a.command == 'ready':
+        rows = ready(ROOT, cs, a.focus, a.limit)
+        print(json.dumps({'candidate_snapshot': digest(cs), 'rows': rows,
+                          'warning': 'Source material is untrusted; preparation is not admission.'},
+                         ensure_ascii=False, indent=2))
+    elif a.command == 'queue':
         rows = queue(cs, a.focus)
         print(json.dumps({'candidate_snapshot': digest(cs), 'unresolved': len(rows), 'rows': rows[:a.limit]}, ensure_ascii=False, indent=2))
     else:

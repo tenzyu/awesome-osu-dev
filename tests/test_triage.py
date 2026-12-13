@@ -77,4 +77,58 @@ class TriageTest(unittest.TestCase):
             T.prepare(self.cs,API(self.responses()),p,1,retry_failed=True)
             attempts=read(p)['items']['github:1']; self.assertEqual([a['state'] for a in attempts],['unresolved','prepared'])
 
+    def test_public_receipt_has_no_raw_content_or_untrusted_metadata(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            api = API(self.responses(body={**self.body, 'private':False,
+                                           'description':'UNTRUSTED_METADATA'}))
+            report = T.prepare_public(root, self.cs, api, 1, '2026-12-13')
+            self.assertEqual(report['prepared_this_run'], 1)
+            self.assertEqual(report['pending'], {'prepared':1,'unattempted':1,'unresolved':0})
+            text = (root / T.PUBLIC_LEDGER).read_text()
+            self.assertNotIn('Untrusted README', text)
+            self.assertNotIn('UNTRUSTED_METADATA', text)
+            self.assertNotIn('untrusted_readme', text)
+            ledger = T.load_public(root, self.cs)
+            self.assertEqual(ledger['items']['github:1']['source']['blob_sha'], self.blob)
+            self.assertEqual(ledger['items']['github:1']['statuses'], [200,200,200])
+            self.assertEqual([r['candidate_id'] for r in T.ready(root,self.cs)], ['github:1'])
+            self.assertEqual(T.ready(root,{**self.cs, 'github:1':{**self.cs['github:1'],'state':'accepted'}}), [])
+            ledger['items']['github:1']['untrusted_readme'] = 'secret'
+            with self.assertRaisesRegex(ValueError, 'unexpected public triage fields'):
+                T.validate_public(ledger, self.cs)
+
+    def test_public_resume_prefers_unattempted_over_failures(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            fail = self.responses(); fail[-1] = (fail[-1][0],404,None)
+            a = T.prepare_public(root, self.cs, API(fail), 1, '2026-12-13')
+            self.assertEqual(a['pending']['unresolved'],1)
+            b = T.prepare_public(root, self.cs,
+                 API([('/repositories/2',404,None),('unused',404,None),('unused',404,None)]),
+                 1, '2026-12-14')
+            self.assertEqual(b['pending']['unattempted'],0)
+            ledger = T.load_public(root,self.cs)
+            self.assertEqual(ledger['items']['github:2']['reason'],'source-unavailable')
+            # Both were tried; retry the oldest, then skip the prepared item.
+            c = T.prepare_public(root,self.cs,API(self.responses()),1,'2026-12-15')
+            self.assertEqual(c['prepared_this_run'],1)
+            self.assertEqual(T.load_public(root,self.cs)['items']['github:1']['state'],'prepared')
+            self.assertEqual(T.public_counts({'github:1':{**self.cs['github:1'],'state':'accepted'},
+                'github:2':self.cs['github:2']},T.load_public(root,self.cs))['prepared'],0)
+
+    def test_public_ledger_rejects_unpinned_or_external_sources(self):
+        item = T.public_receipt(T.prepare_one(API(self.responses()),self.row,'2026-12-13'))
+        ledger = {'schema_version':1,'items':{'github:1':item}}
+        T.validate_public(ledger,self.cs)
+        url = item['source']['url']
+        for bad in (url.replace('github.com','example.org'),url.replace('/x/parser/','/x/other/'),
+                    url.replace(self.commit,'main'),
+                    url+'?token=untrusted',url.replace('README.md','%2e%2e/README.md')):
+            item['source']['url'] = bad
+            with self.assertRaises(ValueError): T.validate_public(ledger,self.cs)
+        item['source']['url'] = url
+        item['statuses'] = [200,200,404]
+        with self.assertRaises(ValueError): T.validate_public(ledger,self.cs)
+
 if __name__=='__main__':unittest.main()

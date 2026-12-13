@@ -1,4 +1,4 @@
-import copy, hashlib, json, shutil, subprocess, sys, tempfile, unittest
+import base64, copy, hashlib, json, shutil, subprocess, sys, tempfile, unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 import operations as O
@@ -46,6 +46,27 @@ class RollingTest(unittest.TestCase):
             self.assertEqual(a['discovery']['checkpoint'],b['discovery']['checkpoint'])
             self.assertEqual(b['successful_observations'],1);self.assertEqual(b['discovery']['tasks'],{'complete':1})
             self.assertIn('github:99990019',M.load_candidates(root))
+            # No new discovery or metadata requests; preparation alone can make
+            # a real reviewable observation, but cannot admit the candidate.
+            raw=b'Fixture README'
+            blob=hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()
+            payload={'id':99990019,'full_name':'fixture/long-tail','private':False,
+                     'visibility':'public','default_branch':'main'}
+            doc={'path':'README.md','sha':blob,'size':len(raw),'encoding':'base64',
+                 'content':base64.b64encode(raw).decode()}
+            api=API([(200,payload,{},None),(200,{'sha':'a'*40},{},None),(200,doc,{},None)])
+            c=O.cycle(reg,API([]),API([]),'2026-12-15','2026-12-15',triage_api=api)
+            self.assertEqual(c['successful_observations'],1)
+            self.assertEqual(c['triage']['prepared_this_run'],1)
+            self.assertEqual(M.load_candidates(root)['github:99990019']['state'],'unresolved')
+            self.assertEqual(c['requests']['triage'],3)
+            # A blocked earlier endpoint must not trigger another client.
+            blocked=API([]);blocked.blocked=True
+            untouched=API([(200,payload,{},None)]*3)
+            d=O.cycle(reg,API([]),blocked,'2026-12-15','2026-12-15',triage_api=untouched)
+            self.assertEqual(d['triage']['skipped'],'earlier-api-blocked')
+            self.assertEqual(untouched.used,0)
+            self.assertEqual(d['successful_observations'],0)
 
     def test_metadata_quality_distinguishes_aged_and_unknown(self):
         # No assertions about current stars or wall clock.

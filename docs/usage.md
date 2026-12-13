@@ -2,7 +2,7 @@
 
 ## Use without installation
 
-Open `site/catalog.html` in a modern browser. It contains the snapshot, styles, renderer and the shared query engine, with no network dependency. Alternatively serve the repository on loopback (`python -m http.server 8000 --bind 127.0.0.1`) and open `http://127.0.0.1:8000/site/`. The multi-file site is suitable for static hosting. For opt-in public GitHub Pages and scheduled maintenance, see [public operations](operations.md). The distributed package has not been deployed.
+Open the [public catalog](https://tenzyu.github.io/awesome-osu-dev/) or `site/catalog.html` in a modern browser. It contains the snapshot, styles, renderer and the shared query engine, with no network dependency. Alternatively serve the repository on loopback (`python -m http.server 8000 --bind 127.0.0.1`) and open `http://127.0.0.1:8000/site/`. The multi-file site is suitable for static hosting. For opt-in public GitHub Pages and scheduled maintenance, see [public operations](operations.md). Deployment status is available in [current release status](status.md).
 
 The table includes all resource records (including unresolved historical leads), not just README selections. Search and combine filters; sort by popularity or activity independently of relevance. `0` is an observed count, not unknown. Repository stars, forks, branch push dates and releases describe the repository, not a component or its quality. Unknown fields and unsuccessful refreshes remain visible. Click a row's evidence disclosure for scope, sources, related components and limitations. A possible match is not verified support. Legacy client labels are retained as hints only.
 
@@ -23,7 +23,9 @@ The JSON query contract lives in `schemas/query.json`; use `--plan-file` for lon
 
 `site/data.json` is the self-contained machine snapshot. `docs/catalog-index.json` remains the generated legacy projection for existing consumers. Do not edit either directly.
 
-## Update (Python 3.12+; network required for fresh observations)
+## Update (maintainer fallback; scheduled maintenance is the default)
+
+Use `nix develop` for the locked development shell, or the virtual environment below. Fresh observations require network access.
 
 ```sh
 python -m venv .venv
@@ -50,20 +52,18 @@ New raw candidates stay in `discovery/candidates.json` until reviewed. A review 
 
 ## Scheduled maintenance
 
-Run `python scripts/operations.py --report operation.json` to resume a durable discovery window and refresh repository metadata with bounded budgets. Merge or commit the reviewed state to persist checkpoints. See [public operations](operations.md).
+Run `python scripts/operations.py --report operation.json` to resume a durable discovery window, refresh repository metadata and prepare public evidence references with bounded budgets. For semantic review, see [candidate triage](triage.md). Merge or commit the reviewed state to persist checkpoints. See [public operations](operations.md).
 
 ## Validate and evaluate
 
 ```sh
-python scripts/catalog.py check
-python -m unittest discover -s tests -v
-node --test tests/search.test.mjs
-node evals/retrieval.mjs /tmp/retrieval.json
-python experiments/registry-v3/reproduce.py
-python -m pip install -r requirements-browser.txt
-python -m playwright install chromium
-python tests/browser.py --offline
-python tests/browser.py  # loopback browser navigation when allowed
+# Nix: nix flake check runs the core gate.
+nix develop --command python scripts/verify.py
+nix develop .#browser --command python scripts/verify.py --browser
+
+# Non-Nix: install requirements-dev.txt and requirements-browser.txt,
+# install Chromium with python -m playwright install chromium,
+# then run the same verification command.
 ```
 
-The 34-case retrieval suite is a known-positive development/challenge set, not an independent formal holdout. See `evals/README.md` for model adapter execution and the frozen formal gate. Never use the structured scorer alone as proof of source entailment. Historical v2 fixtures/experiments are retained for reproducibility, outside the production registry path. The current status is in [release-validation.md](research/release-validation.md).
+The current retrieval suite is a known-positive development/challenge set, not an independent formal holdout. See `evals/README.md` for model adapter execution and the frozen formal gate. Never use the structured scorer alone as proof of source entailment. Historical v2 fixtures/experiments are retained for reproducibility, outside the production registry path. The current status is in [status.md](status.md).

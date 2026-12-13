@@ -71,7 +71,7 @@ GitHub documentation: [Pages publishing source](https://docs.github.com/en/pages
 | Job | Trigger | Authority | Outcome |
 | --- | --- | --- | --- |
 | Validate catalog | Push / PR / dispatch | Read | Schema, reproducibility, historical retention, search QA, Chromium |
-| Registry maintenance | Daily / dispatch, default branch only | Read | Bounded discovery and metadata observations, a patch and reports |
+| Registry maintenance | Daily / dispatch, default branch only | Read | Bounded discovery, metadata observations, evidence preparation, a patch and reports |
 | Propose | Successful preparation + explicit variable | Branch / PR write | Review PR; no merge and no approval |
 | Pages build/deploy | Successful validation + explicit variable + default branch | Separate read / Pages write jobs | Only the validated static assets |
 | Public link health | Weekly / dispatch | Read | Health report; broken or inconclusive is not deletion |
@@ -83,8 +83,8 @@ an indication of inclusion in the upstream awesome list. Fork PR jobs have no
 write permission or secrets from this workflow. No discovered third-party code
 is executed. Do not approve workflows from untrusted contributors without review.
 
-The maintenance prepare job makes at most 15 discovery and 300 metadata requests
-per invocation, with serial bounded operations, rate-limit handling, and durable
+The maintenance prepare job makes at most 15 discovery, 300 metadata and 150
+evidence preparation requests per invocation, with serial bounded operations, rate-limit handling, and durable
 checkpoints. This is a request budget, not a claim of total coverage. It stores an
 immutable active date window until completed or explicitly censored, then uses a
 seven-day overlapping creation-date window to catch recently indexed projects.
@@ -93,9 +93,11 @@ Run a manual historical rescan for older changes (renames and newly indexed old
 repositories); daily incremental discovery alone does not find every such change.
 
 Metadata refresh uses current per-endpoint observations, preserves prior data on
-failure and prioritizes missing values. Candidate results are not automatically
-promoted. Read the candidate ledger, review source material and admit only
-relevant entries. Censored searches need narrower queries and human review.
+failure and prioritizes missing values. Candidate results are not automatically promoted. The same workflow prepares
+commit-pinned public README references in `discovery/triage-preparation.json`;
+it does not persist or upload raw README content. Prepared references are not
+semantic decisions. An agent or maintainer reviews actual sources and admits
+only relevant entries using [triage](triage.md). Censored searches need narrower queries and human review.
 
 The `registry-review` artifact includes `registry.patch`, `base.txt`,
 `operation.json`, and `retrieval.json`. When automatic PRs are enabled, a separate
@@ -156,4 +158,4 @@ and the opt-in variable. If a scheduled run stops, check workflow enablement.
 The 95% metadata freshness objective, independent discovery coverage, and formal
 200-intent / repeated-model evaluation are not waived by deployment. Publish
 actual snapshot metrics and known limitations, not a completeness certificate.
-See [release status](research/release-validation-rc2.md) and [coverage](coverage.md).
+See [release status](status.md) and [coverage](coverage.md).

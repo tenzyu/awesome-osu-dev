@@ -15,12 +15,10 @@ Use the reviewed admission commands in [docs/usage.md](docs/usage.md). When edit
 ## Review and test
 
 ```sh
-python -m pip install -r requirements-dev.txt
+nix develop  # or install requirements-dev.txt with Python 3.12 and Node 22
 python scripts/catalog.py build
-python scripts/catalog.py check
-python -m unittest discover -s tests -v
-node --test tests/search.test.mjs
-node evals/retrieval.mjs /tmp/retrieval.json
+python scripts/verify.py
+# Browser suite: nix develop .#browser --command python scripts/verify.py --browser
 ```
 
 Inspect generated README/catalog and query snapshot diffs. Submit canonical records, evidence, receipts and regenerated projections together. Keep metadata and human edits serialized; do not concurrently mutate the registry. Before release, run browser tests, historical reproduction, and the formal QA process where available. Optional, explicitly enabled GitHub Actions review PRs and Pages deployment are documented in [public operations](docs/operations.md). No auto-merge or upstream contribution is configured. The optional link checker is a bounded HTTPS health check, not a verification or licensing test. Never execute indexed third-party code as part of discovery. Disclose material AI assistance where required. Original annotations and maintenance code are CC0; third-party works retain their own terms.

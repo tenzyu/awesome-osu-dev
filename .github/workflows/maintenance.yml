@@ -26,21 +26,18 @@ jobs:
         with:
           node-version: '22'
       - run: python -m pip install -r requirements-dev.txt
-      - name: Resume bounded discovery and refresh
+      - name: Resume bounded discovery, refresh and evidence preparation
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           mkdir -p "$RUNNER_TEMP/registry-review"
           status=0
-          python scripts/operations.py --report "$RUNNER_TEMP/registry-review/operation.json" --discovery-budget 15 --refresh-budget 300 || status=$?
+          python scripts/operations.py --report "$RUNNER_TEMP/registry-review/operation.json" --discovery-budget 15 --refresh-budget 300 --triage-budget 150 || status=$?
           test "$status" = 0 || test "$status" = 2
       - name: Verify generated changes
         run: |
           python scripts/catalog.py build
-          python scripts/catalog.py check
-          python -m unittest discover -s tests -v
-          node --test tests/search.test.mjs
-          node evals/retrieval.mjs "$RUNNER_TEMP/registry-review/retrieval.json"
+          python scripts/verify.py --retrieval-report "$RUNNER_TEMP/registry-review/retrieval.json"
       - name: Prepare allowlisted review patch
         id: patch
         run: |
