@@ -1,12 +1,12 @@
-# Awesome osu! Developer and Research Resources [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Osu! Developer and Research Resources [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Curated resources for developing and studying the osu! ecosystem, with an emphasis on reusable implementations and offline research.
 
 168 selected resources across 25 categories. See the [complete discovery catalog](docs/catalog.md), [machine-readable index](docs/catalog-index.json), [coverage and evidence policy](docs/coverage.md), and [index usage examples](docs/usage.md).
 
-**Registry 1.0.0-rc.2.** Open the generated `site/catalog.html` directly in a browser (offline), or serve [the static catalog](site/index.html) with `python -m http.server 8000 --bind 127.0.0.1` (then open `http://127.0.0.1:8000/site/`), or `node scripts/osu-index.mjs search replay`. See [usage and maintenance](docs/usage.md), [public repository operations](docs/operations.md), [quality gates](docs/research/release-validation-rc2.md) and the [architecture RFC](docs/architecture/registry-v3.md). Not a certified census or LLM-verified release.
+**Registry 1.0.0-rc.2.** Open the generated `site/catalog.html` directly in a browser (offline), or serve [the static catalog](site/index.html) with `python -m http.server 8000 --bind 127.0.0.1` (then open `http://127.0.0.1:8000/site/`), or `node scripts/osu-index.mjs search replay`. See [public repository operations](docs/operations.md), [quality gates](docs/research/release-validation-rc2.md) and the [architecture RFC](docs/architecture/registry-v3.md). Not a certified census or LLM-verified release.
 
-Quick start: `python -m pip install -r requirements-dev.txt`, `python scripts/catalog.py check`, `node scripts/osu-index.mjs coverage`. To update: `python scripts/maintenance.py discover --budget 20` and `python scripts/maintenance.py refresh --budget 60`, review the candidate ledger, then `python scripts/catalog.py build` and `python scripts/catalog.py check`. See [usage](docs/usage.md) for exact query plans, test commands and network limitations.
+Quick start: `python -m pip install -r requirements-dev.txt`, `python scripts/catalog.py check`, `node scripts/osu-index.mjs coverage`. To update: `python scripts/maintenance.py discover --budget 20` and `python scripts/maintenance.py refresh --budget 60`, review the candidate ledger, then `python scripts/catalog.py build` and `python scripts/catalog.py check`. See the usage guide linked above for exact query plans, test commands and network limitations.
 
 Selection means documented technical relevance, not independent execution, endorsement, maintenance assurance, or permission to reuse. Experimental and historical entries are explicitly marked. Use alternative clients and input experiments only in isolated offline environments; broadcasting integrations must not give competitive assistance.
 
@@ -37,9 +37,6 @@ Selection means documented technical relevance, not independent execution, endor
 - [Streaming and Video Production](#streaming-and-video-production)
 - [Developer Libraries and SDKs](#developer-libraries-and-sdks)
 - [Papers and Research](#papers-and-research)
-- [Related Lists](#related-lists)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Official Projects
 
@@ -295,7 +292,5 @@ Selection means documented technical relevance, not independent execution, endor
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Edit the relevant source record in `registry/resources/` and referenced evidence, not this generated list.
-
-## License
 
 Original index annotations and maintenance code: [CC0 1.0](LICENSE). Third-party software, data, model weights, game assets and source documents retain their own terms. This is an unofficial research index and is not affiliated with ppy Pty Ltd.

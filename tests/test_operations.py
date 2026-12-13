@@ -34,7 +34,9 @@ class RollingTest(unittest.TestCase):
                 self.used+=1;self.remaining-=1;return self.replies.pop(0)
         with tempfile.TemporaryDirectory() as d:
             root=Path(d)
-            for f in ('registry','schemas','discovery'):shutil.copytree(ROOT/f,root/f)
+            # The rolling-plan test must start with its own discovery state,
+            # not the real checkpoint advanced by the maintenance job.
+            for f in ('registry','schemas'):shutil.copytree(ROOT/f,root/f)
             R.write(root/'discovery/queries.json',{'queries':['osu stars:0 fork:true']})
             reg=R.Registry(root)
             # Malformed 200 must not count as a successful observation or permit a PR.
