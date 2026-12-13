@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "1db510306476b831013ef73fa2530ef86b1e4fb82915e95180c17407bf8ecad8",
+  "snapshot_id": "ee6580c467761254abc55b6773642a01558cbca2eea5053db4ee5a801f24b339",
   "schema_version": 3,
   "query_engine_sha256": "6765847309324c484cfb56470717918356ee00eb3d77d65f595125f21332adc0",
   "taxonomy": {
@@ -81837,8 +81837,8 @@
     "compatibility_asserted_resources": 71,
     "assertions": 102,
     "candidate_states": {
-      "accepted": 107,
-      "unresolved": 1758,
+      "accepted": 120,
+      "unresolved": 2931,
       "rejected": 6
     },
     "coverage_limit": "Bounded sources; unresolved and unseen resources may exist. No global absence or saturation claim."

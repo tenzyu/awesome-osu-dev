@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:true created:2017-06-23..2022-03-18",
+  "page": 9,
+  "observed_at": "2026-12-13T17:07:59Z",
+  "status": 200,
+  "total_count": 909,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "joeking9292/Bennys-List",
+      "id": "153724366",
+      "description": "This was my second assignment for my CS 290 Web Development class at Oregon State University",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "yuna0u0/MantaroBot-Translation",
+      "id": "121935086",
+      "description": "Multipurpose Discord bot made in Java using JDA.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osuDebian/api",
+      "id": "311260303",
+      "description": "An API for Homura and Ainu (Based on Ripple)",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-cascades/hdffa-directory",
+      "id": "216078654",
+      "description": "Capstone project website for HDFFA",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-Sustainability-Office/analytics",
+      "id": "161706725",
+      "description": "This project aims to automate monthly analytics report generation (or automate tedious parts at the very least).",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_ignition",
+      "id": "459762213",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/AP_ScoringGuide",
+      "id": "99257173",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cascades/dio-service",
+      "id": "107299625",
+      "description": "Web service for DiO, an aquaponics monitoring system.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_descriptions",
+      "id": "237364279",
+      "description": "Robot configuration and 3D models for simulation and visualization",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cascades/coic-housing",
+      "id": "252882925",
+      "description": "Rework of COIC script to use Google Sheets, so data and viz can be synced, and allow user input for when new census figures come out",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/darknet_scripts",
+      "id": "234547858",
+      "description": "Scripts to prepare data and run darknet",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-Norge/top50-scraper",
+      "id": "304480706",
+      "description": "Scrapes the top 50 players of a given country in a given gamemode and outputs a JSON file",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cascades/tracing-resilience",
+      "id": "129102801",
+      "description": "A clearing house of childhood youth resilience measures for TRACES and United Way.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_acoustics",
+      "id": "308471995",
+      "description": "Code to determine DOA from acoustic data",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cascades/dio-web",
+      "id": "109450184",
+      "description": "Web interface for DiO, an aquaponics monitoring system",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_behaviors",
+      "id": "208319663",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/robo_thoughts",
+      "id": "156156240",
+      "description": "RoboThoughts is a server designed to display our AUV's thoughts to all UWRT members",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/pose_selector",
+      "id": "346181452",
+      "description": "A plugin for rviz to visualize our saved task poses",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OTELO-OSU/geo-stations",
+      "id": "108518464",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/capstone-chatbot",
+      "id": "215865020",
+      "description": "Group repo for ChatBot student capstone project",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_navigation",
+      "id": "262928318",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-igvc/autonomy_hmi",
+      "id": "461999939",
+      "description": "PyQt6 QUI",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_states",
+      "id": "242578097",
+      "description": "the states that we use in our state machine",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cascades/intouch-ios",
+      "id": "108003998",
+      "description": "Abilitree InTouch, a mobile iOS application for notifying clients and staff of schedule changes.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/TDS_ItemScoring",
+      "id": "164497479",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_msgs",
+      "id": "208321023",
+      "description": "This package only contains custom ROS messages used throughout riptide packages.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_gnc",
+      "id": "220314777",
+      "description": "The GNC interface for the Riptide AUV platform",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_mapping",
+      "id": "332508275",
+      "description": "This package contains our mapping system, which allows us to gradually refine our idea of where each object of interest is.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "nikhil-garg-rram/FreePDK45-RRAM-Addon",
+      "id": "310857328",
+      "description": " A RRAM addon for the NCSU FreePDK 45nm",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "jeffswt/sheriruth",
+      "id": "171621970",
+      "description": "Fully Automatic Previous-Generation RUC Course Selector.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "mikkohei13/Loxpyt",
+      "id": "221062886",
+      "description": "Nocmig bird sound detection",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ilsubyeega/kyo-rs",
+      "id": "200485669",
+      "description": "The next generation of kyo, a fully featured and modern osu! server switcher",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "colbertz2/Programming-Merit-Badge",
+      "id": "349820325",
+      "description": "Resources for the BSA Programming Merit Badge.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Mazzen790/TheCodingBot",
+      "id": "460950960",
+      "description": "*The* Official TheCodingBot Discord Bot!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Ari24-cb24/LaunchpadGamer",
+      "id": "342906935",
+      "description": "This is a Python project for playing computer games on the Launchpad MK 2/Playing directly",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "coribradford/wikipedia_scraper_web_app",
+      "id": "382490615",
+      "description": "This is a repo for a wikipedia search engine web app, and an image scraper microservice. Developed for CS361 at OSU.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "tylertitsworth/know-its-off",
+      "id": "368684105",
+      "description": "OSU College of Electrical Engineering and Computer Science Capstone Project 'Know It's Off' Test API, Production Environment, and Microcontroller Firmware.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "theyadev/Python-THEYA",
+      "id": "418257651",
+      "description": "An attempt to remake my \"theya!bot\" osu, discord, and web app. But I was lazy so I didn't finish it...",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "it-osu-web/wcm8_emulsify",
+      "id": "136531447",
+      "description": "Secondary remote for the UCR project used to publish the Pattern Lab style guide only. ",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-Sustainability-Office/qr-meters",
+      "id": "243388390",
+      "description": "QR code image uploads for meter reading photos",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-wams/dx-mobile-poc",
+      "id": "233686223",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-Sustainability-Office/project_base",
+      "id": "257715218",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_rqt_plugins",
+      "id": "431497375",
+      "description": "RQT Plugins for Riptide specific features",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_robosub_2019",
+      "id": "345527999",
+      "description": "A ros package containing all code pertaining to RoboSub 2019",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cascades/movie-recommender-lambda",
+      "id": "191305020",
+      "description": "A Lambda function using the Serverless Framework for interacting with a matrix factorization model endpoint on AWS SageMaker",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/splunk-dashboards-cw",
+      "id": "149817601",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/check-ghe-updates",
+      "id": "109908023",
+      "description": "A python script that checks for new GitHub Enterprise releases and sends email accordingly",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-iar/tableau-health-monitor",
+      "id": "413616140",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS549-ASCJ/Final_Project",
+      "id": "459862195",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cascades/foster-community-connect",
+      "id": "199064894",
+      "description": "A \"Craigslist of needs\" for foster families and potential donors.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/rosdistro",
+      "id": "370799350",
+      "description": "This repo maintains a lists of repositories for each ROS distribution",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "allietir/Senior_Project",
+      "id": "249839316",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Alex7Li/Scheduler",
+      "id": "219208119",
+      "description": "Optimize your schedule to graduate in the least time! Using classes scraped from the OSU site for CS. Made for Hack/OHIO 2019",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Alex7Li/BreastCancerAI",
+      "id": "178575135",
+      "description": "An AI to predict if a tumor is cancerous given a list of features of the tumor. Made at OSU for AI Hackathon 2020",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "HeiDaotu/Game-Cheating-Tutorial",
+      "id": "320145812",
+      "description": "热门网络游戏辅助开发教程",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "TTTaevas/honey-chan",
+      "id": "427475158",
+      "description": "The Discord bot which allowed people who solved its puzzles to access osu's 6WC 2022's Discord Server before any forum post was released",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "TheFantasticLoki/ruri",
+      "id": "197669896",
+      "description": "Bancho and /web/ client hybrid made in C++ for running the back end of an osu! server.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "FundsToVotes/serverside",
+      "id": "355415611",
+      "description": "The serverside code for the Funds To Votes API",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-Sustainability-Office/shared-node-server",
+      "id": "131625468",
+      "description": "This server allows all of our web apps to access our databases through Ajax requests.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ilsubyeega/ruri-archived",
+      "id": "204873121",
+      "description": "Bancho and /web/ client hybrid made in C++ for running the back end of an osu! server.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-cascades/foster-community-connect-prototype",
+      "id": "180394366",
+      "description": "A \"Craigslist of needs\" for foster families and potential donors.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "cs361f2019-osu/golden_double_stuffed_oreo",
+      "id": "216109690",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-Sustainability-Office/sustainability_map_old",
+      "id": "106753331",
+      "description": "An interactive sustainability map.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "JaredHolderby/elephant_vending_machine_backend",
+      "id": "462862467",
+      "description": "Back-end for Elephant Vending Machine in coordination with Cincinnati Zoo",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Steve2312/yuuna-react-native",
+      "id": "460626862",
+      "description": "yuuna-react-native is a music player for mobile made using React Native. It uses the Beatconnect API to download osu! beatmaps as songs for the music player. ",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-Sustainability-Office/bulk-image-resize-script",
+      "id": "257766444",
+      "description": "This script performs a bulk image resize for the Energy Dashboard. It will create two versions of the same image (full and thumbnail) and optimize for web.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-Sustainability-Office/s3-image-resize-js",
+      "id": "267496365",
+      "description": "S3 DL and UL for thumbnail energy images",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "snarfed/awesome-public-datasets",
+      "id": "95831793",
+      "description": "An awesome list of high-quality open datasets in public domains (on-going). By everyone, for everyone!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "arshdeep-kaur/awesome-deep-learning",
+      "id": "183296597",
+      "description": "A curated list of awesome Deep Learning tutorials, projects and communities.",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Team-AI-Tokyo/awesome-deep-learning",
+      "id": "100479234",
+      "description": "A curated list of awesome Deep Learning tutorials, projects and communities.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-uwrt/tcp_serial_redirect",
+      "id": "178214584",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "fpli-mbr/awesome-deep-learning",
+      "id": "207180932",
+      "description": "A curated list of awesome Deep Learning tutorials, projects and communities.",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "mdivyanshu/awesome-deep-learning",
+      "id": "269688201",
+      "description": "A curated list of awesome Deep Learning tutorials, projects and communities.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "0eix/awesome-deep-learning",
+      "id": "233901710",
+      "description": "A curated list of awesome Deep Learning tutorials, projects and communities.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "rbs-pli/awesome-deep-learning",
+      "id": "207181338",
+      "description": "A curated list of awesome Deep Learning tutorials, projects and communities.",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "anshul-garg27/awesome-public-datasets",
+      "id": "158039357",
+      "description": "A topic-centric list of high-quality open datasets in public domains. New PR ☛☛☛",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "cs361f2019-osu/Databases-Project-Group-67",
+      "id": "319480974",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Uditsingla2000/cs-video-courses",
+      "id": "381783446",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "MoIbz007/cs-video-courses",
+      "id": "362623297",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Brrrandon-Lam/Fake-Twitter-CS290",
+      "id": "267011065",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Ig0r-M-magic42/badges",
+      "id": "388081000",
+      "description": ":flower_playing_cards: Standard and acceptable badges list",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "edumark/cs-video-courses",
+      "id": "453664633",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "katesayhi/cs-video-courses",
+      "id": "451501729",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "JuicyGaby/cs-video-courses",
+      "id": "458713525",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "bXRE7at7sF-forks/cs-video-courses",
+      "id": "451211747",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Madhur-Jatiya/cs-video-courses",
+      "id": "454384553",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "TonaS21/xiao",
+      "id": "298775713",
+      "description": "Xiao is a Discord bot coded in JavaScript with discord.js using the Commando command framework. With over 500 commands, she is one of the most feature-rich bots out there. Formerly XiaoBot.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "vinay5395b/awesome-public-datasets",
+      "id": "207230448",
+      "description": "A topic-centric list of HQ open datasets. PR ☛☛☛",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "dejavu92427/unity-heart-piano",
+      "id": "428275926",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Lancercmd/coolq-http-api",
+      "id": "321688402",
+      "description": "为 酷Q 提供通过 HTTP 或 WebSocket 接收事件和调用 API 的能力",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "LonghornGaming/patch-notes",
+      "id": "281780960",
+      "description": "Longhorn Gaming Patch Notes: Server updates from LG v2.0 (Mid-2019) to present.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Jackcfchow/awesome-public-datasets",
+      "id": "362092389",
+      "description": "A topic-centric list of HQ open datasets.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "theRAAPster/MMM-MyScoreboard",
+      "id": "197457748",
+      "description": "Module for MagicMirror to display today's scores for your favourite teams across multiple sports.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "MrMinos/awesome-public-datasets",
+      "id": "334330568",
+      "description": "A topic-centric list of HQ open datasets.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "s-tn/Holy-Unblocker",
+      "id": "369686336",
+      "description": "Holy Unblocker is a secure web proxy service supporting numerous sites while concentrating on detail with design, mechanics, and features. Bypass web filters regardless of whether it is an extension or network-based.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "zvdas/awesome-public-datasets",
+      "id": "415517949",
+      "description": "A topic-centric list of HQ open datasets.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "ajdeve/awesome-public-datasets",
+      "id": "451600226",
+      "description": "A topic-centric list of HQ open datasets.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Heisenberg-Yin/awesome-public-datasets",
+      "id": "291058464",
+      "description": "A topic-centric list of HQ open datasets.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "lolipopshock/nlp_tasks",
+      "id": "118103686",
+      "description": "Natural Language Processing Tasks and References",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Ayaan2907/awesome-for-beginners",
+      "id": "315065119",
+      "description": "A list of awesome beginners-friendly projects.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    }
+  ],
+  "error": null
+}

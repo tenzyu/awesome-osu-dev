@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:true created:2022-03-19..2026-12-12",
+  "page": 3,
+  "observed_at": "2026-12-13T17:07:59Z",
+  "status": 200,
+  "total_count": 674,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "shufflle/osuscratchlazer",
+      "id": "570930382",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ItsukaShidouu/suness-request",
+      "id": "1109618508",
+      "description": "By NESS",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "plutonyumm/lazerbar",
+      "id": "1250787036",
+      "description": "A Quickshell config based on the top bar from osu!lazer",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Garushisu/osu-launcher",
+      "id": "725124521",
+      "description": "This is an osu! Launcher for Private Server Players.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Crosbic/osusvin-tournament",
+      "id": "531682357",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "isrcalebe/gamekit",
+      "id": "892611541",
+      "description": "clean templates for .net game development, providing solid boilerplate with a clean project structure 💪",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CondeSaheki/bookmark_conversor_srt",
+      "id": "570367151",
+      "description": "This is a cli tool for sync srt files for osu storyboarding",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "miinorii/circleapi",
+      "id": "658017019",
+      "description": "osu! apiv2 python wrapper",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "shufflle/osuscratch",
+      "id": "570813822",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuAkatsuki/difficulty-calculator",
+      "id": "510096377",
+      "description": "Calculator to maintain the storage of difficulty attributes for beatmaps",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "4ayo-ovh/simple-osu-discordbot",
+      "id": "915367852",
+      "description": "This Discord Bot is a very basic implementation with using bancho.py as the API/DB host.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "guillermoyacob/bongocat-osu-guia",
+      "id": "1382303605",
+      "description": "Guía en español para el programa Bongo cat para OSU creado por kuroni",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "QTPC/OsuAvatarDownloader",
+      "id": "745845098",
+      "description": "Download osu! avatar by username!",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "williamqwu/osu-vpn-ivanti-amnesia",
+      "id": "1354059856",
+      "description": "Make Ivanti Secure Access forget the stale SSO state that jams its SAML login. macOS; built for OSU CoE VPN.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "cl8n/osu-sdk",
+      "id": "1083118141",
+      "description": "Archive of osu!sdk, the original repo is inaccessible",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "minqwq/pixelart-logo",
+      "id": "790634033",
+      "description": "Pixel style logo collection/像素风格logo合集",
+      "stars": 3,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "lukew3/the-osu-rec-space-availability-charts",
+      "id": "591489577",
+      "description": "ARCHIVED due to OSU not consistently updating data",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Hiviexd/kudosu-rank",
+      "id": "692562265",
+      "description": "userscript that shows kudosu rank on osu! profiles",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "FlamesC0der/PyOSU-Demo",
+      "id": "741632064",
+      "description": null,
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "leeuwz/komako-next-demo",
+      "id": "919185932",
+      "description": "simple project demo written with nextjs + tailwind",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Cai1Hsu/osu-Hosts",
+      "id": "674504558",
+      "description": "使用 Hosts 来加速 osu",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "rezemoe/osu-scoreforger-gui",
+      "id": "600885659",
+      "description": "lazer is a backdoor for osu!",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "hcdotnet/holocure-launcher",
+      "id": "534494546",
+      "description": "Open-source HoloCure launcher and mod loader written in C# using osu!framework; efficient, fast, and powerful alternative to the official launcher.",
+      "stars": 16,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Ahexo/ado-rplace",
+      "id": "669907381",
+      "description": "r/Ado's template for r/place 2023",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Zordon1337/BanchoSharp",
+      "id": "758090328",
+      "description": "Bancho emulator for clients from 2014 to 2016",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "typedef-mukyu/cs340-course-project",
+      "id": "833916403",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Corrupted-Code/osu-cbmsd",
+      "id": "897320080",
+      "description": "Random thing that allowes you download beatmaps fast.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "krsmll/goub",
+      "id": "485114213",
+      "description": "Downloader for osu! user beatmapsets",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "phange/TaskTracker",
+      "id": "512263158",
+      "description": "JavaScript, HTML, NodeJS, Express, Handlebars, Bootstrap web app for interaction with a to-do list MariaDB database in MySQL. Includes Python microservice to download to-do list to Excel.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ale4710/kpdtaiko",
+      "id": "609394398",
+      "description": "rhythm game for kaios",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-Bee-Lab/filesync-legacy",
+      "id": "810948769",
+      "description": "Utility to automatically copy and back up audio files from recorders",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "haruhimemoe/hinai",
+      "id": "1384324141",
+      "description": "Deprecated: moved to @haruhimemoe/mirror (import @haruhimemoe/mirror/hinai). Client for the hinai osu! beatmap mirror.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "BLCK-N/aiko-chan-ai",
+      "id": "1170754435",
+      "description": "The maze wasn't meant for you.",
+      "stars": 3,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "sichengchen/osu-weather-api",
+      "id": "1209564396",
+      "description": "OSU campus weather dashboard + API, providing realtime and history meteorological data from Ohio Mesonet and OSU Byrd Polar and Climate Research Center.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Osekai/osekai-db",
+      "id": "499246500",
+      "description": "database class for working on a database using prepared queries with mysqli - by @mulraf",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "thnhmai06/obd-cli",
+      "id": "590727026",
+      "description": "The CLI tool help to download osu! mirror beatmaps by Beatmap ID or Mapset ID",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Neskol/OSUGraderRecommendationSystemDemo",
+      "id": "731707218",
+      "description": "This is the OSU Grader Recommendation System created for SU23 CSE 3901",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "maxwell-fang/OsuAI",
+      "id": "687662452",
+      "description": "Python program that uses computer vision and Mouse control packages to play Osu!",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "oriolgds/OSunNative",
+      "id": "690083949",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "NateOnLinux/RPCCompanion",
+      "id": "617771686",
+      "description": "Provides detailed Rich Presence for osu! (Game invites not supported)",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "NihonFemStyle/kawata-winello",
+      "id": "946320338",
+      "description": "Forked project for Kawata.pw",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "bakedb/osuTP",
+      "id": "1102552593",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jack-avery/rasbot-modules",
+      "id": "584021863",
+      "description": "Additional optional modules for rasbot (https://github.com/jack-avery/rasbot).",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Wangtk311/tracbom-project",
+      "id": "737000527",
+      "description": "同济软件程序设计范式 tracbom 音游项目",
+      "stars": 7,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cse5914/buckai-events",
+      "id": "1161075359",
+      "description": "\"BuckAI Events\" Project for OSU Spring 2026 CSE 5914 - Capstone: Knowledge Systems",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "willswats/quick-backup-cli",
+      "id": "773436238",
+      "description": "Quickly copy directories to a specified location, and vice versa.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuAkatsuki/lets",
+      "id": "502729367",
+      "description": "Legacy osu!Akatsuki osu.ppy.sh/web server",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "pecikks/OSU7WEST",
+      "id": "1239481001",
+      "description": "Summer semester OSU 2026 - In this course, I learned how to create websites at an advanced level and how to use content management systems. I focused on the basics of HTML5, which I could use when programming websites, and then moved on to CSS3 and cascading styles.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "yamiOnEstrogen/chiyeko-discord-bot",
+      "id": "615429340",
+      "description": "Chiyeko is an up-and-coming AI Vtuber who is eagerly anticipated by fans all over the world. This is the discord bot for the discord server.",
+      "stars": 3,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "DeminTiC/osu-winello_for_cn_fork",
+      "id": "1170440633",
+      "description": "为中国大陆地区提供的osu-winello汉化加速版脚本仓库",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "V1laZ/osuRefApp",
+      "id": "517290166",
+      "description": "Android app for osu! referees.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "RealistikOsu/performance-service",
+      "id": "568988354",
+      "description": "Multi-purpose microservice for all things performance.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osuAkatsuki/BeatmapsService",
+      "id": "777418113",
+      "description": "osu! API v2 -> Cheesegull shill",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "bakedb/osuTP-dev",
+      "id": "1104929102",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "pecikks/OSU7OPSY",
+      "id": "1240794567",
+      "description": "Summer semester OSU 2026 - I learned about the purpose and development of operating systems, hardware resources, processes, parallelism, memory allocation, I/O software, file systems, resource protection, computer networks, and Petri nets.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "sebi364/MINI-OSU",
+      "id": "518735447",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "pecikks/OSU7PYTH",
+      "id": "1242853818",
+      "description": "Summer semester OSU 2026 - The aim of the course was to learn the basics of the Python programming language and working in a programming environment.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "MECU/osu361-project",
+      "id": "975267974",
+      "description": "Stock Trader Tracker",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "GHGH899/osu-Widgets-stats-SCRAPPED-IDEA",
+      "id": "1282862706",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "telecomadm1145/OsuScreenProtector",
+      "id": "640367535",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jacksondatkuliak/phangs",
+      "id": "748712856",
+      "description": "OSU PHANGS research repo",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Sclafus/top10",
+      "id": "714361846",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CondeSaheki/osb-rust",
+      "id": "528626962",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "simonglob/osu_lazer_server",
+      "id": "499682521",
+      "description": "creative name",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ACookOSU522/OSU_bootcamp",
+      "id": "497995970",
+      "description": "Data Analytics Bootcamp",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "PsychedelicPalimpsest/mspn2228-ectf-hal",
+      "id": "1159541656",
+      "description": "The rejected cousin to the OSU ectf firmware",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Neskol/BeanJam",
+      "id": "694935639",
+      "description": "A 5k rhythm game created in OSU CSE 3902",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "KAJARLABORATORIES/of-msdf-unused",
+      "id": "1375271830",
+      "description": "MSDF text rendering for osu!framework",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "timusong/osu-",
+      "id": "958194628",
+      "description": "rhythm is just a *clickbzzz* away!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "pecikks/OSU7OPR1",
+      "id": "1247001550",
+      "description": "Summer Semester OSU 2026 – The aim of the course was to introduce the basic concepts of object-oriented programming and their practical use in creating programs and applications. Another aim of the course is to explain and instill in students an object-oriented approach to the design of computer applications.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "tstyr/osu-test",
+      "id": "1130840109",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "jdoiro3/cs340-course-project",
+      "id": "476046518",
+      "description": "Repo used for the OSU CS 340 course project",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "mrkeww/hideOsuRank",
+      "id": "829598761",
+      "description": "hides osu rank section from user profiles Firefox addon: ",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "mackyclemen/i-wanna-melt",
+      "id": "676424168",
+      "description": "This is a submission I've done in Grade School... and that's it.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Rynnya/aru",
+      "id": "483520829",
+      "description": "Yukime backend API",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "pecikks/OSU7ALG1",
+      "id": "1238608341",
+      "description": "Winter semester OSU 2025/26 - The course aims to teach Java basics in IntelliJ IDEA, including OOP concepts, variables, methods, control structures, constructors, arrays, and linked lists.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "wysi-inc/wyri",
+      "id": "857837736",
+      "description": "(When You Redirect It) Redirect osu.ppy.sh requests to wysi727.com",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "MarcArchive/bpy-redirect",
+      "id": "821721160",
+      "description": "The easiest way to setup all working redirects to your main page",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Speykious/squadrosu",
+      "id": "539687544",
+      "description": "Squadro board game made with osu~framework",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "hugoarnal/ctc",
+      "id": "1026899234",
+      "description": "Catch The Captcha",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "gabberdancecat/refract",
+      "id": "526400076",
+      "description": "A gentoo overlay",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "colin273/token",
+      "id": "480439584",
+      "description": "Get your Discord token only with a command | Plugin for @powercord-org",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "mbauer575/osu-cascades-energy-monitoring",
+      "id": "637223479",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "PatsanMCK/InSongLeaderboard",
+      "id": "1288374508",
+      "description": "A rewrite of a rewrite of the LeaderboardInSong Mod",
+      "stars": 2,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "rezemoe/osu-scoreforger",
+      "id": "583497991",
+      "description": "lazer is a backdoor for osu!",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "blobnom/chieri",
+      "id": "686343621",
+      "description": "An osu! skin i made for fun",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Lokistic/undercover-osu",
+      "id": "765620104",
+      "description": "undercover.host OSU! Cheat / 2021 version",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ForkPrince/danser-go",
+      "id": "1289645669",
+      "description": "A kinda bad fork that does stuff I want.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "UnitTHK/osu_fork_test",
+      "id": "574913310",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "JiaQ14/CS444-Lab-Backup",
+      "id": "556109272",
+      "description": "OSU - Spring 2022",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "1ryh/zyh-osu-skins",
+      "id": "484756870",
+      "description": "osu! skinlist for: luvzyh (https://osu.ppy.sh/users/18628006)",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Sergio-prog/Search_file",
+      "id": "617199756",
+      "description": "Program for searching any file in all of you computer",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Encrypto-Thesis/setup-env",
+      "id": "674408307",
+      "description": "A script to initialize environment and build dependencies.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "xyqyear/BeatmapRemover",
+      "id": "551805738",
+      "description": "osu!lazer beatmap exporter utility.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Minoxs/crosu-pp",
+      "id": "577116084",
+      "description": "C bindings for the rosu-pp package",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "somtum-fun/osu-patcher",
+      "id": "1258268006",
+      "description": "osu!stable patcher for adding extra features",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "CS-450-jackhart/Project-1",
+      "id": "699103660",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "verarr/rosu-v2",
+      "id": "1121975774",
+      "description": "A rust wrapper for the osu!api v2",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "fauzanardh/osu-dreamer",
+      "id": "580651118",
+      "description": "a diffusion-based ML model for generating osu! maps from raw audio",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "detjensrobert/homework-2022-spring",
+      "id": "474777383",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    }
+  ],
+  "error": null
+}
