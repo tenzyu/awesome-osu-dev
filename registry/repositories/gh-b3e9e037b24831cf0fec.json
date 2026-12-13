@@ -2,11 +2,103 @@
   "id": "gh-b3e9e037b24831cf0fec",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "621557390",
   "path": "OSRTT/OSLTT",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 65,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6e42e7bd24a13f7a7138dd6b"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6e42e7bd24a13f7a7138dd6b"
+    },
+    "created_at": {
+      "value": "2023-03-30T22:56:20Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6e42e7bd24a13f7a7138dd6b"
+    },
+    "pushed_at": {
+      "value": "2026-05-22T20:40:41Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6e42e7bd24a13f7a7138dd6b"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6e42e7bd24a13f7a7138dd6b"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6e42e7bd24a13f7a7138dd6b"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6e42e7bd24a13f7a7138dd6b"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "2.0",
+        "published_at": "2026-05-22T20:40:41Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2cacec4fa6162caf6052e569"
+    },
+    "default_branch_head": {
+      "value": "7579b327193cd4f3479e19351ce465cba2919cc3",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d3d381809ecc8dbaf6a886cd"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-05-15T20:42:58Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d3d381809ecc8dbaf6a886cd"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/OSRTT/OSLTT",
+      "etag": "\"3df310e5f614544bc32e254fa750c71ff629d67c9a8796b71e8181ba721ef544\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/OSRTT/OSLTT/releases/latest",
+      "etag": "\"c96ed3fb7522cd40240f46177b41dbb5caa48902b8db13cfa6a5750b7347781a\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/OSRTT/OSLTT/commits/main",
+      "etag": "\"3aed6d6cfd75f0982fabbfe5dcde5b75d7d7db01cc5f9a63543de0637a07d377\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

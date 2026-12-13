@@ -2,11 +2,109 @@
   "id": "gh-7b975d3a11f2f091e329",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "965520970",
   "path": "vncommunityleague/vcl-overlay",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 5,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2317b62e32b8959de3db1bb"
+    },
+    "forks": {
+      "value": 5,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2317b62e32b8959de3db1bb"
+    },
+    "created_at": {
+      "value": "2025-04-13T10:53:41Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2317b62e32b8959de3db1bb"
+    },
+    "pushed_at": {
+      "value": "2026-08-15T18:29:21Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2317b62e32b8959de3db1bb"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2317b62e32b8959de3db1bb"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2317b62e32b8959de3db1bb"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2317b62e32b8959de3db1bb"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d2317b62e32b8959de3db1bb"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "1.2.1",
+        "published_at": "2026-06-30T11:52:42Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-30725dc1d3983b9a2928a018"
+    },
+    "default_branch_head": {
+      "value": "a0829eda19b54da28f1816acc4f2b7e8919aaf87",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9e60307507cf77a4a96de056"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-06-30T14:11:52Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9e60307507cf77a4a96de056"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/vncommunityleague/vcl-overlay",
+      "etag": "\"164516e5e6fb70f8b2668afb97ad511fbc1327d647f4ce34b2da8cf2c8bc07a0\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/vncommunityleague/vcl-overlay/releases/latest",
+      "etag": "\"2f22f8811a5d2a417297861fbe02ff0bff02fee76ba497939772a13c5bd8239e\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/vncommunityleague/vcl-overlay/commits/master",
+      "etag": "\"992f43b1ce7b224629864f51b518296d6d30b45376944841cf563d3960d3b634\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

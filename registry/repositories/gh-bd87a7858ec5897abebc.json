@@ -2,11 +2,109 @@
   "id": "gh-bd87a7858ec5897abebc",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "565562706",
   "path": "matte-ek/BanchoMultiplayerBot",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 35,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a94979ecff6d4687c68a1c08"
+    },
+    "forks": {
+      "value": 7,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a94979ecff6d4687c68a1c08"
+    },
+    "created_at": {
+      "value": "2022-11-13T19:47:29Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a94979ecff6d4687c68a1c08"
+    },
+    "pushed_at": {
+      "value": "2026-08-26T23:11:35Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a94979ecff6d4687c68a1c08"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a94979ecff6d4687c68a1c08"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a94979ecff6d4687c68a1c08"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a94979ecff6d4687c68a1c08"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a94979ecff6d4687c68a1c08"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.5.5",
+        "published_at": "2023-12-31T01:54:43Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-45e2e43366739e714e05cabd"
+    },
+    "default_branch_head": {
+      "value": "68420fc984fc2d2123fd389d34ede5723c1a4783",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fb86ce170182bd0b83752207"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-08-26T22:49:34Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fb86ce170182bd0b83752207"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/matte-ek/BanchoMultiplayerBot",
+      "etag": "\"aab2010364ba536edb2ebe8c96874174ab182d4f5d2b3d01ff7d6c80e9828648\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/matte-ek/BanchoMultiplayerBot/releases/latest",
+      "etag": "\"0e7e346dfd1d0a9e6e1549d63cd3d2132976c5cd4bf77205e3a9bb9e6e47e588\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/matte-ek/BanchoMultiplayerBot/commits/master",
+      "etag": "\"bf726c74b651cc57c21215ba2e4fc1361b6e2adb344b1b65baa204866dc732a4\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

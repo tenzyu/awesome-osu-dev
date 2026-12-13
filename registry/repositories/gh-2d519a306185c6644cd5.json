@@ -2,11 +2,103 @@
   "id": "gh-2d519a306185c6644cd5",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "63719317",
   "path": "firedigger/osuReplayAnalyzer",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 45,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-970b7cee1434c94420af1c3a"
+    },
+    "forks": {
+      "value": 8,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-970b7cee1434c94420af1c3a"
+    },
+    "created_at": {
+      "value": "2016-07-19T18:44:40Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-970b7cee1434c94420af1c3a"
+    },
+    "pushed_at": {
+      "value": "2017-02-17T12:18:59Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-970b7cee1434c94420af1c3a"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-970b7cee1434c94420af1c3a"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-970b7cee1434c94420af1c3a"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-970b7cee1434c94420af1c3a"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "20170217_v1.3",
+        "published_at": "2017-02-17T12:18:59Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-32582b5450dcb9aa87f44f1a"
+    },
+    "default_branch_head": {
+      "value": "32b084031a1f7e57245c60f16c7106ad375bb4c6",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b1a75221db31d6b65d90d80d"
+    },
+    "default_branch_commit_at": {
+      "value": "2017-02-17T12:13:55Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b1a75221db31d6b65d90d80d"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/firedigger/osuReplayAnalyzer",
+      "etag": "\"c561d5d48e98dabc8b03f03b0084938440a7f290a6e768057571d163f203563e\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/firedigger/osuReplayAnalyzer/releases/latest",
+      "etag": "\"1a1724469e08cb333af967e76be4de5ce1dd3c2fd206423cda8306c8f9108994\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/firedigger/osuReplayAnalyzer/commits/master",
+      "etag": "\"233c96a6b12e37b9943d6aa56eb91c90f6ac42c6bde69ccc8c926d6871e80c3a\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

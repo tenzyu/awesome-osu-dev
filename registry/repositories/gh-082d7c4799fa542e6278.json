@@ -2,11 +2,99 @@
   "id": "gh-082d7c4799fa542e6278",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1487725152",
   "path": "crIDax/play-osu-lazer-mm-engine",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6d565ac39debf81518e560cf"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6d565ac39debf81518e560cf"
+    },
+    "created_at": {
+      "value": "2026-12-07T23:33:33Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6d565ac39debf81518e560cf"
+    },
+    "pushed_at": {
+      "value": "2026-12-09T01:51:56Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6d565ac39debf81518e560cf"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6d565ac39debf81518e560cf"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6d565ac39debf81518e560cf"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6d565ac39debf81518e560cf"
+    },
+    "detected_license": {
+      "value": "AGPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6d565ac39debf81518e560cf"
+    },
+    "default_branch_head": {
+      "value": "6fc9bdf29bc3b582eca45cc57304775489a62ea7",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d75c5c5ab3335909065f1daf"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-09T01:52:01Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d75c5c5ab3335909065f1daf"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/crIDax/play-osu-lazer-mm-engine",
+      "etag": "\"0b1cdb9ca56888769be22e6cb5b197b787b8a9ee923831e4fafcd5079cf03ce5\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/crIDax/play-osu-lazer-mm-engine/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/crIDax/play-osu-lazer-mm-engine/commits/main",
+      "etag": "\"72b21642271e734ba4382ecfe44cb5ce416d500fd53fc9c3724657f08a1d9a35\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

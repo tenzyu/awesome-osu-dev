@@ -2,11 +2,99 @@
   "id": "gh-401659dcb98511e7c95d",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "592159495",
   "path": "DRCallaghan/osu-lazer-qualifier-results-bracket-generator",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 7,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5ef6d63b99cf7a378eeccef5"
+    },
+    "forks": {
+      "value": 3,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5ef6d63b99cf7a378eeccef5"
+    },
+    "created_at": {
+      "value": "2023-01-23T04:13:27Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5ef6d63b99cf7a378eeccef5"
+    },
+    "pushed_at": {
+      "value": "2023-05-10T17:10:32Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5ef6d63b99cf7a378eeccef5"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5ef6d63b99cf7a378eeccef5"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5ef6d63b99cf7a378eeccef5"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5ef6d63b99cf7a378eeccef5"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5ef6d63b99cf7a378eeccef5"
+    },
+    "default_branch_head": {
+      "value": "afd4308f8b86cff0945d7e19ba9192c9e29ff31b",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ba1e292e5d92f957dfb5ace2"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-05-10T17:10:32Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ba1e292e5d92f957dfb5ace2"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/DRCallaghan/osu-lazer-qualifier-results-bracket-generator",
+      "etag": "\"8080a5b9e08f07c27b4bb7f7cdc36f3195280e34bb84c933978978ac48a3c348\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/DRCallaghan/osu-lazer-qualifier-results-bracket-generator/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/DRCallaghan/osu-lazer-qualifier-results-bracket-generator/commits/main",
+      "etag": "\"b54dcf56af8d2fc5dde490df1e148630663a46038eeefdb94473f062fdd66076\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

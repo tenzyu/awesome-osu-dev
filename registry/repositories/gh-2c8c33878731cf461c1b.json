@@ -2,11 +2,93 @@
   "id": "gh-2c8c33878731cf461c1b",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "811591233",
   "path": "rrailgun/bracket.json-generator",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1b60343cf73cf50e3f1fcc3e"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1b60343cf73cf50e3f1fcc3e"
+    },
+    "created_at": {
+      "value": "2024-06-06T22:47:42Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1b60343cf73cf50e3f1fcc3e"
+    },
+    "pushed_at": {
+      "value": "2025-05-13T16:16:24Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1b60343cf73cf50e3f1fcc3e"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1b60343cf73cf50e3f1fcc3e"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1b60343cf73cf50e3f1fcc3e"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1b60343cf73cf50e3f1fcc3e"
+    },
+    "default_branch_head": {
+      "value": "0475f672f0234ef6a6fff8e2282c3182d14bed0a",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-acfb6d6deca5183154e9f4f6"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-05-13T16:16:24Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-acfb6d6deca5183154e9f4f6"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/rrailgun/bracket.json-generator",
+      "etag": "\"918ac84a5495769a2503b0e0a2d0e7f714ca605fe16dfe380e5be1e2c7a4d4f4\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/rrailgun/bracket.json-generator/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/rrailgun/bracket.json-generator/commits/main",
+      "etag": "\"d4ec2eba100c1f148e1dc30f2754384a1a43c09dfc396738fdf5a698339257d8\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

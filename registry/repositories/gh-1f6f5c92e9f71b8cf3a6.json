@@ -2,32 +2,93 @@
   "id": "gh-1f6f5c92e9f71b8cf3a6",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "941179146",
   "path": "486c/osr-parser",
   "aliases": [],
-  "resolution": "provisional",
-  "fork_of": null,
+  "resolution": "resolved",
+  "fork_of": "gh-1b0b43ba21e202f8cb2c",
   "observations": {
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b7bc308ff2b2002f9565c33a"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7ff79d98c12d78a9a07854e3"
     },
     "pushed_at": {
-      "value": "2025-09-14",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b7bc308ff2b2002f9565c33a"
+      "value": "2025-09-14T21:27:50Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7ff79d98c12d78a9a07854e3"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b7bc308ff2b2002f9565c33a"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7ff79d98c12d78a9a07854e3"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b7bc308ff2b2002f9565c33a"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7ff79d98c12d78a9a07854e3"
+    },
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7ff79d98c12d78a9a07854e3"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7ff79d98c12d78a9a07854e3"
+    },
+    "created_at": {
+      "value": "2025-03-01T17:18:09Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7ff79d98c12d78a9a07854e3"
+    },
+    "default_branch_head": {
+      "value": "7e4b91f8cb2becde2a62bd586f31be0f09bac191",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-483f85fe8e6afa70ea9f9354"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-03-01T17:17:46Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-483f85fe8e6afa70ea9f9354"
     }
   },
-  "attempts": {}
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/486c/osr-parser",
+      "etag": "\"f04e1d305bf35e45173057a371909b0f35d74eb70609bda60a2c646c145ef4be\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/486c/osr-parser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/486c/osr-parser/commits/master",
+      "etag": "\"769f128bae15faf47eec6c7774281f44f7629374381e74b87461c22d03364646\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

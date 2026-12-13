@@ -2,11 +2,109 @@
   "id": "gh-1cd80105ba096935e8db",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "100816615",
   "path": "jorolf/pippidon",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 9,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e764271bc652bcf8d5b2dfa1"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e764271bc652bcf8d5b2dfa1"
+    },
+    "created_at": {
+      "value": "2017-08-19T19:24:05Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e764271bc652bcf8d5b2dfa1"
+    },
+    "pushed_at": {
+      "value": "2022-08-07T16:58:42Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e764271bc652bcf8d5b2dfa1"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e764271bc652bcf8d5b2dfa1"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e764271bc652bcf8d5b2dfa1"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e764271bc652bcf8d5b2dfa1"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e764271bc652bcf8d5b2dfa1"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v2018.1227.1",
+        "published_at": "2018-12-27T15:25:35Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-13a02a76bc391d6bf2383f2b"
+    },
+    "default_branch_head": {
+      "value": "4885f87ccab0ee0cdc0051c432f81703ef2d23cd",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5b48f94762a9f649acbeefa1"
+    },
+    "default_branch_commit_at": {
+      "value": "2020-07-14T10:23:48Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5b48f94762a9f649acbeefa1"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/jorolf/pippidon",
+      "etag": "\"15901445b9c3efe96787a0c86555ccddd37ab6fb4330f424687f78c91e16cd9e\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/jorolf/pippidon/releases/latest",
+      "etag": "\"d175aab9de251cecb9c99aae6b677575f5071b6aa68a1ae9182d8943657da278\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/jorolf/pippidon/commits/master",
+      "etag": "\"d414ee32a199ce6c27c0d8a572b14a6712559093f67600e02df4018081d53f4b\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

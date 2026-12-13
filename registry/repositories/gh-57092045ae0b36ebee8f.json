@@ -2,11 +2,99 @@
   "id": "gh-57092045ae0b36ebee8f",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "202877769",
   "path": "Meowhal/osu-ahr",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 135,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1019b91672809b5fe2ba2d56"
+    },
+    "forks": {
+      "value": 37,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1019b91672809b5fe2ba2d56"
+    },
+    "created_at": {
+      "value": "2019-08-17T12:24:27Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1019b91672809b5fe2ba2d56"
+    },
+    "pushed_at": {
+      "value": "2023-01-07T04:18:11Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1019b91672809b5fe2ba2d56"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1019b91672809b5fe2ba2d56"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1019b91672809b5fe2ba2d56"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1019b91672809b5fe2ba2d56"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1019b91672809b5fe2ba2d56"
+    },
+    "default_branch_head": {
+      "value": "ed39c4765b5d214a46e750d2f65a547483d8d0b3",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5fc148afd1eaf0f97b8328ef"
+    },
+    "default_branch_commit_at": {
+      "value": "2022-06-03T05:53:49Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-5fc148afd1eaf0f97b8328ef"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Meowhal/osu-ahr",
+      "etag": "\"ae707c0d50f51009f609ef3d66859882f1549381900568bd3865a09f2657e1cb\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Meowhal/osu-ahr/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Meowhal/osu-ahr/commits/master",
+      "etag": "\"394e13a4f215b85600805a4795825feab9a090c062cc5651601e56cb1cf5ebb6\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

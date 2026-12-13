@@ -2,11 +2,109 @@
   "id": "gh-2081c1b71f73e5e94af9",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "59894273",
   "path": "yugecin/osukps",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 132,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c6ddcf7bc392f565f4ff2b44"
+    },
+    "forks": {
+      "value": 29,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c6ddcf7bc392f565f4ff2b44"
+    },
+    "created_at": {
+      "value": "2016-05-28T12:47:39Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c6ddcf7bc392f565f4ff2b44"
+    },
+    "pushed_at": {
+      "value": "2024-05-02T14:16:24Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c6ddcf7bc392f565f4ff2b44"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c6ddcf7bc392f565f4ff2b44"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c6ddcf7bc392f565f4ff2b44"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c6ddcf7bc392f565f4ff2b44"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c6ddcf7bc392f565f4ff2b44"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "180218",
+        "published_at": "2018-02-18T22:48:04Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9239b3f7b0b3469170881e6d"
+    },
+    "default_branch_head": {
+      "value": "41ba785cad6af464a0af1e2c3b115d4607749051",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-75e7e428af081fd81391f705"
+    },
+    "default_branch_commit_at": {
+      "value": "2018-02-18T22:46:33Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-75e7e428af081fd81391f705"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/yugecin/osukps",
+      "etag": "\"30016b5b4b5d2bf5661843d73518b7199245932fa99fa1a9b2a1f875c88c3969\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/yugecin/osukps/releases/latest",
+      "etag": "\"fadb489ad1a3876f43322a3d39bc7cd584e5d663b4fb4fa0a31f645ffdaaf438\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/yugecin/osukps/commits/master",
+      "etag": "\"3ec12d949b2ab32efe561c07d669bda9f6bdccd25014991451dcde1fd177078a\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

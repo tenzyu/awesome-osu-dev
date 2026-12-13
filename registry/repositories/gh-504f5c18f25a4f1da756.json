@@ -2,37 +2,109 @@
   "id": "gh-504f5c18f25a4f1da756",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "267506654",
   "path": "Beamographic/rush",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-89595bcbc4237ecbd1cb6030"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-26278b455ec437d75b2df247"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-89595bcbc4237ecbd1cb6030"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-26278b455ec437d75b2df247"
     },
     "pushed_at": {
-      "value": "2026-09-26",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-89595bcbc4237ecbd1cb6030"
+      "value": "2026-09-26T11:33:08Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-26278b455ec437d75b2df247"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-89595bcbc4237ecbd1cb6030"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-26278b455ec437d75b2df247"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-89595bcbc4237ecbd1cb6030"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-26278b455ec437d75b2df247"
+    },
+    "stars": {
+      "value": 215,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-26278b455ec437d75b2df247"
+    },
+    "forks": {
+      "value": 16,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-26278b455ec437d75b2df247"
+    },
+    "created_at": {
+      "value": "2020-05-28T06:00:32Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-26278b455ec437d75b2df247"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "2026.926.0",
+        "published_at": "2026-09-26T11:34:39Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cf81cfede7bdaf8d51c1cb5c"
+    },
+    "default_branch_head": {
+      "value": "304c6c8f3688b8fe2776fd5804706aa911837c73",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3bc6c56453d9facae0b85f51"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-09-26T11:32:19Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3bc6c56453d9facae0b85f51"
     }
   },
-  "attempts": {}
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Beamographic/rush",
+      "etag": "\"8d2feb5303b8ceb370a0fb5b0c3e0f70b216d8df984c97b5d09bccc9b9e4936b\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Beamographic/rush/releases/latest",
+      "etag": "\"62f2c14def41c2232f9664922c22029ecd1996d2dc35a1c5eb84ce475b4e62f4\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Beamographic/rush/commits/master",
+      "etag": "\"5caa3196ca77a74b6b6dfd2ace094d452d7bfa5ee07de3490b45ba5a31f7528a\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -2,11 +2,99 @@
   "id": "gh-5bd164ae236982c056ca",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "532581423",
   "path": "vncommunityleague/vcl-tournament-overlay-gosumemory",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 3,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-80d90cc04bc7596df6994e66"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-80d90cc04bc7596df6994e66"
+    },
+    "created_at": {
+      "value": "2022-09-04T15:36:04Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-80d90cc04bc7596df6994e66"
+    },
+    "pushed_at": {
+      "value": "2024-05-22T18:50:25Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-80d90cc04bc7596df6994e66"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-80d90cc04bc7596df6994e66"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-80d90cc04bc7596df6994e66"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-80d90cc04bc7596df6994e66"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-80d90cc04bc7596df6994e66"
+    },
+    "default_branch_head": {
+      "value": "12463d279f19a31f82696687db37cf51dbf5feda",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a7e9b1cf59bec1a94ba1c36f"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-05-22T18:50:25Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a7e9b1cf59bec1a94ba1c36f"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/vncommunityleague/vcl-tournament-overlay-gosumemory",
+      "etag": "\"29eba0f5a080ba142fe9213b0bb4aa9e5163608edb7afd73aa88017d50a31524\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/vncommunityleague/vcl-tournament-overlay-gosumemory/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/vncommunityleague/vcl-tournament-overlay-gosumemory/commits/master",
+      "etag": "\"4aea940138d1c4a279aba856b997349dc3be2949405694e35130ee309fa90ca5\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

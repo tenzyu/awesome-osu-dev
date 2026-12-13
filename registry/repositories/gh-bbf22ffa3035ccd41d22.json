@@ -2,32 +2,93 @@
   "id": "gh-bbf22ffa3035ccd41d22",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1473377997",
   "path": "Speechless-10308/mania-replay-renderer",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
   "observations": {
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b777a61228bdd12ecdd9d491"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c62cc57e6f05d5afbdcbc4bd"
     },
     "pushed_at": {
-      "value": "2026-12-07",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b777a61228bdd12ecdd9d491"
+      "value": "2026-12-07T10:02:11Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c62cc57e6f05d5afbdcbc4bd"
     },
     "language": {
       "value": "JavaScript",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b777a61228bdd12ecdd9d491"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c62cc57e6f05d5afbdcbc4bd"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b777a61228bdd12ecdd9d491"
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c62cc57e6f05d5afbdcbc4bd"
+    },
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c62cc57e6f05d5afbdcbc4bd"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c62cc57e6f05d5afbdcbc4bd"
+    },
+    "created_at": {
+      "value": "2026-11-26T15:58:42Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c62cc57e6f05d5afbdcbc4bd"
+    },
+    "default_branch_head": {
+      "value": "a898b4d6b0139fc0a537c7a267d16e90ae7097fa",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-bf40c81a844d5e68039125c8"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-07T10:02:06Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-bf40c81a844d5e68039125c8"
     }
   },
-  "attempts": {}
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Speechless-10308/mania-replay-renderer",
+      "etag": "\"006f9c8ef7517588f890afbcc072e77ed5ad37d15fdc8bd81a918d1d261cb0bd\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Speechless-10308/mania-replay-renderer/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Speechless-10308/mania-replay-renderer/commits/main",
+      "etag": "\"bd13ee422823de830945dc5b40045e0c3dd8e1067e6eab915beb0db6b12febbf\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

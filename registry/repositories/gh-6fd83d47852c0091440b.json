@@ -2,11 +2,103 @@
   "id": "gh-6fd83d47852c0091440b",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1424969253",
   "path": "hepbep/omrdr",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd2074823737f8b082ca9aba"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd2074823737f8b082ca9aba"
+    },
+    "created_at": {
+      "value": "2026-10-19T01:10:58Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd2074823737f8b082ca9aba"
+    },
+    "pushed_at": {
+      "value": "2026-11-01T09:07:29Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd2074823737f8b082ca9aba"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd2074823737f8b082ca9aba"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd2074823737f8b082ca9aba"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-cd2074823737f8b082ca9aba"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.0",
+        "published_at": "2026-10-19T09:39:31Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-0989dece4425d8fdba129491"
+    },
+    "default_branch_head": {
+      "value": "22f335ecdff7a5f65fe98315a832696e591c91c8",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-105551cf32015934a4379d52"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-01T08:07:25Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-105551cf32015934a4379d52"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/hepbep/omrdr",
+      "etag": "\"4dd5e445dedf59d767cb2f114c1d1aa4ac08f7305324ab764f6ba4757677d358\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/hepbep/omrdr/releases/latest",
+      "etag": "\"23fe8472ab4c2fed6d272a093daa67c8a9b6aadd35b44534df0ffe0c10f2d2ea\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/hepbep/omrdr/commits/main",
+      "etag": "\"c43e304a7084cc1d5dd661d9204c43bcfcab66ae16af02711b4263b140669130\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

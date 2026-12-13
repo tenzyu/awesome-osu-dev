@@ -2,11 +2,109 @@
   "id": "gh-ad1d12583e20b6dd0228",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "66691066",
   "path": "brussell98/node-osu",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 38,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-78eb25476ff3910e32b08143"
+    },
+    "forks": {
+      "value": 10,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-78eb25476ff3910e32b08143"
+    },
+    "created_at": {
+      "value": "2016-08-27T02:19:22Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-78eb25476ff3910e32b08143"
+    },
+    "pushed_at": {
+      "value": "2022-02-23T23:47:55Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-78eb25476ff3910e32b08143"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-78eb25476ff3910e32b08143"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-78eb25476ff3910e32b08143"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-78eb25476ff3910e32b08143"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-78eb25476ff3910e32b08143"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v2.2.0",
+        "published_at": "2020-01-19T20:51:11Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6d8afc6efc9a26ad5cd28483"
+    },
+    "default_branch_head": {
+      "value": "0f6d31ddca7879e6be602b08dddd7221990ca6d4",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-05fdc1b95d549f5e93aebb13"
+    },
+    "default_branch_commit_at": {
+      "value": "2021-02-26T03:33:20Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-05fdc1b95d549f5e93aebb13"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/brussell98/node-osu",
+      "etag": "\"a2f43a4ff259b9e10956f50a8e6c88e161c54702ac2fa35bc0655d715f51e4d4\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/brussell98/node-osu/releases/latest",
+      "etag": "\"a5e2160c5fc67632d2fe31ee4154ec986735544374a1a8076c48d60d1168029f\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/brussell98/node-osu/commits/master",
+      "etag": "\"9c34ad3590c343c84303811ef6b1f505994d85c733b4b81a24091d87b67d4b46\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

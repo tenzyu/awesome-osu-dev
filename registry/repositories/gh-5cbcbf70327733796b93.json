@@ -2,11 +2,99 @@
   "id": "gh-5cbcbf70327733796b93",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "236832923",
   "path": "MaxOhn/Bathbot",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 119,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4bd1a346206128a14ecd875"
+    },
+    "forks": {
+      "value": 29,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4bd1a346206128a14ecd875"
+    },
+    "created_at": {
+      "value": "2020-01-28T20:21:09Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4bd1a346206128a14ecd875"
+    },
+    "pushed_at": {
+      "value": "2026-11-13T22:15:24Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4bd1a346206128a14ecd875"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4bd1a346206128a14ecd875"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4bd1a346206128a14ecd875"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4bd1a346206128a14ecd875"
+    },
+    "detected_license": {
+      "value": "ISC",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4bd1a346206128a14ecd875"
+    },
+    "default_branch_head": {
+      "value": "435bef5f956a79b609e20d4f24b1bf89472e7b39",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-8b4c3739be194cf0ada64946"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-13T22:15:24Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-8b4c3739be194cf0ada64946"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/MaxOhn/Bathbot",
+      "etag": "\"190b88a95a89dcacf1dc8e1e5cbd15c8c4e9acaf2a5c45b310365c9b65cb6f19\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/MaxOhn/Bathbot/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/MaxOhn/Bathbot/commits/main",
+      "etag": "\"8367104e382cc26e283b7e2e37a047eac35d65dd63849c9b6c11ed79bc934fca\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

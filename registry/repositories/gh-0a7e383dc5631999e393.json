@@ -2,11 +2,109 @@
   "id": "gh-0a7e383dc5631999e393",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "543575952",
   "path": "hwsmm/cosutrainer",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 48,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1653bf059f04848ba91d4ddb"
+    },
+    "forks": {
+      "value": 4,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1653bf059f04848ba91d4ddb"
+    },
+    "created_at": {
+      "value": "2022-09-30T11:49:52Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1653bf059f04848ba91d4ddb"
+    },
+    "pushed_at": {
+      "value": "2026-09-20T13:34:53Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1653bf059f04848ba91d4ddb"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1653bf059f04848ba91d4ddb"
+    },
+    "language": {
+      "value": "C++",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1653bf059f04848ba91d4ddb"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1653bf059f04848ba91d4ddb"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1653bf059f04848ba91d4ddb"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "0.16",
+        "published_at": "2026-05-31T12:10:12Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e041878e17b96d5100ab5663"
+    },
+    "default_branch_head": {
+      "value": "5f69b30f6e3c23c65b29673b32b556294e767338",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9321fd48260e300948e346d5"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-09-20T13:34:47Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9321fd48260e300948e346d5"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/hwsmm/cosutrainer",
+      "etag": "\"cef798c9a6ad9fcefaabbf3c97959b0e90a24e89cd3edaa049cadd6cd63e3e5c\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/hwsmm/cosutrainer/releases/latest",
+      "etag": "\"89587def0905bbecb80df2d2d4af7b4e56cf880e0aa5579470a4b64dfcd31399\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/hwsmm/cosutrainer/commits/master",
+      "etag": "\"9b202f4a5841f80ed23edd11ede07bec1fd82b1d20da4e3032e83078d7c4f57c\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

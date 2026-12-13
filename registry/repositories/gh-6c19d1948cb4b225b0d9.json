@@ -6,7 +6,89 @@
   "path": "112batuhan/osu-beatmap-parser",
   "aliases": [],
   "resolution": "resolved",
-  "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "fork_of": "gh-353ea25da1e0e0fbd3b6",
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dd53fa6dba6daae55c90700"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dd53fa6dba6daae55c90700"
+    },
+    "created_at": {
+      "value": "2023-11-16T12:12:00Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dd53fa6dba6daae55c90700"
+    },
+    "pushed_at": {
+      "value": "2023-11-18T19:16:36Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dd53fa6dba6daae55c90700"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dd53fa6dba6daae55c90700"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dd53fa6dba6daae55c90700"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1dd53fa6dba6daae55c90700"
+    },
+    "default_branch_head": {
+      "value": "979abdd63845cd78c4408820354cf12be1761a0d",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-77f50e352d60c154af63a7e5"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-11-18T19:10:16Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-77f50e352d60c154af63a7e5"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/112batuhan/osu-beatmap-parser",
+      "etag": "\"7670727cdcf970b4b622f42e3d91a6a65355644473b19d2328ce11142792cb10\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/112batuhan/osu-beatmap-parser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/112batuhan/osu-beatmap-parser/commits/master",
+      "etag": "\"d5322885994771903f96871f239200f24097966ecc3f4620fb11341ba26916cb\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

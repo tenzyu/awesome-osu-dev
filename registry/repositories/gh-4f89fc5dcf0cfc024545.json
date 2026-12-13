@@ -2,11 +2,93 @@
   "id": "gh-4f89fc5dcf0cfc024545",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "352752826",
   "path": "OliBomby/Image-to-Anchors",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 11,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d75753873ffd89813f692b0e"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d75753873ffd89813f692b0e"
+    },
+    "created_at": {
+      "value": "2021-03-29T18:54:39Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d75753873ffd89813f692b0e"
+    },
+    "pushed_at": {
+      "value": "2026-04-30T19:14:00Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d75753873ffd89813f692b0e"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d75753873ffd89813f692b0e"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d75753873ffd89813f692b0e"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d75753873ffd89813f692b0e"
+    },
+    "default_branch_head": {
+      "value": "f0168aa1d686e748e5ee87307a02f626a2d54fb3",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b6c0302d82af897099a068b5"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-04-30T19:14:00Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b6c0302d82af897099a068b5"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/OliBomby/Image-to-Anchors",
+      "etag": "\"4dcc01d46e1cb11b995a3ddb4b83c5514ff80240b61a9f499f6671b98a6c5604\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/OliBomby/Image-to-Anchors/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/OliBomby/Image-to-Anchors/commits/main",
+      "etag": "\"6c9157dce328c5a12902ce5f946a8153b51c7b817270fc4d4b441c48ec5ae29f\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -2,11 +2,95 @@
   "id": "gh-0537f3d74a9c942d9e0f",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
-  "path": "fukutotojido/beatmap-viewer-web",
-  "aliases": [],
-  "resolution": "provisional",
+  "provider_id": "596575605",
+  "path": "FukutoTojido/beatmap-viewer-web",
+  "aliases": [
+    "fukutotojido/beatmap-viewer-web"
+  ],
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 109,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af292f92c393ea6351c86faa"
+    },
+    "forks": {
+      "value": 15,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af292f92c393ea6351c86faa"
+    },
+    "created_at": {
+      "value": "2023-02-02T13:41:57Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af292f92c393ea6351c86faa"
+    },
+    "pushed_at": {
+      "value": "2026-10-06T04:55:43Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af292f92c393ea6351c86faa"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af292f92c393ea6351c86faa"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af292f92c393ea6351c86faa"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-af292f92c393ea6351c86faa"
+    },
+    "default_branch_head": {
+      "value": "08584ce6e4ea204f978fb7c533cb58cb200d081a",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-0d11bf209446a536a26d78f2"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-06T04:55:14Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-0d11bf209446a536a26d78f2"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/fukutotojido/beatmap-viewer-web",
+      "etag": "\"39084d95d01bd420ed7e5a31784fb90535055c01d2dd284bf24ce16435f8fead\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/FukutoTojido/beatmap-viewer-web/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/FukutoTojido/beatmap-viewer-web/commits/master",
+      "etag": "\"03de6d6daf4de25246bc01b76cfc8cef22ca7c1b7d6816d39550fb79434c1acc\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -2,11 +2,103 @@
   "id": "gh-96cdd90c9dceae82dba7",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1303596200",
   "path": "zanthous/Sticks",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 38,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9a6a5322963f020e2cc580e4"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9a6a5322963f020e2cc580e4"
+    },
+    "created_at": {
+      "value": "2026-07-17T05:24:32Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9a6a5322963f020e2cc580e4"
+    },
+    "pushed_at": {
+      "value": "2026-12-12T17:31:11Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9a6a5322963f020e2cc580e4"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9a6a5322963f020e2cc580e4"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9a6a5322963f020e2cc580e4"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9a6a5322963f020e2cc580e4"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.0.21b",
+        "published_at": "2026-12-12T17:31:12Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-9b9ccdcf0cdae5c29a575e09"
+    },
+    "default_branch_head": {
+      "value": "737659baf4532617ccb4ce0fd5f7cf46785a87cb",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7892d493b512eb95056a8489"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-12T17:21:39Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7892d493b512eb95056a8489"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/zanthous/Sticks",
+      "etag": "\"85c928a860315cd4d8931bdb65c96b29c0434b29c7ddbd082237ac080630ea07\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/zanthous/Sticks/releases/latest",
+      "etag": "\"fe08d3f17fb0c9364db446ccabf3f9694f53c1bb11ca49dc1e660b9a2b5b3957\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/zanthous/Sticks/commits/master",
+      "etag": "\"b610751d85e37a0dbfb5fa3f0eb7406955c5d52c66c99fab49b9e7d299bcf9bb\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

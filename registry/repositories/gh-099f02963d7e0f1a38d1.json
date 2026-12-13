@@ -2,11 +2,103 @@
   "id": "gh-099f02963d7e0f1a38d1",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "79275681",
   "path": "firedigger/osu-AutoBeatmapConstructor",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 9,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ec956b30a1fd908905f23b58"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ec956b30a1fd908905f23b58"
+    },
+    "created_at": {
+      "value": "2017-01-17T21:52:09Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ec956b30a1fd908905f23b58"
+    },
+    "pushed_at": {
+      "value": "2017-02-18T20:29:12Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ec956b30a1fd908905f23b58"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ec956b30a1fd908905f23b58"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ec956b30a1fd908905f23b58"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ec956b30a1fd908905f23b58"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "release1.2",
+        "published_at": "2017-02-17T20:25:57Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-fec374a8b091c5505331dcea"
+    },
+    "default_branch_head": {
+      "value": "d65103a6e70fc7edb441f9016537489423d5c6f4",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b6740cfee32aae7c82eeb619"
+    },
+    "default_branch_commit_at": {
+      "value": "2017-02-18T20:29:07Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b6740cfee32aae7c82eeb619"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/firedigger/osu-AutoBeatmapConstructor",
+      "etag": "\"3b085698598db13bf827ad5a1720ae2fd800db3ccab267433db46732258c0e90\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/firedigger/osu-AutoBeatmapConstructor/releases/latest",
+      "etag": "\"22f3ab6a6e65166d1942d3f41c2147a34eba5c96b1e2609afe27a1de1c883f6a\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/firedigger/osu-AutoBeatmapConstructor/commits/master",
+      "etag": "\"66f1eb0209950a51741e59ead0e7a5492adfbb08a228b4f23cc6adfe968dfd56\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

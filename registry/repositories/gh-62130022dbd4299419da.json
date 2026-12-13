@@ -2,11 +2,109 @@
   "id": "gh-62130022dbd4299419da",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "455482491",
   "path": "nzbasic/batch-beatmap-downloader",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 230,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4823c8d6022105cc4b6ac5c"
+    },
+    "forks": {
+      "value": 9,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4823c8d6022105cc4b6ac5c"
+    },
+    "created_at": {
+      "value": "2022-02-04T09:06:19Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4823c8d6022105cc4b6ac5c"
+    },
+    "pushed_at": {
+      "value": "2025-07-17T10:29:13Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4823c8d6022105cc4b6ac5c"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4823c8d6022105cc4b6ac5c"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4823c8d6022105cc4b6ac5c"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4823c8d6022105cc4b6ac5c"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c4823c8d6022105cc4b6ac5c"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.3.0",
+        "published_at": "2022-12-18T06:18:57Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6fbcadfd4d25ee3be9d0d019"
+    },
+    "default_branch_head": {
+      "value": "52e4a2a9c51936855f2f965b9b4634cce6dcff35",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-63f43c2d9714ef352fff0884"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-05-07T21:04:31Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-63f43c2d9714ef352fff0884"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/nzbasic/batch-beatmap-downloader",
+      "etag": "\"49dc5cb8b560529965c9253be15205eb553740d13dbd006cefc7a77c8eeea5f4\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/nzbasic/batch-beatmap-downloader/releases/latest",
+      "etag": "\"45e1218689297dc569ea8ede3249a21647b96920edea325f4b7df839807c8699\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/nzbasic/batch-beatmap-downloader/commits/main",
+      "etag": "\"2058fa392771c9bbc4ca227ec04520504ccc8fc316024f25dc9ee19ef0ec574a\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

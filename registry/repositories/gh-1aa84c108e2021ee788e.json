@@ -2,11 +2,111 @@
   "id": "gh-1aa84c108e2021ee788e",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
-  "path": "Sheepposu/osu.py",
-  "aliases": [],
-  "resolution": "provisional",
+  "provider_id": "360898373",
+  "path": "Sheppsu/osu.py",
+  "aliases": [
+    "Sheepposu/osu.py"
+  ],
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 36,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c95c712e15f9e4c77b3268a4"
+    },
+    "forks": {
+      "value": 3,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c95c712e15f9e4c77b3268a4"
+    },
+    "created_at": {
+      "value": "2021-04-23T13:45:26Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c95c712e15f9e4c77b3268a4"
+    },
+    "pushed_at": {
+      "value": "2026-10-01T00:15:45Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c95c712e15f9e4c77b3268a4"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c95c712e15f9e4c77b3268a4"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c95c712e15f9e4c77b3268a4"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c95c712e15f9e4c77b3268a4"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c95c712e15f9e4c77b3268a4"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v4.3.1",
+        "published_at": "2026-07-05T14:44:33Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4e43d36f55e5c6e9692f3cb"
+    },
+    "default_branch_head": {
+      "value": "6589e998fd859bd16cca60d970430ea588ca6629",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-87be40811bfdd7adb43ba6b1"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-01T00:15:43Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-87be40811bfdd7adb43ba6b1"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Sheepposu/osu.py",
+      "etag": "\"7bae39820b7cc42d878496d8fa099ee2af3abc6552a8108508a69d3161421aa3\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Sheppsu/osu.py/releases/latest",
+      "etag": "\"d85cd1e1252b2b3dce2e0ba366350d41bcf546fca96c0e4cbeb8d36197da0ef2\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Sheppsu/osu.py/commits/main",
+      "etag": "\"74458d3c6e088ef92bf3b4bb41f6a1efd8debc4a8a17c6c2bd1ca81651c6a8ac\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -2,11 +2,109 @@
   "id": "gh-d139e1d7db0f98c2a577",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "257305398",
   "path": "Game4all/gamebosu",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 72,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4f379e98c8b4d4744da354d"
+    },
+    "forks": {
+      "value": 3,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4f379e98c8b4d4744da354d"
+    },
+    "created_at": {
+      "value": "2020-04-20T14:24:34Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4f379e98c8b4d4744da354d"
+    },
+    "pushed_at": {
+      "value": "2026-12-09T04:03:48Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4f379e98c8b4d4744da354d"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4f379e98c8b4d4744da354d"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4f379e98c8b4d4744da354d"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4f379e98c8b4d4744da354d"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a4f379e98c8b4d4744da354d"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "2026.516.0",
+        "published_at": "2026-05-16T09:42:04Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3e9e2c9c05f6a4bc4c15ff23"
+    },
+    "default_branch_head": {
+      "value": "2eefa13ba6dab4e4e6d59d59caa1b77009f90015",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6ebac7d911121f7cf36c9ba1"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-06-22T14:36:22Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-6ebac7d911121f7cf36c9ba1"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Game4all/gamebosu",
+      "etag": "\"aad0e71093c61d4c008b4c63dbd73dc122cdbd9bf60d9436062f7229b093bbfd\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Game4all/gamebosu/releases/latest",
+      "etag": "\"3dfb6afbf395fae33369c36d5e68b6a8051046b14bb24306d5b2f62e494211e9\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Game4all/gamebosu/commits/master",
+      "etag": "\"e98191d35169cf237e5dfa46a4804a3204364acdb084ed54a8c3857ce82be6a4\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

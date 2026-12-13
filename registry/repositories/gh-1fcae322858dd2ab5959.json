@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-94bf2de5798735b3788c6569"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-94bf2de5798735b3788c6569"
+    },
+    "created_at": {
+      "value": "2025-06-18T03:14:37Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-94bf2de5798735b3788c6569"
+    },
+    "pushed_at": {
+      "value": "2025-06-19T06:36:53Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-94bf2de5798735b3788c6569"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-94bf2de5798735b3788c6569"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-94bf2de5798735b3788c6569"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-94bf2de5798735b3788c6569"
+    },
+    "default_branch_head": {
+      "value": "da84c98f9a66c56bb34b89781f226c0bf2d8fad5",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d098d185a6c45f78a4a46895"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-06-19T06:36:27Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d098d185a6c45f78a4a46895"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Paladynee/osu-beatmap-parser",
+      "etag": "\"08e29fb7abfcb84d8a8789e2581db9073def7078a935ff65b5b83b67e032a2e5\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Paladynee/osu-beatmap-parser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Paladynee/osu-beatmap-parser/commits/main",
+      "etag": "\"446bb820807d81540bd38f8a86257935039990a22261e5b7a9ded7d24bf6b4e0\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

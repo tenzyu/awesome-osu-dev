@@ -2,11 +2,109 @@
   "id": "gh-0b5d8afb402f731ceab3",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "332721225",
   "path": "TCNOco/TcNo-osu-Cleaner",
   "aliases": [],
-  "resolution": "provisional",
-  "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "resolution": "resolved",
+  "fork_of": "gh-357724aecf377d9b3655",
+  "observations": {
+    "stars": {
+      "value": 87,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c9b5a6d233875ec2b7d47c4a"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c9b5a6d233875ec2b7d47c4a"
+    },
+    "created_at": {
+      "value": "2021-01-25T11:14:27Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c9b5a6d233875ec2b7d47c4a"
+    },
+    "pushed_at": {
+      "value": "2025-02-15T20:47:23Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c9b5a6d233875ec2b7d47c4a"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c9b5a6d233875ec2b7d47c4a"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c9b5a6d233875ec2b7d47c4a"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c9b5a6d233875ec2b7d47c4a"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c9b5a6d233875ec2b7d47c4a"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "2.4.1",
+        "published_at": "2021-10-29T15:11:52Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-7aa1d4e9b7d283174a2aac0e"
+    },
+    "default_branch_head": {
+      "value": "58ab898025c307fd3a0fbca7305d1c6cd7a30972",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-612e6e5490512abbb3baa283"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-02-15T20:47:22Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-612e6e5490512abbb3baa283"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/TCNOco/TcNo-osu-Cleaner",
+      "etag": "\"c1ab9512874c35f30b363221fef28b2505f8dbfa323a60eae2243ad09774187c\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/TCNOco/TcNo-osu-Cleaner/releases/latest",
+      "etag": "\"0916594831e2f1f07974b0347c92a0bc24df2826e4c21351468b4e4ef4af0781\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/TCNOco/TcNo-osu-Cleaner/commits/master",
+      "etag": "\"bb368261043e9657961f1f49fa50e453ac4a40ed11ac2138c56c849bd87f1e1a\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

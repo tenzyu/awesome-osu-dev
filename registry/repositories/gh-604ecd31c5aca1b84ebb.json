@@ -2,11 +2,109 @@
   "id": "gh-604ecd31c5aca1b84ebb",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "150550175",
   "path": "kuroni/bongocat-osu",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 2457,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e6820728216cbfda18344d60"
+    },
+    "forks": {
+      "value": 369,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e6820728216cbfda18344d60"
+    },
+    "created_at": {
+      "value": "2018-09-27T07:55:13Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e6820728216cbfda18344d60"
+    },
+    "pushed_at": {
+      "value": "2024-08-19T13:19:01Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e6820728216cbfda18344d60"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e6820728216cbfda18344d60"
+    },
+    "language": {
+      "value": "C++",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e6820728216cbfda18344d60"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e6820728216cbfda18344d60"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e6820728216cbfda18344d60"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.5.3",
+        "published_at": "2020-12-25T22:35:49Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-1692c82340469430ca5f4bdf"
+    },
+    "default_branch_head": {
+      "value": "0714582791529af714bc9a6a6a6f77497c7c561d",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c7498ecb463aa2929dc9a24a"
+    },
+    "default_branch_commit_at": {
+      "value": "2022-07-30T21:13:23Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-c7498ecb463aa2929dc9a24a"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/kuroni/bongocat-osu",
+      "etag": "\"237ae72d565d4955b3f2224ec51e3cb4dea6d6447fbee25d6c138b3756f487cc\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/kuroni/bongocat-osu/releases/latest",
+      "etag": "\"12d87e3b650de9187e6df77223c880d79df19a30df9b938ed78b9652c9d7fb0f\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/kuroni/bongocat-osu/commits/master",
+      "etag": "\"5d0f9573888e49a0eecb4c78191c2abbd3e76805f9ef9fcf09b54615b7c04746\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

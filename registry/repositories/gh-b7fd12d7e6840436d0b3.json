@@ -2,11 +2,99 @@
   "id": "gh-b7fd12d7e6840436d0b3",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "831592852",
   "path": "hburn7/mappool-compliance-checker",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 5,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d0fc618f878f64eb6644e614"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d0fc618f878f64eb6644e614"
+    },
+    "created_at": {
+      "value": "2024-07-21T03:12:13Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d0fc618f878f64eb6644e614"
+    },
+    "pushed_at": {
+      "value": "2026-08-03T03:21:50Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d0fc618f878f64eb6644e614"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d0fc618f878f64eb6644e614"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d0fc618f878f64eb6644e614"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d0fc618f878f64eb6644e614"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d0fc618f878f64eb6644e614"
+    },
+    "default_branch_head": {
+      "value": "25ee21cdb1083c3e9eb768184355b897803b79e0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f0843a197dd854196c68320c"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-08-03T03:21:50Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-f0843a197dd854196c68320c"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/hburn7/mappool-compliance-checker",
+      "etag": "\"7e737ecc701a075140ebcfe96a8dbbbe7fe1c34ff93653f1d186795f26fbbb41\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/hburn7/mappool-compliance-checker/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/hburn7/mappool-compliance-checker/commits/master",
+      "etag": "\"b2c64031d22f138893b8533e205b633a16e17deff0f288d1e0085e125d47803c\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

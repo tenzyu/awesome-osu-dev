@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ae6ab72c1e58bfac27d66d4e"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ae6ab72c1e58bfac27d66d4e"
+    },
+    "created_at": {
+      "value": "2024-02-22T23:49:55Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ae6ab72c1e58bfac27d66d4e"
+    },
+    "pushed_at": {
+      "value": "2024-02-23T08:49:33Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ae6ab72c1e58bfac27d66d4e"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ae6ab72c1e58bfac27d66d4e"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ae6ab72c1e58bfac27d66d4e"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ae6ab72c1e58bfac27d66d4e"
+    },
+    "detected_license": {
+      "value": "GPL-2.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-ae6ab72c1e58bfac27d66d4e"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "0.0.2",
+        "published_at": "2024-02-23T08:49:33Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e206750288c7086b1284a6a4"
+    },
+    "default_branch_head": {
+      "value": "d29229264628d35906ce4be11142a8e0b3c19c21",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a996097e91eadf361384cbf3"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-02-23T08:45:13Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-a996097e91eadf361384cbf3"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Dorkreamer/osu-updater",
+      "etag": "\"7ffc68e06ac6213f7c5fb62b190ac6e392754f8d73632786dedf24333c464f5c\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Dorkreamer/osu-updater/releases/latest",
+      "etag": "\"a67548f2242f4504578ac6387f7d0afcfc9033e399838e9788241b11055395be\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Dorkreamer/osu-updater/commits/main",
+      "etag": "\"5b7c05f954d6b8a86bd72fc87718e64934e419a23c7500b5a192834bc9ecaa95\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

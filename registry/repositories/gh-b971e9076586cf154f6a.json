@@ -2,11 +2,99 @@
   "id": "gh-b971e9076586cf154f6a",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "144938099",
   "path": "kotritrona/osumapper",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 465,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-06f8262a739e676622a0168c"
+    },
+    "forks": {
+      "value": 62,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-06f8262a739e676622a0168c"
+    },
+    "created_at": {
+      "value": "2018-08-16T04:51:09Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-06f8262a739e676622a0168c"
+    },
+    "pushed_at": {
+      "value": "2022-12-13T18:29:14Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-06f8262a739e676622a0168c"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-06f8262a739e676622a0168c"
+    },
+    "language": {
+      "value": "Jupyter Notebook",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-06f8262a739e676622a0168c"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-06f8262a739e676622a0168c"
+    },
+    "detected_license": {
+      "value": "Apache-2.0",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-06f8262a739e676622a0168c"
+    },
+    "default_branch_head": {
+      "value": "db1eeabccef4adf822551580731b9ec3d4caec68",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2041027d6d624880c862c93e"
+    },
+    "default_branch_commit_at": {
+      "value": "2020-11-14T12:11:55Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-2041027d6d624880c862c93e"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/kotritrona/osumapper",
+      "etag": "\"56338dee81534960f38ccd9b04982c1dc367f5de1bb080c8196d0f6e8c0d1944\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/kotritrona/osumapper/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/kotritrona/osumapper/commits/master",
+      "etag": "\"38d4c42ccd82497b6b74a4803cf0574eb6247c7118ce24f47c4aa01c4f09dddd\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

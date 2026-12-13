@@ -1,0 +1,403 @@
+{
+  "query": "osu beatmap editor fork:true created:2008-01-01..2026-12-12",
+  "page": 1,
+  "observed_at": "2026-12-13T13:36:53Z",
+  "status": 200,
+  "total_count": 49,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "inix1257/osuEdit",
+      "id": "230726221",
+      "description": "osu! beatmap Editor for Android",
+      "stars": 42,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Exsper/osucatch-editor-realtimeviewer",
+      "id": "909317241",
+      "description": "A realtime beatmap viewer for beatmap editing (osu!stable editor) in osu!catch.",
+      "stars": 14,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Alchyr/TaikoEditor",
+      "id": "265696953",
+      "description": "osu! taiko beatmap editor",
+      "stars": 11,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "LeeGameDev/osu_Beatmap_Editor",
+      "id": "38467690",
+      "description": "An osu! beatmap and BPM editor.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ErikGXDev/UnbeatableOsuEditor",
+      "id": "1076309374",
+      "description": "🟣 A custom osu!(lazer) ruleset for creating UNBEATABLE beatmaps.",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "frankhjwx/FruitsAtelier",
+      "id": "1352586687",
+      "description": "An independent osu!catch beatmap editor for Windows and macOS.",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lyxyz5223/osu-VariableSpeedBeatmapEditor",
+      "id": "949954628",
+      "description": "osu!谱面变速部分编辑器，可以主动调用Excel打开进行编辑，便于数据统计计算与快速输入，是音游人编辑谱面的不二之选！",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "derekxwu/osu-web-editor",
+      "id": "78604021",
+      "description": "osu!beatmap editor in the web",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "violense/osu-replay-editor",
+      "id": "1238396505",
+      "description": "Browser osu! replay (.osr) editor with playfield preview and beatmap sync",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DESPEL/osu-bulk-beatmap-editor",
+      "id": "512231170",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "None1637/osuMapEditor",
+      "id": "1343772465",
+      "description": "an osu! std mode beatmap editor, full generate by AI",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "HDCat2/rate-editor",
+      "id": "707016149",
+      "description": "Web extension to easily change characteristics of osu! beatmaps",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-online-beatmap-editor/online-osu-beatmap-editor-client",
+      "id": "786586812",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-online-beatmap-editor/online-osu-beatmap-editor-server",
+      "id": "786586981",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-online-beatmap-editor/online-osu-beatmap-editor-wrapper",
+      "id": "786586729",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Lacrymiraosu/kiki-beatmapviewer",
+      "id": "1405593978",
+      "description": "this is beatmap viewer/editor/replay for osu! standdard mode ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osufx/osu-webed",
+      "id": "141632590",
+      "description": "osu! storyboard and beatmap editor in the browser",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "betairylia/osuTpp-web",
+      "id": "324202308",
+      "description": "A custom Osu! Taiko beatmap editor aimed for a better life Ow//",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Apis035/OsuTaikoAlign",
+      "id": "942757871",
+      "description": "Tidy up the notes in the editor of an osu!taiko beatmap",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lagrima-s-osu-customize/osu-cut-editor",
+      "id": "1421022443",
+      "description": "Windows editor for cutting osu! beatmaps and audio together, with standard and mania previews.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "EmingK/osu-custom-text-editor",
+      "id": "55315260",
+      "description": "open your osu beatmap in game using your favourite editor instead of notepad",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Jeropeesee-Bashan/tacoeditor",
+      "id": "933946525",
+      "description": "A beatmap editor for osu!taiko and Taco",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chayleaf/TaikoEditor",
+      "id": "843609282",
+      "description": "osu! taiko beatmap editor",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hongaaronc/TaikoEditor",
+      "id": "689258455",
+      "description": "osu! taiko beatmap editor",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Samu03082009/osuEdit",
+      "id": "397696465",
+      "description": "osu! beatmap Editor for Android",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "rainbowOjou/osuEdit",
+      "id": "431399965",
+      "description": "osu! beatmap Editor for Android",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "peggames72/osuEdit",
+      "id": "635496347",
+      "description": "osu! beatmap Editor for Android",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "admelbb/osuEdit",
+      "id": "444849127",
+      "description": "osu! beatmap Editor for Android",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "lizereride90/osuEdit",
+      "id": "1356173512",
+      "description": "osu! beatmap Editor for Android",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Kawaiiimanga/osuEdit",
+      "id": "416513574",
+      "description": "osu! beatmap Editor for Android",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "strngth/osucatch-editor-realtimeviewer",
+      "id": "1022971588",
+      "description": "A realtime beatmap viewer for beatmap editing (osu!stable editor) in osu!catch.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "NeroYuki/osuEdit",
+      "id": "230941420",
+      "description": "osu! beatmap Editor for Android",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "anime-kun32/osucatch-editor-realtimeviewer",
+      "id": "1332988797",
+      "description": "A realtime beatmap viewer for beatmap editing (osu!stable editor) in osu!catch.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "zhangjunyan2580/osucatch-editor-realtimeviewer",
+      "id": "1003380786",
+      "description": "A realtime beatmap viewer for beatmap editing (osu!stable editor) in osu!catch.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Mit22YT/osu_Beatmap_Editor",
+      "id": "875218132",
+      "description": "An osu! beatmap and BPM editor.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "a6wagyu/osu_Beatmap_Editor",
+      "id": "411075463",
+      "description": "An osu! beatmap and BPM editor.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "PayToUse/osuEdit",
+      "id": "743974487",
+      "description": "An osu! beatmap editor for Android",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sorangan1/sobe",
+      "id": "1268260085",
+      "description": "sobe — a standalone osu! beatmap editor that reads & writes the osu!lazer library (beta)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "FAJIFBEFJHA/osu-hitsound-editor",
+      "id": "1379184461",
+      "description": "A desktop hitsound editor for osu!standard with a DAW-like workflow, built in C# and .NET.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "andy840119/osu-web-editor",
+      "id": "133792459",
+      "description": "osu!beatmap editor in the web",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "wFuxi66/osu-browser",
+      "id": "1431669587",
+      "description": "osu! stable in a browser tab: play and map beatmaps, with a stable-style editor",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Zakrusta/realtimeviewer-hyper-detection",
+      "id": "1200379159",
+      "description": "A realtime beatmap viewer for beatmap editing (osu!stable editor) in osu!catch.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ShineBreaker/droidEdit",
+      "id": "1443706027",
+      "description": "osu! beatmap Editor for Android (tweak for osu!droid)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gold-me/UnbeatableOsuEditor",
+      "id": "1170184142",
+      "description": "🟣 A custom osu!(lazer) ruleset for creating UNBEATABLE beatmaps.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OliBomby/osu-to-UltraStar",
+      "id": "1127452469",
+      "description": "Converter for osu! beatmaps to UltraStar file format. Allows you to time karaoke songs using the osu! editor.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "AndreasYNY/replay-inspector",
+      "id": "1347635442",
+      "description": "beatmap/replay analyzer and editor for osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "flower-iroseka/FruitsAtelier",
+      "id": "1449284599",
+      "description": "An independent osu!catch beatmap editor for Windows and macOS.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Sotarks/osu-browser",
+      "id": "1436878121",
+      "description": "osu! stable in a browser tab: play and map beatmaps, with a stable-style editor",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "SilkReyn/NaiSeBeat",
+      "id": "210333952",
+      "description": "A command line tool to convert Osu! beatmaps to custom Beat Saber maps. It's task is to read tagged textfiles, translate and adapt content into a BS map editor compatible JSON sequence.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

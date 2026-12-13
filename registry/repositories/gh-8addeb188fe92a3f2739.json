@@ -2,11 +2,99 @@
   "id": "gh-8addeb188fe92a3f2739",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "172823599",
   "path": "abraker95/ultimate_osu_analyzer",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 30,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-03d6f1c052fd422fcb17ad00"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-03d6f1c052fd422fcb17ad00"
+    },
+    "created_at": {
+      "value": "2019-02-27T01:58:13Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-03d6f1c052fd422fcb17ad00"
+    },
+    "pushed_at": {
+      "value": "2022-06-16T23:44:40Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-03d6f1c052fd422fcb17ad00"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-03d6f1c052fd422fcb17ad00"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-03d6f1c052fd422fcb17ad00"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-03d6f1c052fd422fcb17ad00"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-03d6f1c052fd422fcb17ad00"
+    },
+    "default_branch_head": {
+      "value": "8b211a01c2364d51b8bf08e045e9280ec3a04242",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e246b452cb134cc4818348df"
+    },
+    "default_branch_commit_at": {
+      "value": "2022-02-24T06:16:11Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e246b452cb134cc4818348df"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/abraker95/ultimate_osu_analyzer",
+      "etag": "\"151982c4b0c1098b007be34d1ee63893ff4ddca6e9295c6e6787b4f88c4c58eb\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/abraker95/ultimate_osu_analyzer/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/abraker95/ultimate_osu_analyzer/commits/master",
+      "etag": "\"e6094b6257f33ac327d4323d2294559b84938b311429abd297eade58ab2d820c\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

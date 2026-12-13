@@ -2,11 +2,109 @@
   "id": "gh-68b42c2e34fcc2454c2f",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "1271073980",
   "path": "Ruikosan/osu-mania-skill-analyzer",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b0dd9f5e4aa70c2b4cf3ccf4"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b0dd9f5e4aa70c2b4cf3ccf4"
+    },
+    "created_at": {
+      "value": "2026-06-16T10:02:01Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b0dd9f5e4aa70c2b4cf3ccf4"
+    },
+    "pushed_at": {
+      "value": "2026-06-16T18:10:38Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b0dd9f5e4aa70c2b4cf3ccf4"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b0dd9f5e4aa70c2b4cf3ccf4"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b0dd9f5e4aa70c2b4cf3ccf4"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b0dd9f5e4aa70c2b4cf3ccf4"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b0dd9f5e4aa70c2b4cf3ccf4"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.0.0",
+        "published_at": "2026-06-16T11:01:16Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-3aa0f790d5b8f6736d91e348"
+    },
+    "default_branch_head": {
+      "value": "9bf337891b36a040427bc11bf942be534a8dd2b7",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-df57c57ba2a33152be5451d7"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-06-16T18:10:38Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-df57c57ba2a33152be5451d7"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Ruikosan/osu-mania-skill-analyzer",
+      "etag": "\"0a106e1bc94254eeae3cbcfb738946fca0180a991dcebb6d20c94376e3cb1e4a\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Ruikosan/osu-mania-skill-analyzer/releases/latest",
+      "etag": "\"f3cfe3eb5e4e663faf07a3337f65972318b65d0e9935c2d67d147f16d751a897\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/Ruikosan/osu-mania-skill-analyzer/commits/main",
+      "etag": "\"fa296033240eb6d3949653e8a6962b6518ebd73cb33bde988a8e031c9f0037d6\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

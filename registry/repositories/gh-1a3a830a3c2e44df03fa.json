@@ -2,11 +2,109 @@
   "id": "gh-1a3a830a3c2e44df03fa",
   "provider": "github",
   "host": "github.com",
-  "provider_id": null,
+  "provider_id": "549447549",
   "path": "gyataro/osuT5",
   "aliases": [],
-  "resolution": "provisional",
+  "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 11,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b8ba41d21455464735e44823"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b8ba41d21455464735e44823"
+    },
+    "created_at": {
+      "value": "2022-10-11T07:48:39Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b8ba41d21455464735e44823"
+    },
+    "pushed_at": {
+      "value": "2023-09-19T01:05:00Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b8ba41d21455464735e44823"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b8ba41d21455464735e44823"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b8ba41d21455464735e44823"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b8ba41d21455464735e44823"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-b8ba41d21455464735e44823"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.0.0",
+        "published_at": "2023-08-06T04:05:38Z"
+      },
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-e7bb93a0ec7976045365e9b9"
+    },
+    "default_branch_head": {
+      "value": "71dd6797d521d6e5c27bea20aca21c689d6749ec",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d3ff0f2a7774e0eb8002b236"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-09-19T01:04:59Z",
+      "observed_at": "2026-12-13T13:37:26Z",
+      "receipt": "ev-d3ff0f2a7774e0eb8002b236"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/gyataro/osuT5",
+      "etag": "\"5430102f99e98a8f7284e3343604e2a4cd5406fad16e43956df5bba2f9d8b0a7\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/gyataro/osuT5/releases/latest",
+      "etag": "\"72fdd8b5ca9ddd18931f77d7f37eef6475c39574b648b471d5a0f88e876a7e44\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13T13:37:26Z",
+      "source": "https://api.github.com/repos/gyataro/osuT5/commits/main",
+      "etag": "\"69d7e6380c406e30607ea2f4b6f77c2ad7d1420af56bc6554ffca5cf20c7752b\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -1,0 +1,107 @@
+{
+  "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
+  "page": 7,
+  "observed_at": "2026-12-13T13:36:53Z",
+  "status": 200,
+  "total_count": 612,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "iwili-dev/veldrid",
+      "id": "1433535072",
+      "description": "Fork of ppy/veldrid with true exclusive fullscreen for Direct3D 11 (used by the osu!lazer exclusive fullscreen fix)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kernzerfall/tosu-linux-overlay",
+      "id": "1449333003",
+      "description": "osu! Stable and Lazer memory reader and PP counters provider (Fork adding overlay support on Linux, ***SEE WIKI FOR INSTRUCTIONS***)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "somtum-fun/g0v0-server",
+      "id": "1270147141",
+      "description": "An osu!(lazer) private server that is easy to deploy, highly scalable, and fully featured to meet diverse operational needs.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sundeiii/unicon-ranked-server",
+      "id": "1331926746",
+      "description": "An osu!(lazer) private server that is easy to deploy, highly scalable, and fully featured to meet diverse operational needs.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "UnafeDev/ppyBrowser",
+      "id": "1412749928",
+      "description": "A custom made song in-game song browser for osu! (stable). Trying to replicate how lazer does it, but in a jankier way! Have fun with my horrid python and c++ scripting.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuAkatsuki/gosu-pp",
+      "id": "510396396",
+      "description": "Port of osu! lazer's difficulty and performance calculator in go, modified for Akatsuki",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "GOODLIZI/osu-score-tool-box",
+      "id": "1406103361",
+      "description": "一个本地运行的 Windows 桌面工具，通过 osu! API v2 绑定多个 osu! 账号，查看四种模式（osu! / taiko / catch / mania）的玩家信息，并把「最近游玩 / 最佳成绩」按可自定义格式输出到剪贴板或 txt 文件。 支持 /r、/bp等指令与图形界面操作，提供用户收藏、ACC 计算、指定谱面最佳成绩查询、谱面背景图下载、自定义倍速与星数显示等功能，兼容 osu!stable 与 osu!lazer。 纯 Python + Tkinter + Pillow 实现，可打包为单文件 exe，双击即用。",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "blobnom/gosu-pp",
+      "id": "454616043",
+      "description": "Port of osu! lazer's difficulty and performance calculator in go (modified for personal use)",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "omoidesu/Curosu",
+      "id": "1343503740",
+      "description": "osu! lazer 风格光标覆盖层，基于 OsuCursirWin 使用 Rust 重写，Windows 原生，release exe 约 3.5 MB。",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Mammmth/Curosu",
+      "id": "1345882665",
+      "description": "osu! lazer 风格光标覆盖层，基于 OsuCursirWin 使用 Rust 重写，Windows 原生，release exe 约 3.5 MB。",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "KairoPhos13/kan",
+      "id": "1451894379",
+      "description": "Game client of kan!, the rhythm game you play on a real instrument. A fork of osu!lazer (MIT); the game itself lives in KairoPhos13/kan-rhythm.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "yosuzu/zh3-wasapi-shared-lowlatency",
+      "id": "1464784943",
+      "description": "通过调整音频引擎周期，让支持短周期的播放器在 Windows 共享模式下以更低延迟使用 Fosi Audio ZH3。主要为了在音游（osu!lazer）上得到更低延迟的表现。",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}
