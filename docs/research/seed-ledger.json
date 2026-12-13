@@ -1,0 +1,732 @@
+{
+  "date": "2026-12-12",
+  "source_count": 92,
+  "sources": [
+    {
+      "id": "bobert",
+      "surface": "repo README/source/config",
+      "url": "https://github.com/token03/bobert",
+      "observation": "Map encoder, crop contrast, student; standard 746k indexed in README snapshot",
+      "limitation": "AR CS OD HP not inputs; local player-specific metric not established",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "cm3p",
+      "surface": "repo README",
+      "url": "https://github.com/OliBomby/CM3P",
+      "observation": "Multimodal structure/audio/metadata representation; inference yields approximately 16-second embeddings",
+      "limitation": "Downstream segment retrieval/transfer not benchmarked here",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "cm3p_data",
+      "surface": "linked dataset",
+      "url": "https://huggingface.co/datasets/OliBomby/CM3P-Embeddings-244K",
+      "observation": "Precomputed embedding dataset",
+      "limitation": "Dataset contents and downstream rights require separate verification",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "osubert",
+      "surface": "repo README",
+      "url": "https://github.com/khang06/osuBERT",
+      "observation": "Pretrained beatmap encoder; ranked standard 2007-24 reported",
+      "limitation": "No retrieval quality evaluation here",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "mapperator",
+      "surface": "repo README",
+      "url": "https://github.com/mappingtools/Mapperator",
+      "observation": "Efficient rhythm/distance pattern search, extraction and reconstruction",
+      "limitation": "Not evaluated for personalized task equivalence",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "mapperatorinator",
+      "surface": "repo README",
+      "url": "https://github.com/OliBomby/Mapperatorinator",
+      "observation": "Multimodel map generation, AI modding",
+      "limitation": "Experimental validity not demonstrated",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "mapmatcher",
+      "surface": "web README snapshot",
+      "url": "https://github.com/Ayreth/OsuMapMatcher",
+      "observation": "96 features, approximate similarity, steer search",
+      "limitation": "No comparative retrieval run here",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "unpredictability",
+      "surface": "repo README",
+      "url": "https://github.com/Setsukou727/osu-beatmap-unpredictability",
+      "observation": "Multiscale pattern distance and unpredictability",
+      "limitation": "Author documents calibration failure and unexpectedly high farm-map values",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "stream_detector",
+      "surface": "repo README",
+      "url": "https://github.com/osufiles/OSU-STREAM-DETECTOR",
+      "observation": "Stream detection, BPM filtering and collection export",
+      "limitation": "README limits map format coverage",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "skillpicker",
+      "surface": "repo README",
+      "url": "https://github.com/dxqshka/osu-skillpicker",
+      "observation": "Skill voting UI",
+      "limitation": "Search/API listed as unfinished",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "patternizer",
+      "surface": "repo README",
+      "url": "https://github.com/coremaze/Beatmap-Patternizer",
+      "observation": "Recombines existing aim patterns",
+      "limitation": "Singletap-oriented",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "rust_analyzer",
+      "surface": "web product documentation",
+      "url": "https://hanami.yorunoken.com/map-analyzer",
+      "observation": "Rust stream and jump analyzer library 0.2.9",
+      "limitation": "Reports and dataset tools under development",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "beatinsight",
+      "surface": "web repo snapshot",
+      "url": "https://github.com/HaikonCF/BeatInsight",
+      "observation": "Local pattern, skill and section classification",
+      "limitation": "Calibration under development",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "coach",
+      "surface": "repo README",
+      "url": "https://github.com/DeMotione/osu-coach",
+      "observation": "Replay-based skills, recommendations, configuration suggestions, approximately 50k map pool",
+      "limitation": "Not a proof of intervention effect",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "coach_irt",
+      "surface": "repo specification",
+      "url": "https://github.com/DeMotione/osu-coach/blob/main/docs/star-scale-irt.md",
+      "observation": "Multidimensional IRT; validation on one real player and simulated players",
+      "limitation": "Population calibration missing; slope and anchor issues documented",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "aimmod",
+      "surface": "repo README",
+      "url": "https://github.com/veryCrunchy/aimmod",
+      "observation": "Repeated-failure analysis, generated practice maps, stable/lazer support",
+      "limitation": "Generalized transfer/causal efficacy not established here",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "critique",
+      "surface": "repo README",
+      "url": "https://github.com/ranelb/osu-critique",
+      "observation": "Replay metrics, trust gate; author reports 68% exact aggregate counts in 3462 plays",
+      "limitation": "Sliders judged by heads; timebase ambiguity; not object-level ground truth",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "predictor",
+      "surface": "web repo snapshot",
+      "url": "https://github.com/toroktomi/osu-replay-analysis",
+      "observation": "Personalized replay analysis and performance prediction",
+      "limitation": "Stable-oriented; observational, not intervention trial",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "replayviewer",
+      "surface": "repo README",
+      "url": "https://github.com/daladal/replayviewer-js",
+      "observation": "Headless replay judgment API for four rulesets",
+      "limitation": "Independent implementation, version equivalence not established here",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "replayanalyzer",
+      "surface": "repo README",
+      "url": "https://github.com/cmyui/ReplayAnalyzer",
+      "observation": "Headless C# simulation using osu packages",
+      "limitation": "Replicates core logic; not full game execution",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "local_profiles",
+      "surface": "web repo README",
+      "url": "https://github.com/jonathant09/osu-local-profiles",
+      "observation": "Offline profiles, incomplete play tracking using logs",
+      "limitation": "Not all starts or replay-level trajectories retained",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "attempts",
+      "surface": "web changelog",
+      "url": "https://github.com/jonathant09/osu-local-profiles/blob/main/CHANGELOG.md",
+      "observation": "Author reports one session: 54 starts, 45 counted, 19 replay files",
+      "limitation": "One session, not a population rate",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "constructor",
+      "surface": "repo README",
+      "url": "https://github.com/firedigger/osu-AutoBeatmapConstructor",
+      "observation": "Parameterized pattern practice map generator",
+      "limitation": "No randomized learning protocol demonstrated",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "trainer",
+      "surface": "repo README",
+      "url": "https://github.com/FunOrange/osu-trainer",
+      "observation": "Difficulty and speed edits",
+      "limitation": "Generated files and cleanup",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "stamina",
+      "surface": "repo README",
+      "url": "https://github.com/ojcastaneda/osu-stamina-trainer",
+      "observation": "Stamina map recommendation",
+      "limitation": "Targeted skill only",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "improvement",
+      "surface": "repo README",
+      "url": "https://github.com/monogutsy/osu-improvement-companion",
+      "observation": "Claims planner, replay analytics, recommendations",
+      "limitation": "Implementation depth not independently verified",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "osutop",
+      "surface": "repo / product descriptions",
+      "url": "https://github.com/grish11/osutop",
+      "observation": "Linux latency-related setup diagnosis",
+      "limitation": "README explicitly excludes NixOS; no calibrated cross-layer measurement demonstrated here",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "rhythm_latency",
+      "surface": "repo README",
+      "url": "https://github.com/RULZOUR/rhythm-latency-tester",
+      "observation": "Tap-to-beat offset estimate",
+      "limitation": "Human prediction/motor effects confound physical latency",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "configs",
+      "surface": "web product description",
+      "url": "https://osuconfigs.com/about",
+      "observation": "Player setup histories and replay-derived metrics",
+      "limitation": "Observational; not randomized device effects",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "openldat",
+      "surface": "indexed publication (direct fetch unavailable)",
+      "url": "https://sid.onlinelibrary.wiley.com/doi/full/10.1002/jsid.1104",
+      "observation": "Physical end-to-end latency measurement",
+      "limitation": "Not direct internal osu layer attribution",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "osltt",
+      "surface": "web repo README",
+      "url": "https://github.com/OSRTT/OSLTT",
+      "observation": "Open hardware, firmware, and desktop latency measurement tool",
+      "limitation": "Linux support limited per README",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "presentmon",
+      "surface": "web documentation",
+      "url": "https://github.com/GameTechDev/PresentMon",
+      "observation": "CPU/GPU/display presentation telemetry",
+      "limitation": "Not osu-specific HID/judgment semantics",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "revision_analyzer",
+      "surface": "web repo README",
+      "url": "https://github.com/Novereem/osu-map-analyzer",
+      "observation": "Local map revision and strain timeline comparison",
+      "limitation": "One previous revision; no paired human playtest result",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "pickban",
+      "surface": "web developer case study",
+      "url": "https://jasonyue.ca/projects/pickban-gg",
+      "observation": "Win prediction, calibration, worst-case lineup search",
+      "limitation": "Private closed beta; author metrics not reproduced",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "pool_compliance",
+      "surface": "web product",
+      "url": "https://tcomm.hivie.tn/mappool-compliance",
+      "observation": "Content permission check for tournament maps",
+      "limitation": "Not statistical skill coverage evaluation",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "catalog1",
+      "surface": "web directory",
+      "url": "https://resources.osucord.moe/",
+      "observation": "Multi-category product index",
+      "limitation": "Directory coverage, not executable audit",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "catalog2",
+      "surface": "web directory",
+      "url": "https://tools.osuck.net/",
+      "observation": "Multi-category tool index (counts vary by snapshot)",
+      "limitation": "Not all entries inspected",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "practice_issue",
+      "surface": "search snapshot",
+      "url": "https://github.com/ppy/osu/discussions/38395",
+      "observation": "Request for section practice with mods",
+      "limitation": "Status from search snapshot only",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "trace_issue",
+      "surface": "search snapshot",
+      "url": "https://github.com/ppy/osu/discussions/38886",
+      "observation": "Periodic delay diagnosed through framework bisection; device/SDL handling reported",
+      "limitation": "Answered case, not a current open bug; corroborated by upstream SDL issue",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "sdl_issue",
+      "surface": "web issue snapshot",
+      "url": "https://github.com/libsdl-org/SDL/issues/16383",
+      "observation": "Upstream bisected reconnect hitch; libusb calls and HID ignore filtering implicated",
+      "limitation": "Closed 2026-11-09",
+      "verification": "SUPERSEDED by sdl_closed; do not cite as open"
+    },
+    {
+      "id": "practice_forum",
+      "surface": "forum post",
+      "url": "https://osu.ppy.sh/community/forums/topics/2045224",
+      "observation": "Section practice and variable rate request; local copy workaround",
+      "limitation": "2025 historical request",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "retention_demand",
+      "surface": "Reddit search snapshot",
+      "url": "https://www.reddit.com/r/osugame/comments/1xzxtk8/how_did_you_guys_get_consistent_at_200_bpm_streams/",
+      "observation": "Player reports training changes not sticking long-term",
+      "limitation": "Anecdote, not intervention evidence",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "revision_issue",
+      "surface": "web issue snapshot",
+      "url": "https://github.com/ppy/osu/issues/26393",
+      "observation": "Edited revision mismatch during spectating",
+      "limitation": "Open at indexed snapshot; scope is spectating",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "replay_issue",
+      "surface": "search snapshot",
+      "url": "https://github.com/ppy/osu/issues/36596",
+      "observation": "Custom ruleset failed replay saved but could not be viewed/deleted",
+      "limitation": "Open at indexed snapshot; scope specific to custom ruleset",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "historical_offset",
+      "surface": "web issue snapshot",
+      "url": "https://github.com/ppy/osu/issues/17404",
+      "observation": "Historical beatmap offset and replay semantics problem",
+      "limitation": "Historical evidence, not a current defect claim",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "tag_issue",
+      "surface": "web issue snapshot",
+      "url": "https://github.com/ppy/osu/issues/37260",
+      "observation": "Missing local replay affects eligibility to tag map",
+      "limitation": "Open at indexed snapshot",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "pattern_demand",
+      "surface": "search snapshot",
+      "url": "https://www.reddit.com/r/osugame/comments/1wtkndz/map_recommendations/",
+      "observation": "Request for constrained pattern recommendation",
+      "limitation": "Single qualitative demand; direct fetch failed",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "legacy_decoder",
+      "surface": "repo source",
+      "url": "https://github.com/ppy/osu/blob/master/osu.Game/Scoring/Legacy/LegacyScoreDecoder.cs",
+      "observation": "Replay version, map hash resolution, stable/lazer differences",
+      "limitation": "Versioned game execution remains needed for exactness",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "hit_policy",
+      "surface": "repo source",
+      "url": "https://github.com/ppy/osu/blob/master/osu.Game.Rulesets.Osu.Tests/TestSceneLegacyHitPolicy.cs",
+      "observation": "Existing replay-based legacy notelock validation",
+      "limitation": "Not evidence of a universal replay oracle",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "score_processor",
+      "surface": "repo source",
+      "url": "https://github.com/ppy/osu/blob/master/osu.Game/Rulesets/Scoring/ScoreProcessor.cs",
+      "observation": "Judgement processor and hit event state",
+      "limitation": "Internal API can change",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "framed_clock",
+      "surface": "repo source",
+      "url": "https://github.com/ppy/osu-framework/blob/master/osu.Framework/Timing/FramedClock.cs",
+      "observation": "Time sampled per processed frame",
+      "limitation": "Not hardware time",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "framework",
+      "surface": "repo README",
+      "url": "https://github.com/ppy/osu-framework",
+      "observation": "Visual tests, game framework, input, audio, rendering",
+      "limitation": "No physical output latency measurement by itself",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "osu_tools",
+      "surface": "repo README",
+      "url": "https://github.com/ppy/osu-tools",
+      "observation": "Official difficulty and performance CLI",
+      "limitation": "Master need not match deployed version",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "api",
+      "surface": "web documentation, divergent snapshots",
+      "url": "https://osu.ppy.sh/docs/",
+      "observation": "OAuth, endpoints; abuse includes mass harvest and competitive advantage",
+      "limitation": "Aug and Dec snapshots differ; confirm current terms before any use",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "rules",
+      "surface": "web wiki",
+      "url": "https://osu.ppy.sh/wiki/en/Rules",
+      "observation": "Competitive aid restrictions",
+      "limitation": "Confirm distribution rules at release",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "support",
+      "surface": "web wiki",
+      "url": "https://osu.ppy.sh/wiki/en/Tournaments/Official_support",
+      "observation": "Approval and transparency rules for certain tournament software",
+      "limitation": "Do not assume blanket tournament approval",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "perfetto",
+      "surface": "web documentation",
+      "url": "https://perfetto.dev/docs/concepts/clock-sync",
+      "observation": "Cross-clock mapping via snapshots",
+      "limitation": "Measurement error remains; clock sync is not causation",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "learning",
+      "surface": "publisher abstract",
+      "url": "https://www.psychologicalscience.org/journals/perspectives/1745691615569000/",
+      "observation": "Performance and durable learning can diverge",
+      "limitation": "Not an osu-specific efficacy trial",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "quest",
+      "surface": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28355623/",
+      "observation": "Bayesian multidimensional adaptive psychophysics",
+      "limitation": "Requires a validated observation model",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "ddmin",
+      "surface": "author abstract",
+      "url": "https://www.st.cs.uni-saarland.de/publications/details/zeller-tse-2002/",
+      "observation": "Delta debugging of failure-inducing input",
+      "limitation": "Requires a reproducible failure predicate",
+      "verification": "inherited v2; not all revalidated"
+    },
+    {
+      "id": "osu_rs",
+      "url": "https://github.com/nevihub/osu-rs",
+      "observation": "Rust practice client; author reports pinned oracle and practice features",
+      "limitation": "Uncontrolled latency benchmark; Windows target; no independent execution",
+      "verification": "direct GitHub file retrieval; not independent execution",
+      "blob_sha": "3833c044cd8be77c6aa33f8f1f5849ea55822d1d"
+    },
+    {
+      "id": "osu_rs_oracle",
+      "url": "https://github.com/nevihub/osu-rs/blob/main/tools/lazer-oracle/README.md",
+      "observation": "Pinned ppy assemblies 2026.1203.0; headless ReplayPlayer, objects, samples, score, health, synthetic fixtures",
+      "limitation": "Stepped clock, patched catch-up threshold, failure disabled; private assets; not original execution",
+      "verification": "direct GitHub file retrieval; not independent execution",
+      "blob_sha": "4d82d0829ad825f7163ded548f358c497a0f6ad3"
+    },
+    {
+      "id": "osu_rs_checklist",
+      "url": "https://github.com/nevihub/osu-rs/blob/main/docs/PORT-CHECKLIST.md",
+      "observation": "2026-12-11 audit: 200 PROVEN and 64 PORTED of 264 in scope",
+      "limitation": "Author-defined evidence classification; clean clone lacks goldens; not independent results",
+      "verification": "direct GitHub file retrieval; not independent execution",
+      "blob_sha": "ad257ef068f16470007fceaa8750fd40406faf23"
+    },
+    {
+      "id": "tapweave",
+      "url": "https://github.com/Martin-Karsten/tapweave",
+      "observation": "Odin/WASM rhythm game with pinned upstream parity work",
+      "limitation": "Different implementation; full acceptance remains open",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "tapweave_ref",
+      "url": "https://github.com/Martin-Karsten/tapweave/blob/main/engine/reference-host/README.md",
+      "observation": "Pinned source reference host, hashed fixtures, decoder and preparation, geometry, controlled drawable and Player scenarios",
+      "limitation": "132 selected comparisons match after delivery quantization per authors; not full equivalence",
+      "verification": "direct GitHub file retrieval; not independent execution",
+      "blob_sha": "a9dbedf79bdbdceaf1cf04b584a2dc70b8dd0dcd"
+    },
+    {
+      "id": "tapweave_status",
+      "url": "https://github.com/Martin-Karsten/tapweave/blob/main/docs/status.md",
+      "observation": "Pinned osu 2026.804.2 and framework 2026.731.0; retained observations and policy distinctions",
+      "limitation": "Authors report partial acceptance, not independently executed",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "aim_tool",
+      "url": "https://github.com/abraker-osu/osu_aim_tool",
+      "observation": "Generate experiments by BPM, distance, angle; measure hit variance",
+      "limitation": "Excludes plays with more than 10% misses per README",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "performance_analyzer",
+      "url": "https://github.com/abraker-osu/osu-play-analyzer",
+      "observation": "Replay kinematics and pattern metrics; experimental map generator",
+      "limitation": "Custom score processing not guaranteed equivalent to game",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "practice_fork",
+      "url": "https://github.com/Tiki2TGT/osu-practice-vibecode",
+      "observation": "Practice checkpoints, preroll, retry and combo reconstruction in lazer fork",
+      "limitation": "Experimental fork; not validated against current official client",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "roxysu",
+      "url": "https://github.com/Yon-Luc/Roxysu",
+      "observation": "Local practice analytics, mastery, dynamic query collections",
+      "limitation": "Does not establish causal learning effects; collection sync optional write",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "mapmatcher_v3",
+      "url": "https://github.com/Ayreth/OsuMapMatcher/blob/main/README.md",
+      "observation": "193153 maps per README; 96 features; Diverge, Steer, negative exemplar, multi-source search",
+      "limitation": "Whole-map functionality; no segment-level causal validation inspected",
+      "verification": "direct GitHub file retrieval; not independent execution",
+      "blob_sha": "26acb007f2eb97b8f81eead3414306890afe03ca"
+    },
+    {
+      "id": "map_compat_issue",
+      "url": "https://github.com/ppy/osu/issues/38840",
+      "observation": "Open as retrieved: stable/lazer slider snap disagreement; first slider 5018 ms, red point 5019 ms",
+      "limitation": "Issue reports and developer analysis, not independently reproduced; exact root cause unresolved",
+      "verification": "issue state or comment directly retrieved; reproduction not performed"
+    },
+    {
+      "id": "map_export_pr",
+      "url": "https://github.com/ppy/osu/pull/24186",
+      "observation": "Merged 2023-07-23; lossy stable-compatible export path",
+      "limitation": "Does not prove all current exporter differences or bugs",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "version_pr",
+      "url": "https://github.com/ppy/osu-web/pull/12403",
+      "observation": "Merged 2025-10-01; beatmap version history page",
+      "limitation": "Does not establish availability of every old binary asset",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "mv_custom",
+      "url": "https://github.com/Naxesss/MapsetVerifier/blob/main/docs/CUSTOM_CHECKS.md",
+      "observation": "Extensible DLL custom check API",
+      "limitation": "Unsandboxed, same privilege as application; check coverage not exhaustively audited",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "ovc",
+      "url": "https://ryoon.moe/blog/ovc/",
+      "observation": "Indexed product description: Git-based beatmap snapshots/diff/restore",
+      "limitation": "Direct page retrieval failed; indexed description only",
+      "verification": "indexed source, not independent execution"
+    },
+    {
+      "id": "mirror_revision",
+      "url": "https://mirror.hinamizawa.ai/docs/osu-file",
+      "observation": "Documented MD5-based lookup of historical revisions",
+      "limitation": "Availability and redistribution rights not guaranteed",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "mapping_tools",
+      "url": "https://mappingtools.github.io/",
+      "observation": "Mapping Tools compatibility documentation: external editor integration differs on lazer",
+      "limitation": "Version-dependent; latest complete implementation not audited",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "sdl_closed",
+      "url": "https://github.com/libsdl-org/SDL/issues/16383#issuecomment-6730656835",
+      "observation": "Closed 2026-11-09; maintainer reports fix",
+      "limitation": "Historical incident, not open defect or proof of market demand",
+      "verification": "issue state or comment directly retrieved; reproduction not performed"
+    },
+    {
+      "id": "jaist",
+      "url": "https://hdl.handle.net/10119/15957",
+      "observation": "2019 thesis: adaptive rhythm-game practice; small study and desired control comparison not completed",
+      "limitation": "Not established as osu standard experiment; no proof of product absence; text extraction only",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "waterloo",
+      "url": "https://hdl.handle.net/10012/23782",
+      "observation": "2026 thesis investigates osu community and spatiotemporal input demands",
+      "limitation": "Abstract verified; not proof of intervention efficacy",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "attempts_v3",
+      "url": "https://github.com/jonathant09/osu-local-profiles/blob/main/CHANGELOG.md",
+      "observation": "Reported session 54 started/45 counted/19 replays; log recovery of unfinished trials already implemented",
+      "limitation": "Single reported session, no general rate or recoverable input guarantee",
+      "verification": "direct GitHub file retrieval; not independent execution",
+      "blob_sha": "c5299bb0c57065d0ceb24d8d73e04c78735a9a62"
+    },
+    {
+      "id": "critique_v3",
+      "url": "https://github.com/ranelb/osu-critique/blob/main/README.md",
+      "observation": "Author reports 68% exact aggregate judgement count over 3462 local plays",
+      "limitation": "Not per-object accuracy or independent benchmark; slider body limitation",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "irt_v3",
+      "url": "https://github.com/DeMotione/osu-coach/blob/main/docs/star-scale-irt.md",
+      "observation": "Experimental IRT, one real player and simulations; population calibration not fitted",
+      "limitation": "No proof of cross-population validity",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "editor_patch",
+      "url": "https://github.com/ppy/osu/blob/master/osu.Game/Screens/Edit/LegacyEditorBeatmapPatcher.cs",
+      "observation": "Official line diff, timing/object application, SV/sample transfer",
+      "limitation": "Not a stable public external automation API",
+      "verification": "v3 public documentation observation; not independent execution"
+    },
+    {
+      "id": "no_replay_issue",
+      "url": "https://github.com/ppy/osu/issues/20932",
+      "observation": "Open as retrieved: imported scores without replays were watchable",
+      "limitation": "Old issue; current reproduction not done",
+      "verification": "issue state or comment directly retrieved; reproduction not performed"
+    },
+    {
+      "id": "truncated_replay",
+      "url": "https://github.com/ppy/osu-server-spectator/issues/244",
+      "observation": "Open as retrieved; downloaded online replay truncated after mid-play spectator disconnection; local replay attached in report",
+      "limitation": "User report, not independently replayed; dated 2024-09-19, updated 2026-08-18",
+      "verification": "issue state or comment directly retrieved; reproduction not performed"
+    },
+    {
+      "id": "o2sync",
+      "url": "https://github.com/sumiyuki727/O2Lazer/blob/master/docs/audio-sync-diagnostics.md",
+      "observation": "Opt-in diagnostic build correlates gameplay, track, monotonic and request clocks; bounds observation overhead",
+      "limitation": "Custom ruleset, not standard; physical audible output not measured; latest note says diagnostic build not rerun",
+      "verification": "direct GitHub file retrieval; not independent execution",
+      "blob_sha": "54e50d274658608515629322d1dbe777bb3b3b19"
+    },
+    {
+      "id": "autotiming",
+      "url": "https://github.com/Dekovner/osu-autotiming/blob/main/README.md",
+      "observation": "BPM, offset, red-line fitting, tempo changes, meter, comparison to ranked timing, BASS decoding",
+      "limitation": "Author-reported comparison on 501 common maps, ranked timing is approximate, not independently reproduced",
+      "verification": "direct GitHub file retrieval; not independent execution",
+      "blob_sha": "4050c285556ae35eb28d8793369e292ff6d359e1"
+    },
+    {
+      "id": "hitsound_util",
+      "url": "https://tools.osuck.net/tool/6b12f3d1f749530a03e89fcf",
+      "observation": "Indexed directory entry: hitsound copying, mismatch detection, missing samples and late audio sample checks",
+      "limitation": "Direct page retrieval failed; indexed description only",
+      "verification": "indexed source, not independent execution"
+    },
+    {
+      "id": "timing_analyzer",
+      "url": "https://osu.ppy.sh/users/126198",
+      "observation": "statementreply profile lists Timing Analyzer 0.32.4 and BPM/offset detection",
+      "limitation": "Indexed profile; earlier guessed GitHub link not verified",
+      "verification": "indexed source, not independent execution"
+    },
+    {
+      "id": "bpm_timing_analyzer",
+      "url": "https://github.com/tt-saku/bpm-timing-analyzer",
+      "observation": "Indexed README: variable BPM, accelerando, osu TimingPoints output",
+      "limitation": "Indexed README; not independently executed",
+      "verification": "indexed source, not independent execution"
+    }
+  ],
+  "historical_queries": {
+    "osu replay analyzer": 30,
+    "osu beatmap pattern": 10,
+    "osu beatmap similarity": 3,
+    "osu beatmap verifier": 2,
+    "osu beatmap version control": 0,
+    "osu lazer latency": 4,
+    "osu aim training": 6,
+    "osu replay validation": 1,
+    "osu lazer mapping tools": 0,
+    "osu practice mode": 8,
+    "osu beatmap compatibility": 1
+  },
+  "note": "Preserved input from prior opportunity research, not a live verification claim. The rankings and architecture proposals are not catalog entries."
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh-28f35618b30e4e1f27b5",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "177057392",
+  "path": "circleguard/circleguard",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 157,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6cc57ea9e5213c790a444b02"
+    },
+    "forks": {
+      "value": 8,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6cc57ea9e5213c790a444b02"
+    },
+    "created_at": {
+      "value": "2019-03-22T02:24:33Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6cc57ea9e5213c790a444b02"
+    },
+    "pushed_at": {
+      "value": "2026-07-16T19:47:17Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6cc57ea9e5213c790a444b02"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6cc57ea9e5213c790a444b02"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6cc57ea9e5213c790a444b02"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6cc57ea9e5213c790a444b02"
+    },
+    "detected_license": {
+      "value": "AGPL-3.0",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6cc57ea9e5213c790a444b02"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/circleguard/circleguard",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

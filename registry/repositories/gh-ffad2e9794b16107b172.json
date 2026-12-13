@@ -1,0 +1,33 @@
+{
+  "id": "gh-ffad2e9794b16107b172",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": null,
+  "path": "vysedevs/osuhelper",
+  "aliases": [],
+  "resolution": "provisional",
+  "fork_of": null,
+  "observations": {
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c723c54009c0580b403f0ee3"
+    },
+    "pushed_at": {
+      "value": "2026-12-03",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c723c54009c0580b403f0ee3"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c723c54009c0580b403f0ee3"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c723c54009c0580b403f0ee3"
+    }
+  },
+  "attempts": {}
+}

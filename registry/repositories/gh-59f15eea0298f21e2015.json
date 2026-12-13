@@ -1,0 +1,65 @@
+{
+  "id": "gh-59f15eea0298f21e2015",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "791062310",
+  "path": "Ameobea/osu-beatmap-atlas",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 33,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d6d369f8231cb4a29706815"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d6d369f8231cb4a29706815"
+    },
+    "created_at": {
+      "value": "2024-04-24T02:57:26Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d6d369f8231cb4a29706815"
+    },
+    "pushed_at": {
+      "value": "2026-09-11T02:34:13Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d6d369f8231cb4a29706815"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d6d369f8231cb4a29706815"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d6d369f8231cb4a29706815"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d6d369f8231cb4a29706815"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/Ameobea/osu-beatmap-atlas",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "text": {
+      "type": "string",
+      "maxLength": 8192
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "unknown_policy": {
+      "enum": [
+        "exclude",
+        "include",
+        "separate"
+      ]
+    },
+    "allow_partial": {
+      "type": "boolean"
+    },
+    "sort": {
+      "enum": [
+        "relevance",
+        "name",
+        "stars-desc",
+        "stars-asc",
+        "pushed-desc",
+        "pushed-asc",
+        "release-desc"
+      ]
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500
+    },
+    "cursor": {
+      "type": "string"
+    },
+    "group_by": {
+      "enum": [
+        "resource",
+        "repository"
+      ]
+    },
+    "filters": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "$ref": "#/$defs/list"
+        },
+        "language": {
+          "$ref": "#/$defs/list"
+        },
+        "rulesets": {
+          "$ref": "#/$defs/list"
+        },
+        "license": {
+          "$ref": "#/$defs/list"
+        },
+        "verification": {
+          "$ref": "#/$defs/list"
+        },
+        "relevance": {
+          "$ref": "#/$defs/list"
+        },
+        "curated": {
+          "type": "boolean"
+        },
+        "archived": {
+          "type": "boolean"
+        },
+        "stars_min": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "stars_max": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pushed_after": {
+          "type": "string",
+          "format": "date"
+        },
+        "compatibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "target": {
+              "type": "string"
+            },
+            "facet": {
+              "type": "string"
+            },
+            "target_version": {
+              "type": "string"
+            },
+            "subject_version": {
+              "type": "string"
+            },
+            "rulesets": {
+              "$ref": "#/$defs/list"
+            },
+            "platforms": {
+              "$ref": "#/$defs/list"
+            }
+          }
+        },
+        "repository_license": {
+          "$ref": "#/$defs/list"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "list": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "replay.decode": {
+    "label_en": "Decode replay files",
+    "label_ja": "リプレイを解析・読み込む",
+    "synonyms": [
+      "osr",
+      "replay parser",
+      "リプレイ パーサ",
+      "リプレイ 読み込み",
+      "リプレイ解析"
+    ]
+  },
+  "replay.encode": {
+    "label_en": "Encode replay files",
+    "label_ja": "リプレイを書き出す",
+    "synonyms": [
+      "replay writer",
+      "replay serialization",
+      "リプレイ 書き出し"
+    ]
+  },
+  "replay.evaluate": {
+    "label_en": "Evaluate gameplay judgements",
+    "label_ja": "判定を再計算",
+    "synonyms": [
+      "headless judgement",
+      "reference engine",
+      "re-simulate",
+      "判定",
+      "ヘッドレス",
+      "参照実装"
+    ]
+  },
+  "beatmap.decode": {
+    "label_en": "Decode beatmap data",
+    "label_ja": "譜面を読み込む",
+    "synonyms": [
+      "osu parser",
+      "beatmap parser",
+      "譜面 パーサ",
+      "譜面 読み込み"
+    ]
+  },
+  "beatmap.encode": {
+    "label_en": "Encode beatmap data",
+    "label_ja": "譜面を書き出す",
+    "synonyms": [
+      "beatmap serializer",
+      "譜面 書き出し"
+    ]
+  },
+  "embedding.object": {
+    "label_en": "Contextual object tokens",
+    "label_ja": "オブジェクト単位埋め込み",
+    "synonyms": [
+      "token-level",
+      "contextual tokens",
+      "ヒットオブジェクト",
+      "トークン 埋め込み"
+    ]
+  },
+  "embedding.segment": {
+    "label_en": "Local segment representation",
+    "label_ja": "区間埋め込み",
+    "synonyms": [
+      "local embedding",
+      "16 seconds",
+      "16秒",
+      "区間 埋め込み",
+      "譜面埋め込み"
+    ]
+  },
+  "embedding.map": {
+    "label_en": "Whole-map embedding",
+    "label_ja": "譜面全体埋め込み",
+    "synonyms": [
+      "whole map embedding",
+      "map representation",
+      "譜面全体"
+    ]
+  },
+  "pattern.retrieve": {
+    "label_en": "Pattern retrieval",
+    "label_ja": "パターン検索",
+    "synonyms": [
+      "pattern search",
+      "similar maps",
+      "類似譜面",
+      "パターン検索"
+    ]
+  },
+  "pattern.constrained-retrieve": {
+    "label_en": "Constrained similarity retrieval",
+    "label_ja": "制約付き類似検索",
+    "synonyms": [
+      "diverge",
+      "steer",
+      "contrastive retrieval",
+      "他の技能を固定",
+      "一つのスキル",
+      "制約付き",
+      "異なるスキル"
+    ]
+  },
+  "timing.estimate": {
+    "label_en": "Estimate timing from audio",
+    "label_ja": "音源からタイミング推定",
+    "synonyms": [
+      "red lines",
+      "bpm estimation",
+      "音源",
+      "タイミングポイント",
+      "変拍子",
+      "テンポ"
+    ]
+  },
+  "mapping.validate": {
+    "label_en": "Validate beatmaps",
+    "label_ja": "譜面を検証",
+    "synonyms": [
+      "mapset verifier",
+      "custom check",
+      "譜面検証",
+      "ランク条件"
+    ]
+  },
+  "mapping.revision-compare": {
+    "label_en": "Compare beatmap revisions",
+    "label_ja": "譜面差分比較",
+    "synonyms": [
+      "revision compare",
+      "strain timeline",
+      "譜面差分"
+    ]
+  },
+  "storage.realm.read": {
+    "label_en": "Read lazer Realm storage",
+    "label_ja": "Realmを読み込む",
+    "synonyms": [
+      "realm",
+      "client.realm",
+      "データベース 読み込み"
+    ]
+  },
+  "storage.export": {
+    "label_en": "Export library data",
+    "label_ja": "曲庫をエクスポート",
+    "synonyms": [
+      "export library",
+      "lazer2stable",
+      "移行",
+      "曲庫"
+    ]
+  },
+  "storage.deduplicate": {
+    "label_en": "Deduplicate storage",
+    "label_ja": "ファイル重複削減",
+    "synonyms": [
+      "hardlink",
+      "hard link",
+      "重複削減",
+      "重複排除"
+    ]
+  },
+  "storage.collection": {
+    "label_en": "Manage collections",
+    "label_ja": "コレクション管理",
+    "synonyms": [
+      "collection manager",
+      "collection export",
+      "コレクション"
+    ]
+  },
+  "skin.mix": {
+    "label_en": "Mix skin elements",
+    "label_ja": "スキン合成",
+    "synonyms": [
+      "skin mixer",
+      "skin mix",
+      "スキン 混合",
+      "スキン 合成"
+    ]
+  },
+  "audio.hitsound": {
+    "label_en": "Edit or copy hitsounds",
+    "label_ja": "ヒットサウンド編集",
+    "synonyms": [
+      "hitsound",
+      "ヒットサウンド",
+      "ヒット音"
+    ]
+  },
+  "practice.attempt-log": {
+    "label_en": "Recover incomplete attempts",
+    "label_ja": "未完了プレイ記録",
+    "synonyms": [
+      "unfinished attempts",
+      "session log",
+      "未完了",
+      "リトライ記録"
+    ]
+  },
+  "rating.reproduce": {
+    "label_en": "Reproduce historical rating",
+    "label_ja": "過去の大会Rating再現",
+    "synonyms": [
+      "tournament historical rating",
+      "database replica",
+      "大会当時",
+      "レーティングを",
+      "スナップショットから再現"
+    ]
+  },
+  "rating.calculate": {
+    "label_en": "Calculate ratings",
+    "label_ja": "レーティング計算",
+    "synonyms": [
+      "plackett luce",
+      "rating engine"
+    ]
+  },
+  "difficulty.calculate": {
+    "label_en": "Compute difficulty or performance",
+    "label_ja": "難易度・PP算出",
+    "synonyms": [
+      "pp calculator",
+      "strain",
+      "難易度計算",
+      "PP計算"
+    ]
+  },
+  "replay.render": {
+    "label_en": "Render replay",
+    "label_ja": "リプレイ描画",
+    "synonyms": [
+      "replay video",
+      "replay renderer",
+      "リプレイ 動画"
+    ]
+  },
+  "telemetry.read": {
+    "label_en": "Read broadcast telemetry",
+    "label_ja": "配信テレメトリ",
+    "synonyms": [
+      "overlay",
+      "streaming telemetry",
+      "配信",
+      "テレメトリ"
+    ]
+  },
+  "api.client": {
+    "label_en": "Use public API",
+    "label_ja": "APIクライアント",
+    "synonyms": [
+      "api wrapper",
+      "oauth",
+      "API ラッパー"
+    ]
+  },
+  "input.driver": {
+    "label_en": "Tablet input driver",
+    "label_ja": "タブレットドライバ",
+    "synonyms": [
+      "tablet driver",
+      "hid",
+      "タブレット"
+    ]
+  },
+  "generation.beatmap": {
+    "label_en": "Generate beatmaps",
+    "label_ja": "譜面生成",
+    "synonyms": [
+      "beatmap generator",
+      "automatic mapping",
+      "譜面生成",
+      "自動作譜"
+    ]
+  },
+  "client.launch": {
+    "label_en": "Launch or update clients",
+    "label_ja": "クライアント起動・更新",
+    "synonyms": [
+      "launcher",
+      "updater",
+      "ランチャー"
+    ]
+  },
+  "network.lobby": {
+    "label_en": "Manage multiplayer rooms",
+    "label_ja": "マルチ部屋管理",
+    "synonyms": [
+      "lobby",
+      "host rotation",
+      "マルチ"
+    ]
+  },
+  "mapping.convert": {
+    "label_en": "Convert charts",
+    "label_ja": "譜面変換",
+    "synonyms": [
+      "chart conversion",
+      "譜面 変換"
+    ]
+  }
+}

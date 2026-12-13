@@ -1,0 +1,47 @@
+{
+  "id": "ordr",
+  "name": "o!rdr",
+  "url": "https://ordr.issou.best/",
+  "category": "streaming",
+  "kind": "project",
+  "description": "Discovery lead: hosted replay rendering",
+  "tags": [
+    "rendering",
+    "replay"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "related-to",
+      "target": "danser"
+    }
+  ],
+  "limitations": "Primary page yielded no readable text; service capability and terms not independently confirmed.",
+  "origins": [
+    "directory:osucord"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-df2ee2c0d33145cbd08b8027"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

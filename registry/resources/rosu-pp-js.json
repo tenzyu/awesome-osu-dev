@@ -1,0 +1,51 @@
+{
+  "id": "rosu-pp-js",
+  "name": "rosu-pp-js",
+  "url": "https://github.com/MaxOhn/rosu-pp-js",
+  "category": "difficulty",
+  "kind": "library",
+  "description": "WebAssembly bindings to rosu-pp for JavaScript and browser-side difficulty calculations",
+  "tags": [
+    "bindings",
+    "difficulty",
+    "pp",
+    "typescript",
+    "wasm"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "binds",
+      "target": "rosu-pp"
+    }
+  ],
+  "limitations": "Runtime behavior, current compatibility and reuse terms not independently tested.",
+  "origins": [
+    "dependency:rosu-pp",
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-e1eebeac1648b8ca43c8",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-771db2e24ce261c98c88ec92"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

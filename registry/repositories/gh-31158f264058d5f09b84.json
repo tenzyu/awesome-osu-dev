@@ -1,0 +1,71 @@
+{
+  "id": "gh-31158f264058d5f09b84",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "133033285",
+  "path": "ppy/osu-tools",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-ff3904b41398731d6889575e"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-ff3904b41398731d6889575e"
+    },
+    "pushed_at": {
+      "value": "2026-12-09T19:11:25Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-ff3904b41398731d6889575e"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-ff3904b41398731d6889575e"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-ff3904b41398731d6889575e"
+    },
+    "stars": {
+      "value": 139,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-ff3904b41398731d6889575e"
+    },
+    "forks": {
+      "value": 100,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-ff3904b41398731d6889575e"
+    },
+    "created_at": {
+      "value": "2018-05-11T11:49:30Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-ff3904b41398731d6889575e"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/ppy/osu-tools",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

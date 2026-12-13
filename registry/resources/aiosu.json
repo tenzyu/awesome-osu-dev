@@ -1,0 +1,46 @@
+{
+  "id": "aiosu",
+  "name": "aiosu",
+  "url": "https://pypi.org/project/aiosu/",
+  "category": "sdk",
+  "kind": "library",
+  "description": "Asynchronous Python client for osu! API v1 and v2",
+  "tags": [
+    "api",
+    "oauth",
+    "python"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "GPL-3.0-or-later",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "niceaesth/aiosu"
+  ],
+  "parent": null,
+  "relations": [],
+  "limitations": "PyPI metadata snapshot 2.3.6; GitHub README fetch failed.",
+  "origins": [
+    "directory:circlepeople",
+    "registry"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-1a61bd536565cba9795e1256"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

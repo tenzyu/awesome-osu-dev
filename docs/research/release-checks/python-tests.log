@@ -1,0 +1,59 @@
+test_actual_catalog (test_catalog.CatalogTest.test_actual_catalog) ... ok
+test_capability_regressions (test_catalog.CatalogTest.test_capability_regressions) ... ok
+test_curated_markdown_count (test_catalog.CatalogTest.test_curated_markdown_count) ... ok
+test_dangling_relation (test_catalog.CatalogTest.test_dangling_relation) ... ok
+test_determinism_and_current_projections (test_catalog.CatalogTest.test_determinism_and_current_projections) ... ok
+test_documentation_not_source (test_catalog.CatalogTest.test_documentation_not_source) ... ok
+test_duplicate_alias (test_catalog.CatalogTest.test_duplicate_alias) ... ok
+test_duplicate_id (test_catalog.CatalogTest.test_duplicate_id) ... ok
+test_duplicate_json_keys (test_catalog.CatalogTest.test_duplicate_json_keys) ... ok
+test_duplicate_url (test_catalog.CatalogTest.test_duplicate_url) ... ok
+test_fake_exec (test_catalog.CatalogTest.test_fake_exec) ... ok
+test_missing_parent (test_catalog.CatalogTest.test_missing_parent) ... ok
+test_parent_cycle (test_catalog.CatalogTest.test_parent_cycle) ... ok
+test_schema_unknown_field (test_catalog.CatalogTest.test_schema_unknown_field) ... ok
+test_stale_generated_output_fails (test_catalog.CatalogTest.test_stale_generated_output_fails) ... stale generated output: README.md; run build
+ok
+test_unknown_category (test_catalog.CatalogTest.test_unknown_category) ... ok
+test_unverified_recommendation (test_catalog.CatalogTest.test_unverified_recommendation) ... ok
+test_404 (test_catalog.LinkTest.test_404) ... ok
+test_fallback_head_false_404 (test_catalog.LinkTest.test_fallback_head_false_404) ... ok
+test_nonpublic (test_catalog.LinkTest.test_nonpublic) ... ok
+test_offline (test_catalog.LinkTest.test_offline) ... ok
+test_rate_limit (test_catalog.LinkTest.test_rate_limit) ... ok
+test_unsupported_scheme (test_catalog.LinkTest.test_unsupported_scheme) ... ok
+test_confirmed_fork_not_recommended (test_discovery_round.DiscoveryRoundTest.test_confirmed_fork_not_recommended) ... ok
+test_duplicate_or_missing_hit (test_discovery_round.DiscoveryRoundTest.test_duplicate_or_missing_hit) ... ok
+test_fabricated_promotion (test_discovery_round.DiscoveryRoundTest.test_fabricated_promotion) ... ok
+test_future_record_additions_preserve_history (test_discovery_round.DiscoveryRoundTest.test_future_record_additions_preserve_history) ... ok
+test_no_evidence_for_retrieval (test_discovery_round.DiscoveryRoundTest.test_no_evidence_for_retrieval) ... ok
+test_round_actual (test_discovery_round.DiscoveryRoundTest.test_round_actual) ... ok
+test_wrong_identity (test_discovery_round.DiscoveryRoundTest.test_wrong_identity) ... ok
+test_wrong_novelty_count (test_discovery_round.DiscoveryRoundTest.test_wrong_novelty_count) ... ok
+test_false_version_detected (test_registry.LLMContractTest.test_false_version_detected) ... ok
+test_good (test_registry.LLMContractTest.test_good) ... ok
+test_unresolved_not_fabrication (test_registry.LLMContractTest.test_unresolved_not_fabrication) ... ok
+test_wrong_source_and_absence (test_registry.LLMContractTest.test_wrong_source_and_absence) ... ok
+test_assertion_scope_evidence_gate (test_registry.RegistryTests.test_assertion_scope_evidence_gate) ... ok
+test_candidate_rejection_has_reason_and_keeps_receipt (test_registry.RegistryTests.test_candidate_rejection_has_reason_and_keeps_receipt) ... ok
+test_discover_partition_over_limit (test_registry.RegistryTests.test_discover_partition_over_limit) ... ok
+test_discovery_resume_pagination (test_registry.RegistryTests.test_discovery_resume_pagination) ... ok
+test_fork_distinct (test_registry.RegistryTests.test_fork_distinct) ... ok
+test_incomplete_single_day_censored (test_registry.RegistryTests.test_incomplete_single_day_censored) ... ok
+test_known_zero_distinct_unknown (test_registry.RegistryTests.test_known_zero_distinct_unknown) ... ok
+test_metadata_observation_receipt_required (test_registry.RegistryTests.test_metadata_observation_receipt_required) ... ok
+test_no_api_arbitrary_destination (test_registry.RegistryTests.test_no_api_arbitrary_destination) ... ok
+test_original_resource_fields_and_evidence_retained (test_registry.RegistryTests.test_original_resource_fields_and_evidence_retained) ... ok
+test_path_reuse_conflict_no_merge (test_registry.RegistryTests.test_path_reuse_conflict_no_merge) ... ok
+test_provider_rename_preserves_resource_id (test_registry.RegistryTests.test_provider_rename_preserves_resource_id) ... ok
+test_refresh_200_zero_and_release_and_head (test_registry.RegistryTests.test_refresh_200_zero_and_release_and_head) ... ok
+test_refresh_confirmed_304_only_revalidates_fields (test_registry.RegistryTests.test_refresh_confirmed_304_only_revalidates_fields) ... ok
+test_refresh_failure_preserves_success (test_registry.RegistryTests.test_refresh_failure_preserves_success) ... ok
+test_release_failure_does_not_clear_previous_release (test_registry.RegistryTests.test_release_failure_does_not_clear_previous_release) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 6.153s
+
+OK
+build: 281 records; 168 selected; schema, evidence, relations and projections OK
+check: 281 records; 168 selected; schema, evidence, relations and projections OK

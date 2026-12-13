@@ -1,0 +1,43 @@
+{
+  "id": "osu-collector",
+  "name": "osu!Collector",
+  "url": "https://osucollector.com/",
+  "category": "storage",
+  "kind": "project",
+  "description": "Community-authored beatmap collections for map discovery and collection research",
+  "tags": [
+    "collections",
+    "recommendation"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Public collection browsing documented; premium features and collection-data rights are separate. No bulk collection acquisition authorized.",
+  "origins": [
+    "directory:osucord-web",
+    "web-search:primary-site"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-f0b7a3dae91bb42ad9d6a9a3"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

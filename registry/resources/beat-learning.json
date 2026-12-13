@@ -1,0 +1,44 @@
+{
+  "id": "beat-learning",
+  "name": "Beat Learning",
+  "url": "https://github.com/sedthh/BeatLearning",
+  "category": "generation",
+  "kind": "research-code",
+  "description": "Research code and models for rhythm chart generation, including beatmap tokenization",
+  "tags": [
+    "generation",
+    "python",
+    "tokenization",
+    "transformer"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Historical baseline; README points to a newer approach and labels limitations.",
+  "origins": [
+    "citation:mirex-chart"
+  ],
+  "repository_id": "gh-856d415f8084f6c08c54",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-5a76e4ab728093514d56c498"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

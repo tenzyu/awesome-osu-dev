@@ -1,0 +1,6259 @@
+{
+  "round": "v2",
+  "date": "2026-12-13",
+  "baseline_records": 205,
+  "query_results": [
+    {
+      "category": "parsing",
+      "query": "osu replay parser language:Rust",
+      "source": "GitHub repository search",
+      "per_page": 15,
+      "cursor": null,
+      "raw_count": 6,
+      "results": [
+        "LarsBollmann/osu_replay_parser",
+        "Corsace/corsace-parser",
+        "SailorSnoW/osr-parser",
+        "remeliah/osr-rs",
+        "NerdFleury/osu-parser",
+        "486c/osr-parser"
+      ],
+      "record_ids": [
+        "lars-osu-replay-parser",
+        "lead-corsace-corsace-parser",
+        "sailor-osr-parser",
+        "osr-rs",
+        "nerdfleury-osu-parser",
+        "lead-486c-osr-parser"
+      ],
+      "new_repo_tokens_vs_baseline_and_previous_queries": 6,
+      "verified_records": 5
+    },
+    {
+      "category": "parsing",
+      "query": "osu beatmap parser language:Rust",
+      "source": "GitHub repository search",
+      "per_page": 15,
+      "cursor": null,
+      "raw_count": 7,
+      "results": [
+        "eltrufas/osuparse",
+        "SailorSnoW/osu-beatmap-parser",
+        "Paladynee/osu-beatmap-parser",
+        "Corsace/corsace-parser",
+        "SK-la/LAsOsuBeatmapParser",
+        "112batuhan/osu-beatmap-parser",
+        "ArniDagur/osuparse"
+      ],
+      "record_ids": [
+        "osuparse",
+        "lead-sailorsnow-osu-beatmap-parser",
+        "lead-paladynee-osu-beatmap-parser",
+        "lead-corsace-corsace-parser",
+        "lead-sk-la-lasosubeatmapparser",
+        "lead-112batuhan-osu-beatmap-parser",
+        "lead-arnidagur-osuparse"
+      ],
+      "new_repo_tokens_vs_baseline_and_previous_queries": 6,
+      "verified_records": 2
+    },
+    {
+      "category": "rulesets",
+      "query": "osu lazer ruleset",
+      "source": "GitHub repository search",
+      "per_page": 15,
+      "cursor": null,
+      "raw_count": 15,
+      "results": [
+        "Beamographic/rush",
+        "GSculerlor/Cytosu",
+        "p-720/mosu",
+        "Game4all/gamebosu",
+        "QingQiz/BmsRuleset",
+        "kionell/osu-standard-stable",
+        "LumpBloom7/hishigata",
+        "kionell/osu-catch-stable",
+        "zanthous/Sticks",
+        "kionell/osu-mania-stable",
+        "holly-hacker/osu.Game.Rulesets.HoLLy",
+        "Flutterish/rurusetto-addon",
+        "jorolf/pippidon",
+        "HelloYeew/freedom-dive",
+        "kionell/osu-taiko-stable"
+      ],
+      "record_ids": [
+        "lead-beamographic-rush",
+        "lead-gsculerlor-cytosu",
+        "lead-p-720-mosu",
+        "lead-game4all-gamebosu",
+        "lead-qingqiz-bmsruleset",
+        "ts-standard-stable",
+        "lead-lumpbloom7-hishigata",
+        "ts-catch-stable",
+        "lead-zanthous-sticks",
+        "ts-mania-stable",
+        "lead-holly-hacker-osu-game-rulesets-holly",
+        "lead-flutterish-rurusetto-addon",
+        "lead-jorolf-pippidon",
+        "lead-helloyeew-freedom-dive",
+        "ts-taiko-stable"
+      ],
+      "new_repo_tokens_vs_baseline_and_previous_queries": 15,
+      "verified_records": 14
+    },
+    {
+      "category": "input",
+      "query": "osu tablet firmware",
+      "source": "GitHub repository search",
+      "per_page": 15,
+      "cursor": null,
+      "raw_count": 8,
+      "results": [
+        "catears124/tablet.ears.cat",
+        "Sayrix/xppen-firmware",
+        "lukecupr/osu-wacom-pen-toggle",
+        "ReTablets/CustomFirmware",
+        "xCuri0/ic901_firmware_tool",
+        "alatasnova/tablet-xppen-deco-01-v3-ic903-firmware",
+        "Xyn0gen/wacom-tip-toggler-osu",
+        "Fikser0/osu-wacom-pen-toggle"
+      ],
+      "record_ids": [
+        "lead-catears124-tablet-ears-cat",
+        "lead-sayrix-xppen-firmware",
+        "lead-lukecupr-osu-wacom-pen-toggle",
+        "lead-retablets-customfirmware",
+        "lead-xcuri0-ic901-firmware-tool",
+        "lead-alatasnova-tablet-xppen-deco-01-v3-ic903-firmware",
+        "lead-xyn0gen-wacom-tip-toggler-osu",
+        "lead-fikser0-osu-wacom-pen-toggle"
+      ],
+      "new_repo_tokens_vs_baseline_and_previous_queries": 8,
+      "verified_records": 0
+    },
+    {
+      "category": "tournament",
+      "query": "osu lazer tournament referee",
+      "source": "GitHub repository search",
+      "per_page": 15,
+      "cursor": null,
+      "raw_count": 2,
+      "results": [
+        "mariopaath23/hen-referee-server",
+        "crIDax/play-osu-lazer-mm-engine"
+      ],
+      "record_ids": [
+        "lead-mariopaath23-hen-referee-server",
+        "lead-cridax-play-osu-lazer-mm-engine"
+      ],
+      "new_repo_tokens_vs_baseline_and_previous_queries": 2,
+      "verified_records": 0
+    },
+    {
+      "category": "mapping",
+      "query": "osu mapping hitsound",
+      "source": "GitHub repository search",
+      "per_page": 15,
+      "cursor": null,
+      "raw_count": 2,
+      "results": [
+        "maotovisk/MapWizard",
+        "maotovisk/map-wizard"
+      ],
+      "record_ids": [
+        "lead-maotovisk-mapwizard",
+        "map-wizard-legacy"
+      ],
+      "new_repo_tokens_vs_baseline_and_previous_queries": 2,
+      "verified_records": 1
+    },
+    {
+      "category": "streaming",
+      "query": "osu mania replay renderer",
+      "source": "GitHub repository search",
+      "per_page": 15,
+      "cursor": null,
+      "raw_count": 8,
+      "results": [
+        "Nico69Lmao/osu-mania-replay-renderer",
+        "Speechless-10308/mania-replay-renderer",
+        "hepbep/omrdr",
+        "longnguyen2004/ManiaReplayRenderer",
+        "devdrx/osu-mania-renderer",
+        "Flezzonkeys/mania2mp4",
+        "northgreen/osu-map-render",
+        "sortedcord/Mania-Replay-Master"
+      ],
+      "record_ids": [
+        "lead-nico69lmao-osu-mania-replay-renderer",
+        "lead-speechless-10308-mania-replay-renderer",
+        "lead-hepbep-omrdr",
+        "lead-longnguyen2004-maniareplayrenderer",
+        "lead-devdrx-osu-mania-renderer",
+        "lead-flezzonkeys-mania2mp4",
+        "lead-northgreen-osu-map-render",
+        "lead-sortedcord-mania-replay-master"
+      ],
+      "new_repo_tokens_vs_baseline_and_previous_queries": 8,
+      "verified_records": 4
+    },
+    {
+      "category": "practice",
+      "query": "osu tapping stamina trainer",
+      "source": "GitHub repository search",
+      "per_page": 15,
+      "cursor": null,
+      "raw_count": 0,
+      "results": [],
+      "record_ids": [],
+      "new_repo_tokens_vs_baseline_and_previous_queries": 0,
+      "verified_records": 0
+    }
+  ],
+  "primary_retrievals": [
+    {
+      "resource": "lead-francesco149-oppai-ng",
+      "source": "https://github.com/Francesco149/oppai-ng/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "514daeff795b97b37cb70ef7293e32d93ba3b15a"
+    },
+    {
+      "resource": "lead-jamuwu-osu-strain",
+      "source": "https://github.com/jamuwu/osu-strain/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "121cea7cf004ba49977340d06c45104da52c54aa"
+    },
+    {
+      "resource": "lead-brussell98-node-osu",
+      "source": "https://github.com/brussell98/node-osu/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "8a95cd3b3dcb662a09f41abe9931afa6aad28a48"
+    },
+    {
+      "resource": "lead-kiritsu-osusharp",
+      "source": "https://github.com/Kiritsu/OsuSharp/blob/dev/README.md",
+      "result": "documented",
+      "blob_sha": "16a2d09a265008517c495572b647ee3be32b071c"
+    },
+    {
+      "resource": "lead-miraisubject-passport-osu",
+      "source": "https://github.com/MiraiSubject/passport-osu/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "9a7401a44bcc6813d3ba359b4b75228cc57ee2e8"
+    },
+    {
+      "resource": "lead-piotrekol-processmemorydatafinder",
+      "source": "https://github.com/Piotrekol/ProcessMemoryDataFinder/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "13719f8fa6a8e98585c79de6dfbb28d92f094e91"
+    },
+    {
+      "resource": "lead-ppy-osu-api",
+      "source": "https://github.com/ppy/osu-api/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "d9ffc3f4b1de645633928b6c287636295ceb4a8b"
+    },
+    {
+      "resource": "lead-firedigger-osureplayanalyzer",
+      "source": "https://github.com/firedigger/osuReplayAnalyzer/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "2efc23ae7381506c32d86c1fb43400c7a6047a50"
+    },
+    {
+      "resource": "lead-theregoesmysanity-osumissanalyzer",
+      "source": "https://github.com/ThereGoesMySanity/osuMissAnalyzer/blob/missAnalyzer/README.md",
+      "result": "documented",
+      "blob_sha": "3e27256f052d98ada24aa41589947fcf651c5486"
+    },
+    {
+      "resource": "lead-olibomby-image-to-anchors",
+      "source": "https://github.com/OliBomby/Image-to-Anchors/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "dbeb2437b75d14d576cb10bb26e0a45ac2eb6224"
+    },
+    {
+      "resource": "lead-mappingtools-osu-collaboration-bot",
+      "source": "https://github.com/mappingtools/osu-collaboration-bot/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "fa426fdea352ab0ddfe5d29a3c1957e3070b1750"
+    },
+    {
+      "resource": "lead-hiviexd-mvtaikochecks",
+      "source": "https://github.com/Hiviexd/MVTaikoChecks/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "9ec24734c24234fcbb3f06f1cd67d0e8b8640cff"
+    },
+    {
+      "resource": "lead-mchecah-maniacheck",
+      "source": "https://github.com/MChecaH/ManiaCheck/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "8e2d48a3f58221501924b52e0e2e39b80aa690ed"
+    },
+    {
+      "resource": "lead-meowhal-osu-ahr",
+      "source": "https://github.com/Meowhal/osu-ahr/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "1341e4f4ae35cc455ef0765ae93073755f8adba5"
+    },
+    {
+      "resource": "lead-matte-ek-banchomultiplayerbot",
+      "source": "https://github.com/matte-ek/BanchoMultiplayerBot/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "64135f07797be9b068389a797a1ed7fe4182d20b"
+    },
+    {
+      "resource": "lead-hburn7-brigitta",
+      "source": "https://github.com/hburn7/Brigitta/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "8b771061d49e97bede9e5507de5258ec8ad76ed6"
+    },
+    {
+      "resource": "lead-spartanplume-tosurnament",
+      "source": "https://github.com/SpartanPlume/Tosurnament/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "62af401c3d710e75a959fcd888b3bb73ed2e2733"
+    },
+    {
+      "resource": "lead-hiviexd-axerbot",
+      "source": "https://github.com/Hiviexd/AxerBot/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "4c0df3cd60c08142d5151fe44bb8bafb43983552"
+    },
+    {
+      "resource": "lead-l3lackshark-gosumemory",
+      "source": "https://github.com/l3lackShark/gosumemory/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "e89b7a46913363412f3ad12e4b500a4147a45d71"
+    },
+    {
+      "resource": "lead-kuroni-bongocat-osu",
+      "source": "https://github.com/kuroni/bongocat-osu/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "82a6c3ea3ac4645f84de384d163693b657e1278c"
+    },
+    {
+      "resource": "lead-yugecin-osukps",
+      "source": "https://github.com/yugecin/osukps/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "ed255ca1861fa7466eba73fc43602e07bab52d5a"
+    },
+    {
+      "resource": "lead-tonetfal-jkps",
+      "source": "https://github.com/Tonetfal/JKPS/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "c4bbb418f4005438039fbcfb5a464204e41e9822"
+    },
+    {
+      "resource": "lead-uyitroa-osr2mp4-app",
+      "source": "https://github.com/uyitroa/osr2mp4-app/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "a5c81f95c9c60ed1702d24dc2b7a383464000564"
+    },
+    {
+      "resource": "lead-nellokudo-osu-winello",
+      "source": "https://github.com/NelloKudo/osu-winello/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "4e5c50bcb52f52e669298c20d5fcdd1419faf8fa"
+    },
+    {
+      "resource": "lead-tcnoco-tcno-osu-cleaner",
+      "source": "https://github.com/TCNOco/TcNo-osu-Cleaner/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "1d4db5c4dda0e1669ab1a836b034e725089b537b"
+    },
+    {
+      "resource": "lead-jerryzhu99-osu-preview",
+      "source": "https://github.com/JerryZhu99/osu-preview/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "8001ac31929d1270e6fb787411fa75a6ca4314da"
+    },
+    {
+      "resource": "lead-limjeck-osuplus",
+      "source": "https://github.com/limjeck/osuplus/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "de7487ca590f73d767de140f7bc3776e559aff9f"
+    },
+    {
+      "resource": "lead-tillerino-tillerinobot",
+      "source": "https://github.com/Tillerino/Tillerinobot/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "20774e440b3acf2fa80d5e71f9411bb92e2fb635"
+    },
+    {
+      "resource": "skillpicker",
+      "source": "https://github.com/dxqshka/osu-skillpicker/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "33b944eee70fe840edf98f5953a9822bf525ceef"
+    },
+    {
+      "resource": "improvement-companion",
+      "source": "https://github.com/monogutsy/osu-improvement-companion/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "07967be158b24374d16b21e4f6a6ad68c200cd54"
+    },
+    {
+      "resource": "rhythm-latency",
+      "source": "https://github.com/RULZOUR/rhythm-latency-tester/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "55410559419dd906124b3ca4ff5c541805a743ae"
+    },
+    {
+      "resource": "osu-rs-checklist",
+      "source": "https://github.com/nevihub/osu-rs/blob/main/docs/PORT-CHECKLIST.md",
+      "result": "documented",
+      "blob_sha": "3ce0c2d3e0bf3ca2c9a1491416d020df76c0e43f"
+    },
+    {
+      "resource": "tapweave-status",
+      "source": "https://github.com/Martin-Karsten/tapweave/blob/main/docs/status.md",
+      "result": "documented",
+      "blob_sha": "5d7e88af9a9c0985ea4bcb017a81b8af902e1771"
+    },
+    {
+      "resource": "osu-py-sheepposu",
+      "source": "https://pypi.org/project/osu.py/",
+      "result": "documented",
+      "blob_sha": null
+    },
+    {
+      "resource": "mapping-tools-nuget",
+      "source": "https://www.nuget.org/packages/MappingTools.Core/",
+      "result": "documented",
+      "blob_sha": null
+    },
+    {
+      "resource": "osr-rs",
+      "source": "https://github.com/remeliah/osr-rs/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "8da04b040264af00c334465cd62719ebd2017d2d"
+    },
+    {
+      "resource": "lars-osu-replay-parser",
+      "source": "https://github.com/LarsBollmann/osu_replay_parser/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "3011e522a24de105409e71c029c0d43881fb3914"
+    },
+    {
+      "resource": "sailor-osr-parser",
+      "source": "https://github.com/SailorSnoW/osr-parser/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "b0bba3887085537c14cdd1a58ef10cbd0330b9ec"
+    },
+    {
+      "resource": "nerdfleury-osu-parser",
+      "source": "https://github.com/NerdFleury/osu-parser/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "b671d15673cbeb4e06e0f3661edcf29ac2aaecb2"
+    },
+    {
+      "resource": "ts-standard-stable",
+      "source": "https://github.com/kionell/osu-standard-stable/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "ea31483c5de2faa15d1d89a0ba42d862649b0e19"
+    },
+    {
+      "resource": "ts-mania-stable",
+      "source": "https://github.com/kionell/osu-mania-stable/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "6f10e0f817d5492b273c717978e45c731100f1bf"
+    },
+    {
+      "resource": "ts-catch-stable",
+      "source": "https://github.com/kionell/osu-catch-stable/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "c50368378934b4f1e6e60371467fc4c13837a6fa"
+    },
+    {
+      "resource": "ts-taiko-stable",
+      "source": "https://github.com/kionell/osu-taiko-stable/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "498207a956d7fec5518bf66789768871f8afd307"
+    },
+    {
+      "resource": "map-wizard-legacy",
+      "source": "https://github.com/maotovisk/map-wizard/blob/dev/README.md",
+      "result": "documented",
+      "blob_sha": "828c79bafa0dd8be7993bb2d8d9f32d808892937"
+    },
+    {
+      "resource": "osr2mp4-core",
+      "source": "https://github.com/uyitroa/osr2mp4-core/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "eb23c49a4a71c25f785e20834dcb9a6cbd1faad8"
+    },
+    {
+      "resource": "osu-dotnet",
+      "source": "https://github.com/minisbett/osu.NET/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "d8904c11501d66de5da119b718183967f742c4b1"
+    },
+    {
+      "resource": "miru-renderer",
+      "source": "https://osu.ppy.sh/community/forums/topics/2202714",
+      "result": "documented",
+      "blob_sha": null
+    },
+    {
+      "resource": "alchyr-taiko-editor",
+      "source": "https://osu.ppy.sh/community/forums/topics/1373230",
+      "result": "documented",
+      "blob_sha": null
+    },
+    {
+      "resource": "osr-rs",
+      "source": "https://github.com/remeliah/osr-rs/blob/main/src/lib.rs",
+      "result": "source-verified",
+      "blob_sha": "fd59ea42fd6b357f540a051c9f6abf4ddcd2efd5"
+    },
+    {
+      "resource": "lars-osu-replay-parser",
+      "source": "https://github.com/LarsBollmann/osu_replay_parser/blob/master/src/lib.rs",
+      "result": "source-verified",
+      "blob_sha": "c3c642a92b43769522cc83f622be58a03b35de0e"
+    },
+    {
+      "resource": "lead-beamographic-rush",
+      "source": "https://github.com/Beamographic/rush/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "b1743de05ec6383cac5d4150bcf9f994dc5716e5"
+    },
+    {
+      "resource": "lead-gsculerlor-cytosu",
+      "source": "https://github.com/GSculerlor/Cytosu/blob/dev-rework/README.md",
+      "result": "documented",
+      "blob_sha": "c40fe989a9f824d668b707eb12cfde32513d3f71"
+    },
+    {
+      "resource": "lead-game4all-gamebosu",
+      "source": "https://github.com/Game4all/gamebosu/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "768b1a496bbda30232829bc17b885215dd1a57e1"
+    },
+    {
+      "resource": "lead-qingqiz-bmsruleset",
+      "source": "https://github.com/QingQiz/BmsRuleset/blob/dev/README.md",
+      "result": "documented",
+      "blob_sha": "014dec083785f16ddf09d1f10ebf8f1162e0616a"
+    },
+    {
+      "resource": "lead-lumpbloom7-hishigata",
+      "source": "https://github.com/LumpBloom7/hishigata/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "c99098adfd711ecf236a3ea45dc73b696783ca87"
+    },
+    {
+      "resource": "lead-zanthous-sticks",
+      "source": "https://github.com/zanthous/Sticks/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "747fdc38106ded20a59dbffd633b1a53c2fcd0cf"
+    },
+    {
+      "resource": "lead-helloyeew-freedom-dive",
+      "source": "https://github.com/HelloYeew/freedom-dive/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "3e0fe9ad4171afd4b93c57b31b5907dd09f8ad68"
+    },
+    {
+      "resource": "lead-p-720-mosu",
+      "source": "https://github.com/p-720/mosu/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "9c6d424689f2681ea047b4b3e84db5250f2982ee"
+    },
+    {
+      "resource": "lead-nico69lmao-osu-mania-replay-renderer",
+      "source": "https://github.com/Nico69Lmao/osu-mania-replay-renderer/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "59ae33566bb4605ecb394f69736236d141668b79"
+    },
+    {
+      "resource": "lead-hepbep-omrdr",
+      "source": "https://github.com/hepbep/omrdr/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "8749e1430693268fee8975efd3c5359c16eafb13"
+    },
+    {
+      "resource": "lead-flutterish-rurusetto-addon",
+      "source": "https://github.com/Flutterish/rurusetto-addon/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "ccc4b55f5f04bb295cce06e20d691162b1b6aab5"
+    },
+    {
+      "resource": "lead-jorolf-pippidon",
+      "source": "https://github.com/jorolf/pippidon/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "e742be428098ac4cc9bb6d7ecdc477720423364b"
+    },
+    {
+      "resource": "lead-sailorsnow-osu-beatmap-parser",
+      "source": "https://github.com/SailorSnoW/osu-beatmap-parser/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "d5a94502e8324017f23f668f1440268d8d63ce11"
+    },
+    {
+      "resource": "lead-486c-osr-parser",
+      "source": "https://github.com/486c/osr-parser/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "b0bba3887085537c14cdd1a58ef10cbd0330b9ec"
+    },
+    {
+      "resource": "lead-speechless-10308-mania-replay-renderer",
+      "source": "https://github.com/Speechless-10308/mania-replay-renderer/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "c7a61603283a964cec8b743a12000e76907a94f2"
+    },
+    {
+      "resource": "lead-flezzonkeys-mania2mp4",
+      "source": "https://github.com/Flezzonkeys/mania2mp4/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "2b9a93db858b20fa10f871c7c8177a64ad4f8748"
+    },
+    {
+      "resource": "ritsu",
+      "source": "https://github.com/Azuuryy/ritsu/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "4cbdc2ad005d738340aa80e0a02e0a4dcbcc1c78"
+    },
+    {
+      "resource": "osu-studio",
+      "source": "https://github.com/sk1pti/osu_studio/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": "a876c30db5a3fa87ebef25736ef02aa8facb9c7c"
+    },
+    {
+      "resource": "osuparse",
+      "source": "https://github.com/eltrufas/osuparse/blob/master/README.md",
+      "result": "documented",
+      "blob_sha": "08d30ba3b3f5d6cae30af34a9ecc7d61ec57326f"
+    },
+    {
+      "resource": "osu-helper-2026",
+      "source": "https://github.com/vysedevs/osuhelper/blob/main/README.md",
+      "result": "documented",
+      "blob_sha": null
+    },
+    {
+      "resource": "strain-tapping",
+      "source": "https://osu.ppy.sh/community/forums/topics/2236045?start=unread",
+      "result": "documented",
+      "blob_sha": null
+    }
+  ],
+  "failures": [
+    "osuakatsuki/akatsuki-pp-go README 404",
+    "osuakatsuki/akatsuki.pp README 404",
+    "shockpast/akatsuki-pp-js README 404",
+    "SawshaDev/osu.py README 404",
+    "MaxOhn/rosu README 404",
+    "Leinadix/companella connector failure",
+    "NiceAesth/aiordr README 404",
+    "Paladynee/osu-beatmap-parser README 404",
+    "maotovisk/MapWizard README 404",
+    "Sheepposu/osu.py connector failure",
+    "Francesco149/pyttanko README 404",
+    "FukutoTojido/beatmap-viewer-web README only gives Bun commands (insufficient feature evidence)",
+    "Corsace/corsace-parser README WIP (insufficient feature evidence)",
+    "Hugging Face model cards: token03/bobert, OliBomby/CM3P, khangaroo/osuBERT-v7-mask inaccessible",
+    "crates.io/osu-db page requires JavaScript",
+    "docs.rs/rosu-replay unavailable",
+    "arctic.js.org/providers/osu unavailable",
+    "npmjs.com/package/osu-parsers unavailable",
+    "Forum Henkan, CirclePulse, Tiramisu direct thread unavailable",
+    "mariopaath23/hen-referee-server README 404",
+    "jonathah/strain guessed repo README 404; author forum obtained",
+    "holly-hacker/osu.Game.Rulesets.HoLLy README 404",
+    "devdrx/osu-mania-renderer README 404",
+    "vysedevs/osuhelper returned 64-character digest; not recorded as SHA-1"
+  ],
+  "other_views": [
+    {
+      "url": "https://osu.ppy.sh/community/forums/2",
+      "result": "retrieved cached listing; newer search snippet differs; three failed thread leads, two author posts read"
+    },
+    {
+      "url": "https://tools.osuck.net/?category=mapping_tools",
+      "result": "retrieved cached 207-tool page; newer index reports 233; load-more not accessible; not a complete directory crawl"
+    },
+    {
+      "url": "https://huggingface.co/OliBomby/models",
+      "result": "author listing returned 17 models; model cards inaccessible, no license inference"
+    },
+    {
+      "url": "https://osu.ppy.sh/community/forums/topics/2236045?start=unread",
+      "result": "Strain author post read"
+    },
+    {
+      "url": "https://osu.ppy.sh/community/forums/topics/2268436?start=latest",
+      "result": "osu!helper author post read; mixed live/offline capability catalog-only"
+    },
+    {
+      "url": "https://osu.ppy.sh/community/forums/topics/2266924",
+      "result": "osu! Studio author post read"
+    }
+  ],
+  "diff": {
+    "new_ids": [
+      "alchyr-taiko-editor",
+      "circlepulse",
+      "henkan",
+      "lars-osu-replay-parser",
+      "lead-112batuhan-osu-beatmap-parser",
+      "lead-486c-osr-parser",
+      "lead-alatasnova-tablet-xppen-deco-01-v3-ic903-firmware",
+      "lead-arnidagur-osuparse",
+      "lead-beamographic-rush",
+      "lead-catears124-tablet-ears-cat",
+      "lead-corsace-corsace-parser",
+      "lead-cridax-play-osu-lazer-mm-engine",
+      "lead-devdrx-osu-mania-renderer",
+      "lead-fikser0-osu-wacom-pen-toggle",
+      "lead-flezzonkeys-mania2mp4",
+      "lead-flutterish-rurusetto-addon",
+      "lead-game4all-gamebosu",
+      "lead-gsculerlor-cytosu",
+      "lead-helloyeew-freedom-dive",
+      "lead-hepbep-omrdr",
+      "lead-holly-hacker-osu-game-rulesets-holly",
+      "lead-jorolf-pippidon",
+      "lead-longnguyen2004-maniareplayrenderer",
+      "lead-lukecupr-osu-wacom-pen-toggle",
+      "lead-lumpbloom7-hishigata",
+      "lead-maotovisk-mapwizard",
+      "lead-mariopaath23-hen-referee-server",
+      "lead-nico69lmao-osu-mania-replay-renderer",
+      "lead-northgreen-osu-map-render",
+      "lead-p-720-mosu",
+      "lead-paladynee-osu-beatmap-parser",
+      "lead-qingqiz-bmsruleset",
+      "lead-retablets-customfirmware",
+      "lead-sailorsnow-osu-beatmap-parser",
+      "lead-sayrix-xppen-firmware",
+      "lead-sk-la-lasosubeatmapparser",
+      "lead-sortedcord-mania-replay-master",
+      "lead-speechless-10308-mania-replay-renderer",
+      "lead-xcuri0-ic901-firmware-tool",
+      "lead-xyn0gen-wacom-tip-toggler-osu",
+      "lead-zanthous-sticks",
+      "map-wizard-legacy",
+      "mapping-tools-nuget",
+      "miru-renderer",
+      "nerdfleury-osu-parser",
+      "osr-rs",
+      "osr2mp4-core",
+      "osu-dotnet",
+      "osu-helper-2026",
+      "osu-py-sheepposu",
+      "osu-studio",
+      "ritsu",
+      "sailor-osr-parser",
+      "strain-tapping",
+      "tiramisu",
+      "ts-catch-stable",
+      "ts-mania-stable",
+      "ts-standard-stable",
+      "ts-taiko-stable"
+    ],
+    "promoted_ids": [
+      "improvement-companion",
+      "lead-brussell98-node-osu",
+      "lead-firedigger-osureplayanalyzer",
+      "lead-francesco149-oppai-ng",
+      "lead-hburn7-brigitta",
+      "lead-hiviexd-axerbot",
+      "lead-hiviexd-mvtaikochecks",
+      "lead-jamuwu-osu-strain",
+      "lead-jerryzhu99-osu-preview",
+      "lead-kiritsu-osusharp",
+      "lead-kuroni-bongocat-osu",
+      "lead-l3lackshark-gosumemory",
+      "lead-limjeck-osuplus",
+      "lead-mappingtools-osu-collaboration-bot",
+      "lead-matte-ek-banchomultiplayerbot",
+      "lead-mchecah-maniacheck",
+      "lead-meowhal-osu-ahr",
+      "lead-miraisubject-passport-osu",
+      "lead-nellokudo-osu-winello",
+      "lead-olibomby-image-to-anchors",
+      "lead-piotrekol-processmemorydatafinder",
+      "lead-ppy-osu-api",
+      "lead-spartanplume-tosurnament",
+      "lead-tcnoco-tcno-osu-cleaner",
+      "lead-theregoesmysanity-osumissanalyzer",
+      "lead-tillerino-tillerinobot",
+      "lead-tonetfal-jkps",
+      "lead-uyitroa-osr2mp4-app",
+      "lead-yugecin-osukps",
+      "osu-rs-checklist",
+      "rhythm-latency",
+      "skillpicker",
+      "tapweave-status"
+    ],
+    "modified_ids": [
+      "bobert-weights",
+      "cm3p-weights",
+      "improvement-companion",
+      "lead-brussell98-node-osu",
+      "lead-firedigger-osureplayanalyzer",
+      "lead-francesco149-oppai-ng",
+      "lead-hburn7-brigitta",
+      "lead-hiviexd-axerbot",
+      "lead-hiviexd-mvtaikochecks",
+      "lead-jamuwu-osu-strain",
+      "lead-jerryzhu99-osu-preview",
+      "lead-kiritsu-osusharp",
+      "lead-kuroni-bongocat-osu",
+      "lead-l3lackshark-gosumemory",
+      "lead-limjeck-osuplus",
+      "lead-mappingtools-osu-collaboration-bot",
+      "lead-matte-ek-banchomultiplayerbot",
+      "lead-mchecah-maniacheck",
+      "lead-meowhal-osu-ahr",
+      "lead-miraisubject-passport-osu",
+      "lead-nellokudo-osu-winello",
+      "lead-olibomby-image-to-anchors",
+      "lead-piotrekol-processmemorydatafinder",
+      "lead-ppy-osu-api",
+      "lead-spartanplume-tosurnament",
+      "lead-tcnoco-tcno-osu-cleaner",
+      "lead-theregoesmysanity-osumissanalyzer",
+      "lead-tillerino-tillerinobot",
+      "lead-tonetfal-jkps",
+      "lead-uyitroa-osr2mp4-app",
+      "lead-yugecin-osukps",
+      "osu-rs-checklist",
+      "osubert-weights",
+      "osuparse",
+      "rhythm-latency",
+      "skillpicker",
+      "tapweave-status"
+    ]
+  },
+  "baseline": [
+    {
+      "id": "aim-analyzer",
+      "repository": "rgbeing/osu-aim-analyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay"
+    },
+    {
+      "id": "aim-tool",
+      "repository": "abraker-osu/osu_aim_tool",
+      "verification": "documented",
+      "curated": true,
+      "category": "experiment"
+    },
+    {
+      "id": "aimmod",
+      "repository": "veryCrunchy/aimmod",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching"
+    },
+    {
+      "id": "aiosu",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk"
+    },
+    {
+      "id": "api-v2",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "official"
+    },
+    {
+      "id": "attempt-log-recovery",
+      "repository": "jonathant09/osu-local-profiles",
+      "verification": "documented",
+      "curated": true,
+      "category": "storage"
+    },
+    {
+      "id": "bancho-js",
+      "repository": "ThePooN/bancho.js",
+      "verification": "documented",
+      "curated": true,
+      "category": "network"
+    },
+    {
+      "id": "bancho-sharp",
+      "repository": "hburn7/BanchoSharp",
+      "verification": "documented",
+      "curated": true,
+      "category": "network"
+    },
+    {
+      "id": "bathbot",
+      "repository": "MaxOhn/Bathbot",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk"
+    },
+    {
+      "id": "beat-learning",
+      "repository": "sedthh/BeatLearning",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation"
+    },
+    {
+      "id": "beatinsight",
+      "repository": "HaikonCF/BeatInsight",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval"
+    },
+    {
+      "id": "beatmap-atlas",
+      "repository": "Ameobea/osu-beatmap-atlas",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval"
+    },
+    {
+      "id": "beatmap-constructor",
+      "repository": "firedigger/osu-AutoBeatmapConstructor",
+      "verification": "documented",
+      "curated": true,
+      "category": "practice"
+    },
+    {
+      "id": "bezier-approx",
+      "repository": "OliBomby/Bezier-Approximation",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping"
+    },
+    {
+      "id": "bobert",
+      "repository": "token03/bobert",
+      "verification": "documented",
+      "curated": true,
+      "category": "ml"
+    },
+    {
+      "id": "bobert-tokens",
+      "repository": "token03/bobert",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "ml"
+    },
+    {
+      "id": "bobert-weights",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "ml"
+    },
+    {
+      "id": "bpm-timing-analyzer",
+      "repository": "tt-saku/bpm-timing-analyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "audio"
+    },
+    {
+      "id": "bracket-editor",
+      "repository": "rrailgun/bracket.json-generator",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament"
+    },
+    {
+      "id": "circleguard",
+      "repository": "circleguard/circleguard",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay"
+    },
+    {
+      "id": "cm3p",
+      "repository": "OliBomby/CM3P",
+      "verification": "documented",
+      "curated": true,
+      "category": "ml"
+    },
+    {
+      "id": "cm3p-dataset",
+      "repository": null,
+      "verification": "documented",
+      "curated": false,
+      "category": "datasets"
+    },
+    {
+      "id": "cm3p-local",
+      "repository": "OliBomby/CM3P",
+      "verification": "documented",
+      "curated": true,
+      "category": "ml"
+    },
+    {
+      "id": "cm3p-weights",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "ml"
+    },
+    {
+      "id": "coach-demotione",
+      "repository": "DeMotione/osu-coach",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching"
+    },
+    {
+      "id": "coach-irt",
+      "repository": "DeMotione/osu-coach",
+      "verification": "documented",
+      "curated": true,
+      "category": "experiment"
+    },
+    {
+      "id": "collection-manager",
+      "repository": "Piotrekol/CollectionManager",
+      "verification": "documented",
+      "curated": true,
+      "category": "storage"
+    },
+    {
+      "id": "cosu-trainer",
+      "repository": "hwsmm/cosutrainer",
+      "verification": "documented",
+      "curated": true,
+      "category": "practice"
+    },
+    {
+      "id": "critique",
+      "repository": "ranelb/osu-critique",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay"
+    },
+    {
+      "id": "danser",
+      "repository": "Wieku/danser-go",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming"
+    },
+    {
+      "id": "delta-debugging",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "research"
+    },
+    {
+      "id": "editor-patcher",
+      "repository": "ppy/osu",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "mapping"
+    },
+    {
+      "id": "file-formats",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "official"
+    },
+    {
+      "id": "fpsosu",
+      "repository": "theokrueger/FPSosu",
+      "verification": "documented",
+      "curated": true,
+      "category": "rulesets"
+    },
+    {
+      "id": "framed-clock",
+      "repository": "ppy/osu-framework",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "latency"
+    },
+    {
+      "id": "framework",
+      "repository": "ppy/osu-framework",
+      "verification": "documented",
+      "curated": true,
+      "category": "official"
+    },
+    {
+      "id": "goct",
+      "repository": "stet-stet/goct_ismir2023",
+      "verification": "documented",
+      "curated": true,
+      "category": "research"
+    },
+    {
+      "id": "gosu-pp",
+      "repository": "Wieku/gosu-pp",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty"
+    },
+    {
+      "id": "haruhime-osu",
+      "repository": "haruhimemoe/osu",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk"
+    },
+    {
+      "id": "hinamizawa",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "storage"
+    },
+    {
+      "id": "hitsound-utilities",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "audio"
+    },
+    {
+      "id": "improvement-companion",
+      "repository": "monogutsy/osu-improvement-companion",
+      "verification": "discovered",
+      "curated": false,
+      "category": "coaching"
+    },
+    {
+      "id": "jaist-adaptive",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "research"
+    },
+    {
+      "id": "jaist-pcg",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "research"
+    },
+    {
+      "id": "lazer-oracle",
+      "repository": "nevihub/osu-rs",
+      "verification": "documented",
+      "curated": true,
+      "category": "testing"
+    },
+    {
+      "id": "lead-brussell98-node-osu",
+      "repository": "brussell98/node-osu",
+      "verification": "discovered",
+      "curated": false,
+      "category": "sdk"
+    },
+    {
+      "id": "lead-cavitedev-osu-subdivide-nations",
+      "repository": "cavitedev/osu-subdivide-nations",
+      "verification": "discovered",
+      "curated": false,
+      "category": "sdk"
+    },
+    {
+      "id": "lead-darkchii-score-inspector-extension",
+      "repository": "darkchii/score-inspector-extension",
+      "verification": "discovered",
+      "curated": false,
+      "category": "coaching"
+    },
+    {
+      "id": "lead-firedigger-osureplayanalyzer",
+      "repository": "firedigger/osureplayanalyzer",
+      "verification": "discovered",
+      "curated": false,
+      "category": "replay"
+    },
+    {
+      "id": "lead-francesco149-oppai-ng",
+      "repository": "francesco149/oppai-ng",
+      "verification": "discovered",
+      "curated": false,
+      "category": "difficulty"
+    },
+    {
+      "id": "lead-fukutotojido-beatmap-viewer-web",
+      "repository": "fukutotojido/beatmap-viewer-web",
+      "verification": "discovered",
+      "curated": false,
+      "category": "rendering"
+    },
+    {
+      "id": "lead-hburn7-brigitta",
+      "repository": "hburn7/brigitta",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament"
+    },
+    {
+      "id": "lead-hiviexd-axerbot",
+      "repository": "hiviexd/axerbot",
+      "verification": "discovered",
+      "curated": false,
+      "category": "mapping"
+    },
+    {
+      "id": "lead-hiviexd-mvtaikochecks",
+      "repository": "hiviexd/mvtaikochecks",
+      "verification": "discovered",
+      "curated": false,
+      "category": "testing"
+    },
+    {
+      "id": "lead-jamuwu-osu-strain",
+      "repository": "jamuwu/osu-strain",
+      "verification": "discovered",
+      "curated": false,
+      "category": "difficulty"
+    },
+    {
+      "id": "lead-jerryzhu99-osu-preview",
+      "repository": "jerryzhu99/osu-preview",
+      "verification": "discovered",
+      "curated": false,
+      "category": "rendering"
+    },
+    {
+      "id": "lead-kiritsu-osusharp",
+      "repository": "kiritsu/osusharp",
+      "verification": "discovered",
+      "curated": false,
+      "category": "sdk"
+    },
+    {
+      "id": "lead-kuroni-bongocat-osu",
+      "repository": "kuroni/bongocat-osu",
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming"
+    },
+    {
+      "id": "lead-l3lackshark-gosumemory",
+      "repository": "l3lackshark/gosumemory",
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming"
+    },
+    {
+      "id": "lead-leinadix-companella",
+      "repository": "leinadix/companella",
+      "verification": "discovered",
+      "curated": false,
+      "category": "practice"
+    },
+    {
+      "id": "lead-limjeck-osuplus",
+      "repository": "limjeck/osuplus",
+      "verification": "discovered",
+      "curated": false,
+      "category": "sdk"
+    },
+    {
+      "id": "lead-mappingtools-osu-collaboration-bot",
+      "repository": "mappingtools/osu-collaboration-bot",
+      "verification": "discovered",
+      "curated": false,
+      "category": "mapping"
+    },
+    {
+      "id": "lead-matte-ek-banchomultiplayerbot",
+      "repository": "matte-ek/banchomultiplayerbot",
+      "verification": "discovered",
+      "curated": false,
+      "category": "network"
+    },
+    {
+      "id": "lead-maxohn-rosu",
+      "repository": "maxohn/rosu",
+      "verification": "discovered",
+      "curated": false,
+      "category": "sdk"
+    },
+    {
+      "id": "lead-mchecah-maniacheck",
+      "repository": "mchecah/maniacheck",
+      "verification": "discovered",
+      "curated": false,
+      "category": "testing"
+    },
+    {
+      "id": "lead-meowhal-osu-ahr",
+      "repository": "meowhal/osu-ahr",
+      "verification": "discovered",
+      "curated": false,
+      "category": "network"
+    },
+    {
+      "id": "lead-miraisubject-cosette-lite",
+      "repository": "miraisubject/cosette-lite",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament"
+    },
+    {
+      "id": "lead-miraisubject-passport-osu",
+      "repository": "miraisubject/passport-osu",
+      "verification": "discovered",
+      "curated": false,
+      "category": "sdk"
+    },
+    {
+      "id": "lead-nellokudo-osu-winello",
+      "repository": "nellokudo/osu-winello",
+      "verification": "discovered",
+      "curated": false,
+      "category": "latency"
+    },
+    {
+      "id": "lead-niceaesth-aiordr",
+      "repository": "niceaesth/aiordr",
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming"
+    },
+    {
+      "id": "lead-nzbasic-batch-beatmap-downloader",
+      "repository": "nzbasic/batch-beatmap-downloader",
+      "verification": "discovered",
+      "curated": false,
+      "category": "storage"
+    },
+    {
+      "id": "lead-oamaok-ezpp",
+      "repository": "oamaok/ezpp",
+      "verification": "discovered",
+      "curated": false,
+      "category": "difficulty"
+    },
+    {
+      "id": "lead-olibomby-image-to-anchors",
+      "repository": "olibomby/image-to-anchors",
+      "verification": "discovered",
+      "curated": false,
+      "category": "mapping"
+    },
+    {
+      "id": "lead-osu-community-tournaments-osu-api-proxy",
+      "repository": "osu-community-tournaments/osu-api-proxy",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament"
+    },
+    {
+      "id": "lead-osu-translate-zh-awesome-osu",
+      "repository": "osu-translate-zh/awesome-osu",
+      "verification": "discovered",
+      "curated": false,
+      "category": "research"
+    },
+    {
+      "id": "lead-osuakatsuki-akatsuki-pp",
+      "repository": "osuakatsuki/akatsuki.pp",
+      "verification": "discovered",
+      "curated": false,
+      "category": "difficulty"
+    },
+    {
+      "id": "lead-osuakatsuki-akatsuki-pp-go",
+      "repository": "osuakatsuki/akatsuki-pp-go",
+      "verification": "discovered",
+      "curated": false,
+      "category": "difficulty"
+    },
+    {
+      "id": "lead-piotrekol-processmemorydatafinder",
+      "repository": "piotrekol/processmemorydatafinder",
+      "verification": "discovered",
+      "curated": false,
+      "category": "sdk"
+    },
+    {
+      "id": "lead-ppy-osu-api",
+      "repository": "ppy/osu-api",
+      "verification": "discovered",
+      "curated": false,
+      "category": "official"
+    },
+    {
+      "id": "lead-sawshadev-osu-py",
+      "repository": "sawshadev/osu.py",
+      "verification": "discovered",
+      "curated": false,
+      "category": "sdk"
+    },
+    {
+      "id": "lead-shikkesorasim-anti-mindblock",
+      "repository": "shikkesorasim/anti-mindblock",
+      "verification": "discovered",
+      "curated": false,
+      "category": "practice"
+    },
+    {
+      "id": "lead-shockpast-akatsuki-pp-js",
+      "repository": "shockpast/akatsuki-pp-js",
+      "verification": "discovered",
+      "curated": false,
+      "category": "difficulty"
+    },
+    {
+      "id": "lead-spartanplume-tosurnament",
+      "repository": "spartanplume/tosurnament",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament"
+    },
+    {
+      "id": "lead-tcnoco-tcno-osu-cleaner",
+      "repository": "tcnoco/tcno-osu-cleaner",
+      "verification": "discovered",
+      "curated": false,
+      "category": "storage"
+    },
+    {
+      "id": "lead-theregoesmysanity-osumissanalyzer",
+      "repository": "theregoesmysanity/osumissanalyzer",
+      "verification": "discovered",
+      "curated": false,
+      "category": "replay"
+    },
+    {
+      "id": "lead-tillerino-tillerinobot",
+      "repository": "tillerino/tillerinobot",
+      "verification": "discovered",
+      "curated": false,
+      "category": "retrieval"
+    },
+    {
+      "id": "lead-tonetfal-jkps",
+      "repository": "tonetfal/jkps",
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming"
+    },
+    {
+      "id": "lead-uyitroa-osr2mp4-app",
+      "repository": "uyitroa/osr2mp4-app",
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming"
+    },
+    {
+      "id": "lead-vncommunityleague-vcl-overlay",
+      "repository": "vncommunityleague/vcl-overlay",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament"
+    },
+    {
+      "id": "lead-vncommunityleague-vcl-tournament-overlay-gosumemory",
+      "repository": "vncommunityleague/vcl-tournament-overlay-gosumemory",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament"
+    },
+    {
+      "id": "lead-vncommunityleague-vcl-tournament-overlay-tosu",
+      "repository": "vncommunityleague/vcl-tournament-overlay-tosu",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament"
+    },
+    {
+      "id": "lead-yugecin-osukps",
+      "repository": "yugecin/osukps",
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming"
+    },
+    {
+      "id": "learning-paper",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "research"
+    },
+    {
+      "id": "legacy-hit-policy-tests",
+      "repository": "ppy/osu",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "testing"
+    },
+    {
+      "id": "legacy-score-decoder",
+      "repository": "ppy/osu",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "parsing"
+    },
+    {
+      "id": "local-profiles",
+      "repository": "jonathant09/osu-local-profiles",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching"
+    },
+    {
+      "id": "mania-skill-analyzer",
+      "repository": "Ruikosan/osu-mania-skill-analyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching"
+    },
+    {
+      "id": "map-analyzer-rust",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "retrieval"
+    },
+    {
+      "id": "mapmatcher",
+      "repository": "Ayreth/OsuMapMatcher",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval"
+    },
+    {
+      "id": "mapperator",
+      "repository": "mappingtools/Mapperator",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval"
+    },
+    {
+      "id": "mapperatorinator",
+      "repository": "OliBomby/Mapperatorinator",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation"
+    },
+    {
+      "id": "mapping-tools",
+      "repository": "OliBomby/Mapping_Tools",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping"
+    },
+    {
+      "id": "mapping-tools-core",
+      "repository": "OliBomby/Mapping_Tools_Core",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk"
+    },
+    {
+      "id": "mappool-checker",
+      "repository": "hburn7/mappool-compliance-checker",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament"
+    },
+    {
+      "id": "mapset-verifier",
+      "repository": "Naxesss/MapsetVerifier",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping"
+    },
+    {
+      "id": "mcosu",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "engines"
+    },
+    {
+      "id": "mirex-chart",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "research"
+    },
+    {
+      "id": "mv-custom-checks",
+      "repository": "Naxesss/MapsetVerifier",
+      "verification": "documented",
+      "curated": true,
+      "category": "testing"
+    },
+    {
+      "id": "nuget-game",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk"
+    },
+    {
+      "id": "o2lazer",
+      "repository": "sumiyuki727/O2Lazer",
+      "verification": "documented",
+      "curated": false,
+      "category": "rulesets"
+    },
+    {
+      "id": "o2lazer-audio",
+      "repository": "sumiyuki727/O2Lazer",
+      "verification": "documented",
+      "curated": false,
+      "category": "latency"
+    },
+    {
+      "id": "open-tablet-driver",
+      "repository": "OpenTabletDriver/OpenTabletDriver",
+      "verification": "documented",
+      "curated": true,
+      "category": "input"
+    },
+    {
+      "id": "openldat",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "research"
+    },
+    {
+      "id": "ordr",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming"
+    },
+    {
+      "id": "osltt",
+      "repository": "OSRTT/OSLTT",
+      "verification": "documented",
+      "curated": true,
+      "category": "latency"
+    },
+    {
+      "id": "osra",
+      "repository": "NeekoVN/osra",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay"
+    },
+    {
+      "id": "osrparse",
+      "repository": "kszlim/osu-replay-parser",
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing"
+    },
+    {
+      "id": "ossapi",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk"
+    },
+    {
+      "id": "osu",
+      "repository": "ppy/osu",
+      "verification": "documented",
+      "curated": true,
+      "category": "official"
+    },
+    {
+      "id": "osu-analysis",
+      "repository": "abraker-osu/osu_analysis",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay"
+    },
+    {
+      "id": "osu-api-extended",
+      "repository": "cyperdark/osu-api-extended",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk"
+    },
+    {
+      "id": "osu-autotiming",
+      "repository": "Dekovner/osu-autotiming",
+      "verification": "documented",
+      "curated": true,
+      "category": "audio"
+    },
+    {
+      "id": "osu-beatmap-parser",
+      "repository": null,
+      "verification": "documented",
+      "curated": false,
+      "category": "parsing"
+    },
+    {
+      "id": "osu-classes",
+      "repository": "kionell/osu-classes",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk"
+    },
+    {
+      "id": "osu-collector",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "storage"
+    },
+    {
+      "id": "osu-db",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "storage"
+    },
+    {
+      "id": "osu-diffusion",
+      "repository": "OliBomby/osu-diffusion",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation"
+    },
+    {
+      "id": "osu-dreamer",
+      "repository": "jaswon/osu-dreamer",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation"
+    },
+    {
+      "id": "osu-parsers-ts",
+      "repository": "kionell/osu-parsers",
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing"
+    },
+    {
+      "id": "osu-pp-calculator-ts",
+      "repository": "kionell/osu-pp-calculator",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty"
+    },
+    {
+      "id": "osu-pulse",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval"
+    },
+    {
+      "id": "osu-research-search",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "retrieval"
+    },
+    {
+      "id": "osu-resources",
+      "repository": "ppy/osu-resources",
+      "verification": "documented",
+      "curated": true,
+      "category": "official"
+    },
+    {
+      "id": "osu-rs",
+      "repository": "nevihub/osu-rs",
+      "verification": "documented",
+      "curated": true,
+      "category": "engines"
+    },
+    {
+      "id": "osu-rs-checklist",
+      "repository": "nevihub/osu-rs",
+      "verification": "discovered",
+      "curated": false,
+      "category": "testing"
+    },
+    {
+      "id": "osu-skills-rs",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "difficulty"
+    },
+    {
+      "id": "osu-tools",
+      "repository": "ppy/osu-tools",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty"
+    },
+    {
+      "id": "osu-trainer",
+      "repository": "FunOrange/osu-trainer",
+      "verification": "documented",
+      "curated": true,
+      "category": "practice"
+    },
+    {
+      "id": "osu-web",
+      "repository": "ppy/osu-web",
+      "verification": "documented",
+      "curated": true,
+      "category": "official"
+    },
+    {
+      "id": "osu-wiki",
+      "repository": "ppy/osu-wiki",
+      "verification": "documented",
+      "curated": true,
+      "category": "official"
+    },
+    {
+      "id": "osu2017",
+      "repository": "instr3/osu-dataset",
+      "verification": "documented",
+      "curated": true,
+      "category": "datasets"
+    },
+    {
+      "id": "osu2mir",
+      "repository": "ziyunliu4444/osu2mir",
+      "verification": "documented",
+      "curated": true,
+      "category": "datasets"
+    },
+    {
+      "id": "osu2mir-paper",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "research"
+    },
+    {
+      "id": "osu3k",
+      "repository": "catears124/osu-3k",
+      "verification": "documented",
+      "curated": false,
+      "category": "datasets"
+    },
+    {
+      "id": "osubert",
+      "repository": "khang06/osuBERT",
+      "verification": "documented",
+      "curated": true,
+      "category": "ml"
+    },
+    {
+      "id": "osubert-weights",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "ml"
+    },
+    {
+      "id": "osucad",
+      "repository": "minetoblend/osucad",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping"
+    },
+    {
+      "id": "osuconfigs",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "input"
+    },
+    {
+      "id": "osumapper",
+      "repository": "kotritrona/osumapper",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation"
+    },
+    {
+      "id": "osuparse",
+      "repository": null,
+      "verification": "documented",
+      "curated": false,
+      "category": "parsing"
+    },
+    {
+      "id": "osuparsers-cs",
+      "repository": "mrflashstudio/OsuParsers",
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing"
+    },
+    {
+      "id": "osut5",
+      "repository": "gyataro/osuT5",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation"
+    },
+    {
+      "id": "osutop",
+      "repository": "grish11/osutop",
+      "verification": "documented",
+      "curated": true,
+      "category": "latency"
+    },
+    {
+      "id": "otr-processor",
+      "repository": "osu-tournament-rating/otr-processor",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament"
+    },
+    {
+      "id": "otr-replay",
+      "repository": "osu-tournament-rating/otr-replay",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament"
+    },
+    {
+      "id": "ovc",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "storage"
+    },
+    {
+      "id": "parsecore",
+      "repository": "Apart-Studio/parsecore",
+      "verification": "documented",
+      "curated": false,
+      "category": "parsing"
+    },
+    {
+      "id": "patternizer",
+      "repository": "coremaze/Beatmap-Patternizer",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation"
+    },
+    {
+      "id": "perfetto",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "latency"
+    },
+    {
+      "id": "performance-analyzer",
+      "repository": "abraker-osu/osu-play-analyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "experiment"
+    },
+    {
+      "id": "pickban",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament"
+    },
+    {
+      "id": "pool-compliance-api",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament"
+    },
+    {
+      "id": "practice-fork",
+      "repository": "Tiki2TGT/osu-practice-vibecode",
+      "verification": "documented",
+      "curated": true,
+      "category": "engines"
+    },
+    {
+      "id": "presentmon",
+      "repository": "GameTechDev/PresentMon",
+      "verification": "documented",
+      "curated": true,
+      "category": "latency"
+    },
+    {
+      "id": "project-riz-dataset",
+      "repository": null,
+      "verification": "documented",
+      "curated": false,
+      "category": "datasets"
+    },
+    {
+      "id": "qualifier-brackets",
+      "repository": "DRCallaghan/osu-lazer-qualifier-results-bracket-generator",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament"
+    },
+    {
+      "id": "quest-plus",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "research"
+    },
+    {
+      "id": "rekosu",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "retrieval"
+    },
+    {
+      "id": "replay-predictor",
+      "repository": "toroktomi/osu-replay-analysis",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching"
+    },
+    {
+      "id": "replay-report-analyzer",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "replay"
+    },
+    {
+      "id": "replayanalyzer-cmyui",
+      "repository": "cmyui/ReplayAnalyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay"
+    },
+    {
+      "id": "replayviewer-js",
+      "repository": "daladal/replayviewer-js",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay"
+    },
+    {
+      "id": "revision-analyzer",
+      "repository": "Novereem/osu-map-analyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping"
+    },
+    {
+      "id": "rewind",
+      "repository": "abstrakt8/rewind",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay"
+    },
+    {
+      "id": "rhythm-latency",
+      "repository": "RULZOUR/rhythm-latency-tester",
+      "verification": "discovered",
+      "curated": false,
+      "category": "latency"
+    },
+    {
+      "id": "rosu-map",
+      "repository": "MaxOhn/rosu-map",
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing"
+    },
+    {
+      "id": "rosu-pp",
+      "repository": "MaxOhn/rosu-pp",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty"
+    },
+    {
+      "id": "rosu-pp-js",
+      "repository": "MaxOhn/rosu-pp-js",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty"
+    },
+    {
+      "id": "rosu-pp-py",
+      "repository": "MaxOhn/rosu-pp-py",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty"
+    },
+    {
+      "id": "rosu-v2",
+      "repository": "MaxOhn/rosu-v2",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk"
+    },
+    {
+      "id": "roxysu",
+      "repository": "Yon-Luc/Roxysu",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching"
+    },
+    {
+      "id": "score-processor",
+      "repository": "ppy/osu",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "replay"
+    },
+    {
+      "id": "sentakki",
+      "repository": "LumpBloom7/sentakki",
+      "verification": "documented",
+      "curated": true,
+      "category": "rulesets"
+    },
+    {
+      "id": "skillpicker",
+      "repository": "dxqshka/osu-skillpicker",
+      "verification": "discovered",
+      "curated": false,
+      "category": "coaching"
+    },
+    {
+      "id": "skin-checker",
+      "repository": "RoanH/osuSkinChecker",
+      "verification": "documented",
+      "curated": true,
+      "category": "rendering"
+    },
+    {
+      "id": "skin-mixer",
+      "repository": "rednir/OsuSkinMixer",
+      "verification": "documented",
+      "curated": true,
+      "category": "rendering"
+    },
+    {
+      "id": "slider-py",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing"
+    },
+    {
+      "id": "spectator-server",
+      "repository": "ppy/osu-server-spectator",
+      "verification": "documented",
+      "curated": true,
+      "category": "network"
+    },
+    {
+      "id": "stamina-trainer",
+      "repository": "ojcastaneda/osu-stamina-trainer",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching"
+    },
+    {
+      "id": "storybrew",
+      "repository": "Damnae/storybrew",
+      "verification": "documented",
+      "curated": true,
+      "category": "rendering"
+    },
+    {
+      "id": "stream-detector",
+      "repository": "osufiles/OSU-STREAM-DETECTOR",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval"
+    },
+    {
+      "id": "streamcompanion",
+      "repository": "Piotrekol/StreamCompanion",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming"
+    },
+    {
+      "id": "tabletvit",
+      "repository": null,
+      "verification": "documented",
+      "curated": false,
+      "category": "input"
+    },
+    {
+      "id": "tachyon-paper",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "research"
+    },
+    {
+      "id": "taikonation",
+      "repository": "emily-halina/TaikoNationV1",
+      "verification": "documented",
+      "curated": false,
+      "category": "research"
+    },
+    {
+      "id": "tapweave",
+      "repository": "Martin-Karsten/tapweave",
+      "verification": "documented",
+      "curated": true,
+      "category": "engines"
+    },
+    {
+      "id": "tapweave-reference",
+      "repository": "Martin-Karsten/tapweave",
+      "verification": "documented",
+      "curated": true,
+      "category": "testing"
+    },
+    {
+      "id": "tapweave-status",
+      "repository": "Martin-Karsten/tapweave",
+      "verification": "discovered",
+      "curated": false,
+      "category": "testing"
+    },
+    {
+      "id": "tempora",
+      "repository": "teamkongehund/Tempora",
+      "verification": "documented",
+      "curated": true,
+      "category": "audio"
+    },
+    {
+      "id": "timing-analyzer",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "audio"
+    },
+    {
+      "id": "tosu",
+      "repository": "tosuapp/tosu",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming"
+    },
+    {
+      "id": "tournament-tracker",
+      "repository": "Hiviexd/tournament-tracker",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament"
+    },
+    {
+      "id": "ultimate-analyzer",
+      "repository": "abraker95/ultimate_osu_analyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay"
+    },
+    {
+      "id": "unpredictability",
+      "repository": "Setsukou727/osu-beatmap-unpredictability",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval"
+    },
+    {
+      "id": "waterloo-input",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "research"
+    }
+  ],
+  "baseline_archive": "awesome-osu-dev.zip",
+  "baseline_sha256": "cd96b4857b2124b9b017cece5f5c06ef4fd7c015630a3e078f8fbc9824948953",
+  "end_snapshot": [
+    {
+      "id": "aim-analyzer",
+      "repository": "rgbeing/osu-aim-analyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/rgbeing/osu-aim-analyzer/blob/main/README.md",
+          "blob_sha": "fafecb2a6d3f1152a3eb4c0d84523c479adcfff1"
+        }
+      ]
+    },
+    {
+      "id": "aim-tool",
+      "repository": "abraker-osu/osu_aim_tool",
+      "verification": "documented",
+      "curated": true,
+      "category": "experiment",
+      "evidence": [
+        {
+          "url": "https://github.com/abraker-osu/osu_aim_tool/blob/master/README.md",
+          "blob_sha": "c6e709c0a3545266988d6caed72f1eb59eca0ddb"
+        },
+        {
+          "url": "https://api.github.com/repos/abraker-osu/osu_aim_tool",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "aimmod",
+      "repository": "veryCrunchy/aimmod",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching",
+      "evidence": [
+        {
+          "url": "https://github.com/veryCrunchy/aimmod/blob/main/README.md",
+          "blob_sha": "71d10c7126f4c41ecbe7eca19fae6dd9d5d6dd23"
+        },
+        {
+          "url": "https://api.github.com/repos/veryCrunchy/aimmod",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "aiosu",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://pypi.org/project/aiosu/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "alchyr-taiko-editor",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://osu.ppy.sh/community/forums/topics/1373230",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "api-v2",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "official",
+      "evidence": [
+        {
+          "url": "https://osu.ppy.sh/docs/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "attempt-log-recovery",
+      "repository": "jonathant09/osu-local-profiles",
+      "verification": "documented",
+      "curated": true,
+      "category": "storage",
+      "evidence": [
+        {
+          "url": "https://github.com/jonathant09/osu-local-profiles/blob/main/CHANGELOG.md",
+          "blob_sha": "c5299bb0c57065d0ceb24d8d73e04c78735a9a62"
+        }
+      ]
+    },
+    {
+      "id": "bancho-js",
+      "repository": "ThePooN/bancho.js",
+      "verification": "documented",
+      "curated": true,
+      "category": "network",
+      "evidence": [
+        {
+          "url": "https://github.com/ThePooN/bancho.js/blob/master/README.md",
+          "blob_sha": "4edbcd90d2b3b6bf95bba3efc1f9d10efcb4ac30"
+        }
+      ]
+    },
+    {
+      "id": "bancho-sharp",
+      "repository": "hburn7/BanchoSharp",
+      "verification": "documented",
+      "curated": true,
+      "category": "network",
+      "evidence": [
+        {
+          "url": "https://github.com/hburn7/BanchoSharp/blob/master/README.md",
+          "blob_sha": "db88cf691113aca1fde1a021f40dbe215fa30516"
+        }
+      ]
+    },
+    {
+      "id": "bathbot",
+      "repository": "MaxOhn/Bathbot",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/MaxOhn/Bathbot/blob/main/README.md",
+          "blob_sha": "8e434dc92efdcc63262be5b88c5d342266b0370a"
+        }
+      ]
+    },
+    {
+      "id": "beat-learning",
+      "repository": "sedthh/BeatLearning",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation",
+      "evidence": [
+        {
+          "url": "https://github.com/sedthh/BeatLearning/blob/main/README.md",
+          "blob_sha": "094d707ea81088b223c7033a4c5f4bebca7e4f48"
+        }
+      ]
+    },
+    {
+      "id": "beatinsight",
+      "repository": "HaikonCF/BeatInsight",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval",
+      "evidence": [
+        {
+          "url": "https://github.com/HaikonCF/BeatInsight/blob/main/README.md",
+          "blob_sha": "d0a686dbf7493d29cc3abd941d7bc4fcb1f89d15"
+        }
+      ]
+    },
+    {
+      "id": "beatmap-atlas",
+      "repository": "Ameobea/osu-beatmap-atlas",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval",
+      "evidence": [
+        {
+          "url": "https://osu-atlas.ameo.dev/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "beatmap-constructor",
+      "repository": "firedigger/osu-AutoBeatmapConstructor",
+      "verification": "documented",
+      "curated": true,
+      "category": "practice",
+      "evidence": [
+        {
+          "url": "https://github.com/firedigger/osu-AutoBeatmapConstructor/blob/master/README.md",
+          "blob_sha": "18179c0ec84a841adc834bc5bd8906808a33c3a6"
+        }
+      ]
+    },
+    {
+      "id": "bezier-approx",
+      "repository": "OliBomby/Bezier-Approximation",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://github.com/OliBomby/Bezier-Approximation/blob/master/README.md",
+          "blob_sha": "c78c57ce2860b5e8a715bcfd42d335f1400a9e4c"
+        }
+      ]
+    },
+    {
+      "id": "bobert",
+      "repository": "token03/bobert",
+      "verification": "documented",
+      "curated": true,
+      "category": "ml",
+      "evidence": [
+        {
+          "url": "https://github.com/token03/bobert/blob/master/README.md",
+          "blob_sha": "7fa8618cd4446bfe98ff18af52431496f8333296"
+        },
+        {
+          "url": "https://api.github.com/repos/token03/bobert",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "bobert-tokens",
+      "repository": "token03/bobert",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "ml",
+      "evidence": [
+        {
+          "url": "https://github.com/token03/bobert/blob/master/core/model.py",
+          "blob_sha": "033c4bf1541436b9ed60108197ceade3c841d68f"
+        }
+      ]
+    },
+    {
+      "id": "bobert-weights",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "ml",
+      "evidence": [
+        {
+          "url": "https://github.com/token03/bobert/blob/master/README.md",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "bpm-timing-analyzer",
+      "repository": "tt-saku/bpm-timing-analyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "audio",
+      "evidence": [
+        {
+          "url": "https://github.com/tt-saku/bpm-timing-analyzer/blob/main/README.md",
+          "blob_sha": "92235315fe3d1dcd5fb163e6bf08f472c5c6cb73"
+        }
+      ]
+    },
+    {
+      "id": "bracket-editor",
+      "repository": "rrailgun/bracket.json-generator",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/rrailgun/bracket.json-generator/blob/main/README.md",
+          "blob_sha": "235134f7fed5395658d16ca68ca121cf7eb89bd4"
+        }
+      ]
+    },
+    {
+      "id": "circleguard",
+      "repository": "circleguard/circleguard",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/circleguard/circleguard/blob/master/README.md",
+          "blob_sha": "561b4100173bfede15c0065f50353a39f9e31b20"
+        }
+      ]
+    },
+    {
+      "id": "circlepulse",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "coaching",
+      "evidence": [
+        {
+          "url": "https://osu.ppy.sh/community/forums/2",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "cm3p",
+      "repository": "OliBomby/CM3P",
+      "verification": "documented",
+      "curated": true,
+      "category": "ml",
+      "evidence": [
+        {
+          "url": "https://github.com/OliBomby/CM3P/blob/master/README.md",
+          "blob_sha": "b605825ee4569e5ddadf4b295ec2b53a41650509"
+        },
+        {
+          "url": "https://api.github.com/repos/OliBomby/CM3P",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "cm3p-dataset",
+      "repository": null,
+      "verification": "documented",
+      "curated": false,
+      "category": "datasets",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/datasets/OliBomby/CM3P-Embeddings-244K",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "cm3p-local",
+      "repository": "OliBomby/CM3P",
+      "verification": "documented",
+      "curated": true,
+      "category": "ml",
+      "evidence": [
+        {
+          "url": "https://github.com/OliBomby/CM3P/blob/master/README.md",
+          "blob_sha": "b605825ee4569e5ddadf4b295ec2b53a41650509"
+        }
+      ]
+    },
+    {
+      "id": "cm3p-weights",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "ml",
+      "evidence": [
+        {
+          "url": "https://github.com/OliBomby/CM3P/blob/master/README.md",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "coach-demotione",
+      "repository": "DeMotione/osu-coach",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching",
+      "evidence": [
+        {
+          "url": "https://github.com/DeMotione/osu-coach/blob/main/README.md",
+          "blob_sha": "048ac33eeeb2cff1ec5717787999dd0800c61074"
+        },
+        {
+          "url": "https://api.github.com/repos/DeMotione/osu-coach",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "coach-irt",
+      "repository": "DeMotione/osu-coach",
+      "verification": "documented",
+      "curated": true,
+      "category": "experiment",
+      "evidence": [
+        {
+          "url": "https://github.com/DeMotione/osu-coach/blob/main/docs/star-scale-irt.md",
+          "blob_sha": "03c2c783cc6e2efc5e73fde40734ae2153bf32b4"
+        }
+      ]
+    },
+    {
+      "id": "collection-manager",
+      "repository": "Piotrekol/CollectionManager",
+      "verification": "documented",
+      "curated": true,
+      "category": "storage",
+      "evidence": [
+        {
+          "url": "https://github.com/Piotrekol/CollectionManager/blob/master/README.md",
+          "blob_sha": "c475574c91ebba018845cce5693283de3fd0fbba"
+        }
+      ]
+    },
+    {
+      "id": "cosu-trainer",
+      "repository": "hwsmm/cosutrainer",
+      "verification": "documented",
+      "curated": true,
+      "category": "practice",
+      "evidence": [
+        {
+          "url": "https://github.com/hwsmm/cosutrainer/blob/master/README.md",
+          "blob_sha": "009bdb88518da1747998bd8cd5400db002934c38"
+        }
+      ]
+    },
+    {
+      "id": "critique",
+      "repository": "ranelb/osu-critique",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/ranelb/osu-critique/blob/main/README.md",
+          "blob_sha": "39a043d9a75a00b3d5c8f7ccf15f4ade269054f8"
+        },
+        {
+          "url": "https://api.github.com/repos/ranelb/osu-critique",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "danser",
+      "repository": "Wieku/danser-go",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/Wieku/danser-go/blob/master/README.md",
+          "blob_sha": "c000b7eaf5c6bed22b81fae976dfc57a80823449"
+        }
+      ]
+    },
+    {
+      "id": "delta-debugging",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://www.st.cs.uni-saarland.de/publications/details/zeller-tse-2002/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "editor-patcher",
+      "repository": "ppy/osu",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu/blob/master/osu.Game/Screens/Edit/LegacyEditorBeatmapPatcher.cs",
+          "blob_sha": "06f2279ce0c88460e29d70da68e1f4bab1f5eeb9"
+        }
+      ]
+    },
+    {
+      "id": "file-formats",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "official",
+      "evidence": [
+        {
+          "url": "https://osu.ppy.sh/wiki/en/Client/File_formats",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "fpsosu",
+      "repository": "theokrueger/FPSosu",
+      "verification": "documented",
+      "curated": true,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/theokrueger/FPSosu/blob/master/README.md",
+          "blob_sha": "4e570492f730b1e63e70cd10c5cd67200c07e919"
+        }
+      ]
+    },
+    {
+      "id": "framed-clock",
+      "repository": "ppy/osu-framework",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "latency",
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu-framework/blob/master/osu.Framework/Timing/FramedClock.cs",
+          "blob_sha": "f69ee6d724d7a08a6d0048f142fd5d2973c9a82d"
+        }
+      ]
+    },
+    {
+      "id": "framework",
+      "repository": "ppy/osu-framework",
+      "verification": "documented",
+      "curated": true,
+      "category": "official",
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu-framework/blob/master/README.md",
+          "blob_sha": "aee0e9b045abce76ee78fddaa582dfcc99c5c292"
+        },
+        {
+          "url": "https://api.github.com/repos/ppy/osu-framework",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "goct",
+      "repository": "stet-stet/goct_ismir2023",
+      "verification": "documented",
+      "curated": true,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://github.com/stet-stet/goct_ismir2023/blob/main/README.md",
+          "blob_sha": "7049e1851389b20b3b73721a4c9669bbc04c22fe"
+        }
+      ]
+    },
+    {
+      "id": "gosu-pp",
+      "repository": "Wieku/gosu-pp",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/Wieku/gosu-pp/blob/main/README.md",
+          "blob_sha": "d992f1a4108b5a924b1af16c57e0eac27b3e0080"
+        }
+      ]
+    },
+    {
+      "id": "haruhime-osu",
+      "repository": "haruhimemoe/osu",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/haruhimemoe/osu/blob/main/README.md",
+          "blob_sha": "b9cd6ab472693230e977c6f00699ccd105622ef0"
+        }
+      ]
+    },
+    {
+      "id": "henkan",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://osu.ppy.sh/community/forums/2",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "hinamizawa",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "storage",
+      "evidence": [
+        {
+          "url": "https://mirror.hinamizawa.ai/docs/osu-file",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "hitsound-utilities",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "audio",
+      "evidence": [
+        {
+          "url": "https://tools.osuck.net/tool/6b12f3d1f749530a03e89fcf",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "improvement-companion",
+      "repository": "monogutsy/osu-improvement-companion",
+      "verification": "documented",
+      "curated": false,
+      "category": "coaching",
+      "evidence": [
+        {
+          "url": "https://github.com/monogutsy/osu-improvement-companion",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/monogutsy/osu-improvement-companion/blob/master/README.md",
+          "blob_sha": "07967be158b24374d16b21e4f6a6ad68c200cd54"
+        }
+      ]
+    },
+    {
+      "id": "jaist-adaptive",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://hdl.handle.net/10119/15957",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "jaist-pcg",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://dspace.jaist.ac.jp/dspace/handle/10119/18205?locale=en",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lars-osu-replay-parser",
+      "repository": "LarsBollmann/osu_replay_parser",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/LarsBollmann/osu_replay_parser/blob/master/README.md",
+          "blob_sha": "3011e522a24de105409e71c029c0d43881fb3914"
+        },
+        {
+          "url": "https://github.com/LarsBollmann/osu_replay_parser/blob/master/src/lib.rs",
+          "blob_sha": "c3c642a92b43769522cc83f622be58a03b35de0e"
+        },
+        {
+          "url": "https://api.github.com/repos/LarsBollmann/osu_replay_parser",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/search?q=osu+replay+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lazer-oracle",
+      "repository": "nevihub/osu-rs",
+      "verification": "documented",
+      "curated": true,
+      "category": "testing",
+      "evidence": [
+        {
+          "url": "https://github.com/nevihub/osu-rs/blob/main/tools/lazer-oracle/README.md",
+          "blob_sha": "4d82d0829ad825f7163ded548f358c497a0f6ad3"
+        }
+      ]
+    },
+    {
+      "id": "lead-112batuhan-osu-beatmap-parser",
+      "repository": "112batuhan/osu-beatmap-parser",
+      "verification": "discovered",
+      "curated": false,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+beatmap+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-486c-osr-parser",
+      "repository": "486c/osr-parser",
+      "verification": "documented",
+      "curated": false,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+replay+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/486c/osr-parser/blob/master/README.md",
+          "blob_sha": "b0bba3887085537c14cdd1a58ef10cbd0330b9ec"
+        },
+        {
+          "url": "https://api.github.com/repos/486c/osr-parser",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-alatasnova-tablet-xppen-deco-01-v3-ic903-firmware",
+      "repository": "alatasnova/tablet-xppen-deco-01-v3-ic903-firmware",
+      "verification": "discovered",
+      "curated": false,
+      "category": "input",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+tablet+firmware&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-arnidagur-osuparse",
+      "repository": "ArniDagur/osuparse",
+      "verification": "discovered",
+      "curated": false,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+beatmap+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-beamographic-rush",
+      "repository": "Beamographic/rush",
+      "verification": "documented",
+      "curated": true,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/Beamographic/rush/blob/master/README.md",
+          "blob_sha": "b1743de05ec6383cac5d4150bcf9f994dc5716e5"
+        },
+        {
+          "url": "https://api.github.com/repos/Beamographic/rush",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-brussell98-node-osu",
+      "repository": "brussell98/node-osu",
+      "verification": "documented",
+      "curated": false,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/brussell98/node-osu/blob/master/README.md",
+          "blob_sha": "8a95cd3b3dcb662a09f41abe9931afa6aad28a48"
+        }
+      ]
+    },
+    {
+      "id": "lead-catears124-tablet-ears-cat",
+      "repository": "catears124/tablet.ears.cat",
+      "verification": "discovered",
+      "curated": false,
+      "category": "input",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+tablet+firmware&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-cavitedev-osu-subdivide-nations",
+      "repository": "cavitedev/osu-subdivide-nations",
+      "verification": "discovered",
+      "curated": false,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        }
+      ]
+    },
+    {
+      "id": "lead-corsace-corsace-parser",
+      "repository": "Corsace/corsace-parser",
+      "verification": "discovered",
+      "curated": false,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+replay+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/search?q=osu+beatmap+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-cridax-play-osu-lazer-mm-engine",
+      "repository": "crIDax/play-osu-lazer-mm-engine",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+tournament+referee&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-darkchii-score-inspector-extension",
+      "repository": "darkchii/score-inspector-extension",
+      "verification": "discovered",
+      "curated": false,
+      "category": "coaching",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        }
+      ]
+    },
+    {
+      "id": "lead-devdrx-osu-mania-renderer",
+      "repository": "devdrx/osu-mania-renderer",
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+mania+replay+renderer&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-fikser0-osu-wacom-pen-toggle",
+      "repository": "Fikser0/osu-wacom-pen-toggle",
+      "verification": "discovered",
+      "curated": false,
+      "category": "input",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+tablet+firmware&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-firedigger-osureplayanalyzer",
+      "repository": "firedigger/osuReplayAnalyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/firedigger/osuReplayAnalyzer/blob/master/README.md",
+          "blob_sha": "2efc23ae7381506c32d86c1fb43400c7a6047a50"
+        }
+      ]
+    },
+    {
+      "id": "lead-flezzonkeys-mania2mp4",
+      "repository": "Flezzonkeys/mania2mp4",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+mania+replay+renderer&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/Flezzonkeys/mania2mp4/blob/main/README.md",
+          "blob_sha": "2b9a93db858b20fa10f871c7c8177a64ad4f8748"
+        },
+        {
+          "url": "https://api.github.com/repos/Flezzonkeys/mania2mp4",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-flutterish-rurusetto-addon",
+      "repository": "Flutterish/rurusetto-addon",
+      "verification": "documented",
+      "curated": false,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/Flutterish/rurusetto-addon/blob/main/README.md",
+          "blob_sha": "ccc4b55f5f04bb295cce06e20d691162b1b6aab5"
+        }
+      ]
+    },
+    {
+      "id": "lead-francesco149-oppai-ng",
+      "repository": "Francesco149/oppai-ng",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/Francesco149/oppai-ng/blob/master/README.md",
+          "blob_sha": "514daeff795b97b37cb70ef7293e32d93ba3b15a"
+        },
+        {
+          "url": "https://api.github.com/repos/Francesco149/oppai-ng",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-fukutotojido-beatmap-viewer-web",
+      "repository": "fukutotojido/beatmap-viewer-web",
+      "verification": "discovered",
+      "curated": false,
+      "category": "rendering",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        }
+      ]
+    },
+    {
+      "id": "lead-game4all-gamebosu",
+      "repository": "Game4all/gamebosu",
+      "verification": "documented",
+      "curated": true,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/Game4all/gamebosu/blob/master/README.md",
+          "blob_sha": "768b1a496bbda30232829bc17b885215dd1a57e1"
+        }
+      ]
+    },
+    {
+      "id": "lead-gsculerlor-cytosu",
+      "repository": "GSculerlor/Cytosu",
+      "verification": "documented",
+      "curated": false,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/GSculerlor/Cytosu/blob/dev-rework/README.md",
+          "blob_sha": "c40fe989a9f824d668b707eb12cfde32513d3f71"
+        }
+      ]
+    },
+    {
+      "id": "lead-hburn7-brigitta",
+      "repository": "hburn7/Brigitta",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/MiraiSubject/awesome-osu-tournaments/blob/master/README.md",
+          "blob_sha": "dea35b96fef1e9bbc3e26eefb3fb7132f495edc0"
+        },
+        {
+          "url": "https://github.com/hburn7/Brigitta/blob/master/README.md",
+          "blob_sha": "8b771061d49e97bede9e5507de5258ec8ad76ed6"
+        }
+      ]
+    },
+    {
+      "id": "lead-helloyeew-freedom-dive",
+      "repository": "HelloYeew/freedom-dive",
+      "verification": "documented",
+      "curated": false,
+      "category": "network",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/HelloYeew/freedom-dive/blob/main/README.md",
+          "blob_sha": "3e0fe9ad4171afd4b93c57b31b5907dd09f8ad68"
+        }
+      ]
+    },
+    {
+      "id": "lead-hepbep-omrdr",
+      "repository": "hepbep/omrdr",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+mania+replay+renderer&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/hepbep/omrdr/blob/main/README.md",
+          "blob_sha": "8749e1430693268fee8975efd3c5359c16eafb13"
+        }
+      ]
+    },
+    {
+      "id": "lead-hiviexd-axerbot",
+      "repository": "Hiviexd/AxerBot",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        },
+        {
+          "url": "https://github.com/Hiviexd/AxerBot/blob/main/README.md",
+          "blob_sha": "4c0df3cd60c08142d5151fe44bb8bafb43983552"
+        }
+      ]
+    },
+    {
+      "id": "lead-hiviexd-mvtaikochecks",
+      "repository": "Hiviexd/MVTaikoChecks",
+      "verification": "documented",
+      "curated": false,
+      "category": "testing",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        },
+        {
+          "url": "https://github.com/Hiviexd/MVTaikoChecks/blob/master/README.md",
+          "blob_sha": "9ec24734c24234fcbb3f06f1cd67d0e8b8640cff"
+        },
+        {
+          "url": "https://api.github.com/repos/Hiviexd/MVTaikoChecks",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-holly-hacker-osu-game-rulesets-holly",
+      "repository": "holly-hacker/osu.Game.Rulesets.HoLLy",
+      "verification": "discovered",
+      "curated": false,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-jamuwu-osu-strain",
+      "repository": "jamuwu/osu-strain",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/jamuwu/osu-strain/blob/master/README.md",
+          "blob_sha": "121cea7cf004ba49977340d06c45104da52c54aa"
+        }
+      ]
+    },
+    {
+      "id": "lead-jerryzhu99-osu-preview",
+      "repository": "JerryZhu99/osu-preview",
+      "verification": "documented",
+      "curated": true,
+      "category": "rendering",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        },
+        {
+          "url": "https://github.com/JerryZhu99/osu-preview/blob/master/README.md",
+          "blob_sha": "8001ac31929d1270e6fb787411fa75a6ca4314da"
+        }
+      ]
+    },
+    {
+      "id": "lead-jorolf-pippidon",
+      "repository": "jorolf/pippidon",
+      "verification": "documented",
+      "curated": true,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/jorolf/pippidon/blob/master/README.md",
+          "blob_sha": "e742be428098ac4cc9bb6d7ecdc477720423364b"
+        }
+      ]
+    },
+    {
+      "id": "lead-kiritsu-osusharp",
+      "repository": "Kiritsu/OsuSharp",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        },
+        {
+          "url": "https://github.com/Kiritsu/OsuSharp/blob/dev/README.md",
+          "blob_sha": "16a2d09a265008517c495572b647ee3be32b071c"
+        }
+      ]
+    },
+    {
+      "id": "lead-kuroni-bongocat-osu",
+      "repository": "kuroni/bongocat-osu",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/kuroni/bongocat-osu/blob/master/README.md",
+          "blob_sha": "82a6c3ea3ac4645f84de384d163693b657e1278c"
+        }
+      ]
+    },
+    {
+      "id": "lead-l3lackshark-gosumemory",
+      "repository": "l3lackShark/gosumemory",
+      "verification": "documented",
+      "curated": false,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        },
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        },
+        {
+          "url": "https://github.com/MiraiSubject/awesome-osu-tournaments/blob/master/README.md",
+          "blob_sha": "dea35b96fef1e9bbc3e26eefb3fb7132f495edc0"
+        },
+        {
+          "url": "https://github.com/l3lackShark/gosumemory/blob/master/README.md",
+          "blob_sha": "e89b7a46913363412f3ad12e4b500a4147a45d71"
+        }
+      ]
+    },
+    {
+      "id": "lead-leinadix-companella",
+      "repository": "leinadix/companella",
+      "verification": "discovered",
+      "curated": false,
+      "category": "practice",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        }
+      ]
+    },
+    {
+      "id": "lead-limjeck-osuplus",
+      "repository": "limjeck/osuplus",
+      "verification": "documented",
+      "curated": false,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        },
+        {
+          "url": "https://github.com/limjeck/osuplus/blob/master/README.md",
+          "blob_sha": "de7487ca590f73d767de140f7bc3776e559aff9f"
+        }
+      ]
+    },
+    {
+      "id": "lead-longnguyen2004-maniareplayrenderer",
+      "repository": "longnguyen2004/ManiaReplayRenderer",
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+mania+replay+renderer&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-lukecupr-osu-wacom-pen-toggle",
+      "repository": "lukecupr/osu-wacom-pen-toggle",
+      "verification": "discovered",
+      "curated": false,
+      "category": "input",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+tablet+firmware&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-lumpbloom7-hishigata",
+      "repository": "LumpBloom7/hishigata",
+      "verification": "documented",
+      "curated": true,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/LumpBloom7/hishigata/blob/master/README.md",
+          "blob_sha": "c99098adfd711ecf236a3ea45dc73b696783ca87"
+        },
+        {
+          "url": "https://api.github.com/repos/LumpBloom7/hishigata",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-maotovisk-mapwizard",
+      "repository": "maotovisk/MapWizard",
+      "verification": "discovered",
+      "curated": false,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+mapping+hitsound&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-mappingtools-osu-collaboration-bot",
+      "repository": "mappingtools/osu-collaboration-bot",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        },
+        {
+          "url": "https://github.com/mappingtools/osu-collaboration-bot/blob/master/README.md",
+          "blob_sha": "fa426fdea352ab0ddfe5d29a3c1957e3070b1750"
+        }
+      ]
+    },
+    {
+      "id": "lead-mariopaath23-hen-referee-server",
+      "repository": "mariopaath23/hen-referee-server",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+tournament+referee&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-matte-ek-banchomultiplayerbot",
+      "repository": "matte-ek/BanchoMultiplayerBot",
+      "verification": "documented",
+      "curated": true,
+      "category": "network",
+      "evidence": [
+        {
+          "url": "https://github.com/MiraiSubject/awesome-osu-tournaments/blob/master/README.md",
+          "blob_sha": "dea35b96fef1e9bbc3e26eefb3fb7132f495edc0"
+        },
+        {
+          "url": "https://github.com/matte-ek/BanchoMultiplayerBot/blob/master/README.md",
+          "blob_sha": "64135f07797be9b068389a797a1ed7fe4182d20b"
+        }
+      ]
+    },
+    {
+      "id": "lead-maxohn-rosu",
+      "repository": "maxohn/rosu",
+      "verification": "discovered",
+      "curated": false,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        }
+      ]
+    },
+    {
+      "id": "lead-mchecah-maniacheck",
+      "repository": "MChecaH/ManiaCheck",
+      "verification": "documented",
+      "curated": false,
+      "category": "testing",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        },
+        {
+          "url": "https://github.com/MChecaH/ManiaCheck/blob/main/README.md",
+          "blob_sha": "8e2d48a3f58221501924b52e0e2e39b80aa690ed"
+        },
+        {
+          "url": "https://api.github.com/repos/MChecaH/ManiaCheck",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-meowhal-osu-ahr",
+      "repository": "Meowhal/osu-ahr",
+      "verification": "documented",
+      "curated": true,
+      "category": "network",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        },
+        {
+          "url": "https://github.com/Meowhal/osu-ahr/blob/master/README.md",
+          "blob_sha": "1341e4f4ae35cc455ef0765ae93073755f8adba5"
+        }
+      ]
+    },
+    {
+      "id": "lead-miraisubject-cosette-lite",
+      "repository": "miraisubject/cosette-lite",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/MiraiSubject/awesome-osu-tournaments/blob/master/README.md",
+          "blob_sha": "dea35b96fef1e9bbc3e26eefb3fb7132f495edc0"
+        }
+      ]
+    },
+    {
+      "id": "lead-miraisubject-passport-osu",
+      "repository": "MiraiSubject/passport-osu",
+      "verification": "documented",
+      "curated": false,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/MiraiSubject/awesome-osu-tournaments/blob/master/README.md",
+          "blob_sha": "dea35b96fef1e9bbc3e26eefb3fb7132f495edc0"
+        },
+        {
+          "url": "https://github.com/MiraiSubject/passport-osu/blob/master/README.md",
+          "blob_sha": "9a7401a44bcc6813d3ba359b4b75228cc57ee2e8"
+        },
+        {
+          "url": "https://api.github.com/repos/MiraiSubject/passport-osu",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-nellokudo-osu-winello",
+      "repository": "NelloKudo/osu-winello",
+      "verification": "documented",
+      "curated": true,
+      "category": "latency",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        },
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        },
+        {
+          "url": "https://github.com/NelloKudo/osu-winello/blob/main/README.md",
+          "blob_sha": "4e5c50bcb52f52e669298c20d5fcdd1419faf8fa"
+        }
+      ]
+    },
+    {
+      "id": "lead-niceaesth-aiordr",
+      "repository": "niceaesth/aiordr",
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        }
+      ]
+    },
+    {
+      "id": "lead-nico69lmao-osu-mania-replay-renderer",
+      "repository": "Nico69Lmao/osu-mania-replay-renderer",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+mania+replay+renderer&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/Nico69Lmao/osu-mania-replay-renderer/blob/master/README.md",
+          "blob_sha": "59ae33566bb4605ecb394f69736236d141668b79"
+        },
+        {
+          "url": "https://api.github.com/repos/Nico69Lmao/osu-mania-replay-renderer",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-northgreen-osu-map-render",
+      "repository": "northgreen/osu-map-render",
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+mania+replay+renderer&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-nzbasic-batch-beatmap-downloader",
+      "repository": "nzbasic/batch-beatmap-downloader",
+      "verification": "discovered",
+      "curated": false,
+      "category": "storage",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        },
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        }
+      ]
+    },
+    {
+      "id": "lead-oamaok-ezpp",
+      "repository": "oamaok/ezpp",
+      "verification": "discovered",
+      "curated": false,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        }
+      ]
+    },
+    {
+      "id": "lead-olibomby-image-to-anchors",
+      "repository": "OliBomby/Image-to-Anchors",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        },
+        {
+          "url": "https://github.com/OliBomby/Image-to-Anchors/blob/main/README.md",
+          "blob_sha": "dbeb2437b75d14d576cb10bb26e0a45ac2eb6224"
+        }
+      ]
+    },
+    {
+      "id": "lead-osu-community-tournaments-osu-api-proxy",
+      "repository": "osu-community-tournaments/osu-api-proxy",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/MiraiSubject/awesome-osu-tournaments/blob/master/README.md",
+          "blob_sha": "dea35b96fef1e9bbc3e26eefb3fb7132f495edc0"
+        }
+      ]
+    },
+    {
+      "id": "lead-osu-translate-zh-awesome-osu",
+      "repository": "osu-translate-zh/awesome-osu",
+      "verification": "discovered",
+      "curated": false,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        }
+      ]
+    },
+    {
+      "id": "lead-osuakatsuki-akatsuki-pp",
+      "repository": "osuakatsuki/akatsuki.pp",
+      "verification": "discovered",
+      "curated": false,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        }
+      ]
+    },
+    {
+      "id": "lead-osuakatsuki-akatsuki-pp-go",
+      "repository": "osuakatsuki/akatsuki-pp-go",
+      "verification": "discovered",
+      "curated": false,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        }
+      ]
+    },
+    {
+      "id": "lead-p-720-mosu",
+      "repository": "p-720/mosu",
+      "verification": "documented",
+      "curated": false,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/p-720/mosu/blob/master/README.md",
+          "blob_sha": "9c6d424689f2681ea047b4b3e84db5250f2982ee"
+        }
+      ]
+    },
+    {
+      "id": "lead-paladynee-osu-beatmap-parser",
+      "repository": "Paladynee/osu-beatmap-parser",
+      "verification": "discovered",
+      "curated": false,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+beatmap+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-piotrekol-processmemorydatafinder",
+      "repository": "Piotrekol/ProcessMemoryDataFinder",
+      "verification": "documented",
+      "curated": false,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        },
+        {
+          "url": "https://github.com/Piotrekol/ProcessMemoryDataFinder/blob/master/README.md",
+          "blob_sha": "13719f8fa6a8e98585c79de6dfbb28d92f094e91"
+        }
+      ]
+    },
+    {
+      "id": "lead-ppy-osu-api",
+      "repository": "ppy/osu-api",
+      "verification": "documented",
+      "curated": false,
+      "category": "official",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        },
+        {
+          "url": "https://github.com/MiraiSubject/awesome-osu-tournaments/blob/master/README.md",
+          "blob_sha": "dea35b96fef1e9bbc3e26eefb3fb7132f495edc0"
+        },
+        {
+          "url": "https://github.com/ppy/osu-api/blob/master/README.md",
+          "blob_sha": "d9ffc3f4b1de645633928b6c287636295ceb4a8b"
+        }
+      ]
+    },
+    {
+      "id": "lead-qingqiz-bmsruleset",
+      "repository": "QingQiz/BmsRuleset",
+      "verification": "documented",
+      "curated": true,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/QingQiz/BmsRuleset/blob/dev/README.md",
+          "blob_sha": "014dec083785f16ddf09d1f10ebf8f1162e0616a"
+        },
+        {
+          "url": "https://api.github.com/repos/QingQiz/BmsRuleset",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-retablets-customfirmware",
+      "repository": "ReTablets/CustomFirmware",
+      "verification": "discovered",
+      "curated": false,
+      "category": "input",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+tablet+firmware&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-sailorsnow-osu-beatmap-parser",
+      "repository": "SailorSnoW/osu-beatmap-parser",
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+beatmap+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/SailorSnoW/osu-beatmap-parser/blob/master/README.md",
+          "blob_sha": "d5a94502e8324017f23f668f1440268d8d63ce11"
+        },
+        {
+          "url": "https://api.github.com/repos/SailorSnoW/osu-beatmap-parser",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-sawshadev-osu-py",
+      "repository": "sawshadev/osu.py",
+      "verification": "discovered",
+      "curated": false,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        }
+      ]
+    },
+    {
+      "id": "lead-sayrix-xppen-firmware",
+      "repository": "Sayrix/xppen-firmware",
+      "verification": "discovered",
+      "curated": false,
+      "category": "input",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+tablet+firmware&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-shikkesorasim-anti-mindblock",
+      "repository": "shikkesorasim/anti-mindblock",
+      "verification": "discovered",
+      "curated": false,
+      "category": "practice",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        }
+      ]
+    },
+    {
+      "id": "lead-shockpast-akatsuki-pp-js",
+      "repository": "shockpast/akatsuki-pp-js",
+      "verification": "discovered",
+      "curated": false,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        }
+      ]
+    },
+    {
+      "id": "lead-sk-la-lasosubeatmapparser",
+      "repository": "SK-la/LAsOsuBeatmapParser",
+      "verification": "discovered",
+      "curated": false,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+beatmap+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-sortedcord-mania-replay-master",
+      "repository": "sortedcord/Mania-Replay-Master",
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+mania+replay+renderer&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-spartanplume-tosurnament",
+      "repository": "SpartanPlume/Tosurnament",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/MiraiSubject/awesome-osu-tournaments/blob/master/README.md",
+          "blob_sha": "dea35b96fef1e9bbc3e26eefb3fb7132f495edc0"
+        },
+        {
+          "url": "https://github.com/SpartanPlume/Tosurnament/blob/master/README.md",
+          "blob_sha": "62af401c3d710e75a959fcd888b3bb73ed2e2733"
+        }
+      ]
+    },
+    {
+      "id": "lead-speechless-10308-mania-replay-renderer",
+      "repository": "Speechless-10308/mania-replay-renderer",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+mania+replay+renderer&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/Speechless-10308/mania-replay-renderer/blob/main/README.md",
+          "blob_sha": "c7a61603283a964cec8b743a12000e76907a94f2"
+        },
+        {
+          "url": "https://api.github.com/repos/Speechless-10308/mania-replay-renderer",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-tcnoco-tcno-osu-cleaner",
+      "repository": "TCNOco/TcNo-osu-Cleaner",
+      "verification": "documented",
+      "curated": true,
+      "category": "storage",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        },
+        {
+          "url": "https://github.com/TCNOco/TcNo-osu-Cleaner/blob/master/README.md",
+          "blob_sha": "1d4db5c4dda0e1669ab1a836b034e725089b537b"
+        }
+      ]
+    },
+    {
+      "id": "lead-theregoesmysanity-osumissanalyzer",
+      "repository": "ThereGoesMySanity/osuMissAnalyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        },
+        {
+          "url": "https://github.com/ThereGoesMySanity/osuMissAnalyzer/blob/missAnalyzer/README.md",
+          "blob_sha": "3e27256f052d98ada24aa41589947fcf651c5486"
+        }
+      ]
+    },
+    {
+      "id": "lead-tillerino-tillerinobot",
+      "repository": "Tillerino/Tillerinobot",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/CirclePeople/osu-list/blob/main/README.md",
+          "blob_sha": "e91edcf4c100bfe30e9efb6faef532b615b84e01"
+        },
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        },
+        {
+          "url": "https://github.com/Tillerino/Tillerinobot/blob/master/README.md",
+          "blob_sha": "20774e440b3acf2fa80d5e71f9411bb92e2fb635"
+        }
+      ]
+    },
+    {
+      "id": "lead-tonetfal-jkps",
+      "repository": "Tonetfal/JKPS",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": "fb2bfbbf2ba3fe59823792ee9aa2662cf1edae18"
+        },
+        {
+          "url": "https://github.com/Tonetfal/JKPS/blob/main/README.md",
+          "blob_sha": "c4bbb418f4005438039fbcfb5a464204e41e9822"
+        }
+      ]
+    },
+    {
+      "id": "lead-uyitroa-osr2mp4-app",
+      "repository": "uyitroa/osr2mp4-app",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/uyitroa/osr2mp4-app/blob/master/README.md",
+          "blob_sha": "a5c81f95c9c60ed1702d24dc2b7a383464000564"
+        }
+      ]
+    },
+    {
+      "id": "lead-vncommunityleague-vcl-overlay",
+      "repository": "vncommunityleague/vcl-overlay",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/MiraiSubject/awesome-osu-tournaments/blob/master/README.md",
+          "blob_sha": "dea35b96fef1e9bbc3e26eefb3fb7132f495edc0"
+        }
+      ]
+    },
+    {
+      "id": "lead-vncommunityleague-vcl-tournament-overlay-gosumemory",
+      "repository": "vncommunityleague/vcl-tournament-overlay-gosumemory",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/MiraiSubject/awesome-osu-tournaments/blob/master/README.md",
+          "blob_sha": "dea35b96fef1e9bbc3e26eefb3fb7132f495edc0"
+        }
+      ]
+    },
+    {
+      "id": "lead-vncommunityleague-vcl-tournament-overlay-tosu",
+      "repository": "vncommunityleague/vcl-tournament-overlay-tosu",
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/MiraiSubject/awesome-osu-tournaments/blob/master/README.md",
+          "blob_sha": "dea35b96fef1e9bbc3e26eefb3fb7132f495edc0"
+        }
+      ]
+    },
+    {
+      "id": "lead-xcuri0-ic901-firmware-tool",
+      "repository": "xCuri0/ic901_firmware_tool",
+      "verification": "discovered",
+      "curated": false,
+      "category": "input",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+tablet+firmware&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-xyn0gen-wacom-tip-toggler-osu",
+      "repository": "Xyn0gen/wacom-tip-toggler-osu",
+      "verification": "discovered",
+      "curated": false,
+      "category": "input",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+tablet+firmware&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "lead-yugecin-osukps",
+      "repository": "yugecin/osukps",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/cl8n/awesome-osu/blob/master/README.md",
+          "blob_sha": "204b452275c3df10bbe552ff495e33ac8e4dc36c"
+        },
+        {
+          "url": "https://github.com/yugecin/osukps/blob/master/README.md",
+          "blob_sha": "ed255ca1861fa7466eba73fc43602e07bab52d5a"
+        }
+      ]
+    },
+    {
+      "id": "lead-zanthous-sticks",
+      "repository": "zanthous/Sticks",
+      "verification": "documented",
+      "curated": false,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/zanthous/Sticks/blob/master/README.md",
+          "blob_sha": "747fdc38106ded20a59dbffd633b1a53c2fcd0cf"
+        }
+      ]
+    },
+    {
+      "id": "learning-paper",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://www.psychologicalscience.org/journals/perspectives/1745691615569000/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "legacy-hit-policy-tests",
+      "repository": "ppy/osu",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "testing",
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu/blob/master/osu.Game.Rulesets.Osu.Tests/TestSceneLegacyHitPolicy.cs",
+          "blob_sha": "f9c326c8f2321bb3a7d3a073fe81526c271759db"
+        }
+      ]
+    },
+    {
+      "id": "legacy-score-decoder",
+      "repository": "ppy/osu",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu/blob/master/osu.Game/Scoring/Legacy/LegacyScoreDecoder.cs",
+          "blob_sha": "c16922442d6bca403c828009efa0d8a49a19d2e2"
+        }
+      ]
+    },
+    {
+      "id": "local-profiles",
+      "repository": "jonathant09/osu-local-profiles",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching",
+      "evidence": [
+        {
+          "url": "https://github.com/jonathant09/osu-local-profiles/blob/main/README.md",
+          "blob_sha": "b2f4dd4809f543020ad5390eb938863d962cc453"
+        },
+        {
+          "url": "https://api.github.com/repos/jonathant09/osu-local-profiles",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "mania-skill-analyzer",
+      "repository": "Ruikosan/osu-mania-skill-analyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching",
+      "evidence": [
+        {
+          "url": "https://github.com/Ruikosan/osu-mania-skill-analyzer/blob/main/README.md",
+          "blob_sha": "106fbe571cf74a9296721c458609c74e9f3121e0"
+        }
+      ]
+    },
+    {
+      "id": "map-analyzer-rust",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "retrieval",
+      "evidence": [
+        {
+          "url": "https://hanami.yorunoken.com/map-analyzer",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "map-wizard-legacy",
+      "repository": "maotovisk/map-wizard",
+      "verification": "documented",
+      "curated": false,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://github.com/maotovisk/map-wizard/blob/dev/README.md",
+          "blob_sha": "828c79bafa0dd8be7993bb2d8d9f32d808892937"
+        },
+        {
+          "url": "https://api.github.com/repos/maotovisk/map-wizard",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/search?q=osu+mapping+hitsound&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "mapmatcher",
+      "repository": "Ayreth/OsuMapMatcher",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval",
+      "evidence": [
+        {
+          "url": "https://github.com/Ayreth/OsuMapMatcher/blob/main/README.md",
+          "blob_sha": "26acb007f2eb97b8f81eead3414306890afe03ca"
+        },
+        {
+          "url": "https://api.github.com/repos/Ayreth/OsuMapMatcher",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "mapperator",
+      "repository": "mappingtools/Mapperator",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval",
+      "evidence": [
+        {
+          "url": "https://github.com/mappingtools/Mapperator/blob/master/README.md",
+          "blob_sha": "049fe3d92f40f0f94f7866a2274968beafd997cb"
+        },
+        {
+          "url": "https://api.github.com/repos/mappingtools/Mapperator",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "mapperatorinator",
+      "repository": "OliBomby/Mapperatorinator",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation",
+      "evidence": [
+        {
+          "url": "https://github.com/OliBomby/Mapperatorinator/blob/main/README.md",
+          "blob_sha": "ec49faa55120cf1231f9e6e31e4206fe11505ac3"
+        },
+        {
+          "url": "https://api.github.com/repos/OliBomby/Mapperatorinator",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "mapping-tools",
+      "repository": "OliBomby/Mapping_Tools",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://github.com/OliBomby/Mapping_Tools/blob/master/README.md",
+          "blob_sha": "6a11d1faceb2ca00e2520bcccab69a116548061d"
+        }
+      ]
+    },
+    {
+      "id": "mapping-tools-core",
+      "repository": "OliBomby/Mapping_Tools_Core",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/OliBomby/Mapping_Tools_Core/blob/master/README.md",
+          "blob_sha": "2385bdb881206f0ed4f95eee506952436bb91433"
+        }
+      ]
+    },
+    {
+      "id": "mapping-tools-nuget",
+      "repository": null,
+      "verification": "documented",
+      "curated": false,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://www.nuget.org/packages/MappingTools.Core/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "mappool-checker",
+      "repository": "hburn7/mappool-compliance-checker",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/hburn7/mappool-compliance-checker/blob/master/README.md",
+          "blob_sha": "bc9f66df7c322367486567271ee3f4f67f1ea006"
+        }
+      ]
+    },
+    {
+      "id": "mapset-verifier",
+      "repository": "Naxesss/MapsetVerifier",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://github.com/Naxesss/MapsetVerifier/blob/main/README.md",
+          "blob_sha": "83c3bfdda4074bb71375d4dd4fc69d9ed07be55b"
+        },
+        {
+          "url": "https://api.github.com/repos/Naxesss/MapsetVerifier",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "mcosu",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "engines",
+      "evidence": [
+        {
+          "url": "https://store.steampowered.com/app/607260/McOsu/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "mirex-chart",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://music-ir.org/mirex/wiki/2026%3ARhythm_Game_Chart_Generation",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "miru-renderer",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://osu.ppy.sh/community/forums/topics/2202714",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "mv-custom-checks",
+      "repository": "Naxesss/MapsetVerifier",
+      "verification": "documented",
+      "curated": true,
+      "category": "testing",
+      "evidence": [
+        {
+          "url": "https://github.com/Naxesss/MapsetVerifier/blob/main/docs/CUSTOM_CHECKS.md",
+          "blob_sha": "081499c41e3afa2fb5ea358dd859051ccc74d852"
+        }
+      ]
+    },
+    {
+      "id": "nerdfleury-osu-parser",
+      "repository": "NerdFleury/osu-parser",
+      "verification": "documented",
+      "curated": false,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/NerdFleury/osu-parser/blob/main/README.md",
+          "blob_sha": "b671d15673cbeb4e06e0f3661edcf29ac2aaecb2"
+        },
+        {
+          "url": "https://github.com/search?q=osu+replay+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "nuget-game",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://www.nuget.org/packages/ppy.osu.Game/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "o2lazer",
+      "repository": "sumiyuki727/O2Lazer",
+      "verification": "documented",
+      "curated": false,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/sumiyuki727/O2Lazer/blob/master/README.md",
+          "blob_sha": "095f464432a7b014cdbe6d089700fa4565e6db73"
+        }
+      ]
+    },
+    {
+      "id": "o2lazer-audio",
+      "repository": "sumiyuki727/O2Lazer",
+      "verification": "documented",
+      "curated": false,
+      "category": "latency",
+      "evidence": [
+        {
+          "url": "https://github.com/sumiyuki727/O2Lazer/blob/master/docs/audio-sync-diagnostics.md",
+          "blob_sha": "54e50d274658608515629322d1dbe777bb3b3b19"
+        }
+      ]
+    },
+    {
+      "id": "open-tablet-driver",
+      "repository": "OpenTabletDriver/OpenTabletDriver",
+      "verification": "documented",
+      "curated": true,
+      "category": "input",
+      "evidence": [
+        {
+          "url": "https://github.com/OpenTabletDriver/OpenTabletDriver/blob/0.6.x/README.md",
+          "blob_sha": "f1056c3a5611f09385beab5c90078fe251d86528"
+        },
+        {
+          "url": "https://api.github.com/repos/OpenTabletDriver/OpenTabletDriver",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "openldat",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://sid.onlinelibrary.wiley.com/doi/full/10.1002/jsid.1104",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "ordr",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osltt",
+      "repository": "OSRTT/OSLTT",
+      "verification": "documented",
+      "curated": true,
+      "category": "latency",
+      "evidence": [
+        {
+          "url": "https://github.com/OSRTT/OSLTT/blob/main/README.md",
+          "blob_sha": "d0bae6d09d7d9ed54ab42f9737785450d6f67740"
+        }
+      ]
+    },
+    {
+      "id": "osr-rs",
+      "repository": "remeliah/osr-rs",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/remeliah/osr-rs/blob/main/README.md",
+          "blob_sha": "8da04b040264af00c334465cd62719ebd2017d2d"
+        },
+        {
+          "url": "https://github.com/remeliah/osr-rs/blob/main/src/lib.rs",
+          "blob_sha": "fd59ea42fd6b357f540a051c9f6abf4ddcd2efd5"
+        },
+        {
+          "url": "https://api.github.com/repos/remeliah/osr-rs",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/search?q=osu+replay+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osr2mp4-core",
+      "repository": "uyitroa/osr2mp4-core",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/uyitroa/osr2mp4-core/blob/master/README.md",
+          "blob_sha": "eb23c49a4a71c25f785e20834dcb9a6cbd1faad8"
+        },
+        {
+          "url": "https://github.com/uyitroa/osr2mp4-app/blob/master/README.md",
+          "blob_sha": "a5c81f95c9c60ed1702d24dc2b7a383464000564"
+        }
+      ]
+    },
+    {
+      "id": "osra",
+      "repository": "NeekoVN/osra",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/NeekoVN/osra/blob/main/README.md",
+          "blob_sha": "98d961c31ea5d2dccc85ed9a786e416d2b151b2a"
+        }
+      ]
+    },
+    {
+      "id": "osrparse",
+      "repository": "kszlim/osu-replay-parser",
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/kszlim/osu-replay-parser/blob/master/README.md",
+          "blob_sha": "1c81c365d3fc94e8cc236afcb10dc1239692c98f"
+        },
+        {
+          "url": "https://pypi.org/project/osrparse/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "ossapi",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://pypi.org/project/ossapi/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu",
+      "repository": "ppy/osu",
+      "verification": "documented",
+      "curated": true,
+      "category": "official",
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu/blob/master/README.md",
+          "blob_sha": "8d6690460d055b8e16cb670a6bd88bc3706f0697"
+        },
+        {
+          "url": "https://api.github.com/repos/ppy/osu",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-analysis",
+      "repository": "abraker-osu/osu_analysis",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/abraker-osu/osu_analysis/blob/main/README.md",
+          "blob_sha": "c2267ebb2a0e70a75553a176cb72033bfde14cfe"
+        },
+        {
+          "url": "https://api.github.com/repos/abraker-osu/osu_analysis",
+          "blob_sha": null
+        },
+        {
+          "url": "https://osu.ppy.sh/community/forums/topics/2025063",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-api-extended",
+      "repository": "cyperdark/osu-api-extended",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/cyperdark/osu-api-extended/blob/master/README.md",
+          "blob_sha": "ea38fecc429a1fef3e755cc5cb898ef81faae9fa"
+        }
+      ]
+    },
+    {
+      "id": "osu-autotiming",
+      "repository": "Dekovner/osu-autotiming",
+      "verification": "documented",
+      "curated": true,
+      "category": "audio",
+      "evidence": [
+        {
+          "url": "https://github.com/Dekovner/osu-autotiming/blob/main/README.md",
+          "blob_sha": "4050c285556ae35eb28d8793369e292ff6d359e1"
+        }
+      ]
+    },
+    {
+      "id": "osu-beatmap-parser",
+      "repository": null,
+      "verification": "documented",
+      "curated": false,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://docs.rs/crate/osu-beatmap-parser/latest/builds",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-classes",
+      "repository": "kionell/osu-classes",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/kionell/osu-classes/blob/master/README.md",
+          "blob_sha": "b366fd7c44fd48db260bbe60d38ef58c8e7cd279"
+        }
+      ]
+    },
+    {
+      "id": "osu-collector",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "storage",
+      "evidence": [
+        {
+          "url": "https://osucollector.com/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-db",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "storage",
+      "evidence": [
+        {
+          "url": "https://docs.rs/osu-db/latest/osu_db/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-diffusion",
+      "repository": "OliBomby/osu-diffusion",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation",
+      "evidence": [
+        {
+          "url": "https://github.com/OliBomby/osu-diffusion/blob/master/README.md",
+          "blob_sha": "38cc38bb79974585cfd75b51ca5a944abcfbb5e3"
+        }
+      ]
+    },
+    {
+      "id": "osu-dotnet",
+      "repository": "minisbett/osu.NET",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/minisbett/osu.NET/blob/master/README.md",
+          "blob_sha": "d8904c11501d66de5da119b718183967f742c4b1"
+        }
+      ]
+    },
+    {
+      "id": "osu-dreamer",
+      "repository": "jaswon/osu-dreamer",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation",
+      "evidence": [
+        {
+          "url": "https://github.com/jaswon/osu-dreamer/blob/main/README.md",
+          "blob_sha": "2ca7e1f3c77b4bb57311da97e8f2b3cdc730c355"
+        },
+        {
+          "url": "https://music-ir.org/mirex/wiki/2026%3ARhythm_Game_Chart_Generation",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-helper-2026",
+      "repository": "vysedevs/osuhelper",
+      "verification": "documented",
+      "curated": false,
+      "category": "coaching",
+      "evidence": [
+        {
+          "url": "https://github.com/vysedevs/osuhelper/blob/main/README.md",
+          "blob_sha": null
+        },
+        {
+          "url": "https://osu.ppy.sh/community/forums/topics/2268436?start=latest",
+          "blob_sha": null
+        },
+        {
+          "url": "https://api.github.com/repos/vysedevs/osuhelper",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-parsers-ts",
+      "repository": "kionell/osu-parsers",
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/kionell/osu-parsers/blob/master/README.md",
+          "blob_sha": "f05d2cb59df472cf22ea9d0a72b8374feb2bbef7"
+        },
+        {
+          "url": "https://www.npmjs.com/package/osu-parsers",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-pp-calculator-ts",
+      "repository": "kionell/osu-pp-calculator",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/kionell/osu-pp-calculator/blob/master/README.md",
+          "blob_sha": "1f4ac5b92394b08004d7e3c47a9411a64ff148b8"
+        }
+      ]
+    },
+    {
+      "id": "osu-pulse",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval",
+      "evidence": [
+        {
+          "url": "https://pulse.layendan.dev/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-py-sheepposu",
+      "repository": "Sheepposu/osu.py",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://pypi.org/project/osu.py/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-research-search",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "retrieval",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-resources",
+      "repository": "ppy/osu-resources",
+      "verification": "documented",
+      "curated": true,
+      "category": "official",
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu-resources/blob/master/README.md",
+          "blob_sha": "b977b56372a024b470e3c99bbda509d359d0595d"
+        }
+      ]
+    },
+    {
+      "id": "osu-rs",
+      "repository": "nevihub/osu-rs",
+      "verification": "documented",
+      "curated": true,
+      "category": "engines",
+      "evidence": [
+        {
+          "url": "https://github.com/nevihub/osu-rs/blob/main/README.md",
+          "blob_sha": "047f097e596781ca683104582e0d915625ab8355"
+        },
+        {
+          "url": "https://api.github.com/repos/nevihub/osu-rs",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-rs-checklist",
+      "repository": "nevihub/osu-rs",
+      "verification": "documented",
+      "curated": true,
+      "category": "testing",
+      "evidence": [
+        {
+          "url": "https://github.com/nevihub/osu-rs/blob/main/docs/PORT-CHECKLIST.md",
+          "blob_sha": "ad257ef068f16470007fceaa8750fd40406faf23"
+        },
+        {
+          "url": "https://github.com/nevihub/osu-rs/blob/main/docs/PORT-CHECKLIST.md",
+          "blob_sha": "3ce0c2d3e0bf3ca2c9a1491416d020df76c0e43f"
+        }
+      ]
+    },
+    {
+      "id": "osu-skills-rs",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://pulse.layendan.dev/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-studio",
+      "repository": "sk1pti/osu_studio",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://github.com/sk1pti/osu_studio/blob/main/README.md",
+          "blob_sha": "a876c30db5a3fa87ebef25736ef02aa8facb9c7c"
+        },
+        {
+          "url": "https://osu.ppy.sh/community/forums/topics/2266924",
+          "blob_sha": null
+        },
+        {
+          "url": "https://api.github.com/repos/sk1pti/osu_studio",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-tools",
+      "repository": "ppy/osu-tools",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu-tools/blob/master/README.md",
+          "blob_sha": "7eddb6fa9e322ec396c2535c11405896c439eeb1"
+        },
+        {
+          "url": "https://api.github.com/repos/ppy/osu-tools",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-trainer",
+      "repository": "FunOrange/osu-trainer",
+      "verification": "documented",
+      "curated": true,
+      "category": "practice",
+      "evidence": [
+        {
+          "url": "https://github.com/FunOrange/osu-trainer/blob/master/README.md",
+          "blob_sha": "08093f5d98e841fbf245aa7ebe8562480894d1a9"
+        }
+      ]
+    },
+    {
+      "id": "osu-web",
+      "repository": "ppy/osu-web",
+      "verification": "documented",
+      "curated": true,
+      "category": "official",
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu-web/blob/master/README.md",
+          "blob_sha": "afb9e5d22b98f102e059003bbfd7d4aa355064f3"
+        },
+        {
+          "url": "https://api.github.com/repos/ppy/osu-web",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu-wiki",
+      "repository": "ppy/osu-wiki",
+      "verification": "documented",
+      "curated": true,
+      "category": "official",
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu-wiki/blob/master/README.md",
+          "blob_sha": "c31335cfc94ea7e2f57901801792fbbed68d5f69"
+        },
+        {
+          "url": "https://api.github.com/repos/ppy/osu-wiki",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu2017",
+      "repository": "instr3/osu-dataset",
+      "verification": "documented",
+      "curated": true,
+      "category": "datasets",
+      "evidence": [
+        {
+          "url": "https://github.com/instr3/osu-dataset/blob/master/README.md",
+          "blob_sha": "91640d8c4f50bdb5c87e1ed9b6d91b86f697ad7e"
+        }
+      ]
+    },
+    {
+      "id": "osu2mir",
+      "repository": "ziyunliu4444/osu2mir",
+      "verification": "documented",
+      "curated": true,
+      "category": "datasets",
+      "evidence": [
+        {
+          "url": "https://github.com/ziyunliu4444/osu2mir/blob/main/README.md",
+          "blob_sha": "bfb507a2d71f6413af68c4f8a58e97a2e86ceb42"
+        }
+      ]
+    },
+    {
+      "id": "osu2mir-paper",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://ismir2025program.ismir.net/lbd_421.html",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osu3k",
+      "repository": "catears124/osu-3k",
+      "verification": "documented",
+      "curated": false,
+      "category": "datasets",
+      "evidence": [
+        {
+          "url": "https://github.com/catears124/osu-3k/blob/main/README.md",
+          "blob_sha": "13c1562b14ba8fc181d17b6676d0505d2d00b204"
+        }
+      ]
+    },
+    {
+      "id": "osubert",
+      "repository": "khang06/osuBERT",
+      "verification": "documented",
+      "curated": true,
+      "category": "ml",
+      "evidence": [
+        {
+          "url": "https://github.com/khang06/osuBERT/blob/master/README.md",
+          "blob_sha": "a0fb4c240b685f34009c525f4652ca393244e17b"
+        },
+        {
+          "url": "https://api.github.com/repos/khang06/osuBERT",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osubert-weights",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "ml",
+      "evidence": [
+        {
+          "url": "https://github.com/khang06/osuBERT/blob/master/README.md",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osucad",
+      "repository": "minetoblend/osucad",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://osucad.com/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osuconfigs",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "input",
+      "evidence": [
+        {
+          "url": "https://osuconfigs.com/about",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osumapper",
+      "repository": "kotritrona/osumapper",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation",
+      "evidence": [
+        {
+          "url": "https://github.com/kotritrona/osumapper/blob/master/README.md",
+          "blob_sha": "f00bd7c8c2142d7317a39b69517165e37c20bcdb"
+        }
+      ]
+    },
+    {
+      "id": "osuparse",
+      "repository": "eltrufas/osuparse",
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://docs.rs/crate/osuparse/latest/builds",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/search?q=osu+beatmap+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/eltrufas/osuparse/blob/master/README.md",
+          "blob_sha": "08d30ba3b3f5d6cae30af34a9ecc7d61ec57326f"
+        },
+        {
+          "url": "https://api.github.com/repos/eltrufas/osuparse",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osuparsers-cs",
+      "repository": "mrflashstudio/OsuParsers",
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/mrflashstudio/OsuParsers/blob/master/README.md",
+          "blob_sha": "e7212ac5a8dcf85e71d4c86000d85649a9e2cd81"
+        },
+        {
+          "url": "https://www.nuget.org/packages/OsuParsers",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "osut5",
+      "repository": "gyataro/osuT5",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation",
+      "evidence": [
+        {
+          "url": "https://github.com/gyataro/osuT5/blob/main/README.md",
+          "blob_sha": "6dfb043fc30db95995f690eff7e41a32a922c54e"
+        }
+      ]
+    },
+    {
+      "id": "osutop",
+      "repository": "grish11/osutop",
+      "verification": "documented",
+      "curated": true,
+      "category": "latency",
+      "evidence": [
+        {
+          "url": "https://github.com/grish11/osutop/blob/main/README.md",
+          "blob_sha": "d51e3b5b3c057e8cccb04836a9e54417d8c07d90"
+        }
+      ]
+    },
+    {
+      "id": "otr-processor",
+      "repository": "osu-tournament-rating/otr-processor",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/osu-tournament-rating/otr-processor/blob/master/README.md",
+          "blob_sha": "33ceba23808feb00ed096d4496643b9107b43c3e"
+        },
+        {
+          "url": "https://github.com/osu-tournament-rating",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "otr-replay",
+      "repository": "osu-tournament-rating/otr-replay",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/osu-tournament-rating/otr-replay/blob/master/README.md",
+          "blob_sha": "80488e698e8a508a744b5753d3dad6307fda1a11"
+        }
+      ]
+    },
+    {
+      "id": "ovc",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "storage",
+      "evidence": [
+        {
+          "url": "https://ryoon.moe/blog/ovc/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "parsecore",
+      "repository": "Apart-Studio/parsecore",
+      "verification": "documented",
+      "curated": false,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/Apart-Studio/parsecore/blob/main/README.md",
+          "blob_sha": "3d77400db6b3dbf2e21f23ef218240e79baf6c09"
+        },
+        {
+          "url": "https://api.github.com/repos/Apart-Studio/parsecore",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "patternizer",
+      "repository": "coremaze/Beatmap-Patternizer",
+      "verification": "documented",
+      "curated": true,
+      "category": "generation",
+      "evidence": [
+        {
+          "url": "https://github.com/coremaze/Beatmap-Patternizer/blob/master/README.md",
+          "blob_sha": "cdb6d983ab55b7363b80e6f28c5e5792c1c896a3"
+        }
+      ]
+    },
+    {
+      "id": "perfetto",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "latency",
+      "evidence": [
+        {
+          "url": "https://perfetto.dev/docs/concepts/clock-sync",
+          "blob_sha": null
+        },
+        {
+          "url": "https://perfetto.dev/docs/concepts/clock-sync",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "performance-analyzer",
+      "repository": "abraker-osu/osu-play-analyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "experiment",
+      "evidence": [
+        {
+          "url": "https://github.com/abraker-osu/osu-play-analyzer/blob/master/README.md",
+          "blob_sha": "0e40a7a96b457383970e8f9d07dc50af2c9d4a1f"
+        },
+        {
+          "url": "https://api.github.com/repos/abraker-osu/osu-play-analyzer",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "pickban",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://jasonyue.ca/projects/pickban-gg",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "pool-compliance-api",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://tcomm.hivie.tn/mappool-compliance",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "practice-fork",
+      "repository": "Tiki2TGT/osu-practice-vibecode",
+      "verification": "documented",
+      "curated": true,
+      "category": "engines",
+      "evidence": [
+        {
+          "url": "https://github.com/Tiki2TGT/osu-practice-vibecode/blob/main/README.md",
+          "blob_sha": "2d8e8bf5420dca80189b212c6c1b94cc942980c1"
+        }
+      ]
+    },
+    {
+      "id": "presentmon",
+      "repository": "GameTechDev/PresentMon",
+      "verification": "documented",
+      "curated": true,
+      "category": "latency",
+      "evidence": [
+        {
+          "url": "https://github.com/GameTechDev/PresentMon/blob/main/README.md",
+          "blob_sha": "80136644e3116651d661483671380c8b42b95700"
+        }
+      ]
+    },
+    {
+      "id": "project-riz-dataset",
+      "repository": null,
+      "verification": "documented",
+      "curated": false,
+      "category": "datasets",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/datasets/project-riz/osu-beatmaps",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "qualifier-brackets",
+      "repository": "DRCallaghan/osu-lazer-qualifier-results-bracket-generator",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/DRCallaghan/osu-lazer-qualifier-results-bracket-generator/blob/main/README.md",
+          "blob_sha": "bb5fe3200b4f07ad862d11c6662b4ed84959fb4f"
+        }
+      ]
+    },
+    {
+      "id": "quest-plus",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28355623/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "rekosu",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "retrieval",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "replay-predictor",
+      "repository": "toroktomi/osu-replay-analysis",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching",
+      "evidence": [
+        {
+          "url": "https://github.com/toroktomi/osu-replay-analysis/blob/main/README.md",
+          "blob_sha": "249c285052fea82f9fe591ff8ffa0a9f51f71684"
+        }
+      ]
+    },
+    {
+      "id": "replay-report-analyzer",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/osucord/resources/blob/main/content.md",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "replayanalyzer-cmyui",
+      "repository": "cmyui/ReplayAnalyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/cmyui/ReplayAnalyzer/blob/main/README.md",
+          "blob_sha": "1e90a53562588b5e3073ef01539779471e1eb9b7"
+        },
+        {
+          "url": "https://api.github.com/repos/cmyui/ReplayAnalyzer",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "replayviewer-js",
+      "repository": "daladal/replayviewer-js",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/daladal/replayviewer-js/blob/main/README.md",
+          "blob_sha": "b09d9a74afd76b59a2c49180ee4aaf9c3d7bcf25"
+        },
+        {
+          "url": "https://api.github.com/repos/daladal/replayviewer-js",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "revision-analyzer",
+      "repository": "Novereem/osu-map-analyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "mapping",
+      "evidence": [
+        {
+          "url": "https://github.com/Novereem/osu-map-analyzer/blob/main/README.md",
+          "blob_sha": "ef50c1ec4aa859ca3f21024515d94082b1cabd99"
+        }
+      ]
+    },
+    {
+      "id": "rewind",
+      "repository": "abstrakt8/rewind",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/abstrakt8/rewind/blob/master/README.md",
+          "blob_sha": "2851eee93018ac13a5460106ed229bf9ef558b04"
+        }
+      ]
+    },
+    {
+      "id": "rhythm-latency",
+      "repository": "RULZOUR/rhythm-latency-tester",
+      "verification": "documented",
+      "curated": true,
+      "category": "latency",
+      "evidence": [
+        {
+          "url": "https://github.com/RULZOUR/rhythm-latency-tester",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/RULZOUR/rhythm-latency-tester/blob/main/README.md",
+          "blob_sha": "55410559419dd906124b3ca4ff5c541805a743ae"
+        }
+      ]
+    },
+    {
+      "id": "ritsu",
+      "repository": "Azuuryy/ritsu",
+      "verification": "documented",
+      "curated": false,
+      "category": "engines",
+      "evidence": [
+        {
+          "url": "https://github.com/Azuuryy/ritsu/blob/main/README.md",
+          "blob_sha": "4cbdc2ad005d738340aa80e0a02e0a4dcbcc1c78"
+        },
+        {
+          "url": "https://api.github.com/repos/Azuuryy/ritsu",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "rosu-map",
+      "repository": "MaxOhn/rosu-map",
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/MaxOhn/rosu-map/blob/main/README.md",
+          "blob_sha": "2ee6f37a2e5bd7a28de86d24646ebdcd1de7e110"
+        },
+        {
+          "url": "https://api.github.com/repos/MaxOhn/rosu-map",
+          "blob_sha": null
+        },
+        {
+          "url": "https://docs.rs/rosu-map/latest/rosu_map/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "rosu-pp",
+      "repository": "MaxOhn/rosu-pp",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/MaxOhn/rosu-pp/blob/main/README.md",
+          "blob_sha": "361ff7a85492429ff16f509f0d73ea52d79bd216"
+        },
+        {
+          "url": "https://api.github.com/repos/MaxOhn/rosu-pp",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "rosu-pp-js",
+      "repository": "MaxOhn/rosu-pp-js",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/MaxOhn/rosu-pp-js/blob/main/README.md",
+          "blob_sha": "e735ee2f666cfa35bdd40b2e4594b53fb43d1795"
+        }
+      ]
+    },
+    {
+      "id": "rosu-pp-py",
+      "repository": "MaxOhn/rosu-pp-py",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/MaxOhn/rosu-pp-py/blob/main/README.md",
+          "blob_sha": "a3d057c0283765fea1a15c56f2f0c08f7af23f72"
+        }
+      ]
+    },
+    {
+      "id": "rosu-v2",
+      "repository": "MaxOhn/rosu-v2",
+      "verification": "documented",
+      "curated": true,
+      "category": "sdk",
+      "evidence": [
+        {
+          "url": "https://github.com/MaxOhn/rosu-v2/blob/main/README.md",
+          "blob_sha": "27532e58644e02b13cd6145bc309a33d83418c0a"
+        }
+      ]
+    },
+    {
+      "id": "roxysu",
+      "repository": "Yon-Luc/Roxysu",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching",
+      "evidence": [
+        {
+          "url": "https://github.com/Yon-Luc/Roxysu/blob/master/README.md",
+          "blob_sha": "0d6e5a1c4ffc7d18175257c84030f0dabc149d7d"
+        }
+      ]
+    },
+    {
+      "id": "sailor-osr-parser",
+      "repository": "SailorSnoW/osr-parser",
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://github.com/SailorSnoW/osr-parser/blob/master/README.md",
+          "blob_sha": "b0bba3887085537c14cdd1a58ef10cbd0330b9ec"
+        },
+        {
+          "url": "https://api.github.com/repos/SailorSnoW/osr-parser",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/search?q=osu+replay+parser+language%3ARust&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "score-processor",
+      "repository": "ppy/osu",
+      "verification": "source-verified",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu/blob/master/osu.Game/Rulesets/Scoring/ScoreProcessor.cs",
+          "blob_sha": "0dbb5b2000db82934a749b7d92c24ce4edfbae2a"
+        }
+      ]
+    },
+    {
+      "id": "sentakki",
+      "repository": "LumpBloom7/sentakki",
+      "verification": "documented",
+      "curated": true,
+      "category": "rulesets",
+      "evidence": [
+        {
+          "url": "https://github.com/LumpBloom7/sentakki/blob/master/README.md",
+          "blob_sha": "b6de3b4e9e73db61f934fb8377624d9b0bc019a2"
+        }
+      ]
+    },
+    {
+      "id": "skillpicker",
+      "repository": "dxqshka/osu-skillpicker",
+      "verification": "documented",
+      "curated": false,
+      "category": "coaching",
+      "evidence": [
+        {
+          "url": "https://github.com/dxqshka/osu-skillpicker",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/dxqshka/osu-skillpicker/blob/master/README.md",
+          "blob_sha": "33b944eee70fe840edf98f5953a9822bf525ceef"
+        }
+      ]
+    },
+    {
+      "id": "skin-checker",
+      "repository": "RoanH/osuSkinChecker",
+      "verification": "documented",
+      "curated": true,
+      "category": "rendering",
+      "evidence": [
+        {
+          "url": "https://github.com/RoanH/osuSkinChecker/blob/master/README.md",
+          "blob_sha": "0e5a7b88ccdfb33cf7d0acaf23c05863f82ad699"
+        }
+      ]
+    },
+    {
+      "id": "skin-mixer",
+      "repository": "rednir/OsuSkinMixer",
+      "verification": "documented",
+      "curated": true,
+      "category": "rendering",
+      "evidence": [
+        {
+          "url": "https://github.com/rednir/OsuSkinMixer/blob/master/README.md",
+          "blob_sha": "cd51841939fed18c7c8538783c96abe37aa0cabb"
+        }
+      ]
+    },
+    {
+      "id": "slider-py",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "parsing",
+      "evidence": [
+        {
+          "url": "https://pypi.org/project/slider/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "spectator-server",
+      "repository": "ppy/osu-server-spectator",
+      "verification": "documented",
+      "curated": true,
+      "category": "network",
+      "evidence": [
+        {
+          "url": "https://github.com/ppy/osu-server-spectator/blob/master/README.md",
+          "blob_sha": "69474c2adad44a5e9e0711bbae5b52476785e28e"
+        },
+        {
+          "url": "https://api.github.com/repos/ppy/osu-server-spectator",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "stamina-trainer",
+      "repository": "ojcastaneda/osu-stamina-trainer",
+      "verification": "documented",
+      "curated": true,
+      "category": "coaching",
+      "evidence": [
+        {
+          "url": "https://github.com/ojcastaneda/osu-stamina-trainer/blob/main/README.md",
+          "blob_sha": "f5db1128d7056702d80bf6c3896be14ad44e2744"
+        }
+      ]
+    },
+    {
+      "id": "storybrew",
+      "repository": "Damnae/storybrew",
+      "verification": "documented",
+      "curated": true,
+      "category": "rendering",
+      "evidence": [
+        {
+          "url": "https://github.com/Damnae/storybrew/blob/master/README.md",
+          "blob_sha": "af379ceadb2b3b6e02ec952ebe868ccca12e3d05"
+        }
+      ]
+    },
+    {
+      "id": "strain-tapping",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "practice",
+      "evidence": [
+        {
+          "url": "https://osu.ppy.sh/community/forums/topics/2236045?start=unread",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "stream-detector",
+      "repository": "osufiles/OSU-STREAM-DETECTOR",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval",
+      "evidence": [
+        {
+          "url": "https://github.com/osufiles/OSU-STREAM-DETECTOR/blob/master/README.md",
+          "blob_sha": "4ca326562621c2d9fce1684e53db72240e4ca19e"
+        }
+      ]
+    },
+    {
+      "id": "streamcompanion",
+      "repository": "Piotrekol/StreamCompanion",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/Piotrekol/StreamCompanion/blob/master/README.md",
+          "blob_sha": "5bc7a1ac09e15747fcdeaa2efcfc0b8e84af4074"
+        }
+      ]
+    },
+    {
+      "id": "tabletvit",
+      "repository": null,
+      "verification": "documented",
+      "curated": false,
+      "category": "input",
+      "evidence": [
+        {
+          "url": "https://files.shav.it/osu/tablet/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "tachyon-paper",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://scholar.its.ac.id/en/publications/tachyon-multiplatform-rhythm-game-with-automatic-beatmap-generati/",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "taikonation",
+      "repository": "emily-halina/TaikoNationV1",
+      "verification": "documented",
+      "curated": false,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://github.com/emily-halina/TaikoNationV1/blob/main/README.md",
+          "blob_sha": "aaf95f610b43bf53ef610c82585b8b277781d03b"
+        }
+      ]
+    },
+    {
+      "id": "tapweave",
+      "repository": "Martin-Karsten/tapweave",
+      "verification": "documented",
+      "curated": true,
+      "category": "engines",
+      "evidence": [
+        {
+          "url": "https://github.com/Martin-Karsten/tapweave/blob/main/README.md",
+          "blob_sha": "04dea8bd2001d7aa251b68a890de34e9faebc3d9"
+        },
+        {
+          "url": "https://api.github.com/repos/Martin-Karsten/tapweave",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "tapweave-reference",
+      "repository": "Martin-Karsten/tapweave",
+      "verification": "documented",
+      "curated": true,
+      "category": "testing",
+      "evidence": [
+        {
+          "url": "https://github.com/Martin-Karsten/tapweave/blob/main/engine/reference-host/README.md",
+          "blob_sha": "a9dbedf79bdbdceaf1cf04b584a2dc70b8dd0dcd"
+        }
+      ]
+    },
+    {
+      "id": "tapweave-status",
+      "repository": "Martin-Karsten/tapweave",
+      "verification": "documented",
+      "curated": true,
+      "category": "testing",
+      "evidence": [
+        {
+          "url": "https://github.com/Martin-Karsten/tapweave/blob/main/docs/status.md",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/Martin-Karsten/tapweave/blob/main/docs/status.md",
+          "blob_sha": "5d7e88af9a9c0985ea4bcb017a81b8af902e1771"
+        }
+      ]
+    },
+    {
+      "id": "tempora",
+      "repository": "teamkongehund/Tempora",
+      "verification": "documented",
+      "curated": true,
+      "category": "audio",
+      "evidence": [
+        {
+          "url": "https://github.com/teamkongehund/Tempora/blob/master/README.md",
+          "blob_sha": "5f60ef61553211d9f25dbbf4437d48079b54c240"
+        }
+      ]
+    },
+    {
+      "id": "timing-analyzer",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "audio",
+      "evidence": [
+        {
+          "url": "https://osu.ppy.sh/users/126198",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "tiramisu",
+      "repository": null,
+      "verification": "discovered",
+      "curated": false,
+      "category": "practice",
+      "evidence": [
+        {
+          "url": "https://osu.ppy.sh/community/forums/2",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "tosu",
+      "repository": "tosuapp/tosu",
+      "verification": "documented",
+      "curated": true,
+      "category": "streaming",
+      "evidence": [
+        {
+          "url": "https://github.com/tosuapp/tosu/blob/master/README.md",
+          "blob_sha": "f7582a4b1c97de25a689f6ee453793a558f04d24"
+        }
+      ]
+    },
+    {
+      "id": "tournament-tracker",
+      "repository": "Hiviexd/tournament-tracker",
+      "verification": "documented",
+      "curated": true,
+      "category": "tournament",
+      "evidence": [
+        {
+          "url": "https://github.com/Hiviexd/tournament-tracker/blob/main/README.md",
+          "blob_sha": "279cd1f70604eae386ffad2313b93f2d584a4203"
+        }
+      ]
+    },
+    {
+      "id": "ts-catch-stable",
+      "repository": "kionell/osu-catch-stable",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/kionell/osu-catch-stable/blob/master/README.md",
+          "blob_sha": "c50368378934b4f1e6e60371467fc4c13837a6fa"
+        },
+        {
+          "url": "https://api.github.com/repos/kionell/osu-catch-stable",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "ts-mania-stable",
+      "repository": "kionell/osu-mania-stable",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/kionell/osu-mania-stable/blob/master/README.md",
+          "blob_sha": "6f10e0f817d5492b273c717978e45c731100f1bf"
+        },
+        {
+          "url": "https://api.github.com/repos/kionell/osu-mania-stable",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "ts-standard-stable",
+      "repository": "kionell/osu-standard-stable",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/kionell/osu-standard-stable/blob/master/README.md",
+          "blob_sha": "ea31483c5de2faa15d1d89a0ba42d862649b0e19"
+        },
+        {
+          "url": "https://api.github.com/repos/kionell/osu-standard-stable",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "ts-taiko-stable",
+      "repository": "kionell/osu-taiko-stable",
+      "verification": "documented",
+      "curated": true,
+      "category": "difficulty",
+      "evidence": [
+        {
+          "url": "https://github.com/kionell/osu-taiko-stable/blob/master/README.md",
+          "blob_sha": "498207a956d7fec5518bf66789768871f8afd307"
+        },
+        {
+          "url": "https://api.github.com/repos/kionell/osu-taiko-stable",
+          "blob_sha": null
+        },
+        {
+          "url": "https://github.com/search?q=osu+lazer+ruleset&type=repositories",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "ultimate-analyzer",
+      "repository": "abraker95/ultimate_osu_analyzer",
+      "verification": "documented",
+      "curated": true,
+      "category": "replay",
+      "evidence": [
+        {
+          "url": "https://github.com/abraker95/ultimate_osu_analyzer/blob/master/README.md",
+          "blob_sha": "d8570d369f3db87435d4f6e65b99507358d84e37"
+        },
+        {
+          "url": "https://osu.ppy.sh/community/forums/topics/984307",
+          "blob_sha": null
+        }
+      ]
+    },
+    {
+      "id": "unpredictability",
+      "repository": "Setsukou727/osu-beatmap-unpredictability",
+      "verification": "documented",
+      "curated": true,
+      "category": "retrieval",
+      "evidence": [
+        {
+          "url": "https://github.com/Setsukou727/osu-beatmap-unpredictability/blob/main/README.md",
+          "blob_sha": "9ada2f203b1c300d8f2bcf8b34add330695ee1b6"
+        }
+      ]
+    },
+    {
+      "id": "waterloo-input",
+      "repository": null,
+      "verification": "documented",
+      "curated": true,
+      "category": "research",
+      "evidence": [
+        {
+          "url": "https://uwspace.uwaterloo.ca/items/b711c41b-82e6-4c04-8547-484c9d7be67c",
+          "blob_sha": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh-33327ca46e422eb1367d",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "305634395",
+  "path": "ppy/osu-server-spectator",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-bedc56f23e4c2a49366e889e"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-bedc56f23e4c2a49366e889e"
+    },
+    "pushed_at": {
+      "value": "2026-12-03T03:32:08Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-bedc56f23e4c2a49366e889e"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-bedc56f23e4c2a49366e889e"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-bedc56f23e4c2a49366e889e"
+    },
+    "stars": {
+      "value": 84,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-bedc56f23e4c2a49366e889e"
+    },
+    "forks": {
+      "value": 33,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-bedc56f23e4c2a49366e889e"
+    },
+    "created_at": {
+      "value": "2020-10-20T08:04:23Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-bedc56f23e4c2a49366e889e"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/ppy/osu-server-spectator",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

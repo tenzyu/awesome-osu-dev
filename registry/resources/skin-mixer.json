@@ -1,0 +1,46 @@
+{
+  "id": "skin-mixer",
+  "name": "OsuSkinMixer",
+  "url": "https://github.com/rednir/OsuSkinMixer",
+  "category": "rendering",
+  "kind": "project",
+  "description": "Mixes individual skin elements and sounds through a graphical editor",
+  "tags": [
+    "asset-editing",
+    "hitsounds",
+    "skin"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Check the release-specific platform support and asset rights.",
+  "origins": [
+    "directory:circlepeople",
+    "directory:osucord",
+    "directory:osucord-web"
+  ],
+  "repository_id": "gh-d4a56283af02c5cb1059",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-35301e40af97aafeb7d31ef0"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

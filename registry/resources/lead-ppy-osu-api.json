@@ -1,0 +1,48 @@
+{
+  "id": "lead-ppy-osu-api",
+  "name": "osu! API v1",
+  "url": "https://github.com/ppy/osu-api",
+  "category": "official",
+  "kind": "project",
+  "description": "Legacy osu! public API repository and wiki",
+  "tags": [
+    "api-v1",
+    "documentation"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Legacy v1; check current API terms",
+  "origins": [
+    "directory:circlepeople",
+    "directory:cl8n",
+    "directory:tournaments",
+    "round:v2"
+  ],
+  "repository_id": "gh-43b0bd26c1ecd34f0a02",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-20f6fc437960fc6fbac2d85e",
+    "ev-889ebe314bf06e6ec87c1816",
+    "ev-a38aad6d878c2fe624a71e81",
+    "ev-60c5ae4912d26ea4ec9f87a0"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

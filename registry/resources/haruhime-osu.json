@@ -1,0 +1,46 @@
+{
+  "id": "haruhime-osu",
+  "name": "@haruhimemoe/osu",
+  "url": "https://github.com/haruhimemoe/osu",
+  "category": "sdk",
+  "kind": "library",
+  "description": "TypeScript schemas, API client, replay header decoder and tournament bracket helpers",
+  "tags": [
+    "api",
+    "replay-header",
+    "tournament",
+    "typescript",
+    "zod"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Replay header parser skips LZMA frame data.",
+  "origins": [
+    "web-search:api-and-replay"
+  ],
+  "repository_id": "gh-a700a86bd4bf1920553a",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-6163ac7c19bf6910892db8ab"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

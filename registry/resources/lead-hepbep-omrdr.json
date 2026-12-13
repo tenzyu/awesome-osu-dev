@@ -1,0 +1,44 @@
+{
+  "id": "lead-hepbep-omrdr",
+  "name": "omrdr",
+  "url": "https://github.com/hepbep/omrdr",
+  "category": "streaming",
+  "kind": "project",
+  "description": "Local mania replay-to-video application with configurable scroll speed and judgement overlays",
+  "tags": [
+    "rendering",
+    "replay",
+    "video"
+  ],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Automatic map acquisition mentioned by author; use only authorized local data; current compatibility untested",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-6fd83d47852c0091440b",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-2a71cadda1c87c163975ccc0",
+    "ev-2ff93499aac3fd0660f2f105"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

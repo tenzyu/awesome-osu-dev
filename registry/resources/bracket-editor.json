@@ -1,0 +1,51 @@
+{
+  "id": "bracket-editor",
+  "name": "bracket.json generator",
+  "url": "https://github.com/rrailgun/bracket.json-generator",
+  "category": "tournament",
+  "kind": "project",
+  "description": "Generates and updates the lazer tournament client's bracket configuration",
+  "tags": [
+    "bracket",
+    "cli",
+    "tournament"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "builds-on",
+      "target": "qualifier-brackets"
+    }
+  ],
+  "limitations": "Runtime behavior, current compatibility and reuse terms not independently tested.",
+  "origins": [
+    "citation:qualifier-brackets",
+    "directory:awesome-tournaments-web",
+    "directory:tournaments"
+  ],
+  "repository_id": "gh-2c8c33878731cf461c1b",
+  "legacy_clients": [
+    "lazer",
+    "tourney"
+  ],
+  "evidence_ids": [
+    "ev-9d710b06cf43a60364aa8d89"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,48 @@
+{
+  "id": "osubert-weights",
+  "name": "osuBERT-v7-mask weights",
+  "url": "https://huggingface.co/khangaroo/osuBERT-v7-mask",
+  "category": "ml",
+  "kind": "model-weights",
+  "description": "Discovery lead: pretrained checkpoint linked by the project README",
+  "tags": [
+    "embedding",
+    "weights"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": "osubert",
+  "relations": [
+    {
+      "type": "produced-by",
+      "target": "osubert"
+    }
+  ],
+  "limitations": "Model card retrieval failed; files, terms and downstream rights unverified. Code license does not establish weight rights. Direct card retrieval retried in round v2 and failed.",
+  "origins": [
+    "component:osubert",
+    "model-traversal"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-ed17537696c0b6996ca5fdb6"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

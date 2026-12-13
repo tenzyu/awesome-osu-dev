@@ -1,0 +1,65 @@
+{
+  "id": "gh-d9ee0d1c8cdb84369f42",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1028163186",
+  "path": "khang06/osuBERT",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-505c470a9712858bd2ae70ad"
+    },
+    "pushed_at": {
+      "value": "2025-11-27T02:46:48Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-505c470a9712858bd2ae70ad"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-505c470a9712858bd2ae70ad"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-505c470a9712858bd2ae70ad"
+    },
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-505c470a9712858bd2ae70ad"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-505c470a9712858bd2ae70ad"
+    },
+    "created_at": {
+      "value": "2025-07-29T06:02:00Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-505c470a9712858bd2ae70ad"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/khang06/osuBERT",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

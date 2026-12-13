@@ -1,0 +1,48 @@
+{
+  "id": "mapping-tools-nuget",
+  "name": "MappingTools.Core (NuGet)",
+  "url": "https://www.nuget.org/packages/MappingTools.Core/",
+  "category": "sdk",
+  "kind": "package",
+  "description": "Mapping Tools Core published NuGet package targeting .NET 8 with audio utility dependencies",
+  "tags": [
+    "dotnet",
+    "mapping",
+    "nuget"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": "mapping-tools-core",
+  "relations": [
+    {
+      "type": "package-of",
+      "target": "mapping-tools-core"
+    }
+  ],
+  "limitations": "Retrieved package page shows 0.6.4 (2025-07-15); not a guarantee that this is current.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-c44f4a44ffb3774f70ff5a9f"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lead-shikkesorasim-anti-mindblock",
+  "name": "anti-mindblock",
+  "url": "https://github.com/shikkesorasim/anti-mindblock",
+  "category": "practice",
+  "kind": "project",
+  "description": "Discovery lead: Display rotation workaround; efficacy and fairness not validated",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Directory link only; not a recommendation or verified feature claim.",
+  "origins": [
+    "directory:osucord"
+  ],
+  "repository_id": "gh-495cdf71007177670f4e",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-0866e19249c8fe264637e3fc"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

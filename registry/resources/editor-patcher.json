@@ -1,0 +1,53 @@
+{
+  "id": "editor-patcher",
+  "name": "LegacyEditorBeatmapPatcher",
+  "url": "https://github.com/ppy/osu/blob/master/osu.Game/Screens/Edit/LegacyEditorBeatmapPatcher.cs",
+  "category": "mapping",
+  "kind": "component",
+  "description": "Official patcher applying differences between serialized legacy beatmap states to editor state",
+  "tags": [
+    "diff",
+    "mapping",
+    "patch",
+    "serialization"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "source-verified",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": "osu",
+  "relations": [
+    {
+      "type": "component-of",
+      "target": "osu"
+    }
+  ],
+  "limitations": "Internal implementation; do not assume stable external plugin contract.",
+  "origins": [
+    "component:osu",
+    "directory:circlepeople",
+    "directory:cl8n",
+    "directory:osucord",
+    "seed:editor_patch"
+  ],
+  "repository_id": "gh-f0b82bf4e3c3d68a386b",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-3e51a9a642069a8fb03d5a9c"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

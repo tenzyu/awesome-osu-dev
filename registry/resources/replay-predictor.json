@@ -1,0 +1,44 @@
+{
+  "id": "replay-predictor",
+  "name": "osu-replay-analysis",
+  "url": "https://github.com/toroktomi/osu-replay-analysis",
+  "category": "coaching",
+  "kind": "research-code",
+  "description": "Note-level replay simulation for player weakness estimation and unplayed-map accuracy prediction",
+  "tags": [
+    "prediction",
+    "python",
+    "replay-analysis",
+    "skill-estimation"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author-reported aggregate and prediction metrics; no independent replication.",
+  "origins": [
+    "seed:predictor"
+  ],
+  "repository_id": "gh-df5f22c478b477a487a6",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-7bf5e630dc06c82f312fe10d"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,115 @@
+{
+  "id": "gh-resource-825a758b8d289d2c",
+  "name": "osu-song-manager",
+  "url": "https://github.com/useruuuu925/osu-song-manager",
+  "category": "storage",
+  "kind": "project",
+  "description": "Cross-format library management and duplicate detection",
+  "tags": [
+    "rust",
+    "library",
+    "realm"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Documented features only; version and runtime behavior not independently tested.",
+  "origins": [
+    "round:release-initial"
+  ],
+  "repository_id": "gh-825a758b8d289d2c8f02",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-5e9a1cd65b919c1c7f2eb7a8"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-73d946264a95e81dba8b66f4",
+      "capability": "storage.export",
+      "scope": {
+        "target": "stable",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-5e9a1cd65b919c1c7f2eb7a8"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documented features only; version and runtime behavior not independently tested."
+      ]
+    },
+    {
+      "id": "as-4efce22e62817fa987500946",
+      "capability": "storage.export",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-5e9a1cd65b919c1c7f2eb7a8"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documented features only; version and runtime behavior not independently tested."
+      ]
+    }
+  ]
+}

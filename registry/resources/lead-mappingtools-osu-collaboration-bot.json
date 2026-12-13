@@ -1,0 +1,50 @@
+{
+  "id": "lead-mappingtools-osu-collaboration-bot",
+  "name": "osu-collaboration-bot",
+  "url": "https://github.com/mappingtools/osu-collaboration-bot",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Discord mapping collaboration bot that assigns beatmap sections and merges submitted parts",
+  "tags": [
+    "collaboration",
+    "mapping",
+    "merge"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "depends-on",
+      "target": "mapping-tools-core"
+    }
+  ],
+  "limitations": "Requires Discord and PostgreSQL; review merge semantics",
+  "origins": [
+    "directory:circlepeople",
+    "round:v2"
+  ],
+  "repository_id": "gh-24e2508a7963867ea91b",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-55414e01842abb5873766367",
+    "ev-0fcf86feed29863153967533"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

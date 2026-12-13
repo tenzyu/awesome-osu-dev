@@ -1,0 +1,43 @@
+{
+  "id": "lead-game4all-gamebosu",
+  "name": "gamebosu",
+  "url": "https://github.com/Game4all/gamebosu",
+  "category": "rulesets",
+  "kind": "research-code",
+  "description": "Proof of concept embedding a playable Game Boy within lazer to demonstrate framework capabilities",
+  "tags": [
+    "custom-ruleset",
+    "framework"
+  ],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Not a competitive ruleset; offline test environment only",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-d139e1d7db0f98c2a577",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-d1e0f73a570ac96b795228a8",
+    "ev-acba5d468d210ab0ccf1e474"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

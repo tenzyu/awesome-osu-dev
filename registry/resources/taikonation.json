@@ -1,0 +1,43 @@
+{
+  "id": "taikonation",
+  "name": "TaikoNation V1",
+  "url": "https://github.com/emily-halina/TaikoNationV1",
+  "category": "research",
+  "kind": "research-code",
+  "description": "Taiko chart-generation research code, identified in the MIREX task bibliography",
+  "tags": [
+    "generation",
+    "paper",
+    "taiko"
+  ],
+  "rulesets": [
+    "taiko"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Sparse README; research reference, not installation-ready endorsement.",
+  "origins": [
+    "citation:mirex-chart"
+  ],
+  "repository_id": "gh-f5319a75c47e399dbc2c",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-8150fb73ecbfee1af07567d7"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

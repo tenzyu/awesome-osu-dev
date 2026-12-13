@@ -1,0 +1,51 @@
+{
+  "id": "o2lazer-audio",
+  "name": "O2Lazer audio sync diagnostics",
+  "url": "https://github.com/sumiyuki727/O2Lazer/blob/master/docs/audio-sync-diagnostics.md",
+  "category": "latency",
+  "kind": "component",
+  "description": "Opt-in diagnostic instrumentation linking judgement, audio track and monotonic clocks across threads with bounded overhead",
+  "tags": [
+    "audio",
+    "clock",
+    "custom-ruleset",
+    "diagnostics",
+    "telemetry"
+  ],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": "o2lazer",
+  "relations": [
+    {
+      "type": "component-of",
+      "target": "o2lazer"
+    }
+  ],
+  "limitations": "Historical source reference only; author ended maintenance and cautions against account-connected use; no physical audio measurement.",
+  "origins": [
+    "component:o2lazer",
+    "seed:o2sync"
+  ],
+  "repository_id": "gh-78301ebb3eb9e301c9d2",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-90cf6253bac1aa0320bc7c69"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

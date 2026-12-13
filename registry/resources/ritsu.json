@@ -1,0 +1,43 @@
+{
+  "id": "ritsu",
+  "name": "Ritsu",
+  "url": "https://github.com/Azuuryy/ritsu",
+  "category": "engines",
+  "kind": "project",
+  "description": "Standalone local lazer-derived training client with local profiles and progress",
+  "tags": [
+    "alternative-client",
+    "local-practice"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Catalog reference only; no official account or ranked play integration recommended",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-739ee83d035e892eccb7",
+  "legacy_clients": [
+    "alternative"
+  ],
+  "evidence_ids": [
+    "ev-06da7f0c7a6cef63770689af",
+    "ev-6fa8d515b0133df92aa5384c"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "openldat",
+  "name": "OpenLDAT paper",
+  "url": "https://sid.onlinelibrary.wiley.com/doi/full/10.1002/jsid.1104",
+  "category": "research",
+  "kind": "research-code",
+  "description": "Physical end-to-end latency measurement",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Not direct internal osu layer attribution Historical lead only; primary source not revalidated in this pass.",
+  "origins": [
+    "seed:openldat"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-290cd78cb6de4e65f127e8bd"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mania-skill-analyzer",
+  "name": "osu!mania Skill Analyzer",
+  "url": "https://github.com/Ruikosan/osu-mania-skill-analyzer",
+  "category": "coaching",
+  "kind": "project",
+  "description": "Japanese and English replay analysis for per-finger errors, LN, jack and density skill profiles",
+  "tags": [
+    "mania",
+    "replay-analysis",
+    "skill-estimation"
+  ],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Analyzer miss is estimated, not guaranteed to match official counts.",
+  "origins": [
+    "web-search:Japanese"
+  ],
+  "repository_id": "gh-68b42c2e34fcc2454c2f",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-410441aa46ae4735a7a5b0fb"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

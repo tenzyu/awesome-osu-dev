@@ -1,0 +1,47 @@
+{
+  "id": "lead-nellokudo-osu-winello",
+  "name": "osu-winello",
+  "url": "https://github.com/nellokudo/osu-winello",
+  "category": "latency",
+  "kind": "project",
+  "description": "Linux installer for osu!stable using patched wine-osu with optimization documentation",
+  "tags": [
+    "latency",
+    "linux",
+    "wine"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Stable rather than lazer; check individual optimizations before use",
+  "origins": [
+    "directory:circlepeople",
+    "directory:osucord",
+    "round:v2"
+  ],
+  "repository_id": "gh-bc56c82155c71bb61469",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-027e31637186af6bcdca5e0d",
+    "ev-b0d144de265ae68e88d60aa9",
+    "ev-6636273146dcdf641699c484"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

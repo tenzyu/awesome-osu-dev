@@ -1,0 +1,45 @@
+{
+  "id": "lead-olibomby-image-to-anchors",
+  "name": "Image to Anchors",
+  "url": "https://github.com/olibomby/image-to-anchors",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Transforms raster images or image sequences into slider anchor text for the osu! editor",
+  "tags": [
+    "image",
+    "python",
+    "slider-geometry"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Output geometry and practical slider constraints require review",
+  "origins": [
+    "directory:circlepeople",
+    "round:v2"
+  ],
+  "repository_id": "gh-4f89fc5dcf0cfc024545",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-b34edef0d0be85aaa18debd7",
+    "ev-9f92ad8d9c1fdeaca597450d"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,91 @@
+{
+  "id": "tapweave-reference",
+  "name": "Tapweave Reference Host",
+  "url": "https://github.com/Martin-Karsten/tapweave/blob/main/engine/reference-host/README.md",
+  "category": "testing",
+  "kind": "component",
+  "description": "Pinned upstream source host for decoder, prepared geometry, controlled frame schedules, gameplay and semantic differential testing",
+  "tags": [
+    "clock",
+    "differential-testing",
+    "golden-fixture",
+    "headless",
+    "judgement",
+    "reference-engine"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": "tapweave",
+  "relations": [
+    {
+      "type": "component-of",
+      "target": "tapweave"
+    }
+  ],
+  "limitations": "Controlled schedules and documented scopes are not full gameplay or physical-latency equivalence. Reference execution conditions and version compatibility require independent review.",
+  "origins": [
+    "component:tapweave",
+    "seed:tapweave_ref"
+  ],
+  "repository_id": "gh-72bd18b6271e252821d0",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-163b56f518d6722a1b5edddf"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-d61105d84cf25c66749cc4b2",
+      "capability": "replay.evaluate",
+      "scope": {
+        "target": "lazer",
+        "facet": "semantic-reference",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "exact",
+          "value": "2026.804.2",
+          "scheme": "literal"
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Unmodded reference sessions, pinned source",
+          "Not all-version parity"
+        ]
+      },
+      "outcome": "partial",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-163b56f518d6722a1b5edddf"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Controlled schedules and documented scopes are not full gameplay or physical-latency equivalence. Reference execution conditions and version compatibility require independent review."
+      ]
+    }
+  ]
+}

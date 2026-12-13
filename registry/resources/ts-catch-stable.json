@@ -1,0 +1,51 @@
+{
+  "id": "ts-catch-stable",
+  "name": "osu-catch-stable",
+  "url": "https://github.com/kionell/osu-catch-stable",
+  "category": "difficulty",
+  "kind": "library",
+  "description": "TypeScript port of catch conversion, mod application and difficulty/performance calculations based on lazer source",
+  "tags": [
+    "difficulty",
+    "mod-handling",
+    "pp",
+    "typescript"
+  ],
+  "rulesets": [
+    "catch"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "builds-on",
+      "target": "osu-classes"
+    }
+  ],
+  "limitations": "README claims precision; pinned upstream parity and compatibility with current PP reworks not independently checked.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-cfe086d0b6c042547bdf",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-197001c3fa7ef98d49130e08",
+    "ev-69ed8c43cbbe1187100e9116",
+    "ev-06f227c29ece316e9d4e2317"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

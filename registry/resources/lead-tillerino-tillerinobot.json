@@ -1,0 +1,49 @@
+{
+  "id": "lead-tillerino-tillerinobot",
+  "name": "Tillerino",
+  "url": "https://github.com/tillerino/tillerinobot",
+  "category": "retrieval",
+  "kind": "project",
+  "description": "IRC frontend and backend components for ppaddict recommendation services",
+  "tags": [
+    "irc",
+    "pp",
+    "recommendation"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author notes experimental architecture; current recommendation behavior untested",
+  "origins": [
+    "directory:circlepeople",
+    "directory:cl8n",
+    "directory:osucord",
+    "round:v2"
+  ],
+  "repository_id": "gh-3802ba7b07846f5c4fae",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-70bee8f7af35251bb3effb73",
+    "ev-f30ec5d81350bd8973d97393",
+    "ev-8ada752ab137f2cea6d0a317",
+    "ev-3e61da3de905872acda8968f"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

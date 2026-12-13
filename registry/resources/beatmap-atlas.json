@@ -1,0 +1,44 @@
+{
+  "id": "beatmap-atlas",
+  "name": "osu! Beatmap Atlas",
+  "url": "https://osu-atlas.ameo.dev/",
+  "category": "retrieval",
+  "kind": "project",
+  "description": "Interactive visualization of map embeddings derived from player top-play co-occurrence",
+  "tags": [
+    "embedding",
+    "similarity",
+    "visualization"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author links source code; implementation and current coverage not independently tested.",
+  "origins": [
+    "directory:osucord-web",
+    "web-search:primary-site"
+  ],
+  "repository_id": "gh-59f15eea0298f21e2015",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-3451af7ef5bf4e2f13444117"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

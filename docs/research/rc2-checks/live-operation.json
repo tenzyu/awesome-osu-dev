@@ -1,0 +1,21 @@
+{
+  "observed_at": "2026-12-13T10:12:19Z",
+  "discovery": {
+    "tasks": {
+      "pending": 11
+    },
+    "requests": 1,
+    "candidate_count": 94,
+    "checkpoint": "discovery/checkpoints/rolling-2a35cd82ab279a1906f7.json",
+    "coverage": "Search partitions only; global coverage unknown"
+  },
+  "refresh": {
+    "transient-failure": 1
+  },
+  "requests": {
+    "discovery": 1,
+    "refresh": 1
+  },
+  "successful_observations": 0,
+  "coverage": "Bounded windows; censored partitions and unresolved candidates are not coverage."
+}

@@ -1,0 +1,190 @@
+{
+  "id": "osr-rs",
+  "name": "osr-rs",
+  "url": "https://github.com/remeliah/osr-rs",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Rust reader and writer for stable and lazer replay files including compressed input, score and lifebar data",
+  "tags": [
+    "lzma",
+    "osr",
+    "replay",
+    "rust",
+    "serialization"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "source-verified",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Documentation only; version and runtime behavior not independently tested. Exported symbols checked; parsing correctness and support of edge cases not run.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-86470ea456e040d6692b",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-d7d42f6c3b5d7740b4b5df27",
+    "ev-8b641d3e11e2974b1543bbdc",
+    "ev-4d42a0328a95d87bbba51c34",
+    "ev-754c3a90e95c8457c20e60f9"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-410f93e7ed3111d285ee40db",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "stable",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d7d42f6c3b5d7740b4b5df27"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documentation only; version and runtime behavior not independently tested. Exported symbols checked; parsing correctness and support of edge cases not run."
+      ]
+    },
+    {
+      "id": "as-08d4a9b7a7e62bf94868a54e",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "lazer",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d7d42f6c3b5d7740b4b5df27"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documentation only; version and runtime behavior not independently tested. Exported symbols checked; parsing correctness and support of edge cases not run."
+      ]
+    },
+    {
+      "id": "as-bda9171f00452b4cc16a22dc",
+      "capability": "replay.encode",
+      "scope": {
+        "target": "stable",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d7d42f6c3b5d7740b4b5df27"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documentation only; version and runtime behavior not independently tested. Exported symbols checked; parsing correctness and support of edge cases not run."
+      ]
+    },
+    {
+      "id": "as-2846c8c8623d5fac8ef5b3e2",
+      "capability": "replay.encode",
+      "scope": {
+        "target": "lazer",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d7d42f6c3b5d7740b4b5df27"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documentation only; version and runtime behavior not independently tested. Exported symbols checked; parsing correctness and support of edge cases not run."
+      ]
+    }
+  ]
+}

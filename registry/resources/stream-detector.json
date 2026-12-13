@@ -1,0 +1,46 @@
+{
+  "id": "stream-detector",
+  "name": "OSU STREAM DETECTOR",
+  "url": "https://github.com/osufiles/OSU-STREAM-DETECTOR",
+  "category": "retrieval",
+  "kind": "project",
+  "description": "Local library search for stream maps using BPM constraints, also distributed as osustreams",
+  "tags": [
+    "bpm",
+    "pattern-search",
+    "python",
+    "stream"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "osustreams"
+  ],
+  "parent": null,
+  "relations": [],
+  "limitations": "Runtime behavior, current compatibility and reuse terms not independently tested.",
+  "origins": [
+    "seed:stream_detector"
+  ],
+  "repository_id": "gh-6d0eb7430313793be00e",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-55a4dbe0087a9f268fe56f65"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

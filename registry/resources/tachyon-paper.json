@@ -1,0 +1,44 @@
+{
+  "id": "tachyon-paper",
+  "name": "Tachyon (2020)",
+  "url": "https://doi.org/10.1109/CENIM51130.2020.9297913",
+  "category": "research",
+  "kind": "paper",
+  "description": "Research prototype using osu.Framework and BASS for automatic rhythm-game beatmap generation",
+  "tags": [
+    "audio",
+    "framework",
+    "generation",
+    "paper"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Publisher abstract and university record; independent reproduction not performed.",
+  "origins": [
+    "citation"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-cd2e36c1772d978591f550b5"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

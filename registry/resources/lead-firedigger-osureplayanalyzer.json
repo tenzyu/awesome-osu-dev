@@ -1,0 +1,45 @@
+{
+  "id": "lead-firedigger-osureplayanalyzer",
+  "name": "osuReplayAnalyzer (firedigger)",
+  "url": "https://github.com/firedigger/osureplayanalyzer",
+  "category": "replay",
+  "kind": "project",
+  "description": "Offline replay analysis for identifying suspicious statistical patterns",
+  "tags": [
+    "integrity",
+    "offline",
+    "replay"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Heuristic evidence is not proof of misconduct; historical engine",
+  "origins": [
+    "directory:cl8n",
+    "round:v2"
+  ],
+  "repository_id": "gh-2d519a306185c6644cd5",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-24bce543c3d3a3e896759664",
+    "ev-667523313b469dcb35603286"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

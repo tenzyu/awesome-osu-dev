@@ -1,0 +1,83 @@
+{
+  "id": "gh-0bbc743900a9d340b6cf",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1166491036",
+  "path": "veryCrunchy/aimmod",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+    },
+    "pushed_at": {
+      "value": "2026-11-16T04:50:48Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+    },
+    "stars": {
+      "value": 9,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+    },
+    "forks": {
+      "value": 3,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+    },
+    "created_at": {
+      "value": "2026-02-25T09:28:11Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "aimmod-latest",
+        "published_at": "2026-09-30T20:17:15Z"
+      },
+      "observed_at": "2026-12-13",
+      "receipt": "ev-26369f439fa28810993eaadf"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/veryCrunchy/aimmod",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/veryCrunchy/aimmod/releases/latest",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    }
+  }
+}

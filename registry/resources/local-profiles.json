@@ -1,0 +1,49 @@
+{
+  "id": "local-profiles",
+  "name": "osu-local-profiles",
+  "url": "https://github.com/jonathant09/osu-local-profiles",
+  "category": "coaching",
+  "kind": "project",
+  "description": "Offline score history with filtering and PP recalculation for local gameplay analysis",
+  "tags": [
+    "analytics",
+    "attempts",
+    "local-storage",
+    "pp"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "AGPL-3.0",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "osu local profiles"
+  ],
+  "parent": null,
+  "relations": [],
+  "limitations": "Runtime behavior, current compatibility and reuse terms not independently tested.",
+  "origins": [
+    "reddit:1wphvn7",
+    "seed:local_profiles"
+  ],
+  "repository_id": "gh-1a86b64ce6560a9a5075",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-34bf60b169fac86d089bf5ec",
+    "ev-0018e3cfd362a5510f90dd22"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,18 @@
+{
+  "browser": "144.0.7559.96",
+  "transport": "self-contained offline HTML on about:blank; Python loopback GET checked separately",
+  "checks": [
+    "initial 25 rows",
+    "CLI sort parity",
+    "confirmed 0 stars",
+    "Japanese query",
+    "scoped filter",
+    "evidence expansion",
+    "version negative",
+    "pagination round trip",
+    "no page errors",
+    "no external requests",
+    "mobile overflow"
+  ],
+  "passed": true
+}

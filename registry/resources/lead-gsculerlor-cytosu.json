@@ -1,0 +1,43 @@
+{
+  "id": "lead-gsculerlor-cytosu",
+  "name": "Cytosu",
+  "url": "https://github.com/GSculerlor/Cytosu",
+  "category": "rulesets",
+  "kind": "project",
+  "description": "Experimental custom gameplay ruleset with proof-of-concept prereleases",
+  "tags": [
+    "custom-ruleset",
+    "poc"
+  ],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author reports robustness and breaking-change limitations; offline reference only",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-eb672ddc44dcf346f4aa",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-0e27a3914f7763ebc29035c7",
+    "ev-a1931ec0548d3f66ee1dd3e3"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

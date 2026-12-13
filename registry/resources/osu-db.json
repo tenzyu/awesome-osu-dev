@@ -1,0 +1,45 @@
+{
+  "id": "osu-db",
+  "name": "osu-db",
+  "url": "https://docs.rs/osu-db/latest/osu_db/",
+  "category": "storage",
+  "kind": "library",
+  "description": "Rust parser and serializer for stable binary databases, collections, scores and replays",
+  "tags": [
+    "database",
+    "lzma",
+    "parser",
+    "replay",
+    "rust"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Documentation guarantees at least database version 20211103; not a lazer Realm parser.",
+  "origins": [
+    "registry"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-5985d8e6df18397978eed0f3"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

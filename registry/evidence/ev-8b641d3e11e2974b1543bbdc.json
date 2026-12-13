@@ -1,0 +1,11 @@
+{
+  "id": "ev-8b641d3e11e2974b1543bbdc",
+  "url": "https://github.com/remeliah/osr-rs/blob/main/src/lib.rs",
+  "claim": "lib.rs exports parse_replay, write_replay, compression functions, ReplayData and ScoreInfo",
+  "level": "source-verified",
+  "blob_sha": "fd59ea42fd6b357f540a051c9f6abf4ddcd2efd5",
+  "locator": "src/lib.rs lines 26-44",
+  "checked_at": "2026-12-13",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

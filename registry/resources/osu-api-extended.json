@@ -1,0 +1,42 @@
+{
+  "id": "osu-api-extended",
+  "name": "osu-api-extended",
+  "url": "https://github.com/cyperdark/osu-api-extended",
+  "category": "sdk",
+  "kind": "library",
+  "description": "TypeScript wrapper covering osu! API v1 and v2 endpoints",
+  "tags": [
+    "api",
+    "typescript"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Check current endpoint and authorization support.",
+  "origins": [
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-6940ca48b068ecf0f77a",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-e75f8c2b66b1fab629ffa647"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

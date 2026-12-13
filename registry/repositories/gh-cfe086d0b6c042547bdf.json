@@ -1,0 +1,71 @@
+{
+  "id": "gh-cfe086d0b6c042547bdf",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "420381301",
+  "path": "kionell/osu-catch-stable",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+    },
+    "pushed_at": {
+      "value": "2025-04-06T19:20:04Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+    },
+    "stars": {
+      "value": 5,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+    },
+    "forks": {
+      "value": 3,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+    },
+    "created_at": {
+      "value": "2021-10-23T10:29:30Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/kionell/osu-catch-stable",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

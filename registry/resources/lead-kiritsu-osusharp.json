@@ -1,0 +1,45 @@
+{
+  "id": "lead-kiritsu-osusharp",
+  "name": "OsuSharp",
+  "url": "https://github.com/kiritsu/osusharp",
+  "category": "sdk",
+  "kind": "project",
+  "description": "C# API wrapper distributed via NuGet with .NET 6 support documented",
+  "tags": [
+    "api-v2",
+    "dotnet",
+    "nuget"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Packages before 6.0.0 are v1-only; coverage not independently checked",
+  "origins": [
+    "directory:circlepeople",
+    "round:v2"
+  ],
+  "repository_id": "gh-d2f6deef73c59749a13c",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-c7c8a179ffc2ee6aedc19fd2",
+    "ev-e560bbbd6621c4f973dfd5ec"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

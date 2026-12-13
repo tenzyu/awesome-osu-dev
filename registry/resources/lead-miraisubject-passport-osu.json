@@ -1,0 +1,46 @@
+{
+  "id": "lead-miraisubject-passport-osu",
+  "name": "passport-osu",
+  "url": "https://github.com/miraisubject/passport-osu",
+  "category": "sdk",
+  "kind": "project",
+  "description": "Passport OAuth 2.0 authentication strategy for osu!",
+  "tags": [
+    "historical",
+    "javascript",
+    "oauth2"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "discontinued",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author declares abandonment and points to Arctic",
+  "origins": [
+    "directory:tournaments",
+    "round:v2"
+  ],
+  "repository_id": "gh-d75a07e00f86a3caf80d",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-fc871df4d332477f9d4e8fb7",
+    "ev-78316fb8b582e77e95aa989e",
+    "ev-15b33683aba0c8e41b88fc76"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

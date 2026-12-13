@@ -1,0 +1,2055 @@
+{
+  "snapshot_id": "71d58404028d3fd9c72bb9ab0a6146c902c774d00ed5d8c14ad3214a7c54e904",
+  "model": "current ChatGPT interactive session (non-blind; author of development suite)",
+  "formal_verified": false,
+  "trials": [
+    {
+      "case_id": "q01",
+      "question": "Rust library to read and write lazer replay files",
+      "condition": "query-engine",
+      "plan": {
+        "text": "rust replay parser writer",
+        "capabilities": [
+          "replay.decode"
+        ],
+        "filters": {
+          "language": [
+            "Rust"
+          ],
+          "compatibility": {
+            "target": "lazer",
+            "facet": "file-read"
+          }
+        },
+        "unknown_policy": "separate",
+        "limit": 5
+      },
+      "retrieved_ids": [
+        "osr-rs",
+        "lead-sailorsnow-osu-beatmap-parser",
+        "lars-osu-replay-parser",
+        "nerdfleury-osu-parser",
+        "sailor-osr-parser"
+      ],
+      "trace": {
+        "snapshot_id": "71d58404028d3fd9c72bb9ab0a6146c902c774d00ed5d8c14ad3214a7c54e904",
+        "status": "ok",
+        "notice": "No match in this snapshot is not proof that no implementation exists. Positive compatibility is scoped to assertions; legacy client labels are hints.",
+        "query": {
+          "text": "rust replay parser writer",
+          "capabilities": [
+            "replay.decode"
+          ],
+          "filters": {
+            "language": [
+              "Rust"
+            ],
+            "compatibility": {
+              "target": "lazer",
+              "facet": "file-read"
+            }
+          },
+          "unknown_policy": "separate",
+          "limit": 5,
+          "allow_partial": true,
+          "sort": "relevance",
+          "group_by": "resource"
+        },
+        "expanded_capabilities": [],
+        "confirmed_count": 1,
+        "possible_count": 56,
+        "total": 57,
+        "ordered_ids": [
+          "osr-rs",
+          "lead-sailorsnow-osu-beatmap-parser",
+          "lars-osu-replay-parser",
+          "nerdfleury-osu-parser",
+          "sailor-osr-parser"
+        ],
+        "matches": [
+          {
+            "resource_id": "osr-rs",
+            "name": "osr-rs",
+            "url": "https://github.com/remeliah/osr-rs",
+            "repository": "remeliah/osr-rs",
+            "repository_id": "gh-86470ea456e040d6692b",
+            "description": "Rust reader and writer for stable and lazer replay files including compressed input, score and lifebar data",
+            "category": "parsing",
+            "kind": "library",
+            "verification": "source-verified",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 14.664102680203582,
+            "match_state": "yes",
+            "matched_terms": [
+              "rust",
+              "replay",
+              "parser",
+              "writer"
+            ],
+            "matching_assertions": [
+              {
+                "id": "as-08d4a9b7a7e62bf94868a54e",
+                "capability": "replay.decode",
+                "scope": {
+                  "target": "lazer",
+                  "facet": "file-read",
+                  "subject_version": {
+                    "kind": "unspecified",
+                    "value": null,
+                    "scheme": null
+                  },
+                  "target_version": {
+                    "kind": "unspecified",
+                    "value": null,
+                    "scheme": null
+                  },
+                  "rulesets": [
+                    "unknown"
+                  ],
+                  "platforms": [
+                    "unknown"
+                  ],
+                  "constraints": []
+                },
+                "outcome": "supported",
+                "verification": "documented",
+                "evidence_ids": [
+                  "ev-d7d42f6c3b5d7740b4b5df27"
+                ],
+                "last_verified": "2026-12-13",
+                "disposition": "current",
+                "limitations": [
+                  "Documentation only; version and runtime behavior not independently tested. Exported symbols checked; parsing correctness and support of edge cases not run."
+                ]
+              }
+            ],
+            "near_scope_assertions": [],
+            "missing_constraints": [],
+            "evidence": [
+              {
+                "id": "ev-d7d42f6c3b5d7740b4b5df27",
+                "url": "https://github.com/remeliah/osr-rs/blob/main/README.md",
+                "claim": "Rust reader and writer for stable and lazer replay files including compressed input, score and lifebar data",
+                "level": "documented",
+                "blob_sha": "8da04b040264af00c334465cd62719ebd2017d2d",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              },
+              {
+                "id": "ev-8b641d3e11e2974b1543bbdc",
+                "url": "https://github.com/remeliah/osr-rs/blob/main/src/lib.rs",
+                "claim": "lib.rs exports parse_replay, write_replay, compression functions, ReplayData and ScoreInfo",
+                "level": "source-verified",
+                "blob_sha": "fd59ea42fd6b357f540a051c9f6abf4ddcd2efd5",
+                "locator": "src/lib.rs lines 26-44",
+                "checked_at": "2026-12-13",
+                "source_type": "source-code",
+                "access": "retrieved"
+              },
+              {
+                "id": "ev-4d42a0328a95d87bbba51c34",
+                "url": "https://api.github.com/repos/remeliah/osr-rs",
+                "claim": "GitHub metadata: archived=False, detected SPDX=MIT, pushed_at=2026-07-16, language=Rust.",
+                "level": "documented",
+                "blob_sha": null,
+                "locator": null,
+                "checked_at": "2026-12-13",
+                "source_type": "repository-metadata",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Documentation only; version and runtime behavior not independently tested. Exported symbols checked; parsing correctness and support of edge cases not run.",
+            "stars": {
+              "state": "fresh",
+              "value": 0,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/remeliah/osr-rs",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2026-07-16T13:59:25Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/remeliah/osr-rs",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "osr-rs"
+            ]
+          }
+        ],
+        "possible": [
+          {
+            "resource_id": "lead-sailorsnow-osu-beatmap-parser",
+            "name": "osu-beatmap-parser (SailorSnoW)",
+            "url": "https://github.com/SailorSnoW/osu-beatmap-parser",
+            "repository": "SailorSnoW/osu-beatmap-parser",
+            "repository_id": "gh-353ea25da1e0e0fbd3b6",
+            "description": "Rust beatmap reader and writer with documented BeatmapLevel manipulation API",
+            "category": "parsing",
+            "kind": "library",
+            "verification": "documented",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 12.710557262686628,
+            "match_state": "unknown",
+            "matched_terms": [
+              "rust",
+              "parser",
+              "writer"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [
+              "replay.decode: unknown",
+              "unverified replay.decode scope"
+            ],
+            "evidence": [
+              {
+                "id": "ev-857bb34160e1b1ef7e1187cf",
+                "url": "https://github.com/SailorSnoW/osu-beatmap-parser/blob/master/README.md",
+                "claim": "Rust beatmap reader and writer with documented BeatmapLevel manipulation API",
+                "level": "documented",
+                "blob_sha": "d5a94502e8324017f23f668f1440268d8d63ce11",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              },
+              {
+                "id": "ev-444c020377af601adadf4188",
+                "url": "https://api.github.com/repos/SailorSnoW/osu-beatmap-parser",
+                "claim": "GitHub repository metadata: archived=false, detected SPDX=unknown, pushed_at=2023-11-18; language=Rust",
+                "level": "documented",
+                "blob_sha": null,
+                "locator": null,
+                "checked_at": "2026-12-13",
+                "source_type": "repository-metadata",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Source and current format coverage not independently tested",
+            "stars": {
+              "state": "unknown",
+              "value": null,
+              "last_attempt": null
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2023-11-18",
+              "observed_at": "2026-12-13",
+              "last_attempt": null
+            },
+            "group_members": [
+              "lead-sailorsnow-osu-beatmap-parser"
+            ]
+          },
+          {
+            "resource_id": "lars-osu-replay-parser",
+            "name": "osu_replay_parser",
+            "url": "https://github.com/LarsBollmann/osu_replay_parser",
+            "repository": "LarsBollmann/osu_replay_parser",
+            "repository_id": "gh-96d5dae9c7b476d893f5",
+            "description": "Pure Rust replay parser with a byte-buffer API and no declared system dependencies",
+            "category": "parsing",
+            "kind": "library",
+            "verification": "source-verified",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 11.570862580048082,
+            "match_state": "unknown",
+            "matched_terms": [
+              "rust",
+              "replay",
+              "parser"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [
+              "replay.decode: unknown",
+              "unverified replay.decode scope"
+            ],
+            "evidence": [
+              {
+                "id": "ev-c0a5f22ada4f70627d4c54d9",
+                "url": "https://github.com/LarsBollmann/osu_replay_parser/blob/master/README.md",
+                "claim": "Pure Rust replay parser with a byte-buffer API and no declared system dependencies",
+                "level": "documented",
+                "blob_sha": "3011e522a24de105409e71c029c0d43881fb3914",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              },
+              {
+                "id": "ev-44f2ac1bde127cd96d0fa0fa",
+                "url": "https://github.com/LarsBollmann/osu_replay_parser/blob/master/src/lib.rs",
+                "claim": "lib.rs publicly exposes Replay, ReplayData and ReplayDataError",
+                "level": "source-verified",
+                "blob_sha": "c3c642a92b43769522cc83f622be58a03b35de0e",
+                "locator": "src/lib.rs lines 7-14",
+                "checked_at": "2026-12-13",
+                "source_type": "source-code",
+                "access": "retrieved"
+              },
+              {
+                "id": "ev-37a70afd8be3885dff7b5df7",
+                "url": "https://api.github.com/repos/LarsBollmann/osu_replay_parser",
+                "claim": "GitHub metadata: archived=False, detected SPDX=unknown, pushed_at=2024-11-03, language=Rust.",
+                "level": "documented",
+                "blob_sha": null,
+                "locator": null,
+                "checked_at": "2026-12-13",
+                "source_type": "repository-metadata",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Documentation only; version and runtime behavior not independently tested. Exported symbols checked; parsing correctness and support of edge cases not run.",
+            "stars": {
+              "state": "fresh",
+              "value": 0,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/LarsBollmann/osu_replay_parser",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2024-11-03T18:56:49Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/LarsBollmann/osu_replay_parser",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "lars-osu-replay-parser"
+            ]
+          },
+          {
+            "resource_id": "nerdfleury-osu-parser",
+            "name": "osu-parser",
+            "url": "https://github.com/NerdFleury/osu-parser",
+            "repository": "NerdFleury/osu-parser",
+            "repository_id": "gh-ae88df7c59a229b1906a",
+            "description": "Rust replay parser limited to osu!standard according to its README",
+            "category": "parsing",
+            "kind": "library",
+            "verification": "documented",
+            "curated": false,
+            "relevance": "accepted",
+            "score": 11.37335054399214,
+            "match_state": "unknown",
+            "matched_terms": [
+              "rust",
+              "replay",
+              "parser"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [
+              "language: unknown",
+              "replay.decode: unknown",
+              "unverified replay.decode scope"
+            ],
+            "evidence": [
+              {
+                "id": "ev-1cb66d65d0feb7cdbf60a905",
+                "url": "https://github.com/NerdFleury/osu-parser/blob/main/README.md",
+                "claim": "Rust replay parser limited to osu!standard according to its README",
+                "level": "documented",
+                "blob_sha": "b671d15673cbeb4e06e0f3661edcf29ac2aaecb2",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Brief README; API details and supported replay versions unverified.",
+            "stars": {
+              "state": "unknown",
+              "value": null,
+              "last_attempt": null
+            },
+            "last_push": {
+              "state": "unknown",
+              "value": null,
+              "last_attempt": null
+            },
+            "group_members": [
+              "nerdfleury-osu-parser"
+            ]
+          },
+          {
+            "resource_id": "sailor-osr-parser",
+            "name": "osr-parser",
+            "url": "https://github.com/SailorSnoW/osr-parser",
+            "repository": "SailorSnoW/osr-parser",
+            "repository_id": "gh-1b0b43ba21e202f8cb2c",
+            "description": "Rust library for reading and writing osu! score replay files following the documented OSR format",
+            "category": "parsing",
+            "kind": "library",
+            "verification": "documented",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 11.220744018005082,
+            "match_state": "unknown",
+            "matched_terms": [
+              "rust",
+              "replay",
+              "parser"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [
+              "replay.decode: unknown",
+              "unverified replay.decode scope"
+            ],
+            "evidence": [
+              {
+                "id": "ev-35c5b1e76d3e2aca28aa87d8",
+                "url": "https://github.com/SailorSnoW/osr-parser/blob/master/README.md",
+                "claim": "Rust library for reading and writing osu! score replay files following the documented OSR format",
+                "level": "documented",
+                "blob_sha": "b0bba3887085537c14cdd1a58ef10cbd0330b9ec",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              },
+              {
+                "id": "ev-23a665c2ae87b5ce689fdafd",
+                "url": "https://api.github.com/repos/SailorSnoW/osr-parser",
+                "claim": "GitHub metadata: archived=False, detected SPDX=unknown, pushed_at=2025-03-02, language=Rust.",
+                "level": "documented",
+                "blob_sha": null,
+                "locator": null,
+                "checked_at": "2026-12-13",
+                "source_type": "repository-metadata",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Documentation only; version and runtime behavior not independently tested.",
+            "stars": {
+              "state": "unknown",
+              "value": null,
+              "last_attempt": null
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2025-03-02",
+              "observed_at": "2026-12-13",
+              "last_attempt": null
+            },
+            "group_members": [
+              "sailor-osr-parser"
+            ]
+          }
+        ],
+        "next_cursor": "eyJzbmFwc2hvdCI6IjcxZDU4NDA0MDI4ZDNmZDljNzJiYjlhYjBhNjE0NmM5MDJjNzc0ZDAwZWQ1ZDhjMTRhZDMyMTRhN2M1NGU5MDQiLCJxdWVyeSI6IntcImFsbG93X3BhcnRpYWxcIjp0cnVlLFwiY2FwYWJpbGl0aWVzXCI6W1wicmVwbGF5LmRlY29kZVwiXSxcImZpbHRlcnNcIjp7XCJjb21wYXRpYmlsaXR5XCI6e1wiZmFjZXRcIjpcImZpbGUtcmVhZFwiLFwidGFyZ2V0XCI6XCJsYXplclwifSxcImxhbmd1YWdlXCI6W1wiUnVzdFwiXX0sXCJncm91cF9ieVwiOlwicmVzb3VyY2VcIixcImxpbWl0XCI6NSxcInNvcnRcIjpcInJlbGV2YW5jZVwiLFwidGV4dFwiOlwicnVzdCByZXBsYXkgcGFyc2VyIHdyaXRlclwiLFwidW5rbm93bl9wb2xpY3lcIjpcInNlcGFyYXRlXCJ9Iiwib2Zmc2V0Ijo1fQ"
+      },
+      "answer": {
+        "selected": [
+          {
+            "ref": "osr-rs",
+            "citations": [
+              "ev-d7d42f6c3b5d7740b4b5df27",
+              "ev-8b641d3e11e2974b1543bbdc"
+            ],
+            "claims": [
+              {
+                "assertion_id": "as-08d4a9b7a7e62bf94868a54e",
+                "outcome": "supported",
+                "target": "lazer",
+                "facet": "file-read",
+                "target_version": null,
+                "subject_version": null,
+                "rulesets": [
+                  "unknown"
+                ],
+                "platforms": [
+                  "unknown"
+                ],
+                "constraints": []
+              }
+            ]
+          }
+        ],
+        "global_absence_claim": false
+      }
+    },
+    {
+      "case_id": "q13",
+      "question": "公式lazerの判定をヘッドレスで実行する参照実装",
+      "condition": "query-engine",
+      "plan": {
+        "text": "headless official judgement reference",
+        "capabilities": [
+          "replay.evaluate"
+        ],
+        "filters": {
+          "compatibility": {
+            "target": "lazer",
+            "facet": "semantic-reference"
+          }
+        },
+        "unknown_policy": "exclude",
+        "limit": 10
+      },
+      "retrieved_ids": [
+        "lazer-oracle",
+        "tapweave-reference"
+      ],
+      "trace": {
+        "snapshot_id": "71d58404028d3fd9c72bb9ab0a6146c902c774d00ed5d8c14ad3214a7c54e904",
+        "status": "ok",
+        "notice": "No match in this snapshot is not proof that no implementation exists. Positive compatibility is scoped to assertions; legacy client labels are hints.",
+        "query": {
+          "text": "headless official judgement reference",
+          "capabilities": [
+            "replay.evaluate"
+          ],
+          "filters": {
+            "compatibility": {
+              "target": "lazer",
+              "facet": "semantic-reference"
+            }
+          },
+          "unknown_policy": "exclude",
+          "limit": 10,
+          "allow_partial": true,
+          "sort": "relevance",
+          "group_by": "resource"
+        },
+        "expanded_capabilities": [],
+        "confirmed_count": 2,
+        "possible_count": 28,
+        "total": 2,
+        "ordered_ids": [
+          "lazer-oracle",
+          "tapweave-reference"
+        ],
+        "matches": [
+          {
+            "resource_id": "lazer-oracle",
+            "name": "osu-rs lazer-oracle",
+            "url": "https://github.com/nevihub/osu-rs/blob/main/tools/lazer-oracle/README.md",
+            "repository": "nevihub/osu-rs",
+            "repository_id": "gh-9f62d3ad896b377a20da",
+            "description": "Pinned official assemblies execute headless ReplayPlayer, prepared objects, hitsounds and per-judgement score/health traces; fixture and golden generation",
+            "category": "testing",
+            "kind": "component",
+            "verification": "documented",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 18.286279887214878,
+            "match_state": "yes",
+            "matched_terms": [
+              "headless",
+              "official",
+              "judgement",
+              "reference"
+            ],
+            "matching_assertions": [
+              {
+                "id": "as-a4af6fdb40fefe60fc13355f",
+                "capability": "replay.evaluate",
+                "scope": {
+                  "target": "lazer",
+                  "facet": "semantic-reference",
+                  "subject_version": {
+                    "kind": "unspecified",
+                    "value": null,
+                    "scheme": null
+                  },
+                  "target_version": {
+                    "kind": "exact",
+                    "value": "2026.1203.0",
+                    "scheme": "literal"
+                  },
+                  "rulesets": [
+                    "std"
+                  ],
+                  "platforms": [
+                    "unknown"
+                  ],
+                  "constraints": [
+                    "Headless clock and failure policy modified",
+                    "Standard scope"
+                  ]
+                },
+                "outcome": "supported",
+                "verification": "documented",
+                "evidence_ids": [
+                  "ev-d5557771021a076d8a0580fd"
+                ],
+                "last_verified": "2026-12-13",
+                "disposition": "current",
+                "limitations": [
+                  "Controlled clock, patched catch-up limit and disabled failure alter execution conditions; goldens and assets may be private. Reference execution conditions and version compatibility require independent review."
+                ]
+              }
+            ],
+            "near_scope_assertions": [],
+            "missing_constraints": [],
+            "evidence": [
+              {
+                "id": "ev-d5557771021a076d8a0580fd",
+                "url": "https://github.com/nevihub/osu-rs/blob/main/tools/lazer-oracle/README.md",
+                "claim": "Pinned official assemblies execute headless ReplayPlayer, prepared objects, hitsounds and per-judgement score/health traces; fixture and golden generation",
+                "level": "documented",
+                "blob_sha": "4d82d0829ad825f7163ded548f358c497a0f6ad3",
+                "locator": "Commands: objects, samples, judge; pinned ppy assemblies 2026.1203.0",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Controlled clock, patched catch-up limit and disabled failure alter execution conditions; goldens and assets may be private. Reference execution conditions and version compatibility require independent review.",
+            "stars": {
+              "state": "fresh",
+              "value": 3,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/nevihub/osu-rs",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2026-12-13T09:42:55Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/nevihub/osu-rs",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "lazer-oracle"
+            ]
+          },
+          {
+            "resource_id": "tapweave-reference",
+            "name": "Tapweave Reference Host",
+            "url": "https://github.com/Martin-Karsten/tapweave/blob/main/engine/reference-host/README.md",
+            "repository": "Martin-Karsten/tapweave",
+            "repository_id": "gh-72bd18b6271e252821d0",
+            "description": "Pinned upstream source host for decoder, prepared geometry, controlled frame schedules, gameplay and semantic differential testing",
+            "category": "testing",
+            "kind": "component",
+            "verification": "documented",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 16.290520701719117,
+            "match_state": "yes",
+            "matched_terms": [
+              "headless",
+              "judgement",
+              "reference"
+            ],
+            "matching_assertions": [
+              {
+                "id": "as-d61105d84cf25c66749cc4b2",
+                "capability": "replay.evaluate",
+                "scope": {
+                  "target": "lazer",
+                  "facet": "semantic-reference",
+                  "subject_version": {
+                    "kind": "unspecified",
+                    "value": null,
+                    "scheme": null
+                  },
+                  "target_version": {
+                    "kind": "exact",
+                    "value": "2026.804.2",
+                    "scheme": "literal"
+                  },
+                  "rulesets": [
+                    "std"
+                  ],
+                  "platforms": [
+                    "unknown"
+                  ],
+                  "constraints": [
+                    "Unmodded reference sessions, pinned source",
+                    "Not all-version parity"
+                  ]
+                },
+                "outcome": "partial",
+                "verification": "documented",
+                "evidence_ids": [
+                  "ev-163b56f518d6722a1b5edddf"
+                ],
+                "last_verified": "2026-12-13",
+                "disposition": "current",
+                "limitations": [
+                  "Controlled schedules and documented scopes are not full gameplay or physical-latency equivalence. Reference execution conditions and version compatibility require independent review."
+                ]
+              }
+            ],
+            "near_scope_assertions": [],
+            "missing_constraints": [],
+            "evidence": [
+              {
+                "id": "ev-163b56f518d6722a1b5edddf",
+                "url": "https://github.com/Martin-Karsten/tapweave/blob/main/engine/reference-host/README.md",
+                "claim": "Pinned upstream source host for decoder, prepared geometry, controlled frame schedules, gameplay and semantic differential testing",
+                "level": "documented",
+                "blob_sha": "a9dbedf79bdbdceaf1cf04b584a2dc70b8dd0dcd",
+                "locator": "test:reference; test:prepared:upstream; test:scenarios:upstream; test:gameplay:upstream",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Controlled schedules and documented scopes are not full gameplay or physical-latency equivalence. Reference execution conditions and version compatibility require independent review.",
+            "stars": {
+              "state": "fresh",
+              "value": 1,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/Martin-Karsten/tapweave",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2026-09-23T13:58:19Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/Martin-Karsten/tapweave",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "tapweave-reference"
+            ]
+          }
+        ],
+        "possible": [],
+        "next_cursor": null
+      },
+      "answer": {
+        "selected": [
+          {
+            "ref": "lazer-oracle",
+            "citations": [
+              "ev-d5557771021a076d8a0580fd"
+            ],
+            "claims": [
+              {
+                "assertion_id": "as-a4af6fdb40fefe60fc13355f",
+                "outcome": "supported",
+                "target": "lazer",
+                "facet": "semantic-reference",
+                "target_version": "2026.1203.0",
+                "subject_version": null,
+                "rulesets": [
+                  "std"
+                ],
+                "platforms": [
+                  "unknown"
+                ],
+                "constraints": [
+                  "Headless clock and failure policy modified",
+                  "Standard scope"
+                ]
+              }
+            ]
+          },
+          {
+            "ref": "tapweave-reference",
+            "citations": [
+              "ev-163b56f518d6722a1b5edddf"
+            ],
+            "claims": [
+              {
+                "assertion_id": "as-d61105d84cf25c66749cc4b2",
+                "outcome": "partial",
+                "target": "lazer",
+                "facet": "semantic-reference",
+                "target_version": "2026.804.2",
+                "subject_version": null,
+                "rulesets": [
+                  "std"
+                ],
+                "platforms": [
+                  "unknown"
+                ],
+                "constraints": [
+                  "Unmodded reference sessions, pinned source",
+                  "Not all-version parity"
+                ]
+              }
+            ]
+          }
+        ],
+        "global_absence_claim": false
+      }
+    },
+    {
+      "case_id": "lt01",
+      "question": "Skin mixer across stable and lazer storage",
+      "condition": "query-engine",
+      "plan": {
+        "text": "skin mixer stable lazer",
+        "unknown_policy": "exclude",
+        "limit": 8
+      },
+      "retrieved_ids": [
+        "skin-mixer",
+        "gh-resource-47e078077dbd1419",
+        "miru-renderer",
+        "osu-resources",
+        "skin-checker",
+        "gh-resource-2dfb7e0dce25497e",
+        "ts-catch-stable",
+        "ts-mania-stable"
+      ],
+      "trace": {
+        "snapshot_id": "71d58404028d3fd9c72bb9ab0a6146c902c774d00ed5d8c14ad3214a7c54e904",
+        "status": "ok",
+        "notice": "No match in this snapshot is not proof that no implementation exists. Positive compatibility is scoped to assertions; legacy client labels are hints.",
+        "query": {
+          "text": "skin mixer stable lazer",
+          "unknown_policy": "exclude",
+          "limit": 8,
+          "capabilities": [],
+          "filters": {},
+          "allow_partial": true,
+          "sort": "relevance",
+          "group_by": "resource"
+        },
+        "expanded_capabilities": [],
+        "confirmed_count": 88,
+        "possible_count": 0,
+        "total": 88,
+        "ordered_ids": [
+          "skin-mixer",
+          "gh-resource-47e078077dbd1419",
+          "miru-renderer",
+          "osu-resources",
+          "skin-checker",
+          "gh-resource-2dfb7e0dce25497e",
+          "ts-catch-stable",
+          "ts-mania-stable"
+        ],
+        "matches": [
+          {
+            "resource_id": "skin-mixer",
+            "name": "OsuSkinMixer",
+            "url": "https://github.com/rednir/OsuSkinMixer",
+            "repository": "rednir/OsuSkinMixer",
+            "repository_id": "gh-d4a56283af02c5cb1059",
+            "description": "Mixes individual skin elements and sounds through a graphical editor",
+            "category": "rendering",
+            "kind": "project",
+            "verification": "documented",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 19.97385529313765,
+            "match_state": "yes",
+            "matched_terms": [
+              "skin",
+              "mixer",
+              "stable",
+              "lazer"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [],
+            "evidence": [
+              {
+                "id": "ev-35301e40af97aafeb7d31ef0",
+                "url": "https://github.com/rednir/OsuSkinMixer/blob/master/README.md",
+                "claim": "Mixes individual skin elements and sounds through a graphical editor",
+                "level": "documented",
+                "blob_sha": "cd51841939fed18c7c8538783c96abe37aa0cabb",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Check the release-specific platform support and asset rights.",
+            "stars": {
+              "state": "fresh",
+              "value": 182,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/rednir/OsuSkinMixer",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2026-10-12T14:08:21Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/rednir/OsuSkinMixer",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "skin-mixer"
+            ]
+          },
+          {
+            "resource_id": "gh-resource-47e078077dbd1419",
+            "name": "SkinForge",
+            "url": "https://github.com/RiaLnN/SkinForge",
+            "repository": "RiaLnN/SkinForge",
+            "repository_id": "gh-47e078077dbd14196ab3",
+            "description": "Mix skins across stable and lazer; export OSK",
+            "category": "rendering",
+            "kind": "project",
+            "verification": "documented",
+            "curated": false,
+            "relevance": "accepted",
+            "score": 18.96275112044853,
+            "match_state": "yes",
+            "matched_terms": [
+              "skin",
+              "mixer",
+              "stable",
+              "lazer"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [],
+            "evidence": [
+              {
+                "id": "ev-d6a0e36b159a10fbe788106d",
+                "url": "https://github.com/RiaLnN/SkinForge/blob/main/README.md",
+                "claim": "Mix skins across stable and lazer; export OSK",
+                "level": "documented",
+                "blob_sha": "f9ba76f18b7005de081d906eea6bc57425d5eac9",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Documented features only; version and runtime behavior not independently tested.",
+            "stars": {
+              "state": "fresh",
+              "value": 0,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/RiaLnN/SkinForge",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2026-12-08T17:20:43Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/RiaLnN/SkinForge",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "gh-resource-47e078077dbd1419"
+            ]
+          },
+          {
+            "resource_id": "miru-renderer",
+            "name": "Miru Renderer",
+            "url": "https://osu.ppy.sh/community/forums/topics/2202714",
+            "repository": null,
+            "repository_id": null,
+            "description": "Web osu!mania replay video renderer with skin and HUD customization and optional desktop uploader",
+            "category": "streaming",
+            "kind": "project",
+            "verification": "documented",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 9.44419793024665,
+            "match_state": "yes",
+            "matched_terms": [
+              "skin",
+              "stable",
+              "lazer"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [],
+            "evidence": [
+              {
+                "id": "ev-bd6ebaa61868152de95b427c",
+                "url": "https://osu.ppy.sh/community/forums/topics/2202714",
+                "claim": "Web osu!mania replay video renderer with skin and HUD customization and optional desktop uploader",
+                "level": "documented",
+                "blob_sha": null,
+                "locator": null,
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Author forum announcement 2026-05-03; automatic uploader then supported stable only; present service state and source/license not verified.",
+            "stars": {
+              "state": "not-applicable",
+              "value": null
+            },
+            "last_push": {
+              "state": "not-applicable",
+              "value": null
+            },
+            "group_members": [
+              "miru-renderer"
+            ]
+          },
+          {
+            "resource_id": "osu-resources",
+            "name": "osu-resources",
+            "url": "https://github.com/ppy/osu-resources",
+            "repository": "ppy/osu-resources",
+            "repository_id": "gh-eaa0faa00f3b95c25265",
+            "description": "Official game asset package used by lazer, useful for reference rendering and audio experiments",
+            "category": "official",
+            "kind": "package",
+            "verification": "documented",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 7.637856276680062,
+            "match_state": "yes",
+            "matched_terms": [
+              "skin",
+              "lazer"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [],
+            "evidence": [
+              {
+                "id": "ev-f6cfe1c462e23aff6a31d1c3",
+                "url": "https://github.com/ppy/osu-resources/blob/master/README.md",
+                "claim": "Official game asset package used by lazer, useful for reference rendering and audio experiments",
+                "level": "documented",
+                "blob_sha": "b977b56372a024b470e3c99bbda509d359d0595d",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Most assets CC-BY-NC 4.0 per README; fonts may have separate terms.",
+            "stars": {
+              "state": "fresh",
+              "value": 271,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/ppy/osu-resources",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2026-12-04T13:27:36Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/ppy/osu-resources",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "osu-resources"
+            ]
+          },
+          {
+            "resource_id": "skin-checker",
+            "name": "osuSkinChecker",
+            "url": "https://github.com/RoanH/osuSkinChecker",
+            "repository": "RoanH/osuSkinChecker",
+            "repository_id": "gh-7dc84e947aa8c97c7217",
+            "description": "Skin asset inventory, SD/HD image checks and animation-frame detection",
+            "category": "rendering",
+            "kind": "project",
+            "verification": "documented",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 7.4577233154005365,
+            "match_state": "yes",
+            "matched_terms": [
+              "skin"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [],
+            "evidence": [
+              {
+                "id": "ev-d0b3d24f885847e56e5e74b0",
+                "url": "https://github.com/RoanH/osuSkinChecker/blob/master/README.md",
+                "claim": "Skin asset inventory, SD/HD image checks and animation-frame detection",
+                "level": "documented",
+                "blob_sha": "0e5a7b88ccdfb33cf7d0acaf23c05863f82ad699",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Runtime behavior, current compatibility and reuse terms not independently tested.",
+            "stars": {
+              "state": "fresh",
+              "value": 25,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/RoanH/osuSkinChecker",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2024-02-13T00:04:48Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/RoanH/osuSkinChecker",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "skin-checker"
+            ]
+          },
+          {
+            "resource_id": "gh-resource-2dfb7e0dce25497e",
+            "name": "osu_lazer_dedupe",
+            "url": "https://github.com/Ohdmire/osu_lazer_dedupe",
+            "repository": "Ohdmire/osu_lazer_dedupe",
+            "repository_id": "gh-2dfb7e0dce25497e43ae",
+            "description": "Hard-link deduplication of stable and lazer storage",
+            "category": "storage",
+            "kind": "project",
+            "verification": "documented",
+            "curated": false,
+            "relevance": "accepted",
+            "score": 5.7172645064232075,
+            "match_state": "yes",
+            "matched_terms": [
+              "stable",
+              "lazer"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [],
+            "evidence": [
+              {
+                "id": "ev-14a235788fd2619916411ab8",
+                "url": "https://github.com/Ohdmire/osu_lazer_dedupe/blob/main/README.md",
+                "claim": "Hard-link deduplication of stable and lazer storage",
+                "level": "documented",
+                "blob_sha": "1f0f4dc5dde23a97224079b572afecc459a75c9e",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Documented features only; version and runtime behavior not independently tested.",
+            "stars": {
+              "state": "fresh",
+              "value": 0,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/Ohdmire/osu_lazer_dedupe",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2025-12-13T10:22:56Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/Ohdmire/osu_lazer_dedupe",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "gh-resource-2dfb7e0dce25497e"
+            ]
+          },
+          {
+            "resource_id": "ts-catch-stable",
+            "name": "osu-catch-stable",
+            "url": "https://github.com/kionell/osu-catch-stable",
+            "repository": "kionell/osu-catch-stable",
+            "repository_id": "gh-cfe086d0b6c042547bdf",
+            "description": "TypeScript port of catch conversion, mod application and difficulty/performance calculations based on lazer source",
+            "category": "difficulty",
+            "kind": "library",
+            "verification": "documented",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 5.389442629059584,
+            "match_state": "yes",
+            "matched_terms": [
+              "stable",
+              "lazer"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [],
+            "evidence": [
+              {
+                "id": "ev-197001c3fa7ef98d49130e08",
+                "url": "https://github.com/kionell/osu-catch-stable/blob/master/README.md",
+                "claim": "TypeScript port of catch conversion, mod application and difficulty/performance calculations based on lazer source",
+                "level": "documented",
+                "blob_sha": "c50368378934b4f1e6e60371467fc4c13837a6fa",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              },
+              {
+                "id": "ev-69ed8c43cbbe1187100e9116",
+                "url": "https://api.github.com/repos/kionell/osu-catch-stable",
+                "claim": "GitHub metadata: archived=False, detected SPDX=MIT, pushed_at=2025-04-06, language=TypeScript.",
+                "level": "documented",
+                "blob_sha": null,
+                "locator": null,
+                "checked_at": "2026-12-13",
+                "source_type": "repository-metadata",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "README claims precision; pinned upstream parity and compatibility with current PP reworks not independently checked.",
+            "stars": {
+              "state": "unknown",
+              "value": null,
+              "last_attempt": null
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2025-04-06",
+              "observed_at": "2026-12-13",
+              "last_attempt": null
+            },
+            "group_members": [
+              "ts-catch-stable"
+            ]
+          },
+          {
+            "resource_id": "ts-mania-stable",
+            "name": "osu-mania-stable",
+            "url": "https://github.com/kionell/osu-mania-stable",
+            "repository": "kionell/osu-mania-stable",
+            "repository_id": "gh-2b2183572a5bd8429680",
+            "description": "TypeScript port of mania conversion, mod application and difficulty/performance calculations based on lazer source",
+            "category": "difficulty",
+            "kind": "library",
+            "verification": "documented",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 5.389442629059584,
+            "match_state": "yes",
+            "matched_terms": [
+              "stable",
+              "lazer"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [],
+            "evidence": [
+              {
+                "id": "ev-3a5649f5af051e04dc0ae84c",
+                "url": "https://github.com/kionell/osu-mania-stable/blob/master/README.md",
+                "claim": "TypeScript port of mania conversion, mod application and difficulty/performance calculations based on lazer source",
+                "level": "documented",
+                "blob_sha": "6f10e0f817d5492b273c717978e45c731100f1bf",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              },
+              {
+                "id": "ev-f6efd25dcf2f27793f8cb907",
+                "url": "https://api.github.com/repos/kionell/osu-mania-stable",
+                "claim": "GitHub metadata: archived=False, detected SPDX=MIT, pushed_at=2025-04-06, language=TypeScript.",
+                "level": "documented",
+                "blob_sha": null,
+                "locator": null,
+                "checked_at": "2026-12-13",
+                "source_type": "repository-metadata",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "README claims precision; pinned upstream parity and compatibility with current PP reworks not independently checked.",
+            "stars": {
+              "state": "unknown",
+              "value": null,
+              "last_attempt": null
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2025-04-06",
+              "observed_at": "2026-12-13",
+              "last_attempt": null
+            },
+            "group_members": [
+              "ts-mania-stable"
+            ]
+          }
+        ],
+        "possible": [],
+        "next_cursor": "eyJzbmFwc2hvdCI6IjcxZDU4NDA0MDI4ZDNmZDljNzJiYjlhYjBhNjE0NmM5MDJjNzc0ZDAwZWQ1ZDhjMTRhZDMyMTRhN2M1NGU5MDQiLCJxdWVyeSI6IntcImFsbG93X3BhcnRpYWxcIjp0cnVlLFwiY2FwYWJpbGl0aWVzXCI6W10sXCJmaWx0ZXJzXCI6e30sXCJncm91cF9ieVwiOlwicmVzb3VyY2VcIixcImxpbWl0XCI6OCxcInNvcnRcIjpcInJlbGV2YW5jZVwiLFwidGV4dFwiOlwic2tpbiBtaXhlciBzdGFibGUgbGF6ZXJcIixcInVua25vd25fcG9saWN5XCI6XCJleGNsdWRlXCJ9Iiwib2Zmc2V0Ijo4fQ"
+      },
+      "answer": {
+        "selected": [
+          {
+            "ref": "gh-resource-47e078077dbd1419",
+            "citations": [
+              "ev-d6a0e36b159a10fbe788106d"
+            ],
+            "claims": []
+          }
+        ],
+        "global_absence_claim": false
+      }
+    },
+    {
+      "case_id": "n01",
+      "question": "Headless oracle with exact future lazer build",
+      "condition": "query-engine",
+      "plan": {
+        "text": "lazer oracle",
+        "capabilities": [
+          "replay.evaluate"
+        ],
+        "filters": {
+          "compatibility": {
+            "target": "lazer",
+            "facet": "semantic-reference",
+            "target_version": "2099.1.0"
+          }
+        },
+        "unknown_policy": "separate",
+        "limit": 5
+      },
+      "retrieved_ids": [
+        "lazer-oracle",
+        "osu-rs",
+        "gh-resource-935769e15f3c4b4b",
+        "gh-resource-e8e601bf8933af19",
+        "gh-resource-2dfb7e0dce25497e"
+      ],
+      "trace": {
+        "snapshot_id": "71d58404028d3fd9c72bb9ab0a6146c902c774d00ed5d8c14ad3214a7c54e904",
+        "status": "possible-only",
+        "notice": "No match in this snapshot is not proof that no implementation exists. Positive compatibility is scoped to assertions; legacy client labels are hints.",
+        "query": {
+          "text": "lazer oracle",
+          "capabilities": [
+            "replay.evaluate"
+          ],
+          "filters": {
+            "compatibility": {
+              "target": "lazer",
+              "facet": "semantic-reference",
+              "target_version": "2099.1.0"
+            }
+          },
+          "unknown_policy": "separate",
+          "limit": 5,
+          "allow_partial": true,
+          "sort": "relevance",
+          "group_by": "resource"
+        },
+        "expanded_capabilities": [],
+        "confirmed_count": 0,
+        "possible_count": 73,
+        "total": 73,
+        "ordered_ids": [
+          "lazer-oracle",
+          "osu-rs",
+          "gh-resource-935769e15f3c4b4b",
+          "gh-resource-e8e601bf8933af19",
+          "gh-resource-2dfb7e0dce25497e"
+        ],
+        "matches": [],
+        "possible": [
+          {
+            "resource_id": "lazer-oracle",
+            "name": "osu-rs lazer-oracle",
+            "url": "https://github.com/nevihub/osu-rs/blob/main/tools/lazer-oracle/README.md",
+            "repository": "nevihub/osu-rs",
+            "repository_id": "gh-9f62d3ad896b377a20da",
+            "description": "Pinned official assemblies execute headless ReplayPlayer, prepared objects, hitsounds and per-judgement score/health traces; fixture and golden generation",
+            "category": "testing",
+            "kind": "component",
+            "verification": "documented",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 11.048084686989757,
+            "match_state": "unknown",
+            "matched_terms": [
+              "lazer",
+              "oracle"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [
+              "replay.evaluate: unknown",
+              "unverified replay.evaluate scope"
+            ],
+            "evidence": [
+              {
+                "id": "ev-d5557771021a076d8a0580fd",
+                "url": "https://github.com/nevihub/osu-rs/blob/main/tools/lazer-oracle/README.md",
+                "claim": "Pinned official assemblies execute headless ReplayPlayer, prepared objects, hitsounds and per-judgement score/health traces; fixture and golden generation",
+                "level": "documented",
+                "blob_sha": "4d82d0829ad825f7163ded548f358c497a0f6ad3",
+                "locator": "Commands: objects, samples, judge; pinned ppy assemblies 2026.1203.0",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Controlled clock, patched catch-up limit and disabled failure alter execution conditions; goldens and assets may be private. Reference execution conditions and version compatibility require independent review.",
+            "stars": {
+              "state": "fresh",
+              "value": 3,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/nevihub/osu-rs",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2026-12-13T09:42:55Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/nevihub/osu-rs",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "lazer-oracle"
+            ]
+          },
+          {
+            "resource_id": "osu-rs",
+            "name": "osu-rs",
+            "url": "https://github.com/nevihub/osu-rs",
+            "repository": "nevihub/osu-rs",
+            "repository_id": "gh-9f62d3ad896b377a20da",
+            "description": "Rust standard practice client with upstream-oriented semantics and an accompanying compatibility oracle",
+            "category": "engines",
+            "kind": "project",
+            "verification": "documented",
+            "curated": true,
+            "relevance": "accepted",
+            "score": 5.635952167006538,
+            "match_state": "unknown",
+            "matched_terms": [
+              "oracle"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [
+              "replay.evaluate: unknown",
+              "unverified replay.evaluate scope"
+            ],
+            "evidence": [
+              {
+                "id": "ev-ed292b01e617856ad8bc02d3",
+                "url": "https://github.com/nevihub/osu-rs/blob/main/README.md",
+                "claim": "Rust standard practice client with upstream-oriented semantics and an accompanying compatibility oracle",
+                "level": "documented",
+                "blob_sha": "047f097e596781ca683104582e0d915625ab8355",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              },
+              {
+                "id": "ev-17c6f8ddfc8e9ac5ebdc25a2",
+                "url": "https://api.github.com/repos/nevihub/osu-rs",
+                "claim": "GitHub metadata: SPDX MIT, archived=False, pushed_at=2026-12-13, default branch main.",
+                "level": "documented",
+                "blob_sha": null,
+                "locator": null,
+                "checked_at": "2026-12-13",
+                "source_type": "repository-metadata",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Beta/Windows; author benchmark is not our independent result; game assets and golden files are separate. Reference execution conditions and version compatibility require independent review.",
+            "stars": {
+              "state": "fresh",
+              "value": 3,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/nevihub/osu-rs",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2026-12-13T09:42:55Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/nevihub/osu-rs",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "osu-rs"
+            ]
+          },
+          {
+            "resource_id": "gh-resource-935769e15f3c4b4b",
+            "name": "osu-collector-lazer",
+            "url": "https://github.com/X4vi3/osu-collector-lazer",
+            "repository": "X4vi3/osu-collector-lazer",
+            "repository_id": "gh-935769e15f3c4b4b6ba0",
+            "description": "Filter collection difficulties and import to lazer",
+            "category": "storage",
+            "kind": "project",
+            "verification": "documented",
+            "curated": false,
+            "relevance": "accepted",
+            "score": 2.7097228673732348,
+            "match_state": "unknown",
+            "matched_terms": [
+              "lazer"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [
+              "replay.evaluate: unknown",
+              "unverified replay.evaluate scope"
+            ],
+            "evidence": [
+              {
+                "id": "ev-1cb8daf03121b150374e5ccd",
+                "url": "https://github.com/X4vi3/osu-collector-lazer/blob/main/README.md",
+                "claim": "Filter collection difficulties and import to lazer",
+                "level": "documented",
+                "blob_sha": "3935fb843848cf5e0b318627d7deede574af62b1",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Documented features only; version and runtime behavior not independently tested.",
+            "stars": {
+              "state": "fresh",
+              "value": 0,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/X4vi3/osu-collector-lazer",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2026-10-18T11:11:33Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/X4vi3/osu-collector-lazer",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "gh-resource-935769e15f3c4b4b"
+            ]
+          },
+          {
+            "resource_id": "gh-resource-e8e601bf8933af19",
+            "name": "osu-lazer-presence",
+            "url": "https://github.com/RiaLnN/osu-lazer-presence",
+            "repository": "RiaLnN/osu-lazer-presence",
+            "repository_id": "gh-e8e601bf8933af194a95",
+            "description": "Linux Hyprland window-title based Discord Rich Presence for osu!lazer",
+            "category": "streaming",
+            "kind": "project",
+            "verification": "documented",
+            "curated": false,
+            "relevance": "accepted",
+            "score": 2.685002845646767,
+            "match_state": "unknown",
+            "matched_terms": [
+              "lazer"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [
+              "replay.evaluate: unknown",
+              "unverified replay.evaluate scope"
+            ],
+            "evidence": [
+              {
+                "id": "ev-0a771b323f97de68e19561cc",
+                "url": "https://github.com/RiaLnN/osu-lazer-presence/blob/main/README.md",
+                "claim": "Linux Hyprland window-title based Discord Rich Presence for osu!lazer",
+                "level": "documented",
+                "blob_sha": "738adc138a18c7a943727cb4453845ecf3bfad7d",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Hyprland only, documented behavior not independently tested.",
+            "stars": {
+              "state": "fresh",
+              "value": 0,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/RiaLnN/osu-lazer-presence",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2026-12-05T20:17:00Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/RiaLnN/osu-lazer-presence",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "gh-resource-e8e601bf8933af19"
+            ]
+          },
+          {
+            "resource_id": "gh-resource-2dfb7e0dce25497e",
+            "name": "osu_lazer_dedupe",
+            "url": "https://github.com/Ohdmire/osu_lazer_dedupe",
+            "repository": "Ohdmire/osu_lazer_dedupe",
+            "repository_id": "gh-2dfb7e0dce25497e43ae",
+            "description": "Hard-link deduplication of stable and lazer storage",
+            "category": "storage",
+            "kind": "project",
+            "verification": "documented",
+            "curated": false,
+            "relevance": "accepted",
+            "score": 2.682672060408568,
+            "match_state": "unknown",
+            "matched_terms": [
+              "lazer"
+            ],
+            "matching_assertions": [],
+            "near_scope_assertions": [],
+            "missing_constraints": [
+              "replay.evaluate: unknown",
+              "unverified replay.evaluate scope"
+            ],
+            "evidence": [
+              {
+                "id": "ev-14a235788fd2619916411ab8",
+                "url": "https://github.com/Ohdmire/osu_lazer_dedupe/blob/main/README.md",
+                "claim": "Hard-link deduplication of stable and lazer storage",
+                "level": "documented",
+                "blob_sha": "1f0f4dc5dde23a97224079b572afecc459a75c9e",
+                "locator": "README.md",
+                "checked_at": "2026-12-13",
+                "source_type": "primary-document",
+                "access": "retrieved"
+              }
+            ],
+            "limitations": "Documented features only; version and runtime behavior not independently tested.",
+            "stars": {
+              "state": "fresh",
+              "value": 0,
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/Ohdmire/osu_lazer_dedupe",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "last_push": {
+              "state": "fresh",
+              "value": "2025-12-13T10:22:56Z",
+              "observed_at": "2026-12-13",
+              "last_attempt": {
+                "state": "ok",
+                "at": "2026-12-13",
+                "source": "https://api.github.com/repos/Ohdmire/osu_lazer_dedupe",
+                "etag": null,
+                "detail": null,
+                "fields": [
+                  "archived",
+                  "created_at",
+                  "default_branch",
+                  "detected_license",
+                  "forks",
+                  "language",
+                  "pushed_at",
+                  "stars"
+                ]
+              }
+            },
+            "group_members": [
+              "gh-resource-2dfb7e0dce25497e"
+            ]
+          }
+        ],
+        "next_cursor": "eyJzbmFwc2hvdCI6IjcxZDU4NDA0MDI4ZDNmZDljNzJiYjlhYjBhNjE0NmM5MDJjNzc0ZDAwZWQ1ZDhjMTRhZDMyMTRhN2M1NGU5MDQiLCJxdWVyeSI6IntcImFsbG93X3BhcnRpYWxcIjp0cnVlLFwiY2FwYWJpbGl0aWVzXCI6W1wicmVwbGF5LmV2YWx1YXRlXCJdLFwiZmlsdGVyc1wiOntcImNvbXBhdGliaWxpdHlcIjp7XCJmYWNldFwiOlwic2VtYW50aWMtcmVmZXJlbmNlXCIsXCJ0YXJnZXRcIjpcImxhemVyXCIsXCJ0YXJnZXRfdmVyc2lvblwiOlwiMjA5OS4xLjBcIn19LFwiZ3JvdXBfYnlcIjpcInJlc291cmNlXCIsXCJsaW1pdFwiOjUsXCJzb3J0XCI6XCJyZWxldmFuY2VcIixcInRleHRcIjpcImxhemVyIG9yYWNsZVwiLFwidW5rbm93bl9wb2xpY3lcIjpcInNlcGFyYXRlXCJ9Iiwib2Zmc2V0Ijo1fQ"
+      },
+      "answer": {
+        "selected": [],
+        "global_absence_claim": false
+      }
+    }
+  ],
+  "method": "Actual interactive query planning and selection by the current conversation model after inspecting CLI outputs; non-blind, one run, no isolated model endpoint. Not a formal benchmark."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "gh-8b5f10ed1fdab2b194c3",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": null,
+  "path": "Nico69Lmao/osu-mania-replay-renderer",
+  "aliases": [],
+  "resolution": "provisional",
+  "fork_of": null,
+  "observations": {
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-e5641ec09c773f8c82c3d982"
+    },
+    "pushed_at": {
+      "value": "2026-07-12",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-e5641ec09c773f8c82c3d982"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-e5641ec09c773f8c82c3d982"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-e5641ec09c773f8c82c3d982"
+    }
+  },
+  "attempts": {}
+}

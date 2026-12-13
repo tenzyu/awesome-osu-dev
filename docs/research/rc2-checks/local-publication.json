@@ -1,0 +1,29 @@
+{
+  "local_git_review_patch": {
+    "passed": true,
+    "scope": "isolated git repository, no remote push; fixture checkpoint only",
+    "initial_tracked_files_scanned": 1139
+  },
+  "pages_stage": {
+    "passed": true,
+    "files": [
+      ".nojekyll",
+      "app.mjs",
+      "catalog.html",
+      "data.json",
+      "index.html",
+      "llms.txt",
+      "manifest.json",
+      "search.mjs",
+      "source-manifest.json",
+      "style.css"
+    ],
+    "browser": "actual Chromium, staged offline HTML, fixture source link only",
+    "manifest_hashes_verified": true
+  },
+  "baseline_preservation": {
+    "resource_files": 281,
+    "evidence_files": 509,
+    "byte_identical": true
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "osubert",
+  "name": "osuBERT",
+  "url": "https://github.com/khang06/osuBERT",
+  "category": "ml",
+  "kind": "model",
+  "description": "Pretrained masked beatmap encoder with a standard-map checkpoint described by its author",
+  "tags": [
+    "embedding",
+    "masked-modeling",
+    "python",
+    "transformer"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Code and weight license unresolved; research reference only.",
+  "origins": [
+    "seed:osubert"
+  ],
+  "repository_id": "gh-d9ee0d1c8cdb84369f42",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-09b3e90ead74cdb4573d1906",
+    "ev-3375f41d04e6f3661ed483b0"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

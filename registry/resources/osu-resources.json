@@ -1,0 +1,50 @@
+{
+  "id": "osu-resources",
+  "name": "osu-resources",
+  "url": "https://github.com/ppy/osu-resources",
+  "category": "official",
+  "kind": "package",
+  "description": "Official game asset package used by lazer, useful for reference rendering and audio experiments",
+  "tags": [
+    "assets",
+    "audio",
+    "nuget",
+    "rendering",
+    "skin"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "CC-BY-NC-4.0 (majority; exceptions apply)"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "used-by",
+      "target": "osu"
+    }
+  ],
+  "limitations": "Most assets CC-BY-NC 4.0 per README; fonts may have separate terms.",
+  "origins": [
+    "github:primary-readme"
+  ],
+  "repository_id": "gh-eaa0faa00f3b95c25265",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-f6cfe1c462e23aff6a31d1c3"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

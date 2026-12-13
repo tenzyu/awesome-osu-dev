@@ -1,0 +1,38 @@
+{
+  "id": "gh-43742e9a5680d7e8d304",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": null,
+  "path": "Flezzonkeys/mania2mp4",
+  "aliases": [],
+  "resolution": "provisional",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-81519f1f7b52fd03a5b2220c"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-81519f1f7b52fd03a5b2220c"
+    },
+    "pushed_at": {
+      "value": "2026-11-25",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-81519f1f7b52fd03a5b2220c"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-81519f1f7b52fd03a5b2220c"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-81519f1f7b52fd03a5b2220c"
+    }
+  },
+  "attempts": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lead-p-720-mosu",
+  "name": "mosu",
+  "url": "https://github.com/p-720/mosu",
+  "category": "rulesets",
+  "kind": "project",
+  "description": "Discontinued ruleset whose author reports it is blocked by newer official clients",
+  "tags": [
+    "historical"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "discontinued",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "related-to",
+      "target": "ritsu"
+    }
+  ],
+  "limitations": "Excluded from recommendation; do not attempt to bypass restrictions or use account-connected clients",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-d380292d9bebd64a5f8e",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-b6bb6ea732beeee766999aa2",
+    "ev-1ca2726e41744116a8aebae8"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

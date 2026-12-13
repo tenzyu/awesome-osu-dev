@@ -1,0 +1,46 @@
+{
+  "id": "osu-trainer",
+  "name": "osu!trainer",
+  "url": "https://github.com/FunOrange/osu-trainer",
+  "category": "practice",
+  "kind": "project",
+  "description": "Rapid difficulty and speed adjustments for making local training beatmaps",
+  "tags": [
+    "beatmap-editing",
+    "practice",
+    "rate-change"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Generated audio and beatmap copies can consume storage.",
+  "origins": [
+    "directory:circlepeople",
+    "directory:osucord",
+    "directory:osucord-web",
+    "seed:trainer"
+  ],
+  "repository_id": "gh-ea239b0f179ed5b21739",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-31515ce58f1103da8d23917d"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

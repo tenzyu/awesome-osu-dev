@@ -1,0 +1,49 @@
+{
+  "id": "gosu-pp",
+  "name": "gosu-pp",
+  "url": "https://github.com/Wieku/gosu-pp",
+  "category": "difficulty",
+  "kind": "library",
+  "description": "Go performance calculator originating from danser-go code",
+  "tags": [
+    "difficulty",
+    "go",
+    "pp"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "builds-on",
+      "target": "danser"
+    }
+  ],
+  "limitations": "README marks other modes as TODO and API unstable.",
+  "origins": [
+    "dependency:danser",
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-080cddd699ce7b44134b",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-655e9e2abd44b6197eb3d9bc"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

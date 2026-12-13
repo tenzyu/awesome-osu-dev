@@ -1,0 +1,157 @@
+{
+  "id": "tosu",
+  "name": "tosu",
+  "url": "https://github.com/tosuapp/tosu",
+  "category": "streaming",
+  "kind": "project",
+  "description": "Local broadcast telemetry and overlay compatibility for stable, lazer and tourney clients",
+  "tags": [
+    "overlay",
+    "streaming",
+    "telemetry"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Index only spectator or broadcast use, not competitive information assistance.",
+  "origins": [
+    "directory:osucord-web"
+  ],
+  "repository_id": "gh-be225519127410023adf",
+  "legacy_clients": [
+    "stable",
+    "lazer",
+    "tourney"
+  ],
+  "evidence_ids": [
+    "ev-f0e7e90be2ac090d8a50048d"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-927e923d87f12cd988880cde",
+      "capability": "telemetry.read",
+      "scope": {
+        "target": "stable",
+        "facet": "telemetry",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Broadcast use only; no competitive assistance"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-f0e7e90be2ac090d8a50048d"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Index only spectator or broadcast use, not competitive information assistance."
+      ]
+    },
+    {
+      "id": "as-12ce99aef158247586ee1b04",
+      "capability": "telemetry.read",
+      "scope": {
+        "target": "lazer",
+        "facet": "telemetry",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Broadcast use only; no competitive assistance"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-f0e7e90be2ac090d8a50048d"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Index only spectator or broadcast use, not competitive information assistance."
+      ]
+    },
+    {
+      "id": "as-ca413d6f1ba555df5579b9ed",
+      "capability": "telemetry.read",
+      "scope": {
+        "target": "tourney",
+        "facet": "telemetry",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Broadcast use only; no competitive assistance"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-f0e7e90be2ac090d8a50048d"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Index only spectator or broadcast use, not competitive information assistance."
+      ]
+    }
+  ]
+}

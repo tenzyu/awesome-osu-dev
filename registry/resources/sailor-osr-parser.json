@@ -1,0 +1,82 @@
+{
+  "id": "sailor-osr-parser",
+  "name": "osr-parser",
+  "url": "https://github.com/SailorSnoW/osr-parser",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Rust library for reading and writing osu! score replay files following the documented OSR format",
+  "tags": [
+    "osr",
+    "replay",
+    "rust",
+    "serialization"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Documentation only; version and runtime behavior not independently tested.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-1b0b43ba21e202f8cb2c",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-35c5b1e76d3e2aca28aa87d8",
+    "ev-23a665c2ae87b5ce689fdafd",
+    "ev-76646c1a7db5c3c0639c23df"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-726ca9950b70e99516bced20",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-35c5b1e76d3e2aca28aa87d8"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documentation only; version and runtime behavior not independently tested."
+      ]
+    }
+  ]
+}

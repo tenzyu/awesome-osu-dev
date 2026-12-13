@@ -1,0 +1,85 @@
+{
+  "id": "otr-replay",
+  "name": "o!TR replay",
+  "url": "https://github.com/osu-tournament-rating/otr-replay",
+  "category": "tournament",
+  "kind": "research-code",
+  "description": "Reproduces historical tournament ratings using timestamped database replicas and processor releases",
+  "tags": [
+    "database",
+    "rating",
+    "reproducibility",
+    "tournament"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "depends-on",
+      "target": "otr-processor"
+    }
+  ],
+  "limitations": "Reference reproducible workflow; use permitted replicas only.",
+  "origins": [
+    "maintainer:osu-tournament-rating"
+  ],
+  "repository_id": "gh-430de93b2f31e884c7ff",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-5c8d3d3be61dfbf34d768256"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-ec0f16912e4d65f2fa0ecedd",
+      "capability": "rating.reproduce",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-5c8d3d3be61dfbf34d768256"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Reference reproducible workflow; use permitted replicas only."
+      ]
+    }
+  ]
+}

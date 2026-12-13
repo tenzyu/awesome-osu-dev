@@ -1,0 +1,65 @@
+{
+  "id": "gh-f9e2f244ff31f2725bec",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "430794444",
+  "path": "mappingtools/Mapperator",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-44d5cebbd0e36abdcc6aff69"
+    },
+    "pushed_at": {
+      "value": "2026-03-29T13:31:03Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-44d5cebbd0e36abdcc6aff69"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-44d5cebbd0e36abdcc6aff69"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-44d5cebbd0e36abdcc6aff69"
+    },
+    "stars": {
+      "value": 37,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-44d5cebbd0e36abdcc6aff69"
+    },
+    "forks": {
+      "value": 4,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-44d5cebbd0e36abdcc6aff69"
+    },
+    "created_at": {
+      "value": "2021-11-22T17:01:31Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-44d5cebbd0e36abdcc6aff69"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/mappingtools/Mapperator",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

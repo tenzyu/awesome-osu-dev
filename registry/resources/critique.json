@@ -1,0 +1,47 @@
+{
+  "id": "critique",
+  "name": "osu-critique",
+  "url": "https://github.com/ranelb/osu-critique",
+  "category": "replay",
+  "kind": "project",
+  "description": "Local per-object replay metrics with spatial and temporal error, pattern classification and validation gates",
+  "tags": [
+    "judgement",
+    "kinematics",
+    "pattern",
+    "python",
+    "replay-analysis"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author validates reconstructed counts; exact aggregate agreement is not per-object ground truth.",
+  "origins": [
+    "seed:critique",
+    "seed:critique_v3"
+  ],
+  "repository_id": "gh-fa4a97bfaec60cdf942e",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-5028c8f312b2ea0e120d45a2",
+    "ev-a3e4533c615b4b2de98a4a66"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

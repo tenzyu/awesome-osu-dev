@@ -1,0 +1,84 @@
+{
+  "id": "osumapper",
+  "name": "osumapper",
+  "url": "https://github.com/kotritrona/osumapper",
+  "category": "generation",
+  "kind": "research-code",
+  "description": "TensorFlow-based automatic mapping with standard and mania examples",
+  "tags": [
+    "audio",
+    "deep-learning",
+    "generation",
+    "python"
+  ],
+  "rulesets": [
+    "std",
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Historical baseline; check environment and weight terms.",
+  "origins": [
+    "citation:mirex-chart",
+    "directory:circlepeople",
+    "directory:cl8n"
+  ],
+  "repository_id": "gh-b971e9076586cf154f6a",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-75e6adbba857b800957bd2e9"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-5378b574567fbc05ccf446b6",
+      "capability": "generation.beatmap",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std",
+          "mania"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-75e6adbba857b800957bd2e9"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Historical baseline; check environment and weight terms."
+      ]
+    }
+  ]
+}

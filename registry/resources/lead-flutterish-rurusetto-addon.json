@@ -1,0 +1,43 @@
+{
+  "id": "lead-flutterish-rurusetto-addon",
+  "name": "rurusetto-addon",
+  "url": "https://github.com/Flutterish/rurusetto-addon",
+  "category": "rulesets",
+  "kind": "project",
+  "description": "Historical in-client interface to browse the rulesets.info wiki and manage rulesets",
+  "tags": [
+    "custom-ruleset",
+    "directory"
+  ],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "No add-on installation or compatibility recommendation; read-only reference",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-3e21806a7f8cc1c85346",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-7db7e535af6e7dbbdd4e8536",
+    "ev-1d10a0a61f0a5ffea215f838"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

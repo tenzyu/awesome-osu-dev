@@ -1,0 +1,71 @@
+{
+  "id": "gh-d4a56283af02c5cb1059",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "423263987",
+  "path": "rednir/OsuSkinMixer",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 182,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0f383d41aaddd248b5aedc45"
+    },
+    "forks": {
+      "value": 7,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0f383d41aaddd248b5aedc45"
+    },
+    "created_at": {
+      "value": "2021-10-31T21:26:02Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0f383d41aaddd248b5aedc45"
+    },
+    "pushed_at": {
+      "value": "2026-10-12T14:08:21Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0f383d41aaddd248b5aedc45"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0f383d41aaddd248b5aedc45"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0f383d41aaddd248b5aedc45"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0f383d41aaddd248b5aedc45"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0f383d41aaddd248b5aedc45"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/rednir/OsuSkinMixer",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

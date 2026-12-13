@@ -1,0 +1,124 @@
+{
+  "id": "osu-parsers-ts",
+  "name": "osu-parsers",
+  "url": "https://github.com/kionell/osu-parsers",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Browser-compatible TypeScript encoders and decoders derived from lazer, including replay LZMA handling",
+  "tags": [
+    "parser",
+    "replay",
+    "serialization",
+    "typescript",
+    "wasm"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "osu-parsers (TypeScript)"
+  ],
+  "parent": null,
+  "relations": [
+    {
+      "type": "depends-on",
+      "target": "osu-classes"
+    }
+  ],
+  "limitations": "Requires osu-classes; latest version compatibility untested.",
+  "origins": [
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-0fc058938769c34f3069",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-3e7f2ca4898bc798acaf253b",
+    "ev-64dcf945cc011c85d63f70c6"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-ff766f740c1b19ec5e9c8543",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "all"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-3e7f2ca4898bc798acaf253b"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Requires osu-classes; latest version compatibility untested."
+      ]
+    },
+    {
+      "id": "as-522830c227aadd7a3bf9a7f2",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "all"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-3e7f2ca4898bc798acaf253b"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Requires osu-classes; latest version compatibility untested."
+      ]
+    }
+  ]
+}

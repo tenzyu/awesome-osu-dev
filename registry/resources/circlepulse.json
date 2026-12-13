@@ -1,0 +1,39 @@
+{
+  "id": "circlepulse",
+  "name": "CirclePulse",
+  "url": "https://osu.ppy.sh/community/forums/topics/2207045",
+  "category": "coaching",
+  "kind": "project",
+  "description": "Forum discovery lead; author thread not retrieved",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Only title and destination from the development forum listing; thread retrieval failed.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-49dc3c50914770a7d364e213"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

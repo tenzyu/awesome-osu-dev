@@ -1,0 +1,44 @@
+{
+  "id": "aim-analyzer",
+  "name": "osu-aim-analyzer",
+  "url": "https://github.com/rgbeing/osu-aim-analyzer",
+  "category": "replay",
+  "kind": "project",
+  "description": "Replay analysis using linear regression to investigate spatial aim error and tablet-range rotation",
+  "tags": [
+    "aim",
+    "regression",
+    "replay-analysis"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Diagnostic inference is not a physical measurement.",
+  "origins": [
+    "directory:osucord",
+    "directory:osucord-web"
+  ],
+  "repository_id": "gh-fa3eac68c892524ee1eb",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-a63cc868e5765f7e9d49c747"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

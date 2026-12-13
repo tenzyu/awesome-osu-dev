@@ -1,0 +1,82 @@
+{
+  "id": "roxysu",
+  "name": "Roxysu",
+  "url": "https://github.com/Yon-Luc/Roxysu",
+  "category": "coaching",
+  "kind": "project",
+  "description": "Local practice analytics with a query language, mastery metrics and dynamic collections",
+  "tags": [
+    "analytics",
+    "local-storage",
+    "practice",
+    "query-language"
+  ],
+  "rulesets": [
+    "mania",
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Optional collection sync writes Realm; keep backups and use documented workflow.",
+  "origins": [
+    "seed:roxysu"
+  ],
+  "repository_id": "gh-1dd8f9a2d7bf3cc42541",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-2fe0868073460108ae295a1c"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-1779692aa0980ba3d98138c4",
+      "capability": "storage.realm.read",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "mania",
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-2fe0868073460108ae295a1c"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Optional collection sync writes Realm; keep backups and use documented workflow."
+      ]
+    }
+  ]
+}

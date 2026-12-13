@@ -1,0 +1,45 @@
+{
+  "id": "fpsosu",
+  "name": "FPSosu",
+  "url": "https://github.com/theokrueger/FPSosu",
+  "category": "rulesets",
+  "kind": "project",
+  "description": "Custom ruleset projecting standard beatmaps into a first-person aiming task",
+  "tags": [
+    "3d",
+    "aim",
+    "custom-ruleset",
+    "practice"
+  ],
+  "rulesets": [
+    "std",
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Offline training; changes the perceptual and motor task.",
+  "origins": [
+    "github:primary-readme"
+  ],
+  "repository_id": "gh-13291e9713172f9356ad",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-71737462fed9727a0bbbb066"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh-504dbc9f1bde3a01383f",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "66639319",
+  "path": "ppy/osu-wiki",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-de21d7c3ea604bc6c6264923"
+    },
+    "pushed_at": {
+      "value": "2026-12-13T08:37:25Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-de21d7c3ea604bc6c6264923"
+    },
+    "language": {
+      "value": "Markdown",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-de21d7c3ea604bc6c6264923"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-de21d7c3ea604bc6c6264923"
+    },
+    "stars": {
+      "value": 595,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-de21d7c3ea604bc6c6264923"
+    },
+    "forks": {
+      "value": 1200,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-de21d7c3ea604bc6c6264923"
+    },
+    "created_at": {
+      "value": "2016-08-26T10:27:36Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-de21d7c3ea604bc6c6264923"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/ppy/osu-wiki",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

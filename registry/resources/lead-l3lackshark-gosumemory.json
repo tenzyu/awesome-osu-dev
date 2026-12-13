@@ -1,0 +1,51 @@
+{
+  "id": "lead-l3lackshark-gosumemory",
+  "name": "gosumemory",
+  "url": "https://github.com/l3lackshark/gosumemory",
+  "category": "streaming",
+  "kind": "project",
+  "description": "Historical Windows/Linux osu! telemetry and overlay backend",
+  "tags": [
+    "historical",
+    "streaming",
+    "telemetry"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Linux README describes elevated privileges; do not recommend privileged or competitive use",
+  "origins": [
+    "directory:circlepeople",
+    "directory:cl8n",
+    "directory:osucord",
+    "directory:tournaments",
+    "round:v2"
+  ],
+  "repository_id": "gh-31bed532b376b42aff73",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-470e31ac723358a9dce3c749",
+    "ev-22ec755366d12002fa2af82a",
+    "ev-c0bef8f3239563524b2ced5f",
+    "ev-a22e7e07efea8e3317a69a4c",
+    "ev-d8dbb4bab4a3ccf5b8d4e55b"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

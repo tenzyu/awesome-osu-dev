@@ -1,0 +1,71 @@
+{
+  "id": "gh-0fc058938769c34f3069",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "414289517",
+  "path": "kionell/osu-parsers",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 54,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+    },
+    "forks": {
+      "value": 10,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+    },
+    "created_at": {
+      "value": "2021-10-06T16:30:35Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+    },
+    "pushed_at": {
+      "value": "2025-06-14T00:43:14Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/kionell/osu-parsers",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

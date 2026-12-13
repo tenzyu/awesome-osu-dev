@@ -1,0 +1,46 @@
+{
+  "id": "lead-mchecah-maniacheck",
+  "name": "ManiaCheck",
+  "url": "https://github.com/mchecah/maniacheck",
+  "category": "testing",
+  "kind": "project",
+  "description": "Mania-specific Mapset Verifier checks for long notes, stacked notes, columns and timing",
+  "tags": [
+    "mapping",
+    "plugin",
+    "validation"
+  ],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Early development; false positives and negatives; check MV 2.x compatibility",
+  "origins": [
+    "directory:osucord",
+    "round:v2"
+  ],
+  "repository_id": "gh-39fe750f69dfef7a0a4f",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-dba1f0fae72ef46d33cb54c5",
+    "ev-1b5aab93dc2e89e930b9a90a",
+    "ev-b3e3d185dff1fe2711cd7ab1"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

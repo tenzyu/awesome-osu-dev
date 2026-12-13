@@ -1,0 +1,71 @@
+{
+  "id": "gh-31bed532b376b42aff73",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "241044058",
+  "path": "l3lackShark/gosumemory",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 727,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9aad8f4a79e69e6efb84f6f7"
+    },
+    "forks": {
+      "value": 64,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9aad8f4a79e69e6efb84f6f7"
+    },
+    "created_at": {
+      "value": "2020-02-17T07:22:30Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9aad8f4a79e69e6efb84f6f7"
+    },
+    "pushed_at": {
+      "value": "2023-12-18T13:05:36Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9aad8f4a79e69e6efb84f6f7"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9aad8f4a79e69e6efb84f6f7"
+    },
+    "language": {
+      "value": "Go",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9aad8f4a79e69e6efb84f6f7"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9aad8f4a79e69e6efb84f6f7"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9aad8f4a79e69e6efb84f6f7"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/l3lackShark/gosumemory",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

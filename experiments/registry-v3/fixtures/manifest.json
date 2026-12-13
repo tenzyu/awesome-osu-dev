@@ -1,0 +1,21 @@
+{
+  "kind": "immutable historical experiment inputs; not the live catalog",
+  "original_archive": {
+    "name": "awesome-osu-dev-v2.zip",
+    "sha256": "4854ae7c5de11d8ef6ea5142472fcd48ddc5993beadac26a6378e9f2e6e00367"
+  },
+  "original_design_archive": {
+    "name": "awesome-osu-dev-v3-design.zip",
+    "sha256": "542ffae87a1761c48b7b7cfa79c72af08d0a882a99404bfa60c8952e3f96aaf0"
+  },
+  "fixtures": {
+    "README.md": "b6b89874551bae58ecfde20c49c402f92971aa18d82ce5e8fd70b8e489484c22",
+    "catalog-index.json": "1e0137adcad8def2a280b7c52ec0669630d4bd87497cafeb6b0a03f663a057dd"
+  },
+  "reference_outputs": {
+    "baseline-tests.log": "43a78c9ca9699794a6e78f31f1ba39c5cc21e8a2c75a8fe9f5400496beb3a3a3",
+    "portable-results.json": "174409dee97e6e693106c6cb814cef2689073eb855155a8f472b064dacd12c59",
+    "results.json": "608ff13ca9c967f2e5a68cc6fd92790f753ccf1abef08b2eddd449aff084f7cb",
+    "search-projection.json": "b2e208ba2645883b8c3096744a7283997b296bb85837203095b689a32d6248b4"
+  }
+}

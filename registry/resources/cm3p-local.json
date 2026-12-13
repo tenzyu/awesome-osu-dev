@@ -1,0 +1,87 @@
+{
+  "id": "cm3p-local",
+  "name": "CM3P local embeddings",
+  "url": "https://github.com/OliBomby/CM3P/blob/master/README.md",
+  "category": "ml",
+  "kind": "component",
+  "description": "Inference example exposes beatmap_embeds at approximately 16-second intervals for time-localized representation experiments",
+  "tags": [
+    "embedding",
+    "local-embedding",
+    "local-pattern",
+    "multimodal"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": "cm3p",
+  "relations": [
+    {
+      "type": "component-of",
+      "target": "cm3p"
+    }
+  ],
+  "limitations": "No independent shape, retrieval-quality or checkpoint-license test.",
+  "origins": [
+    "component:cm3p"
+  ],
+  "repository_id": "gh-196da366c6b07a3a9792",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-8b8e826bef5d2056209551be"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-5cde5cb66271439a392790b4",
+      "capability": "embedding.segment",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Documented approximate 16-second output shape; alignment not tested"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-8b8e826bef5d2056209551be"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "No independent shape, retrieval-quality or checkpoint-license test."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "gh-bbf22ffa3035ccd41d22",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": null,
+  "path": "Speechless-10308/mania-replay-renderer",
+  "aliases": [],
+  "resolution": "provisional",
+  "fork_of": null,
+  "observations": {
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b777a61228bdd12ecdd9d491"
+    },
+    "pushed_at": {
+      "value": "2026-12-07",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b777a61228bdd12ecdd9d491"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b777a61228bdd12ecdd9d491"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b777a61228bdd12ecdd9d491"
+    }
+  },
+  "attempts": {}
+}

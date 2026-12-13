@@ -1,0 +1,39 @@
+{
+  "id": "lead-osuakatsuki-akatsuki-pp-go",
+  "name": "akatsuki-pp-go",
+  "url": "https://github.com/osuakatsuki/akatsuki-pp-go",
+  "category": "difficulty",
+  "kind": "project",
+  "description": "Discovery lead: Go bindings for difficulty/PP",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Directory link only; not a recommendation or verified feature claim.",
+  "origins": [
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-ae8b0d1497ceb83f21f1",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-f396b35a627f03add5fe3a4e"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

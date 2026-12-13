@@ -1,0 +1,50 @@
+{
+  "id": "lead-uyitroa-osr2mp4-app",
+  "name": "osr2mp4",
+  "url": "https://github.com/uyitroa/osr2mp4-app",
+  "category": "streaming",
+  "kind": "project",
+  "description": "GUI wrapper for osr2mp4-core replay video conversion",
+  "tags": [
+    "rendering",
+    "replay",
+    "video"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "depends-on",
+      "target": "osr2mp4-core"
+    }
+  ],
+  "limitations": "Legacy API optional; current compatibility untested",
+  "origins": [
+    "directory:cl8n",
+    "round:v2"
+  ],
+  "repository_id": "gh-83b13039170e98a17511",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-8e6ea804ddf90ea2385f3c2d",
+    "ev-5f243105b861ab302b965f6e"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

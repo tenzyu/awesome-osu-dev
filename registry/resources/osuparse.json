@@ -1,0 +1,84 @@
+{
+  "id": "osuparse",
+  "name": "osuparse",
+  "url": "https://github.com/eltrufas/osuparse",
+  "category": "parsing",
+  "kind": "package",
+  "description": "Rust crate for parsing osu! beatmap files with a parse_beatmap string API",
+  "tags": [
+    "beatmap",
+    "parser",
+    "parsing",
+    "rust"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "GPL-3.0",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Historical parser; latest lazer formats and parsing behavior untested. README explicitly links the osuparse crate.",
+  "origins": [
+    "registry",
+    "round:v2"
+  ],
+  "repository_id": "gh-6594775c29fb64c81083",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-b9333e6cf88ad6fa9e828830",
+    "ev-62d0837c1eda5bd6075cf50c",
+    "ev-29c7d05d97f14aec0b051b57",
+    "ev-3627cc0df3da89766cd2d92d"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-cc0eb56de622cd6af855b354",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-b9333e6cf88ad6fa9e828830"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Historical parser; latest lazer formats and parsing behavior untested. README explicitly links the osuparse crate."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lead-francesco149-oppai-ng",
+  "name": "oppai-ng",
+  "url": "https://github.com/francesco149/oppai-ng",
+  "category": "difficulty",
+  "kind": "project",
+  "description": "C89 difficulty and performance calculator, including experimental taiko support",
+  "tags": [
+    "c",
+    "difficulty",
+    "historical",
+    "pp"
+  ],
+  "rulesets": [
+    "std",
+    "taiko"
+  ],
+  "license": {
+    "code": "Unlicense",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Historical formula; converted taiko maps may be inaccurate; not current lazer PP",
+  "origins": [
+    "directory:cl8n",
+    "round:v2"
+  ],
+  "repository_id": "gh-b624f6c14fea8d80963c",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-4722f3b025da757275d1ab7c",
+    "ev-1c4e957193a3f152f4fcf164",
+    "ev-e23b489c3d440c0d38921d37"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

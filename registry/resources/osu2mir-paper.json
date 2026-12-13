@@ -1,0 +1,50 @@
+{
+  "id": "osu2mir-paper",
+  "name": "Osu2MIR (2025)",
+  "url": "https://arxiv.org/abs/2509.12667",
+  "category": "research",
+  "kind": "paper",
+  "description": "Paper on extracting beat and downbeat annotations from community-authored osu! charts",
+  "tags": [
+    "beat-tracking",
+    "dataset",
+    "music-information-retrieval",
+    "paper"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "related-to",
+      "target": "osu2mir"
+    }
+  ],
+  "limitations": "Abstract and linked repository inspected, not full paper or replication.",
+  "origins": [
+    "citation",
+    "citation:ismir2025"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-f7a2fdf615a1e6265cb91946"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lead-vncommunityleague-vcl-overlay",
+  "name": "VCL overlay",
+  "url": "https://github.com/vncommunityleague/vcl-overlay",
+  "category": "tournament",
+  "kind": "project",
+  "description": "Discovery lead: Tournament broadcast template",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Directory link only; not a recommendation or verified feature claim.",
+  "origins": [
+    "directory:tournaments"
+  ],
+  "repository_id": "gh-7b975d3a11f2f091e329",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-1f200f5776a3d115e6e0dfd7"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

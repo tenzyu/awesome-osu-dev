@@ -1,0 +1,48 @@
+{
+  "id": "cm3p-weights",
+  "name": "CM3P model weights",
+  "url": "https://huggingface.co/OliBomby/CM3P",
+  "category": "ml",
+  "kind": "model-weights",
+  "description": "Discovery lead: pretrained checkpoint linked by the project README",
+  "tags": [
+    "embedding",
+    "weights"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": "cm3p",
+  "relations": [
+    {
+      "type": "produced-by",
+      "target": "cm3p"
+    }
+  ],
+  "limitations": "Model card retrieval failed; files, terms and downstream rights unverified. Code license does not establish weight rights. Direct card retrieval retried in round v2 and failed.",
+  "origins": [
+    "component:cm3p",
+    "model-traversal"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-3a9ca9c4d4805fff14e79af3"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

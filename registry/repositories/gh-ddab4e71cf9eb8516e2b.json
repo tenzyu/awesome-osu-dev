@@ -1,0 +1,38 @@
+{
+  "id": "gh-ddab4e71cf9eb8516e2b",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": null,
+  "path": "LumpBloom7/hishigata",
+  "aliases": [],
+  "resolution": "provisional",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a5fa4d8cabd8b693778f56ad"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a5fa4d8cabd8b693778f56ad"
+    },
+    "pushed_at": {
+      "value": "2026-10-12",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a5fa4d8cabd8b693778f56ad"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a5fa4d8cabd8b693778f56ad"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a5fa4d8cabd8b693778f56ad"
+    }
+  },
+  "attempts": {}
+}

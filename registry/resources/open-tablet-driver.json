@@ -1,0 +1,86 @@
+{
+  "id": "open-tablet-driver",
+  "name": "OpenTabletDriver",
+  "url": "https://github.com/OpenTabletDriver/OpenTabletDriver",
+  "category": "input",
+  "kind": "project",
+  "description": "Cross-platform user-mode tablet driver and configuration architecture for input-device research",
+  "tags": [
+    "csharp",
+    "driver",
+    "hid",
+    "tablet"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "LGPL-3.0",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "OTD",
+    "infinityghost/opentabletdriver"
+  ],
+  "parent": null,
+  "relations": [],
+  "limitations": "No unsupported firmware changes or competitive input automation recommended.",
+  "origins": [
+    "directory:circlepeople",
+    "directory:cl8n",
+    "directory:osucord-web"
+  ],
+  "repository_id": "gh-9ff71ec0fab722075ce4",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-56f32f114c67791a63e8135c",
+    "ev-508562116a67b53074f293c7"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-3af4f72a7ef1942f6ce833f2",
+      "capability": "input.driver",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "agnostic"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-56f32f114c67791a63e8135c"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "No unsupported firmware changes or competitive input automation recommended."
+      ]
+    }
+  ]
+}

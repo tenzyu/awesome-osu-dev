@@ -1,0 +1,347 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "provider": {
+      "enum": [
+        "github"
+      ]
+    },
+    "host": {
+      "enum": [
+        "github.com"
+      ]
+    },
+    "provider_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]+$"
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "resolution": {
+      "enum": [
+        "provisional",
+        "resolved",
+        "conflict",
+        "tombstoned"
+      ]
+    },
+    "fork_of": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "observations": {
+      "type": "object",
+      "properties": {
+        "stars": {
+          "type": "object",
+          "properties": {
+            "value": {},
+            "observed_at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "receipt": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "required": [
+            "value",
+            "observed_at",
+            "receipt"
+          ],
+          "additionalProperties": false
+        },
+        "forks": {
+          "type": "object",
+          "properties": {
+            "value": {},
+            "observed_at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "receipt": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "required": [
+            "value",
+            "observed_at",
+            "receipt"
+          ],
+          "additionalProperties": false
+        },
+        "created_at": {
+          "type": "object",
+          "properties": {
+            "value": {},
+            "observed_at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "receipt": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "required": [
+            "value",
+            "observed_at",
+            "receipt"
+          ],
+          "additionalProperties": false
+        },
+        "pushed_at": {
+          "type": "object",
+          "properties": {
+            "value": {},
+            "observed_at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "receipt": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "required": [
+            "value",
+            "observed_at",
+            "receipt"
+          ],
+          "additionalProperties": false
+        },
+        "archived": {
+          "type": "object",
+          "properties": {
+            "value": {},
+            "observed_at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "receipt": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "required": [
+            "value",
+            "observed_at",
+            "receipt"
+          ],
+          "additionalProperties": false
+        },
+        "language": {
+          "type": "object",
+          "properties": {
+            "value": {},
+            "observed_at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "receipt": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "required": [
+            "value",
+            "observed_at",
+            "receipt"
+          ],
+          "additionalProperties": false
+        },
+        "default_branch": {
+          "type": "object",
+          "properties": {
+            "value": {},
+            "observed_at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "receipt": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "required": [
+            "value",
+            "observed_at",
+            "receipt"
+          ],
+          "additionalProperties": false
+        },
+        "detected_license": {
+          "type": "object",
+          "properties": {
+            "value": {},
+            "observed_at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "receipt": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "required": [
+            "value",
+            "observed_at",
+            "receipt"
+          ],
+          "additionalProperties": false
+        },
+        "latest_release": {
+          "type": "object",
+          "properties": {
+            "value": {},
+            "observed_at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "receipt": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "required": [
+            "value",
+            "observed_at",
+            "receipt"
+          ],
+          "additionalProperties": false
+        },
+        "default_branch_head": {
+          "type": "object",
+          "properties": {
+            "value": {},
+            "observed_at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "receipt": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "required": [
+            "value",
+            "observed_at",
+            "receipt"
+          ],
+          "additionalProperties": false
+        },
+        "default_branch_commit_at": {
+          "type": "object",
+          "properties": {
+            "value": {},
+            "observed_at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "receipt": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "required": [
+            "value",
+            "observed_at",
+            "receipt"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "attempts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "state": {
+            "enum": [
+              "ok",
+              "not-modified",
+              "not-found-or-hidden",
+              "rate-limited",
+              "access-denied",
+              "transient-failure",
+              "conflict",
+              "not-applicable"
+            ]
+          },
+          "at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "etag": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "detail": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fields": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "state",
+          "at",
+          "source",
+          "etag",
+          "detail",
+          "fields"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "id",
+    "provider",
+    "host",
+    "provider_id",
+    "path",
+    "aliases",
+    "resolution",
+    "fork_of",
+    "observations",
+    "attempts"
+  ],
+  "additionalProperties": false
+}

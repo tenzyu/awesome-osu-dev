@@ -1,0 +1,204 @@
+# Coverage and evidence report
+
+Research snapshot: **2026-12-13**. This is a bounded discovery pass, not a census or a proof of novelty. Counts are computed from retained records. A component, paper or package is a record, not necessarily a distinct project.
+
+| Metric | Count |
+| --- | ---: |
+| Catalog records | 281 |
+| Selected for README | 168 |
+| Catalog only | 113 |
+| Distinct repository names (including leads) | 218 |
+| Component records | 13 |
+| Records with repository metadata | 118 |
+| Records with directory-origin evidence | 109 |
+| Records without an attached seed ID (not proof of global novelty) | 212 |
+| Original seed evidence records retained | 92 |
+| Seed IDs linked to catalog records | 73 |
+| Seed IDs retained as contextual evidence only | 19 |
+
+## Verification levels
+
+| Level | Count |
+| --- | ---: |
+| discovered | 64 |
+| documented | 209 |
+| source-verified | 8 |
+| execution-verified | 0 |
+
+## Category coverage
+
+| Category | Records | Selected | Discovered | Documented | Source verified | Execution verified |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Official Projects | 8 | 7 | 0 | 8 | 0 | 0 |
+| Game Engines and Alternative Clients | 5 | 4 | 0 | 5 | 0 | 0 |
+| Custom Rulesets | 13 | 7 | 1 | 12 | 0 | 0 |
+| Parsers and Serialization | 22 | 11 | 5 | 14 | 3 | 0 |
+| Difficulty and Performance | 17 | 12 | 5 | 12 | 0 | 0 |
+| Replay Analysis and Simulation | 14 | 13 | 1 | 12 | 1 | 0 |
+| Pattern Recognition and Retrieval | 11 | 8 | 3 | 8 | 0 | 0 |
+| Machine Learning and Foundation Models | 8 | 5 | 3 | 4 | 1 | 0 |
+| Generative Modeling | 7 | 7 | 0 | 7 | 0 | 0 |
+| Player Modeling and Coaching | 12 | 7 | 2 | 10 | 0 | 0 |
+| Practice Tools | 7 | 4 | 3 | 4 | 0 | 0 |
+| Motor Learning and Experimental Methods | 3 | 3 | 0 | 3 | 0 | 0 |
+| Mapping and Editing | 15 | 11 | 2 | 12 | 1 | 0 |
+| Timing and Audio | 7 | 3 | 2 | 5 | 0 | 0 |
+| Skinning and Rendering | 6 | 4 | 1 | 5 | 0 | 0 |
+| Input Devices and Drivers | 11 | 1 | 9 | 2 | 0 | 0 |
+| Latency and Performance | 8 | 7 | 0 | 7 | 1 | 0 |
+| Testing and Verification | 8 | 6 | 0 | 7 | 1 | 0 |
+| Storage and Library Management | 17 | 5 | 3 | 14 | 0 | 0 |
+| Datasets and Research Artifacts | 5 | 2 | 0 | 5 | 0 | 0 |
+| Networking and Multiplayer | 7 | 5 | 0 | 7 | 0 | 0 |
+| Tournament Tools | 17 | 6 | 9 | 8 | 0 | 0 |
+| Streaming and Video Production | 20 | 12 | 6 | 14 | 0 | 0 |
+| Developer Libraries and SDKs | 20 | 12 | 3 | 17 | 0 | 0 |
+| Papers and Research | 13 | 6 | 6 | 7 | 0 | 0 |
+
+## Retained record origin coverage by category
+
+These counts measure the incremental contents of this index relative to the attached seed, not search recall or discovery saturation. Directory and seed origins can overlap.
+
+| Category | Has seed origin | No seed origin | Has directory origin | Verified with no seed origin |
+| --- | ---: | ---: | ---: | ---: |
+| Official Projects | 3 | 5 | 6 | 5 |
+| Game Engines and Alternative Clients | 3 | 2 | 1 | 2 |
+| Custom Rulesets | 0 | 13 | 0 | 12 |
+| Parsers and Serialization | 1 | 21 | 5 | 16 |
+| Difficulty and Performance | 1 | 16 | 11 | 11 |
+| Replay Analysis and Simulation | 4 | 10 | 8 | 9 |
+| Pattern Recognition and Retrieval | 6 | 5 | 6 | 3 |
+| Machine Learning and Foundation Models | 3 | 5 | 0 | 2 |
+| Generative Modeling | 2 | 5 | 1 | 5 |
+| Player Modeling and Coaching | 8 | 4 | 1 | 2 |
+| Practice Tools | 2 | 5 | 4 | 2 |
+| Motor Learning and Experimental Methods | 3 | 0 | 0 | 0 |
+| Mapping and Editing | 3 | 12 | 8 | 10 |
+| Timing and Audio | 4 | 3 | 1 | 3 |
+| Skinning and Rendering | 0 | 6 | 5 | 5 |
+| Input Devices and Drivers | 1 | 10 | 1 | 2 |
+| Latency and Performance | 7 | 1 | 2 | 1 |
+| Testing and Verification | 6 | 2 | 4 | 2 |
+| Storage and Library Management | 3 | 14 | 4 | 13 |
+| Datasets and Research Artifacts | 1 | 4 | 0 | 4 |
+| Networking and Multiplayer | 0 | 7 | 4 | 7 |
+| Tournament Tools | 2 | 15 | 11 | 8 |
+| Streaming and Video Production | 0 | 20 | 10 | 14 |
+| Developer Libraries and SDKs | 0 | 20 | 15 | 17 |
+| Papers and Research | 6 | 7 | 1 | 6 |
+
+## Directory overlap and marginal discovery yield
+
+Repository URL tokens extracted from four complete retrieved list files, normalized to lowercase owner/name. These counts include aliases and non-project links; they are not counts of recommended projects. The order is fixed for reproducibility, not a live chronological crawl.
+
+| Source | Unique repo links | Added beyond earlier lists |
+| --- | ---: | ---: |
+| cl8n | 29 | 29 |
+| circlepeople | 52 | 37 |
+| osucord | 29 | 16 |
+| tournaments | 18 | 16 |
+| Union | 98 | — |
+
+A nonzero marginal yield is a reason to keep searching. Web-only directory links, repository aliases, and component-level coverage require separate treatment. The original sets are in [reference-links.json](research/reference-links.json).
+
+## Evidence and remaining gaps
+
+### What the verification labels actually establish
+
+- **Discovered:** a directory, dependency reference or earlier ledger identifies a lead; primary feature claims are not independently confirmed.
+- **Documented:** retrieved project-authored documentation, package description or paper abstract supports the stated capability. A package listing does not verify its API behavior. Some web views are cached; retrieval date is not publication date or a live service-health test.
+- **Source verified:** retrieved implementation file, locator and Git blob SHA support the specific claim. This does not establish runtime equivalence.
+- **Execution verified:** an independently reproduced run supports the claim; no external product was assigned this label in this snapshot.
+
+The code-license field is either metadata/documentation evidence or `unknown`; `not-archived` is the GitHub archive flag, not an active-maintenance judgment. Code, model, data and asset licenses are separate. Do not download corpora or assume that a repository license grants rights to scores, beatmaps, audio, game resources, or model weights. A Git blob SHA identifies retrieved file content; it is not a commit SHA or a pinned checkout. The links to branch files can change.
+
+### Search methods and scope
+
+- Seed reconciliation: retained the previous 92-source opportunity ledger, extracted resource references and revalidated the primary descriptions where obtainable. Issues, conceptual research and earlier hypotheses remain contextual rather than becoming asserted products.
+- Four complete GitHub list files: extracted repository links, deduplicated exact owner/name tokens and retained in-scope unverified leads. General web directories were inspected through returned page snapshots, not fully crawled.
+- GitHub connector: independent batches of repository README, selected metadata, implementation files and internal documentation; followed maintainer, dependency, citation, fork/alternative and parent-component relationships where supported.
+- Packages: crates/docs.rs, PyPI, NuGet and npm as discovery routes; selected package pages read directly. No registry-wide pagination.
+- Papers: MIREX/ISMIR bibliography, repository-linked papers, institutional abstracts and Hugging Face cards. No full-text systematic literature review or dataset download.
+- Forum and Reddit: project author posts and prior evidence, including abraker's development threads and local-profiles' README-linked Reddit announcement. Not a representative survey or complete thread crawl.
+- Cross-language: selected Japanese and Chinese resources. No systematic Korean/Chinese/Japanese/Russian search saturation established.
+
+### Unresolved coverage and retrieval failures
+
+Osuck's retrieved directory snapshot indicated 207 tools; its entire pagination and every outbound link were not enumerated. All records in the index are individually distinguished from directory-only leads. Four retrieved list files are retained as link sets, not copied prose. Additional GitHub repositories, non-GitHub code hosts, rulesets, device firmware, other modes, mapping/audio and historical projects remain discoverable. No source claims that there are no competing implementations.
+
+BoBERT, CM3P and osuBERT weight cards could not be retrieved; rights and actual files are unknown. Some GitHub README requests failed (e.g. ossapi, aiosu, slider; package documents were used where available; Companella and TaikoNation remain leads or non-curated references). Rekosu and o!rdr primary pages yielded no usable documentation. Historical source URLs have not all been rechecked. Maintainer and fork relations are bounded to observed evidence, not an exhaustive graph.
+
+**Saturation: NOT ESTABLISHED.** Directory overlap gives exact marginal yields for the four files, and the category table reports retained evidence depth. The wider exploratory searches were not captured as complete result sets or repeated in independent rounds per domain, so a domain-level marginal discovery rate cannot be estimated honestly. Next rounds should record query, source, cursor, raw result count, normalized identities, first-seen round, retained IDs, errors and exclusions; calculate new verified capabilities / unique inspected candidates by category before deciding to stop. Do not use a target number of entries as a stopping condition.
+
+### Rules and scope
+
+Study past plays, use offline alternative clients, synthetic fixtures and non-competitive measurement. Broadcast and tournament tools are listed for permitted roles only. No automatic input manipulation or live competitive assistance is recommended. See the [official rules](https://osu.ppy.sh/wiki/en/Rules) and [API documentation](https://osu.ppy.sh/docs/); check the applicable current terms before collecting or processing data. No game API harvesting or model/dataset download was performed in this research pass.
+
+### Maintenance and contribution
+
+See the [reference review](research/reference-review.md), [discovery log](research/discovery-log.json), [original seed](research/seed-ledger.json) and [contribution guide](../CONTRIBUTING.md). The Awesome README is a technical reading list; it intentionally excludes directory-only leads and rights-uncertain standalone weights or datasets. It may include historically relevant methods marked as such. Do not treat `unknown` as permissive or assume products are current. The scheduled link checker is a health signal only; a 200 response does not prove relevance or correctness.
+
+### Round v2 update (2026-12-13)
+
+The v1 notes above are retained as history; the generated tables reflect the current records. Round v2 rechecked 33 previously discovered records and added 59 net records. It preserved full returned repository-name sets for eight bounded GitHub queries, checked selected README and source files, resolved an explicit fork and a crate/repository identity, and consulted cached author posts and registry pages. The 8 queries were neither a complete enumeration nor a repeat-until-saturation experiment. Results are audited against the original baseline in `round-v2.json`.
+
+The new source-verified Rust replay entries establish public exported symbols; replay decoding behavior was not independently executed. Model cards remain inaccessible. The previous Osuck snapshot reported 207 tools, while a newer search result showed 233; neither count establishes complete directory coverage. Forum discovery returned relevant projects even when a GitHub query returned no candidates. Code-host failures and inaccessible pages remain in the round log. No external repository was modified, no corpus downloaded, and no external app installed. Mixed live/competitive functionality, blocked rulesets and discontinued plug-ins remain catalog-only, not recommended for use. Custom rulesets are references for isolated offline experimentation only.
+
+## Round v2: bounded capability-query audit
+
+Baseline: 205 records. Added 59 records; promoted 33 existing discovered records. No baseline ID was removed.
+
+48 returned repository occurrences, 47 distinct owner/name tokens, 47 not represented by repository token in the baseline. 26 distinct query-result records are documented or source-verified at the end of this pass. This is a bounded top-k return, not a measure of search recall. A newly linked token may be an existing package or fork, not a new product.
+
+| Search domain | Queries | Returned occurrences | Unique repo tokens | First-seen tokens in pass | Verified distinct records |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Parsers and Serialization | 2 | 13 | 12 | 12 | 7 |
+| Custom Rulesets | 1 | 15 | 15 | 15 | 14 |
+| Input Devices and Drivers | 1 | 8 | 8 | 8 | 0 |
+| Tournament Tools | 1 | 2 | 2 | 2 | 0 |
+| Mapping and Editing | 1 | 2 | 2 | 2 | 1 |
+| Streaming and Video Production | 1 | 8 | 8 | 8 | 4 |
+| Practice Tools | 1 | 0 | 0 | 0 | 0 |
+
+Zero-result searches are not evidence of nonexistence. For example the tapping-trainer query returned zero, but a subsequent author forum post identified Strain. Forks and package/repository identity merges are recorded separately.
+
+Full returned lists, baseline identities, retrieval failures and reconciled IDs: [round-v2.json](research/round-v2.json). The baseline ZIP digest is recorded there. Domain-wide saturation remains unestablished.
+
+
+## Registry operational coverage
+
+Snapshot ID: `4360f7b797d743e2ac9163e3b0b3dedc4299b9824192ef394ee9f17394d91d5f`
+
+Resolved repository identities: 101/218. Confirmed zero-star repositories: 23. Scoped assertions: 74 across 57 resources.
+
+| Repository metadata field | Known | Denominator |
+| --- | ---: | ---: |
+| stars | 92 | 218 |
+| forks | 92 | 218 |
+| created_at | 91 | 218 |
+| pushed_at | 103 | 218 |
+| archived | 103 | 218 |
+| language | 101 | 218 |
+| default_branch | 103 | 218 |
+| detected_license | 69 | 218 |
+| latest_release | 9 | 218 |
+| default_branch_head | 4 | 218 |
+| default_branch_commit_at | 4 | 218 |
+
+Freshness evaluated at the stored snapshot cutoff `2026-12-13T09:57:19Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
+
+| Field | Fresh | Stale | Unknown |
+| --- | ---: | ---: | ---: |
+| stars | 92 | 0 | 126 |
+| forks | 92 | 0 | 126 |
+| created_at | 91 | 0 | 127 |
+| pushed_at | 103 | 0 | 115 |
+| archived | 103 | 0 | 115 |
+| language | 101 | 0 | 117 |
+| default_branch | 103 | 0 | 115 |
+| detected_license | 69 | 0 | 149 |
+| latest_release | 9 | 0 | 209 |
+| default_branch_head | 4 | 0 | 214 |
+| default_branch_commit_at | 4 | 0 | 214 |
+
+Candidate decision states: `{"accepted": 18, "unresolved": 76}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.

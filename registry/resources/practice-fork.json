@@ -1,0 +1,50 @@
+{
+  "id": "practice-fork",
+  "name": "osu! Practice Fork",
+  "url": "https://github.com/Tiki2TGT/osu-practice-vibecode",
+  "category": "engines",
+  "kind": "project",
+  "description": "Experimental lazer fork adding persistent checkpoints, preroll, seeking and rapid retries",
+  "tags": [
+    "checkpoint",
+    "custom-client",
+    "loop",
+    "practice"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "fork-of",
+      "target": "osu"
+    }
+  ],
+  "limitations": "Offline experimental fork; not supported by ppy.",
+  "origins": [
+    "seed:practice_fork"
+  ],
+  "repository_id": "gh-5afb5a31db8a2298255e",
+  "legacy_clients": [
+    "alternative",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-62a0eda9578dc03b8a6adfcd"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

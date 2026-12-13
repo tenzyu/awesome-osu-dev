@@ -1,0 +1,44 @@
+{
+  "id": "goct",
+  "name": "GOCT (ISMIR 2023)",
+  "url": "https://github.com/stet-stet/goct_ismir2023",
+  "category": "research",
+  "kind": "research-code",
+  "description": "Code accompanying beat-aligned spectrogram-to-sequence chart generation research",
+  "tags": [
+    "generation",
+    "paper",
+    "sequence-model",
+    "spectrogram"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Extended abstract companion; reproduction not attempted.",
+  "origins": [
+    "citation:mirex-chart"
+  ],
+  "repository_id": "gh-0439c8637613c9c6a725",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-c17945d4461f41cad8f45e7d"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

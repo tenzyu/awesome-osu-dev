@@ -1,0 +1,91 @@
+{
+  "id": "mv-custom-checks",
+  "name": "Mapset Verifier custom checks",
+  "url": "https://github.com/Naxesss/MapsetVerifier/blob/main/docs/CUSTOM_CHECKS.md",
+  "category": "testing",
+  "kind": "component",
+  "description": "Documented DLL extension interface for adding domain-specific beatmap validation rules",
+  "tags": [
+    "csharp",
+    "mapping",
+    "plugin",
+    "validation"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "GPL-3.0",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": "mapset-verifier",
+  "relations": [
+    {
+      "type": "component-of",
+      "target": "mapset-verifier"
+    }
+  ],
+  "limitations": "Plugins run unsandboxed with backend privileges; MV 1.x plugins incompatible with MV 2.",
+  "origins": [
+    "component:mapset-verifier",
+    "directory:circlepeople",
+    "directory:cl8n",
+    "directory:osucord",
+    "seed:mv_custom"
+  ],
+  "repository_id": "gh-cca5efed48314f245811",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-a8cde2b35320e3cd4dadeb72"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-4dd3fdba70b1fb0eff96bd4d",
+      "capability": "mapping.validate",
+      "scope": {
+        "target": "other",
+        "facet": "other",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "MV 2.x plugin ABI; DLLs not sandboxed"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-a8cde2b35320e3cd4dadeb72"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Plugins run unsandboxed with backend privileges; MV 1.x plugins incompatible with MV 2."
+      ]
+    }
+  ]
+}

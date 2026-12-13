@@ -1,0 +1,45 @@
+{
+  "id": "lead-meowhal-osu-ahr",
+  "name": "osu-ahr",
+  "url": "https://github.com/meowhal/osu-ahr",
+  "category": "network",
+  "kind": "project",
+  "description": "Multiplayer host rotation implemented as a player queue with voting",
+  "tags": [
+    "irc",
+    "lobby",
+    "multiplayer"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Lobby administration only; check server rules",
+  "origins": [
+    "directory:circlepeople",
+    "round:v2"
+  ],
+  "repository_id": "gh-57092045ae0b36ebee8f",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-2e8abb7b5707c2c9eb0496b8",
+    "ev-98fe7071763e6898c973965a"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

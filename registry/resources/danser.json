@@ -1,0 +1,119 @@
+{
+  "id": "danser",
+  "name": "danser-go",
+  "url": "https://github.com/Wieku/danser-go",
+  "category": "streaming",
+  "kind": "project",
+  "description": "GUI and CLI visualizer that can render standard replays to video",
+  "tags": [
+    "go",
+    "rendering",
+    "replay-rendering",
+    "video"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Renderer output is not the original player's display trace; macOS unsupported per README.",
+  "origins": [
+    "directory:circlepeople",
+    "directory:cl8n",
+    "directory:osucord",
+    "directory:osucord-web"
+  ],
+  "repository_id": "gh-ce5a7ae926e559a7b835",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-7828016496f88b388e3cde54"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-c4fb95e5a0ea604c63f22b4d",
+      "capability": "replay.render",
+      "scope": {
+        "target": "stable",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-7828016496f88b388e3cde54"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Renderer output is not the original player's display trace; macOS unsupported per README."
+      ]
+    },
+    {
+      "id": "as-7a1479237ed667099e2a1ae3",
+      "capability": "replay.render",
+      "scope": {
+        "target": "lazer",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-7828016496f88b388e3cde54"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Renderer output is not the original player's display trace; macOS unsupported per README."
+      ]
+    }
+  ]
+}

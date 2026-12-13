@@ -1,0 +1,48 @@
+{
+  "id": "framework",
+  "name": "osu.Framework",
+  "url": "https://github.com/ppy/osu-framework",
+  "category": "official",
+  "kind": "library",
+  "description": "Reusable C# game framework and upstream reference for input, graphics, audio and visual testing",
+  "tags": [
+    "audio",
+    "framework",
+    "input",
+    "rendering",
+    "testing"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Framework internals are version-dependent.",
+  "origins": [
+    "directory:circlepeople",
+    "directory:cl8n",
+    "seed:framework"
+  ],
+  "repository_id": "gh-450ac9c68e1df0f7cfe5",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-127fb72c8e1cae1310e664c7",
+    "ev-9895cd0e14302f9841b16a24"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,45 @@
+{
+  "id": "skillpicker",
+  "name": "osu-skillpicker",
+  "url": "https://github.com/dxqshka/osu-skillpicker",
+  "category": "coaching",
+  "kind": "project",
+  "description": "Experimental community voting and skillset annotation userscript",
+  "tags": [
+    "annotation",
+    "skill-label",
+    "userscript"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Search and API have unfinished parts; not a verified recommendation engine",
+  "origins": [
+    "round:v2",
+    "seed:skillpicker"
+  ],
+  "repository_id": "gh-8d88de367324bada9110",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-f7bb8718e568f41f16faac7b",
+    "ev-7fe299f6f22bb7124ff8e674"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

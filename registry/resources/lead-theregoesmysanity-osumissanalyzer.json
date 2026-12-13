@@ -1,0 +1,52 @@
+{
+  "id": "lead-theregoesmysanity-osumissanalyzer",
+  "name": "osu! Miss Analyzer",
+  "url": "https://github.com/theregoesmysanity/osumissanalyzer",
+  "category": "replay",
+  "kind": "project",
+  "description": "Interactive visualization of misses from replay and matching beatmap files",
+  "tags": [
+    "miss-analysis",
+    "offline",
+    "replay"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "builds-on",
+      "target": "lead-firedigger-osureplayanalyzer"
+    }
+  ],
+  "limitations": "Stable database workflow; uses firedigger's analysis code",
+  "origins": [
+    "directory:cl8n",
+    "directory:osucord",
+    "round:v2"
+  ],
+  "repository_id": "gh-b0e2514c3d63f6677459",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-9646e14873717b977e2ba553",
+    "ev-8f6bc8e7bcc6e874def49ee6",
+    "ev-c358b568ed9dec51d36fe8d5"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

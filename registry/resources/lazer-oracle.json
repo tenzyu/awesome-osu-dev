@@ -1,0 +1,93 @@
+{
+  "id": "lazer-oracle",
+  "name": "osu-rs lazer-oracle",
+  "url": "https://github.com/nevihub/osu-rs/blob/main/tools/lazer-oracle/README.md",
+  "category": "testing",
+  "kind": "component",
+  "description": "Pinned official assemblies execute headless ReplayPlayer, prepared objects, hitsounds and per-judgement score/health traces; fixture and golden generation",
+  "tags": [
+    "csharp",
+    "determinism",
+    "golden-fixture",
+    "headless",
+    "judgement",
+    "reference-engine",
+    "replay",
+    "slider-nested"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": "osu-rs",
+  "relations": [
+    {
+      "type": "component-of",
+      "target": "osu-rs"
+    }
+  ],
+  "limitations": "Controlled clock, patched catch-up limit and disabled failure alter execution conditions; goldens and assets may be private. Reference execution conditions and version compatibility require independent review.",
+  "origins": [
+    "component:osu-rs",
+    "seed:osu_rs_oracle"
+  ],
+  "repository_id": "gh-9f62d3ad896b377a20da",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-d5557771021a076d8a0580fd"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-a4af6fdb40fefe60fc13355f",
+      "capability": "replay.evaluate",
+      "scope": {
+        "target": "lazer",
+        "facet": "semantic-reference",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "exact",
+          "value": "2026.1203.0",
+          "scheme": "literal"
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Headless clock and failure policy modified",
+          "Standard scope"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d5557771021a076d8a0580fd"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Controlled clock, patched catch-up limit and disabled failure alter execution conditions; goldens and assets may be private. Reference execution conditions and version compatibility require independent review."
+      ]
+    }
+  ]
+}

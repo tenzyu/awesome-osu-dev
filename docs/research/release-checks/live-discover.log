@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "pending": 1
+  },
+  "requests": 1,
+  "candidate_count": 94,
+  "checkpoint": "discovery/checkpoints/live-initial.json",
+  "coverage": "Search partitions only; global coverage unknown"
+}
+Run python scripts/catalog.py build then check. No remote writes.
+exit=2

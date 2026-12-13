@@ -1,0 +1,39 @@
+{
+  "id": "lead-vncommunityleague-vcl-tournament-overlay-gosumemory",
+  "name": "VCL gosumemory overlay",
+  "url": "https://github.com/vncommunityleague/vcl-tournament-overlay-gosumemory",
+  "category": "tournament",
+  "kind": "project",
+  "description": "Discovery lead: Tournament broadcast integration",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Directory link only; not a recommendation or verified feature claim.",
+  "origins": [
+    "directory:tournaments"
+  ],
+  "repository_id": "gh-5bd164ae236982c056ca",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-4a0953a1dff77f7e86ae480b"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

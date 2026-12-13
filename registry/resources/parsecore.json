@@ -1,0 +1,46 @@
+{
+  "id": "parsecore",
+  "name": "parsecore",
+  "url": "https://github.com/Apart-Studio/parsecore",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Python beatmap parser and all-mode mod, star-rating and PP implementation used in BoBERT pretraining",
+  "tags": [
+    "difficulty",
+    "mods",
+    "parser",
+    "pp",
+    "python"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Repository archived; useful historical dependency, not a maintained recommendation.",
+  "origins": [
+    "dependency:bobert"
+  ],
+  "repository_id": "gh-fed6c51695763e4211a7",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-fd92ff578e37edbeeaaaf316",
+    "ev-c679b536599ac165b53a07ec"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

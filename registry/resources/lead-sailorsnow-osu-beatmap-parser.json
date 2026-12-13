@@ -1,0 +1,45 @@
+{
+  "id": "lead-sailorsnow-osu-beatmap-parser",
+  "name": "osu-beatmap-parser (SailorSnoW)",
+  "url": "https://github.com/SailorSnoW/osu-beatmap-parser",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Rust beatmap reader and writer with documented BeatmapLevel manipulation API",
+  "tags": [
+    "beatmap",
+    "rust",
+    "serialization"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Source and current format coverage not independently tested",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-353ea25da1e0e0fbd3b6",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-fc66f4f3c6f48a23ab58912a",
+    "ev-857bb34160e1b1ef7e1187cf",
+    "ev-444c020377af601adadf4188"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

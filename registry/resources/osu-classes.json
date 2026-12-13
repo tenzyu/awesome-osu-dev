@@ -1,0 +1,44 @@
+{
+  "id": "osu-classes",
+  "name": "osu-classes",
+  "url": "https://github.com/kionell/osu-classes",
+  "category": "sdk",
+  "kind": "library",
+  "description": "Shared TypeScript class structure, interfaces and utilities for game-related libraries",
+  "tags": [
+    "domain-model",
+    "types",
+    "typescript"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Runtime behavior, current compatibility and reuse terms not independently tested.",
+  "origins": [
+    "dependency:osu-parsers-ts",
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-4dbd781e2257f5b5fbb9",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-b8331e5e88e68f782cde395d"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

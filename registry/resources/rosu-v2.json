@@ -1,0 +1,79 @@
+{
+  "id": "rosu-v2",
+  "name": "rosu-v2",
+  "url": "https://github.com/MaxOhn/rosu-v2",
+  "category": "sdk",
+  "kind": "library",
+  "description": "Rust client for osu! API v2 with typed access to online metadata",
+  "tags": [
+    "api",
+    "oauth",
+    "rust"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Use only permitted API requests.",
+  "origins": [
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-e8aaff584c9673ec37c4",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-dfadc607566125015de01965"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-f1b020fdf4924b40221e757d",
+      "capability": "api.client",
+      "scope": {
+        "target": "api",
+        "facet": "other",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-dfadc607566125015de01965"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Use only permitted API requests."
+      ]
+    }
+  ]
+}

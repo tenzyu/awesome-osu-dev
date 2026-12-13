@@ -1,0 +1,46 @@
+{
+  "id": "lead-flezzonkeys-mania2mp4",
+  "name": "mania2mp4",
+  "url": "https://github.com/Flezzonkeys/mania2mp4",
+  "category": "streaming",
+  "kind": "project",
+  "description": "Linux mania replay video rendering with stable ScoreV1 rejudgement and recorded-count comparison",
+  "tags": [
+    "judgement",
+    "linux",
+    "replay",
+    "video"
+  ],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "No independent validation; stable semantics rather than lazer",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-43742e9a5680d7e8d304",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-d18a7df2ea1281e3d99bee3a",
+    "ev-e59cbcb4ada3ba9a534e386e",
+    "ev-81519f1f7b52fd03a5b2220c"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

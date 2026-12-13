@@ -1,0 +1,33 @@
+{
+  "id": "gh-39fe750f69dfef7a0a4f",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": null,
+  "path": "MChecaH/ManiaCheck",
+  "aliases": [],
+  "resolution": "provisional",
+  "fork_of": null,
+  "observations": {
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b3e3d185dff1fe2711cd7ab1"
+    },
+    "pushed_at": {
+      "value": "2026-03-25",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b3e3d185dff1fe2711cd7ab1"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b3e3d185dff1fe2711cd7ab1"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b3e3d185dff1fe2711cd7ab1"
+    }
+  },
+  "attempts": {}
+}

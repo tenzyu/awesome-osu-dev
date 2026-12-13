@@ -1,0 +1,46 @@
+{
+  "id": "mcosu",
+  "name": "McOsu",
+  "url": "https://store.steampowered.com/app/607260/McOsu/",
+  "category": "engines",
+  "kind": "project",
+  "description": "Offline standard practice client with difficulty overrides, section seeking and first-person or VR modes",
+  "tags": [
+    "engine",
+    "practice",
+    "seek",
+    "vr"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Standalone practice environment, not an official client; compatibility with current lazer semantics unverified.",
+  "origins": [
+    "directory:circlepeople",
+    "directory:cl8n",
+    "web-search:primary-site"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "alternative"
+  ],
+  "evidence_ids": [
+    "ev-7ba96e587089d15ad16b90ce"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

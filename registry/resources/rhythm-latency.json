@@ -1,0 +1,45 @@
+{
+  "id": "rhythm-latency",
+  "name": "Rhythm Latency Tester",
+  "url": "https://github.com/RULZOUR/rhythm-latency-tester",
+  "category": "latency",
+  "kind": "project",
+  "description": "Tap-to-beat test estimating a behavioral timing offset",
+  "tags": [
+    "offset",
+    "psychophysics",
+    "timing"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Conflates human timing bias, input and audio path delays; cannot identify physical audio latency alone",
+  "origins": [
+    "round:v2",
+    "seed:rhythm_latency"
+  ],
+  "repository_id": "gh-2e40ec0955355a30afe8",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-d3c51b962b7a4ee9cf0f21c6",
+    "ev-76172b47254321f16a7908bc"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

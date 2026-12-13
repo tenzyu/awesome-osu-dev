@@ -1,0 +1,71 @@
+{
+  "id": "gh-c31ce4e7f69b24ecaddd",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1416789637",
+  "path": "DeMotione/osu-coach",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+    },
+    "pushed_at": {
+      "value": "2026-12-12T11:36:41Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+    },
+    "stars": {
+      "value": 3,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+    },
+    "created_at": {
+      "value": "2026-10-13T09:39:15Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/DeMotione/osu-coach",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

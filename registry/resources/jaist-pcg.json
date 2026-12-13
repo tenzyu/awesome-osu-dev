@@ -1,0 +1,44 @@
+{
+  "id": "jaist-pcg",
+  "name": "Procedural Content Generation of Rhythm Games Using Deep Learning Methods (2019)",
+  "url": "https://hdl.handle.net/10119/18205",
+  "category": "research",
+  "kind": "paper",
+  "description": "Research on fuzzy labels and C-BLSTM for music-to-four-key rhythm-game content generation",
+  "tags": [
+    "generation",
+    "mania",
+    "paper",
+    "sequence-model"
+  ],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Institutional abstract only; paper rights retained by publisher/authors.",
+  "origins": [
+    "citation"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-594cf41cdc9a94bd37aa0b84"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

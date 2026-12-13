@@ -1,0 +1,65 @@
+{
+  "id": "gh-2e06f9b2bca0730b07bb",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "711569168",
+  "path": "teamkongehund/Tempora",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 69,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-eede222223292fb44688db42"
+    },
+    "forks": {
+      "value": 6,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-eede222223292fb44688db42"
+    },
+    "created_at": {
+      "value": "2023-10-29T17:03:48Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-eede222223292fb44688db42"
+    },
+    "pushed_at": {
+      "value": "2025-07-02T19:04:37Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-eede222223292fb44688db42"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-eede222223292fb44688db42"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-eede222223292fb44688db42"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-eede222223292fb44688db42"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/teamkongehund/Tempora",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

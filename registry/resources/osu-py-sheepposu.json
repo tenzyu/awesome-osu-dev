@@ -1,0 +1,44 @@
+{
+  "id": "osu-py-sheepposu",
+  "name": "osu.py (Sheepposu)",
+  "url": "https://pypi.org/project/osu.py/",
+  "category": "sdk",
+  "kind": "library",
+  "description": "Python osu! API v2 wrapper providing sync/async clients, token refresh and rate-limit handling",
+  "tags": [
+    "api-v2",
+    "oauth2",
+    "pypi",
+    "python"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "PyPI snapshot shows 4.3.1 (2026-07-05); repository path references Sheepposu; not established to be same as SawshaDev lead; no execution.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-1aa84c108e2021ee788e",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-6baba2d8c8054a4a2c32239c"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

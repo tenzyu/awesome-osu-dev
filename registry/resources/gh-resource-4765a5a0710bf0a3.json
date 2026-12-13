@@ -1,0 +1,79 @@
+{
+  "id": "gh-resource-4765a5a0710bf0a3",
+  "name": "osu-linux-launcher",
+  "url": "https://github.com/tmokenc/osu-linux-launcher",
+  "category": "storage",
+  "kind": "project",
+  "description": "Rust launcher with automatic release checks for osu!lazer on Linux",
+  "tags": [
+    "rust",
+    "linux",
+    "launcher"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Historical workflow; current compatibility unverified.",
+  "origins": [
+    "round:release-initial"
+  ],
+  "repository_id": "gh-4765a5a0710bf0a373d1",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-d5c39718fb978e2219877652"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-3886fc2d5bf09331f4f8bde8",
+      "capability": "client.launch",
+      "scope": {
+        "target": "lazer",
+        "facet": "other",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "linux"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d5c39718fb978e2219877652"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Historical workflow; current compatibility unverified."
+      ]
+    }
+  ]
+}

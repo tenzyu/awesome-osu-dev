@@ -1,0 +1,1344 @@
+{
+  "input_sha256": "4854ae7c5de11d8ef6ea5142472fcd48ddc5993beadac26a6378e9f2e6e00367",
+  "sqlite": "3.46.1",
+  "model_probe": {
+    "resources": 264,
+    "repositories": 201,
+    "linked_resources": 216,
+    "metadata_rows": 52,
+    "repo_metadata_coverage": 52,
+    "resources_with_joined_metadata": 66,
+    "additional_join_coverage": 14,
+    "metadata_conflicts": [],
+    "legacy_unknown_clients": 102,
+    "legacy_curated": 170,
+    "verification": {
+      "documented": 192,
+      "source-verified": 8,
+      "discovered": 64
+    },
+    "legacy_tag_count": 230,
+    "ambiguous_names": {
+      "osu-beatmap-parser": [
+        "lead-112batuhan-osu-beatmap-parser",
+        "lead-paladynee-osu-beatmap-parser",
+        "osu-beatmap-parser"
+      ],
+      "osuparse": [
+        "lead-arnidagur-osuparse",
+        "osuparse"
+      ],
+      "osu-wacom-pen-toggle": [
+        "lead-fikser0-osu-wacom-pen-toggle",
+        "lead-lukecupr-osu-wacom-pen-toggle"
+      ]
+    },
+    "roundtrip_equal": true,
+    "fork_distinct": true
+  },
+  "search_documents": {
+    "readme": 170,
+    "flat": 264,
+    "structured": 264
+  },
+  "query_count": 16,
+  "query_groups": 11,
+  "known_positive_pairs": 19,
+  "language_counts": {
+    "en": 12,
+    "ja": 4
+  },
+  "summary": {
+    "readme_raw": {
+      "known_positive_recall_at_5": 0.5625,
+      "known_positive_recall_at_10": 0.5625,
+      "known_positive_recall_all": 0.6875,
+      "en_recall10": 0.75,
+      "ja_recall10": 0.0,
+      "group_macro_recall10": 0.590909
+    },
+    "flat_raw": {
+      "known_positive_recall_at_5": 0.5625,
+      "known_positive_recall_at_10": 0.625,
+      "known_positive_recall_all": 0.75,
+      "en_recall10": 0.833333,
+      "ja_recall10": 0.0,
+      "group_macro_recall10": 0.636364
+    },
+    "structured_raw": {
+      "known_positive_recall_at_5": 0.625,
+      "known_positive_recall_at_10": 0.625,
+      "known_positive_recall_all": 0.75,
+      "en_recall10": 0.833333,
+      "ja_recall10": 0.0,
+      "group_macro_recall10": 0.681818
+    },
+    "structured_expert_plan": {
+      "known_positive_recall_at_5": 1.0,
+      "known_positive_recall_at_10": 1.0,
+      "known_positive_recall_all": 1.0,
+      "en_recall10": 1.0,
+      "ja_recall10": 1.0,
+      "group_macro_recall10": 1.0
+    }
+  },
+  "queries": [
+    {
+      "id": "q01",
+      "group": "replay-rust",
+      "lang": "en",
+      "required": [
+        "osr-rs"
+      ],
+      "query": "Rust library to read and write lazer replay files",
+      "modes": {
+        "readme_raw": {
+          "top10": [
+            "sailor-osr-parser",
+            "osr-rs",
+            "osuparse",
+            "file-formats",
+            "lars-osu-replay-parser",
+            "osu-analysis",
+            "osu-pp-calculator-ts",
+            "lead-theregoesmysanity-osumissanalyzer",
+            "osu-db",
+            "lead-speechless-10308-mania-replay-renderer"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "flat_raw": {
+          "top10": [
+            "sailor-osr-parser",
+            "osr-rs",
+            "o2lazer",
+            "file-formats",
+            "lars-osu-replay-parser",
+            "osu-db",
+            "nerdfleury-osu-parser",
+            "osuparse",
+            "rosu-pp",
+            "map-analyzer-rust"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_raw": {
+          "top10": [
+            "sailor-osr-parser",
+            "osr-rs",
+            "osuparsers-cs",
+            "file-formats",
+            "o2lazer",
+            "osu-db",
+            "nerdfleury-osu-parser",
+            "lars-osu-replay-parser",
+            "rosu-pp",
+            "osuparse"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "osr-rs",
+            "rosu-pp"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q02",
+      "group": "reference-host",
+      "lang": "en",
+      "required": [
+        "lazer-oracle",
+        "tapweave-reference"
+      ],
+      "query": "Execute official upstream gameplay judgement in a headless reference host",
+      "modes": {
+        "readme_raw": {
+          "top10": [
+            "lazer-oracle",
+            "tapweave-reference",
+            "nuget-game",
+            "score-processor",
+            "osu",
+            "osu-tools",
+            "framework",
+            "osu-resources",
+            "lead-hepbep-omrdr",
+            "lead-jerryzhu99-osu-preview"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "flat_raw": {
+          "top10": [
+            "tapweave-reference",
+            "lazer-oracle",
+            "osu",
+            "nuget-game",
+            "tapweave",
+            "score-processor",
+            "osu-rs",
+            "framework",
+            "osu-tools",
+            "replayviewer-js"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_raw": {
+          "top10": [
+            "tapweave-reference",
+            "lazer-oracle",
+            "osu",
+            "nuget-game",
+            "score-processor",
+            "tapweave",
+            "osu-rs",
+            "framework",
+            "replayviewer-js",
+            "legacy-hit-policy-tests"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "tapweave-reference",
+            "lazer-oracle",
+            "score-processor",
+            "osu",
+            "replayviewer-js",
+            "tapweave",
+            "nuget-game",
+            "tapweave-status",
+            "osu-rs",
+            "osu-tools"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q03",
+      "group": "object-embedding",
+      "lang": "en",
+      "required": [
+        "bobert-tokens"
+      ],
+      "query": "Expose contextual hit object tokens from a beatmap transformer",
+      "modes": {
+        "readme_raw": {
+          "top10": [
+            "bobert-tokens",
+            "osut5",
+            "osu-diffusion",
+            "beat-learning",
+            "mapping-tools",
+            "cm3p-local",
+            "rosu-pp-py",
+            "score-processor",
+            "osu-py-sheepposu",
+            "legacy-hit-policy-tests"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "flat_raw": {
+          "top10": [
+            "bobert-tokens",
+            "osut5",
+            "beat-learning",
+            "osu-diffusion",
+            "cm3p-local",
+            "legacy-hit-policy-tests",
+            "mapperatorinator",
+            "osubert",
+            "cm3p",
+            "mapping-tools"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_raw": {
+          "top10": [
+            "bobert-tokens",
+            "osut5",
+            "beat-learning",
+            "osu-diffusion",
+            "legacy-hit-policy-tests",
+            "cm3p-local",
+            "mapperatorinator",
+            "mapping-tools",
+            "osubert",
+            "cm3p"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "bobert-tokens",
+            "osut5",
+            "osu-diffusion",
+            "beat-learning",
+            "osubert",
+            "cm3p",
+            "bobert",
+            "legacy-hit-policy-tests",
+            "cm3p-dataset",
+            "replay-predictor"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q04",
+      "group": "local-embedding",
+      "lang": "en",
+      "required": [
+        "cm3p-local"
+      ],
+      "query": "Multimodal beatmap embeddings at approximately 16 second intervals",
+      "modes": {
+        "readme_raw": {
+          "top10": [
+            "cm3p-local",
+            "bezier-approx",
+            "beatmap-atlas",
+            "lead-game4all-gamebosu",
+            "ultimate-analyzer",
+            "patternizer",
+            "unpredictability",
+            "lead-sailorsnow-osu-beatmap-parser",
+            "osucad",
+            "osuparse"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "flat_raw": {
+          "top10": [
+            "cm3p-local",
+            "project-riz-dataset",
+            "cm3p",
+            "bezier-approx",
+            "beatmap-atlas",
+            "rekosu",
+            "cm3p-dataset",
+            "osubert",
+            "bobert",
+            "osu3k"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_raw": {
+          "top10": [
+            "cm3p-local",
+            "project-riz-dataset",
+            "cm3p",
+            "bezier-approx",
+            "beatmap-atlas",
+            "rekosu",
+            "osubert",
+            "cm3p-dataset",
+            "osu3k",
+            "bobert"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "cm3p-local",
+            "project-riz-dataset",
+            "cm3p",
+            "cm3p-dataset",
+            "beatmap-atlas",
+            "bobert",
+            "rekosu",
+            "bobert-tokens",
+            "patternizer",
+            "osu-trainer"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q05",
+      "group": "contrastive-search",
+      "lang": "en",
+      "required": [
+        "mapmatcher"
+      ],
+      "query": "Find maps similar in other skills but deliberately different in one skill",
+      "modes": {
+        "readme_raw": {
+          "top10": [
+            "osu-pulse",
+            "mania-skill-analyzer",
+            "beatinsight",
+            "coach-demotione",
+            "mapmatcher",
+            "coach-irt",
+            "editor-patcher",
+            "lead-lumpbloom7-hishigata",
+            "lead-matte-ek-banchomultiplayerbot",
+            "osu2mir-paper"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "flat_raw": {
+          "top10": [
+            "osu-pulse",
+            "osu-skills-rs",
+            "mania-skill-analyzer",
+            "coach-demotione",
+            "coach-irt",
+            "osu-helper-2026",
+            "editor-patcher",
+            "replay-predictor",
+            "skillpicker",
+            "mapmatcher"
+          ],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_raw": {
+          "top10": [
+            "osu-pulse",
+            "osu-skills-rs",
+            "mania-skill-analyzer",
+            "replay-predictor",
+            "coach-irt",
+            "coach-demotione",
+            "skillpicker",
+            "editor-patcher",
+            "osu-helper-2026",
+            "waterloo-input"
+          ],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 1.0,
+          "missing": [
+            "mapmatcher"
+          ]
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "mapmatcher",
+            "learning-paper",
+            "osu-pulse",
+            "rekosu",
+            "beatmap-atlas",
+            "bobert-weights",
+            "cm3p-weights",
+            "osubert-weights",
+            "map-analyzer-rust",
+            "henkan"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q06",
+      "group": "audio-timing",
+      "lang": "en",
+      "required": [
+        "osu-autotiming",
+        "bpm-timing-analyzer"
+      ],
+      "query": "Estimate red lines from an audio file with changes in tempo",
+      "modes": {
+        "readme_raw": {
+          "top10": [
+            "osu-autotiming",
+            "bpm-timing-analyzer",
+            "osu-tools",
+            "storybrew",
+            "tempora",
+            "rhythm-latency",
+            "osutop",
+            "replay-predictor",
+            "slider-py",
+            "cm3p"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "flat_raw": {
+          "top10": [
+            "osu-autotiming",
+            "bpm-timing-analyzer",
+            "tempora",
+            "osu-tools",
+            "file-formats",
+            "replay-predictor",
+            "storybrew",
+            "o2lazer-audio",
+            "cosu-trainer",
+            "osu-trainer"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_raw": {
+          "top10": [
+            "osu-autotiming",
+            "bpm-timing-analyzer",
+            "tempora",
+            "file-formats",
+            "osu-trainer",
+            "cosu-trainer",
+            "replay-predictor",
+            "storybrew",
+            "o2lazer-audio",
+            "hitsound-utilities"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "bpm-timing-analyzer",
+            "osu-autotiming",
+            "tempora",
+            "timing-analyzer",
+            "stream-detector",
+            "replay-report-analyzer",
+            "file-formats",
+            "rhythm-latency",
+            "presentmon",
+            "o2lazer-audio"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q07",
+      "group": "beatmap-rust",
+      "lang": "en",
+      "required": [
+        "rosu-map"
+      ],
+      "query": "Rust library for selectively decoding individual beatmap sections",
+      "modes": {
+        "readme_raw": {
+          "top10": [
+            "rosu-map",
+            "beatmap-constructor",
+            "skin-mixer",
+            "sailor-osr-parser",
+            "lead-tcnoco-tcno-osu-cleaner",
+            "beatinsight",
+            "collection-manager",
+            "lead-mappingtools-osu-collaboration-bot",
+            "legacy-score-decoder",
+            "lead-sailorsnow-osu-beatmap-parser"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "flat_raw": {
+          "top10": [
+            "rosu-map",
+            "beatmap-constructor",
+            "lead-sailorsnow-osu-beatmap-parser",
+            "beatinsight",
+            "osu-beatmap-parser",
+            "legacy-score-decoder",
+            "map-analyzer-rust",
+            "osuparse",
+            "lead-tcnoco-tcno-osu-cleaner",
+            "sailor-osr-parser"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_raw": {
+          "top10": [
+            "rosu-map",
+            "beatmap-constructor",
+            "lead-sailorsnow-osu-beatmap-parser",
+            "beatinsight",
+            "legacy-score-decoder",
+            "osu-beatmap-parser",
+            "lead-tcnoco-tcno-osu-cleaner",
+            "map-analyzer-rust",
+            "osu-skills-rs",
+            "osu-db"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "rosu-map",
+            "osu-beatmap-parser",
+            "lead-sailorsnow-osu-beatmap-parser",
+            "osuparse",
+            "nerdfleury-osu-parser",
+            "sailor-osr-parser",
+            "osu-db",
+            "lars-osu-replay-parser",
+            "lead-486c-osr-parser",
+            "rosu-v2"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q08",
+      "group": "mapping-validation",
+      "lang": "en",
+      "required": [
+        "mv-custom-checks"
+      ],
+      "query": "Write a custom validation plugin for Mapset Verifier 2",
+      "modes": {
+        "readme_raw": {
+          "top10": [
+            "mv-custom-checks",
+            "mapset-verifier",
+            "sailor-osr-parser",
+            "tapweave",
+            "lead-lumpbloom7-hishigata",
+            "critique",
+            "osu-studio",
+            "lead-beamographic-rush",
+            "sentakki",
+            "fpsosu"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "flat_raw": {
+          "top10": [
+            "mv-custom-checks",
+            "mapset-verifier",
+            "lead-mchecah-maniacheck",
+            "lead-hiviexd-mvtaikochecks",
+            "map-analyzer-rust",
+            "lead-miraisubject-passport-osu",
+            "sailor-osr-parser",
+            "lead-lumpbloom7-hishigata",
+            "lead-beamographic-rush",
+            "lead-gsculerlor-cytosu"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_raw": {
+          "top10": [
+            "mv-custom-checks",
+            "mapset-verifier",
+            "lead-mchecah-maniacheck",
+            "lead-hiviexd-mvtaikochecks",
+            "map-analyzer-rust",
+            "lead-gsculerlor-cytosu",
+            "lead-jorolf-pippidon",
+            "o2lazer",
+            "sentakki",
+            "lead-miraisubject-passport-osu"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "mv-custom-checks",
+            "mapset-verifier",
+            "lead-mchecah-maniacheck",
+            "lead-hiviexd-mvtaikochecks",
+            "lead-jorolf-pippidon",
+            "skin-checker",
+            "mappool-checker",
+            "lead-darkchii-score-inspector-extension",
+            "map-analyzer-rust",
+            "lead-gsculerlor-cytosu"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q09",
+      "group": "historical-rating",
+      "lang": "en",
+      "required": [
+        "otr-replay"
+      ],
+      "query": "Recreate past tournament ratings from a timestamped database replica",
+      "modes": {
+        "readme_raw": {
+          "top10": [
+            "otr-replay",
+            "otr-processor",
+            "osuparsers-cs",
+            "tournament-tracker",
+            "osu-db",
+            "lead-spartanplume-tosurnament",
+            "lead-yugecin-osukps",
+            "bracket-editor",
+            "haruhime-osu",
+            "mappool-checker"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "flat_raw": {
+          "top10": [
+            "otr-replay",
+            "otr-processor",
+            "lead-osu-community-tournaments-osu-api-proxy",
+            "osu-db",
+            "osuparsers-cs",
+            "tournament-tracker",
+            "lead-vncommunityleague-vcl-tournament-overlay-gosumemory",
+            "lead-vncommunityleague-vcl-tournament-overlay-tosu",
+            "lead-spartanplume-tosurnament",
+            "collection-manager"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_raw": {
+          "top10": [
+            "otr-replay",
+            "otr-processor",
+            "lead-osu-community-tournaments-osu-api-proxy",
+            "osu-db",
+            "osuparsers-cs",
+            "collection-manager",
+            "tournament-tracker",
+            "lead-vncommunityleague-vcl-tournament-overlay-gosumemory",
+            "lead-vncommunityleague-vcl-tournament-overlay-tosu",
+            "lead-spartanplume-tosurnament"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "otr-replay",
+            "otr-processor",
+            "lead-osu-community-tournaments-osu-api-proxy",
+            "score-processor",
+            "osu-db",
+            "osuparsers-cs",
+            "collection-manager",
+            "tournament-tracker",
+            "lead-vncommunityleague-vcl-tournament-overlay-gosumemory",
+            "lead-vncommunityleague-vcl-tournament-overlay-tosu"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "group": "revision-comparison",
+      "lang": "en",
+      "required": [
+        "revision-analyzer"
+      ],
+      "query": "Compare two versions of a beatmap and difficulty signals over time",
+      "modes": {
+        "readme_raw": {
+          "top10": [
+            "legacy-score-decoder",
+            "mapping-tools",
+            "mirex-chart",
+            "osu-trainer",
+            "cm3p-local",
+            "cosu-trainer",
+            "osu",
+            "presentmon",
+            "rhythm-latency",
+            "osra"
+          ],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 1.0,
+          "missing": [
+            "revision-analyzer"
+          ]
+        },
+        "flat_raw": {
+          "top10": [
+            "legacy-score-decoder",
+            "mapping-tools",
+            "mirex-chart",
+            "timing-analyzer",
+            "bpm-timing-analyzer",
+            "unpredictability",
+            "replay-report-analyzer",
+            "presentmon",
+            "tempora",
+            "rhythm-latency"
+          ],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 1.0,
+          "missing": [
+            "revision-analyzer"
+          ]
+        },
+        "structured_raw": {
+          "top10": [
+            "legacy-score-decoder",
+            "mapping-tools",
+            "mirex-chart",
+            "timing-analyzer",
+            "bpm-timing-analyzer",
+            "unpredictability",
+            "replay-report-analyzer",
+            "cm3p-local",
+            "osu-trainer",
+            "rhythm-latency"
+          ],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 1.0,
+          "missing": [
+            "revision-analyzer"
+          ]
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "revision-analyzer",
+            "mapperator",
+            "lead-jamuwu-osu-strain",
+            "osu-pp-calculator-ts",
+            "strain-tapping",
+            "hinamizawa",
+            "mirex-chart",
+            "rosu-pp",
+            "lead-fukutotojido-beatmap-viewer-web",
+            "lead-112batuhan-osu-beatmap-parser"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q11",
+      "group": "attempt-recovery",
+      "lang": "en",
+      "required": [
+        "attempt-log-recovery"
+      ],
+      "query": "Count unfinished plays that never produced a replay",
+      "modes": {
+        "readme_raw": {
+          "top10": [
+            "replayanalyzer-cmyui",
+            "lead-flezzonkeys-mania2mp4",
+            "circleguard",
+            "lead-qingqiz-bmsruleset",
+            "osu-pulse",
+            "beatmap-atlas",
+            "lars-osu-replay-parser",
+            "lead-speechless-10308-mania-replay-renderer",
+            "replay-predictor",
+            "lead-nico69lmao-osu-mania-replay-renderer"
+          ],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 1.0,
+          "missing": [
+            "attempt-log-recovery"
+          ]
+        },
+        "flat_raw": {
+          "top10": [
+            "replayanalyzer-cmyui",
+            "lead-flezzonkeys-mania2mp4",
+            "circleguard",
+            "osu3k",
+            "lead-cridax-play-osu-lazer-mm-engine",
+            "performance-analyzer",
+            "lead-qingqiz-bmsruleset",
+            "osu-pulse",
+            "beatmap-atlas",
+            "replay-report-analyzer"
+          ],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 1.0,
+          "missing": [
+            "attempt-log-recovery"
+          ]
+        },
+        "structured_raw": {
+          "top10": [
+            "attempt-log-recovery",
+            "replayanalyzer-cmyui",
+            "circleguard",
+            "performance-analyzer",
+            "lead-flezzonkeys-mania2mp4",
+            "lead-cridax-play-osu-lazer-mm-engine",
+            "osu3k",
+            "lead-qingqiz-bmsruleset",
+            "osu-pulse",
+            "beatmap-atlas"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "attempt-log-recovery",
+            "performance-analyzer",
+            "local-profiles",
+            "replay-report-analyzer",
+            "lead-sortedcord-mania-replay-master",
+            "replay-predictor",
+            "lead-speechless-10308-mania-replay-renderer",
+            "otr-replay",
+            "osrparse",
+            "lead-nico69lmao-osu-mania-replay-renderer"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q12",
+      "group": "mapping-validation",
+      "lang": "en",
+      "required": [
+        "lead-hiviexd-mvtaikochecks"
+      ],
+      "query": "Find the deprecated taiko checker plugin merged into the verifier",
+      "modes": {
+        "readme_raw": {
+          "top10": [
+            "alchyr-taiko-editor",
+            "ts-taiko-stable",
+            "mappool-checker",
+            "lead-mappingtools-osu-collaboration-bot",
+            "fpsosu",
+            "mapset-verifier",
+            "mv-custom-checks",
+            "lead-francesco149-oppai-ng",
+            "lead-olibomby-image-to-anchors"
+          ],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "lead-hiviexd-mvtaikochecks"
+          ]
+        },
+        "flat_raw": {
+          "top10": [
+            "lead-hiviexd-mvtaikochecks",
+            "mapset-verifier",
+            "lead-mchecah-maniacheck",
+            "mv-custom-checks",
+            "mappool-checker",
+            "alchyr-taiko-editor",
+            "lead-mappingtools-osu-collaboration-bot",
+            "ts-taiko-stable",
+            "taikonation",
+            "lead-francesco149-oppai-ng"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_raw": {
+          "top10": [
+            "lead-hiviexd-mvtaikochecks",
+            "mapset-verifier",
+            "mv-custom-checks",
+            "lead-mchecah-maniacheck",
+            "mappool-checker",
+            "lead-mappingtools-osu-collaboration-bot",
+            "alchyr-taiko-editor",
+            "ts-taiko-stable",
+            "skin-checker",
+            "taikonation"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "lead-hiviexd-mvtaikochecks",
+            "mv-custom-checks",
+            "mapset-verifier",
+            "lead-mchecah-maniacheck",
+            "lead-francesco149-oppai-ng",
+            "alchyr-taiko-editor",
+            "ts-taiko-stable",
+            "taikonation",
+            "lead-l3lackshark-gosumemory",
+            "pool-compliance-api"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q13",
+      "group": "reference-host",
+      "lang": "ja",
+      "required": [
+        "lazer-oracle",
+        "tapweave-reference"
+      ],
+      "query": "公式lazerの判定をヘッドレスで実行する参照実装",
+      "modes": {
+        "readme_raw": {
+          "top10": [],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "lazer-oracle",
+            "tapweave-reference"
+          ]
+        },
+        "flat_raw": {
+          "top10": [],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "lazer-oracle",
+            "tapweave-reference"
+          ]
+        },
+        "structured_raw": {
+          "top10": [],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "lazer-oracle",
+            "tapweave-reference"
+          ]
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "tapweave-reference",
+            "lazer-oracle",
+            "replayviewer-js",
+            "score-processor",
+            "tapweave",
+            "osu",
+            "tapweave-status",
+            "osu-rs",
+            "nuget-game",
+            "legacy-hit-policy-tests"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q14",
+      "group": "local-embedding",
+      "lang": "ja",
+      "required": [
+        "cm3p-local"
+      ],
+      "query": "16秒間隔の譜面埋め込みを使いたい",
+      "modes": {
+        "readme_raw": {
+          "top10": [],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "cm3p-local"
+          ]
+        },
+        "flat_raw": {
+          "top10": [],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "cm3p-local"
+          ]
+        },
+        "structured_raw": {
+          "top10": [],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "cm3p-local"
+          ]
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "cm3p-local",
+            "cm3p-dataset",
+            "beatmap-atlas",
+            "bobert",
+            "rekosu",
+            "bobert-tokens",
+            "project-riz-dataset",
+            "patternizer",
+            "osu-trainer",
+            "osubert"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q15",
+      "group": "contrastive-search",
+      "lang": "ja",
+      "required": [
+        "mapmatcher"
+      ],
+      "query": "他の技能を固定して一つのスキルだけ違う譜面を検索",
+      "modes": {
+        "readme_raw": {
+          "top10": [],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "mapmatcher"
+          ]
+        },
+        "flat_raw": {
+          "top10": [],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "mapmatcher"
+          ]
+        },
+        "structured_raw": {
+          "top10": [],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "mapmatcher"
+          ]
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "mapmatcher",
+            "learning-paper",
+            "osu-pulse",
+            "rekosu",
+            "beatmap-atlas",
+            "bobert-weights",
+            "cm3p-weights",
+            "osubert-weights",
+            "map-analyzer-rust",
+            "henkan"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "q16",
+      "group": "historical-rating",
+      "lang": "ja",
+      "required": [
+        "otr-replay"
+      ],
+      "query": "大会当時のレーティングをデータベースのスナップショットから再現したい",
+      "modes": {
+        "readme_raw": {
+          "top10": [],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "otr-replay"
+          ]
+        },
+        "flat_raw": {
+          "top10": [],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "otr-replay"
+          ]
+        },
+        "structured_raw": {
+          "top10": [],
+          "known_positive_recall_at_5": 0.0,
+          "known_positive_recall_at_10": 0.0,
+          "known_positive_recall_all": 0.0,
+          "missing": [
+            "otr-replay"
+          ]
+        },
+        "structured_expert_plan": {
+          "top10": [
+            "otr-replay",
+            "otr-processor",
+            "lead-osu-community-tournaments-osu-api-proxy",
+            "osu-db",
+            "osuparsers-cs",
+            "collection-manager",
+            "tournament-tracker",
+            "lead-vncommunityleague-vcl-tournament-overlay-gosumemory",
+            "lead-vncommunityleague-vcl-tournament-overlay-tosu",
+            "lead-spartanplume-tosurnament"
+          ],
+          "known_positive_recall_at_5": 1.0,
+          "known_positive_recall_at_10": 1.0,
+          "known_positive_recall_all": 1.0,
+          "missing": []
+        }
+      }
+    }
+  ],
+  "external_probe": {
+    "verified_absent_repo_names": 8,
+    "all_zero_stars": true,
+    "nonrandom_sample": true
+  },
+  "size": {
+    "full_index_json_bytes": 492857,
+    "compact_projection_bytes": 105714,
+    "rich_projection_bytes": 135778
+  },
+  "behavior_checks": {
+    "pre_top3": [
+      "osr-rs"
+    ],
+    "post_top3": [],
+    "removed_target": "osr-rs",
+    "null_stars_last": true,
+    "exact_version_scope": true,
+    "no_native_inference": true
+  },
+  "limitations": [
+    "Known-positive subset, not exhaustive qrels or independent annotator.",
+    "Expert plans written by same investigator, not LLM generation or blinded test.",
+    "Legacy client labels used as search hints, not verified support.",
+    "No timing, browser, model, package or external execution benchmark."
+  ]
+}

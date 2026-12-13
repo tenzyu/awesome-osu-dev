@@ -1,0 +1,44 @@
+{
+  "id": "osucad",
+  "name": "osucad",
+  "url": "https://osucad.com/",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Collaborative browser beatmap editor",
+  "tags": [
+    "browser",
+    "collaboration",
+    "editor"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Service documentation only; runtime and reuse terms not independently tested.",
+  "origins": [
+    "directory:osucord-web",
+    "web-search:primary-site"
+  ],
+  "repository_id": "gh-ea00bc32e7d6cbcb6f0e",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-e341e92cfa6f8d23eb92ee3c"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

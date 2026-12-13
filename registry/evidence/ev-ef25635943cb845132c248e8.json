@@ -1,0 +1,11 @@
+{
+  "id": "ev-ef25635943cb845132c248e8",
+  "url": "https://github.com/token03/bobert/blob/master/core/model.py",
+  "claim": "BobertEncoder.encode exposes packed contextual tokens and optional global-layer token outputs for downstream segment experiments",
+  "level": "source-verified",
+  "blob_sha": "033c4bf1541436b9ed60108197ceade3c841d68f",
+  "locator": "BobertEncoder.encode, lines 290-312",
+  "checked_at": "2026-12-13",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

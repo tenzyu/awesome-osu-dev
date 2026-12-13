@@ -1,0 +1,43 @@
+{
+  "id": "osltt",
+  "name": "OSLTT",
+  "url": "https://github.com/OSRTT/OSLTT",
+  "category": "latency",
+  "kind": "project",
+  "description": "Open latency measurement project with desktop software, firmware and circuit diagram",
+  "tags": [
+    "hardware",
+    "latency",
+    "measurement"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "External instrumentation; does not itself identify osu! internal timing boundaries.",
+  "origins": [
+    "seed:osltt"
+  ],
+  "repository_id": "gh-b3e9e037b24831cf0fec",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-a04dc1264c2e643c76a17c75"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

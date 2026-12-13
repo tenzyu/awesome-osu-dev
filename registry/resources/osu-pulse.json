@@ -1,0 +1,49 @@
+{
+  "id": "osu-pulse",
+  "name": "osu!Pulse",
+  "url": "https://pulse.layendan.dev/",
+  "category": "retrieval",
+  "kind": "project",
+  "description": "Map similarity and play-history recommendations using skill and difficulty features",
+  "tags": [
+    "recommendation",
+    "similarity",
+    "skill"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "depends-on",
+      "target": "rosu-pp"
+    }
+  ],
+  "limitations": "Service documentation only; runtime and reuse terms not independently tested.",
+  "origins": [
+    "directory:osucord-web",
+    "web-search:primary-site"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-22980f572fbfa96a023cc6e0"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh-2b2183572a5bd8429680",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "420381344",
+  "path": "kionell/osu-mania-stable",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9995e28b5fcc6bef21503835"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9995e28b5fcc6bef21503835"
+    },
+    "pushed_at": {
+      "value": "2025-04-06T19:58:48Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9995e28b5fcc6bef21503835"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9995e28b5fcc6bef21503835"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9995e28b5fcc6bef21503835"
+    },
+    "stars": {
+      "value": 4,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9995e28b5fcc6bef21503835"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9995e28b5fcc6bef21503835"
+    },
+    "created_at": {
+      "value": "2021-10-23T10:29:45Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9995e28b5fcc6bef21503835"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/kionell/osu-mania-stable",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

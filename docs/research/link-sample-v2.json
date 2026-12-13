@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "ok": 0,
+    "broken": 0,
+    "inconclusive": 5
+  },
+  "results": [
+    {
+      "url": "https://arxiv.org/abs/2509.12667",
+      "status": null,
+      "state": "inconclusive",
+      "reason": "[Errno -3] Temporary failure in name resolution"
+    },
+    {
+      "url": "https://docs.rs/osu-db/latest/osu_db/",
+      "status": null,
+      "state": "inconclusive",
+      "reason": "[Errno -3] Temporary failure in name resolution"
+    },
+    {
+      "url": "https://doi.org/10.1109/CENIM51130.2020.9297913",
+      "status": null,
+      "state": "inconclusive",
+      "reason": "[Errno -3] Temporary failure in name resolution"
+    },
+    {
+      "url": "https://github.com/Ayreth/OsuMapMatcher",
+      "status": null,
+      "state": "inconclusive",
+      "reason": "[Errno -3] Temporary failure in name resolution"
+    },
+    {
+      "url": "https://github.com/Beamographic/rush",
+      "status": null,
+      "state": "inconclusive",
+      "reason": "[Errno -3] Temporary failure in name resolution"
+    }
+  ]
+}

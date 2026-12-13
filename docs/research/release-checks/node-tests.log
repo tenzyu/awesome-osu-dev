@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: every exact ID resolves to itself
+ok 1 - every exact ID resolves to itself
+  ---
+  duration_ms: 1.102735
+  type: 'test'
+  ...
+# Subtest: explicit aliases and root URL normalization
+ok 2 - explicit aliases and root URL normalization
+  ---
+  duration_ms: 8.070013
+  type: 'test'
+  ...
+# Subtest: ambiguity for same name or repo and components
+ok 3 - ambiguity for same name or repo and components
+  ---
+  duration_ms: 0.756609
+  type: 'test'
+  ...
+# Subtest: hard constraint before ranking and supporting evidence
+ok 4 - hard constraint before ranking and supporting evidence
+  ---
+  duration_ms: 6.042618
+  type: 'test'
+  ...
+# Subtest: exact target version not inferred from generic support
+ok 5 - exact target version not inferred from generic support
+  ---
+  duration_ms: 1.843812
+  type: 'test'
+  ...
+# Subtest: pinned oracle and scoped reference are not parity
+ok 6 - pinned oracle and scoped reference are not parity
+  ---
+  duration_ms: 2.843213
+  type: 'test'
+  ...
+# Subtest: no scope conjunction across separate assertions
+ok 7 - no scope conjunction across separate assertions
+  ---
+  duration_ms: 3.089281
+  type: 'test'
+  ...
+# Subtest: zero stars and unknown are disjoint; unknown last sorting
+ok 8 - zero stars and unknown are disjoint; unknown last sorting
+  ---
+  duration_ms: 4.269542
+  type: 'test'
+  ...
+# Subtest: stale observation retains zero
+ok 9 - stale observation retains zero
+  ---
+  duration_ms: 0.329051
+  type: 'test'
+  ...
+# Subtest: pagination covers snapshot without repeat and cursor binds plan
+ok 10 - pagination covers snapshot without repeat and cursor binds plan
+  ---
+  duration_ms: 43.684474
+  type: 'test'
+  ...
+# Subtest: strict malformed plan and unknown capability
+ok 11 - strict malformed plan and unknown capability
+  ---
+  duration_ms: 0.270333
+  type: 'test'
+  ...
+# Subtest: nonexistent query abstains locally
+ok 12 - nonexistent query abstains locally
+  ---
+  duration_ms: 3.570388
+  type: 'test'
+  ...
+# Subtest: group by repo avoids multiple resources per confirmed group
+ok 13 - group by repo avoids multiple resources per confirmed group
+  ---
+  duration_ms: 1.809631
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 177.044186

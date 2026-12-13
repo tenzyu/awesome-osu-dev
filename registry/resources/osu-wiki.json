@@ -1,0 +1,46 @@
+{
+  "id": "osu-wiki",
+  "name": "osu!wiki",
+  "url": "https://github.com/ppy/osu-wiki",
+  "category": "official",
+  "kind": "documentation",
+  "description": "Community-maintained game documentation, terminology and format specifications",
+  "tags": [
+    "documentation",
+    "file-formats",
+    "rules"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "CC-BY-NC-4.0 (majority; exceptions apply)"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Content has separate noncommercial licensing terms; see LICENCE.md.",
+  "origins": [
+    "directory:circlepeople",
+    "directory:cl8n"
+  ],
+  "repository_id": "gh-504dbc9f1bde3a01383f",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-0682ff4ea76b362ee509c6a6",
+    "ev-979c3f12fa9da42c05e40eab"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

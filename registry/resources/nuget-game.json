@@ -1,0 +1,48 @@
+{
+  "id": "nuget-game",
+  "name": "ppy.osu.Game (NuGet)",
+  "url": "https://www.nuget.org/packages/ppy.osu.Game/",
+  "category": "sdk",
+  "kind": "package",
+  "description": "Official packaged game assembly for building reference hosts and compatible research tooling",
+  "tags": [
+    "csharp",
+    "nuget",
+    "reference-engine"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "package-of",
+      "target": "osu"
+    }
+  ],
+  "limitations": "Package snapshot is not a live latest-version assertion; assets have separate terms.",
+  "origins": [
+    "registry"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-345565c97563502edb6ff963"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

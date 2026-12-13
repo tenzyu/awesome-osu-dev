@@ -1,0 +1,71 @@
+{
+  "id": "gh-e1eebeac1648b8ca43c8",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "441887453",
+  "path": "MaxOhn/rosu-pp-js",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 40,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-96c05b4fb11058d04cf5ca82"
+    },
+    "forks": {
+      "value": 14,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-96c05b4fb11058d04cf5ca82"
+    },
+    "created_at": {
+      "value": "2021-12-26T12:38:54Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-96c05b4fb11058d04cf5ca82"
+    },
+    "pushed_at": {
+      "value": "2026-04-12T19:27:45Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-96c05b4fb11058d04cf5ca82"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-96c05b4fb11058d04cf5ca82"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-96c05b4fb11058d04cf5ca82"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-96c05b4fb11058d04cf5ca82"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-96c05b4fb11058d04cf5ca82"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/MaxOhn/rosu-pp-js",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

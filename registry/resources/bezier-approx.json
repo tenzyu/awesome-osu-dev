@@ -1,0 +1,44 @@
+{
+  "id": "bezier-approx",
+  "name": "Bezier Approximation",
+  "url": "https://github.com/OliBomby/Bezier-Approximation",
+  "category": "mapping",
+  "kind": "library",
+  "description": "Approximates arbitrary slider paths with a Bezier curve",
+  "tags": [
+    "bezier",
+    "geometry",
+    "python",
+    "slider"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Historical Python 3.5 instructions; modern compatibility untested.",
+  "origins": [
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-c64b300602a8ea1e63e6",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-c36d5883ada4353a79d78a0a"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

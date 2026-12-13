@@ -1,0 +1,52 @@
+{
+  "id": "mapping-tools",
+  "name": "Mapping Tools",
+  "url": "https://github.com/OliBomby/Mapping_Tools",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Collection of beatmap editing, geometry, timing and hitsound transformation utilities",
+  "tags": [
+    "geometry",
+    "hitsounds",
+    "mapping",
+    "timing"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "https://mappingtools.github.io/"
+  ],
+  "parent": null,
+  "relations": [
+    {
+      "type": "related-to",
+      "target": "mapping-tools-core"
+    }
+  ],
+  "limitations": "Client integration capabilities vary by version.",
+  "origins": [
+    "directory:circlepeople",
+    "seed:mapping_tools"
+  ],
+  "repository_id": "gh-be262ddcf1bf352920d2",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-07cac8aff367f2496df17906"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lead-speechless-10308-mania-replay-renderer",
+  "name": "mania-replay-renderer (Speechless)",
+  "url": "https://github.com/Speechless-10308/mania-replay-renderer",
+  "category": "replay",
+  "kind": "project",
+  "description": "Browser-side native mania replay decoding, rejudgement and rendering for stable and lazer",
+  "tags": [
+    "browser",
+    "judgement",
+    "rendering",
+    "replay"
+  ],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Chinese README; local processing documented; actual judgement parity not tested",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-bbf22ffa3035ccd41d22",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-107f24a206d6b37be799984a",
+    "ev-583fa30a3a61510573d95151",
+    "ev-b777a61228bdd12ecdd9d491"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,119 @@
+{
+  "id": "gh-resource-2dfb7e0dce25497e",
+  "name": "osu_lazer_dedupe",
+  "url": "https://github.com/Ohdmire/osu_lazer_dedupe",
+  "category": "storage",
+  "kind": "project",
+  "description": "Hard-link deduplication of stable and lazer storage",
+  "tags": [
+    "rust",
+    "deduplication",
+    "hardlink"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Documented features only; version and runtime behavior not independently tested.",
+  "origins": [
+    "round:release-initial"
+  ],
+  "repository_id": "gh-2dfb7e0dce25497e43ae",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-14a235788fd2619916411ab8"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-8fc6607ee89095925ec66a5d",
+      "capability": "storage.deduplicate",
+      "scope": {
+        "target": "stable",
+        "facet": "storage-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Hard links; backups and filesystem behavior not tested"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-14a235788fd2619916411ab8"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documented features only; version and runtime behavior not independently tested."
+      ]
+    },
+    {
+      "id": "as-f8b87eace9149e620567be45",
+      "capability": "storage.deduplicate",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Hard links; backups and filesystem behavior not tested"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-14a235788fd2619916411ab8"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documented features only; version and runtime behavior not independently tested."
+      ]
+    }
+  ]
+}

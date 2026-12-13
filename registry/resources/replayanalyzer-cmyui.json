@@ -1,0 +1,81 @@
+{
+  "id": "replayanalyzer-cmyui",
+  "name": "ReplayAnalyzer",
+  "url": "https://github.com/cmyui/ReplayAnalyzer",
+  "category": "replay",
+  "kind": "project",
+  "description": "C# replay simulation with hit-result counts and slider tick/end statistics",
+  "tags": [
+    "csharp",
+    "replay-analysis",
+    "simulation",
+    "slider-nested"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Reconstruction; license and semantic parity not established.",
+  "origins": [
+    "seed:replayanalyzer"
+  ],
+  "repository_id": "gh-b7f5fe755e2808aefde3",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-2795fc34b8c153ce0a252f41",
+    "ev-2296fb3c965ff53c442ec2b8"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-9b365a9ed52bffbebd85f5c8",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-2795fc34b8c153ce0a252f41"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Reconstruction; license and semantic parity not established."
+      ]
+    }
+  ]
+}

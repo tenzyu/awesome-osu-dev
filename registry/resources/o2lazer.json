@@ -1,0 +1,43 @@
+{
+  "id": "o2lazer",
+  "name": "O2Lazer",
+  "url": "https://github.com/sumiyuki727/O2Lazer",
+  "category": "rulesets",
+  "kind": "project",
+  "description": "Historical O2Jam custom ruleset reading native OJN and OJM libraries",
+  "tags": [
+    "audio",
+    "custom-ruleset",
+    "parser"
+  ],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Maintenance ended at O2Lazer 1.0.0 for lazer 2026.1117.0; author says do not load into an account-connected client. Local archival research only.",
+  "origins": [
+    "github:primary-readme"
+  ],
+  "repository_id": "gh-78301ebb3eb9e301c9d2",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-bebcb089e4797bdd62e3e7d9"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "replay-report-analyzer",
+  "name": "Replay analyzer (osu.report)",
+  "url": "https://analyzer.osu.report/",
+  "category": "replay",
+  "kind": "project",
+  "description": "Discovery lead: replay timing and input-distribution analysis",
+  "tags": [
+    "replay",
+    "timing"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Directory lead; offline analysis only; runtime not verified.",
+  "origins": [
+    "directory:osucord"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-12b934e05fd6b1d9d3ec13bc"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

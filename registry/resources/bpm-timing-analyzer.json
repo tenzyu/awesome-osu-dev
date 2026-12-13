@@ -1,0 +1,81 @@
+{
+  "id": "bpm-timing-analyzer",
+  "name": "BPM Timing Analyzer",
+  "url": "https://github.com/tt-saku/bpm-timing-analyzer",
+  "category": "audio",
+  "kind": "project",
+  "description": "NumPy-based audio tempo estimation with support for BPM variation and osu TimingPoints output",
+  "tags": [
+    "bpm",
+    "python",
+    "tempo",
+    "timing"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author documentation includes Chinese output examples; accuracy not independently tested.",
+  "origins": [
+    "seed:bpm_timing_analyzer",
+    "web-search:Chinese"
+  ],
+  "repository_id": "gh-106af8966a0aea825fd6",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-2932f6ac114a6462fceea892"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-3723f0eee7ed1558647ea8af",
+      "capability": "timing.estimate",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "agnostic"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-2932f6ac114a6462fceea892"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Author documentation includes Chinese output examples; accuracy not independently tested."
+      ]
+    }
+  ]
+}

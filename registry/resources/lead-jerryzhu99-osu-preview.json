@@ -1,0 +1,45 @@
+{
+  "id": "lead-jerryzhu99-osu-preview",
+  "name": "osu-preview",
+  "url": "https://github.com/jerryzhu99/osu-preview",
+  "category": "rendering",
+  "kind": "project",
+  "description": "Firefox and Chrome extension for beatmap gameplay previews",
+  "tags": [
+    "beatmap",
+    "browser",
+    "preview"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Current browser and client compatibility untested",
+  "origins": [
+    "directory:osucord",
+    "round:v2"
+  ],
+  "repository_id": "gh-73b38c6c20357d5bb3f4",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-ed89577729e116dec16ff956",
+    "ev-b110aa177c4b046880f41c1d"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

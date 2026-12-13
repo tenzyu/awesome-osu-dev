@@ -1,0 +1,71 @@
+{
+  "id": "gh-fce3184704f49b0e3f0b",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "949996821",
+  "path": "minisbett/osu.NET",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 14,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5402e7e3d175c0fb571399a8"
+    },
+    "forks": {
+      "value": 4,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5402e7e3d175c0fb571399a8"
+    },
+    "created_at": {
+      "value": "2025-03-17T13:21:02Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5402e7e3d175c0fb571399a8"
+    },
+    "pushed_at": {
+      "value": "2026-09-26T11:39:09Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5402e7e3d175c0fb571399a8"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5402e7e3d175c0fb571399a8"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5402e7e3d175c0fb571399a8"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5402e7e3d175c0fb571399a8"
+    },
+    "detected_license": {
+      "value": "LGPL-3.0",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-5402e7e3d175c0fb571399a8"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/minisbett/osu.NET",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

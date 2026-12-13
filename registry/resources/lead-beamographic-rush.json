@@ -1,0 +1,44 @@
+{
+  "id": "lead-beamographic-rush",
+  "name": "rush",
+  "url": "https://github.com/Beamographic/rush",
+  "category": "rulesets",
+  "kind": "project",
+  "description": "Muse Dash-inspired custom ruleset prototype for lazer",
+  "tags": [
+    "csharp",
+    "custom-ruleset"
+  ],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "WIP; offline isolated test client only; compatibility not independently checked",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-504f5c18f25a4f1da756",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-4725281f0ac28979b5ed83f3",
+    "ev-db3c469ad82477406d3de70b",
+    "ev-89595bcbc4237ecbd1cb6030"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,119 @@
+{
+  "id": "osuparsers-cs",
+  "name": "OsuParsers",
+  "url": "https://github.com/mrflashstudio/OsuParsers",
+  "category": "parsing",
+  "kind": "library",
+  "description": "C# readers for beatmaps, storyboards, replays and database formats",
+  "tags": [
+    "csharp",
+    "database",
+    "parser",
+    "replay",
+    "storyboard"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "OsuParsers (NuGet)"
+  ],
+  "parent": null,
+  "relations": [],
+  "limitations": "Runtime behavior, current compatibility and reuse terms not independently tested.",
+  "origins": [
+    "directory:cl8n"
+  ],
+  "repository_id": "gh-d820b5a1817f66d5471b",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-e0fd6c0ebbd54cb9ed8f70b6",
+    "ev-195663ca3f86671f075efcb2"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-32304fa57e6a10b85bf24b77",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-e0fd6c0ebbd54cb9ed8f70b6"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Runtime behavior, current compatibility and reuse terms not independently tested."
+      ]
+    },
+    {
+      "id": "as-fbf9985ae14baf80d10c7cd3",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-e0fd6c0ebbd54cb9ed8f70b6"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Runtime behavior, current compatibility and reuse terms not independently tested."
+      ]
+    }
+  ]
+}

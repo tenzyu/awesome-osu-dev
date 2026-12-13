@@ -1,0 +1,44 @@
+{
+  "id": "osu2017",
+  "name": "osu2017",
+  "url": "https://github.com/instr3/osu-dataset",
+  "category": "datasets",
+  "kind": "dataset",
+  "description": "Frozen beat, chord and key annotation benchmark covering 142 tracks",
+  "tags": [
+    "annotations",
+    "beat-tracking",
+    "chords",
+    "dataset"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Repository distributes annotations rather than audio; rights checks remain necessary.",
+  "origins": [
+    "github:primary-readme"
+  ],
+  "repository_id": "gh-e915a1806b26d3345989",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-3ed405135bd2e349e838e4b5"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

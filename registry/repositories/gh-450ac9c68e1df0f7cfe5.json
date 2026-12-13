@@ -1,0 +1,89 @@
+{
+  "id": "gh-450ac9c68e1df0f7cfe5",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "66614524",
+  "path": "ppy/osu-framework",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8cbcc9552acc296f537b9612"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8cbcc9552acc296f537b9612"
+    },
+    "pushed_at": {
+      "value": "2026-12-07T07:31:21Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8cbcc9552acc296f537b9612"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8cbcc9552acc296f537b9612"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8cbcc9552acc296f537b9612"
+    },
+    "stars": {
+      "value": 2054,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8cbcc9552acc296f537b9612"
+    },
+    "forks": {
+      "value": 527,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8cbcc9552acc296f537b9612"
+    },
+    "created_at": {
+      "value": "2016-08-26T03:45:35Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-8cbcc9552acc296f537b9612"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "2026.1203.0",
+        "published_at": "2026-12-03T07:37:09Z"
+      },
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c549f84aa5d7e59784350ec9"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/ppy/osu-framework",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/ppy/osu-framework/releases/latest",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    }
+  }
+}

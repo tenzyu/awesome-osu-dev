@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.coverage
+link-report.json
+/experiments/registry-v3/run/
+
+.env
+.env.*
+operation.json
+registry.patch
+/pages-build/

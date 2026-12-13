@@ -1,0 +1,89 @@
+{
+  "id": "lead-hiviexd-mvtaikochecks",
+  "name": "MVTaikoChecks",
+  "url": "https://github.com/hiviexd/mvtaikochecks",
+  "category": "testing",
+  "kind": "project",
+  "description": "Historical taiko-specific Mapset Verifier checks now integrated into the main verifier",
+  "tags": [
+    "historical",
+    "mapping",
+    "validation"
+  ],
+  "rulesets": [
+    "taiko"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "superseded-by",
+      "target": "mapset-verifier"
+    }
+  ],
+  "limitations": "Author explicitly says the plugin cannot load in newer MV 2.x versions",
+  "origins": [
+    "directory:osucord",
+    "round:v2"
+  ],
+  "repository_id": "gh-f8ca46174eefe4f4653b",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-27aa1c8885dbb23ce4b3bfb0",
+    "ev-12e51c9572b40aed5b10d9cb",
+    "ev-23f089737200a32f86723b89"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-aad402a18b2a77ad62f764b1",
+      "capability": "mapping.validate",
+      "scope": {
+        "target": "other",
+        "facet": "other",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "taiko"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Plugin cannot load in MV 2.x; checks integrated"
+        ]
+      },
+      "outcome": "unsupported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-12e51c9572b40aed5b10d9cb"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Author explicitly says the plugin cannot load in newer MV 2.x versions"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lead-sayrix-xppen-firmware",
+  "name": "xppen-firmware",
+  "url": "https://github.com/Sayrix/xppen-firmware",
+  "category": "input",
+  "kind": "project",
+  "description": "Repository surfaced by capability search; inspect primary source before use",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Repository-name discovery only; functionality, legality, safety, license and maintenance are not established. Not a recommendation.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-f6dc90582496e551b62f",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-4a95598668e6871c3e905a0b"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

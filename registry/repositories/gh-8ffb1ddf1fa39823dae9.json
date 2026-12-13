@@ -1,0 +1,71 @@
+{
+  "id": "gh-8ffb1ddf1fa39823dae9",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "568192153",
+  "path": "jaswon/osu-dreamer",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 147,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-efaef3126d1291c39a80ef74"
+    },
+    "forks": {
+      "value": 12,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-efaef3126d1291c39a80ef74"
+    },
+    "created_at": {
+      "value": "2022-11-19T18:33:01Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-efaef3126d1291c39a80ef74"
+    },
+    "pushed_at": {
+      "value": "2026-08-01T09:58:34Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-efaef3126d1291c39a80ef74"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-efaef3126d1291c39a80ef74"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-efaef3126d1291c39a80ef74"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-efaef3126d1291c39a80ef74"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-efaef3126d1291c39a80ef74"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/jaswon/osu-dreamer",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

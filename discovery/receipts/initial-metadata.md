@@ -1,0 +1,3 @@
+# Initial metadata receipt
+
+`initial-metadata.tsv` is a compact field projection of public GitHub repository GET responses retrieved on 2026-12-13 (UTC date) through the authenticated read-only GitHub connector. Each row identifies the requested endpoint `https://api.github.com/repos/<requested>`. Blank fields are unavailable, not zero. No complete raw response, credentials or contributor personal data are retained. The earlier `experiments/registry-v3/long_tail.json` contains separately captured eight metadata and README receipts on that date. All dates in date-only receipts have day precision, not invented times. Search listing IDs are not a confirmation of a repository's star count.

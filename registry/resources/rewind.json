@@ -1,0 +1,45 @@
+{
+  "id": "rewind",
+  "name": "Rewind",
+  "url": "https://github.com/abstrakt8/rewind",
+  "category": "replay",
+  "kind": "project",
+  "description": "Interactive replay inspection with scrubbing, variable speed and hit-error visualization",
+  "tags": [
+    "replay-analysis",
+    "slider",
+    "visualization"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Development-stage documentation; current compatibility untested.",
+  "origins": [
+    "directory:circlepeople",
+    "directory:osucord",
+    "directory:osucord-web"
+  ],
+  "repository_id": "gh-a251d3935badef13d3f9",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-fe11b848a053441aedfeecd0"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

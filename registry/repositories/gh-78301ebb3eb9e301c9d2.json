@@ -1,0 +1,71 @@
+{
+  "id": "gh-78301ebb3eb9e301c9d2",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1343167668",
+  "path": "sumiyuki727/O2Lazer",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4a069542333e810d4cef7ff5"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4a069542333e810d4cef7ff5"
+    },
+    "created_at": {
+      "value": "2026-08-22T21:06:22Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4a069542333e810d4cef7ff5"
+    },
+    "pushed_at": {
+      "value": "2026-11-30T07:14:00Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4a069542333e810d4cef7ff5"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4a069542333e810d4cef7ff5"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4a069542333e810d4cef7ff5"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4a069542333e810d4cef7ff5"
+    },
+    "detected_license": {
+      "value": "AGPL-3.0",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-4a069542333e810d4cef7ff5"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/sumiyuki727/O2Lazer",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

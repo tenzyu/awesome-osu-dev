@@ -1,0 +1,71 @@
+{
+  "id": "gh-23f70150c27107cbf42d",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "454171836",
+  "path": "Hiviexd/AxerBot",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 28,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7ce3ff2d0a36eeb3fd441100"
+    },
+    "forks": {
+      "value": 8,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7ce3ff2d0a36eeb3fd441100"
+    },
+    "created_at": {
+      "value": "2022-01-31T21:12:55Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7ce3ff2d0a36eeb3fd441100"
+    },
+    "pushed_at": {
+      "value": "2025-02-19T14:19:20Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7ce3ff2d0a36eeb3fd441100"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7ce3ff2d0a36eeb3fd441100"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7ce3ff2d0a36eeb3fd441100"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7ce3ff2d0a36eeb3fd441100"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7ce3ff2d0a36eeb3fd441100"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/Hiviexd/AxerBot",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

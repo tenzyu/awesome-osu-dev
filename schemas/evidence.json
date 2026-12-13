@@ -1,0 +1,78 @@
+{
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "format": "uri"
+    },
+    "claim": {
+      "type": "string",
+      "minLength": 1
+    },
+    "level": {
+      "enum": [
+        "discovered",
+        "documented",
+        "source-verified",
+        "execution-verified"
+      ]
+    },
+    "blob_sha": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "locator": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "checked_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "source_type": {
+      "enum": [
+        "directory",
+        "execution-report",
+        "inherited-ledger",
+        "package-registry",
+        "primary-abstract",
+        "primary-document",
+        "repository-metadata",
+        "source-code"
+      ]
+    },
+    "access": {
+      "enum": [
+        "retrieved",
+        "retrieved-directory-only",
+        "historical-not-rechecked"
+      ]
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    }
+  },
+  "required": [
+    "url",
+    "claim",
+    "level",
+    "blob_sha",
+    "locator",
+    "checked_at",
+    "source_type",
+    "access",
+    "id"
+  ],
+  "additionalProperties": false
+}

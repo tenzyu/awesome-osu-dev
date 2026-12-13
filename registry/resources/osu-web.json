@@ -1,0 +1,46 @@
+{
+  "id": "osu-web",
+  "name": "osu-web",
+  "url": "https://github.com/ppy/osu-web",
+  "category": "official",
+  "kind": "project",
+  "description": "Website implementation for studying beatmap metadata, score APIs and community workflows",
+  "tags": [
+    "api",
+    "metadata",
+    "web"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "AGPL-3.0",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Consult official API conditions before automated access.",
+  "origins": [
+    "directory:circlepeople",
+    "directory:cl8n",
+    "seed:version_pr"
+  ],
+  "repository_id": "gh-41fa5561eef1485cc7f7",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-626b34d5799bbbfc3349fd3a",
+    "ev-0cd0db505d5071184b7eb874"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,83 @@
+{
+  "id": "gh-ce5a7ae926e559a7b835",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "136501604",
+  "path": "Wieku/danser-go",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 961,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d8797c33435de3701d34b510"
+    },
+    "forks": {
+      "value": 152,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d8797c33435de3701d34b510"
+    },
+    "created_at": {
+      "value": "2018-06-07T16:06:42Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d8797c33435de3701d34b510"
+    },
+    "pushed_at": {
+      "value": "2026-10-11T19:46:52Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d8797c33435de3701d34b510"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d8797c33435de3701d34b510"
+    },
+    "language": {
+      "value": "Go",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d8797c33435de3701d34b510"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d8797c33435de3701d34b510"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "0.12.1",
+        "published_at": "2026-10-11T19:45:12Z"
+      },
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a5be34b3a968fef44ae611a6"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/Wieku/danser-go",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/Wieku/danser-go/releases/latest",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    }
+  }
+}

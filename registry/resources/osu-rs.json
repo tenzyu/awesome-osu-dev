@@ -1,0 +1,51 @@
+{
+  "id": "osu-rs",
+  "name": "osu-rs",
+  "url": "https://github.com/nevihub/osu-rs",
+  "category": "engines",
+  "kind": "project",
+  "description": "Rust standard practice client with upstream-oriented semantics and an accompanying compatibility oracle",
+  "tags": [
+    "gameplay",
+    "practice",
+    "reference-engine",
+    "rust"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "validates-against",
+      "target": "osu"
+    }
+  ],
+  "limitations": "Beta/Windows; author benchmark is not our independent result; game assets and golden files are separate. Reference execution conditions and version compatibility require independent review.",
+  "origins": [
+    "prior-research",
+    "seed:osu_rs"
+  ],
+  "repository_id": "gh-9f62d3ad896b377a20da",
+  "legacy_clients": [
+    "alternative"
+  ],
+  "evidence_ids": [
+    "ev-ed292b01e617856ad8bc02d3",
+    "ev-17c6f8ddfc8e9ac5ebdc25a2"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

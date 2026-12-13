@@ -1,0 +1,83 @@
+{
+  "id": "rosu-pp",
+  "name": "rosu-pp",
+  "url": "https://github.com/MaxOhn/rosu-pp",
+  "category": "difficulty",
+  "kind": "library",
+  "description": "Rust port of upstream difficulty and performance calculations for all four game modes",
+  "tags": [
+    "difficulty",
+    "pp",
+    "rust",
+    "strain"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Use documented upstream revision rather than assuming current live parity.",
+  "origins": [
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-b4697b138f70714c72fa",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-e1d700950fe1f306f35224f0",
+    "ev-f6af5c4adebfce14809dc409"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-d07757638bd307e2563de360",
+      "capability": "difficulty.calculate",
+      "scope": {
+        "target": "lazer",
+        "facet": "upstream-derived",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "exact",
+          "value": "28c846b4d9366484792e27f4729cd1afa2cdeb66",
+          "scheme": "literal"
+        },
+        "rulesets": [
+          "all"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Pinned upstream source; not current parity"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-e1d700950fe1f306f35224f0"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Use documented upstream revision rather than assuming current live parity."
+      ]
+    }
+  ]
+}

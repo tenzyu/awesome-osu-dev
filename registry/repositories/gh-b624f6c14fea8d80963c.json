@@ -1,0 +1,71 @@
+{
+  "id": "gh-b624f6c14fea8d80963c",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "100396884",
+  "path": "Francesco149/oppai-ng",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "Unlicense",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+    },
+    "pushed_at": {
+      "value": "2022-03-08T19:14:39Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+    },
+    "language": {
+      "value": "C",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+    },
+    "stars": {
+      "value": 154,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+    },
+    "forks": {
+      "value": 34,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+    },
+    "created_at": {
+      "value": "2017-08-15T16:26:31Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/Francesco149/oppai-ng",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

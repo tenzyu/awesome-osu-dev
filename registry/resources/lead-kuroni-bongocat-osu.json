@@ -1,0 +1,45 @@
+{
+  "id": "lead-kuroni-bongocat-osu",
+  "name": "bongocat-osu",
+  "url": "https://github.com/kuroni/bongocat-osu",
+  "category": "streaming",
+  "kind": "project",
+  "description": "C++ customizable Bongo Cat overlay with smooth animation and a documented Linux port",
+  "tags": [
+    "overlay",
+    "skinning",
+    "streaming"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Broadcast use only; platform behavior not verified",
+  "origins": [
+    "directory:cl8n",
+    "round:v2"
+  ],
+  "repository_id": "gh-604ecd31c5aca1b84ebb",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-4acf9e18e0a944d6a3aa81ee",
+    "ev-a7061b15e5c27b8546cb35e3"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

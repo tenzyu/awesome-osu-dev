@@ -1,0 +1,45 @@
+{
+  "id": "aimmod",
+  "name": "AimMod",
+  "url": "https://github.com/veryCrunchy/aimmod",
+  "category": "coaching",
+  "kind": "project",
+  "description": "Desktop coaching suite for replay analysis, practice task selection and retesting",
+  "tags": [
+    "coaching",
+    "practice",
+    "replay-analysis"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Use post-play/offline functions only; reuse license unresolved.",
+  "origins": [
+    "seed:aimmod"
+  ],
+  "repository_id": "gh-0bbc743900a9d340b6cf",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-c639c04b67f53f984f8af010",
+    "ev-3d9e0e8f0883e76f1b658bfe"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

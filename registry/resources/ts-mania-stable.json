@@ -1,0 +1,51 @@
+{
+  "id": "ts-mania-stable",
+  "name": "osu-mania-stable",
+  "url": "https://github.com/kionell/osu-mania-stable",
+  "category": "difficulty",
+  "kind": "library",
+  "description": "TypeScript port of mania conversion, mod application and difficulty/performance calculations based on lazer source",
+  "tags": [
+    "difficulty",
+    "mod-handling",
+    "pp",
+    "typescript"
+  ],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "builds-on",
+      "target": "osu-classes"
+    }
+  ],
+  "limitations": "README claims precision; pinned upstream parity and compatibility with current PP reworks not independently checked.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-2b2183572a5bd8429680",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-3a5649f5af051e04dc0ae84c",
+    "ev-f6efd25dcf2f27793f8cb907",
+    "ev-f0ede21d095f2d69632289cb"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

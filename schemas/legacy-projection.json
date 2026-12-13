@@ -1,0 +1,416 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:awesome-osu-dev:catalog-entry:1",
+  "title": "Awesome osu! resource record",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "format": "uri"
+    },
+    "repository": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "category": {
+      "enum": [
+        "official",
+        "engines",
+        "rulesets",
+        "parsing",
+        "difficulty",
+        "replay",
+        "retrieval",
+        "ml",
+        "generation",
+        "coaching",
+        "practice",
+        "experiment",
+        "mapping",
+        "audio",
+        "rendering",
+        "input",
+        "latency",
+        "testing",
+        "storage",
+        "datasets",
+        "network",
+        "tournament",
+        "streaming",
+        "sdk",
+        "research"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "component",
+        "dataset",
+        "documentation",
+        "library",
+        "model",
+        "model-weights",
+        "package",
+        "paper",
+        "project",
+        "research-code"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "rulesets": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "std",
+          "taiko",
+          "catch",
+          "mania",
+          "all",
+          "custom",
+          "agnostic",
+          "unknown"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "clients": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "stable",
+          "lazer",
+          "tourney",
+          "alternative",
+          "agnostic",
+          "unknown"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "license": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "weights": {
+          "type": "string",
+          "minLength": 1
+        },
+        "data": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resources": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "code",
+        "weights",
+        "data",
+        "resources"
+      ],
+      "additionalProperties": false
+    },
+    "status": {
+      "enum": [
+        "unknown",
+        "not-archived",
+        "experimental",
+        "historical",
+        "archived",
+        "discontinued",
+        "active"
+      ]
+    },
+    "verification": {
+      "enum": [
+        "discovered",
+        "documented",
+        "source-verified",
+        "execution-verified"
+      ]
+    },
+    "last_verified": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "last_checked": {
+      "type": "string",
+      "format": "date"
+    },
+    "curated": {
+      "type": "boolean"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "parent": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "enum": [
+              "alternative-to",
+              "binds",
+              "builds-on",
+              "component-of",
+              "depends-on",
+              "fork-of",
+              "package-of",
+              "produced-by",
+              "related-to",
+              "used-by",
+              "validates-against",
+              "superseded-by",
+              "recommended-alternative"
+            ]
+          },
+          "target": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        },
+        "required": [
+          "type",
+          "target"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origins": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "pattern": "^https://[^\\s]+$",
+            "format": "uri"
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "level": {
+            "enum": [
+              "discovered",
+              "documented",
+              "source-verified",
+              "execution-verified"
+            ]
+          },
+          "blob_sha": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9a-f]{40}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "locator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "checked_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "source_type": {
+            "enum": [
+              "directory",
+              "execution-report",
+              "inherited-ledger",
+              "package-registry",
+              "primary-abstract",
+              "primary-document",
+              "repository-metadata",
+              "source-code"
+            ]
+          },
+          "access": {
+            "enum": [
+              "retrieved",
+              "retrieved-directory-only",
+              "historical-not-rechecked"
+            ]
+          }
+        },
+        "required": [
+          "url",
+          "claim",
+          "level",
+          "blob_sha",
+          "locator",
+          "checked_at",
+          "source_type",
+          "access"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "repository_metadata": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "license": {
+              "type": "string",
+              "minLength": 1
+            },
+            "archived": {
+              "type": "boolean"
+            },
+            "pushed_at": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "const": ""
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "language": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "branch": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "checked_at": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          "required": [
+            "license",
+            "archived",
+            "pushed_at",
+            "language",
+            "branch",
+            "checked_at"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "url",
+    "repository",
+    "category",
+    "kind",
+    "description",
+    "tags",
+    "rulesets",
+    "clients",
+    "license",
+    "status",
+    "verification",
+    "last_verified",
+    "last_checked",
+    "curated",
+    "aliases",
+    "parent",
+    "relations",
+    "limitations",
+    "origins",
+    "evidence",
+    "repository_metadata"
+  ],
+  "additionalProperties": false
+}

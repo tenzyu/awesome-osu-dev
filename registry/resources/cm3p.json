@@ -1,0 +1,82 @@
+{
+  "id": "cm3p",
+  "name": "CM3P",
+  "url": "https://github.com/OliBomby/CM3P",
+  "category": "ml",
+  "kind": "model",
+  "description": "Contrastive beatmap and metadata encoders with optional audio conditioning for retrieval and downstream learning",
+  "tags": [
+    "contrastive-learning",
+    "embedding",
+    "multimodal",
+    "python",
+    "transformer"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Research model; weight and dataset terms are separate from code.",
+  "origins": [
+    "seed:cm3p"
+  ],
+  "repository_id": "gh-196da366c6b07a3a9792",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-579c8ad71d1e499a5f839ab7",
+    "ev-e385c5129fa82011af11a84d"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-d6a50da28aae7e01b6b8bee4",
+      "capability": "embedding.map",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-579c8ad71d1e499a5f839ab7"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Research model; weight and dataset terms are separate from code."
+      ]
+    }
+  ]
+}

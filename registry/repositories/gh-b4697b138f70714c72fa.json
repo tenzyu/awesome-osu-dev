@@ -1,0 +1,100 @@
+{
+  "id": "gh-b4697b138f70714c72fa",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "327841660",
+  "path": "MaxOhn/rosu-pp",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9508dae4cabe9fd0a4411a84"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9508dae4cabe9fd0a4411a84"
+    },
+    "pushed_at": {
+      "value": "2026-09-22T18:18:36Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9508dae4cabe9fd0a4411a84"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9508dae4cabe9fd0a4411a84"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9508dae4cabe9fd0a4411a84"
+    },
+    "stars": {
+      "value": 144,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9508dae4cabe9fd0a4411a84"
+    },
+    "forks": {
+      "value": 70,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9508dae4cabe9fd0a4411a84"
+    },
+    "created_at": {
+      "value": "2021-01-08T08:22:53Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9508dae4cabe9fd0a4411a84"
+    },
+    "default_branch_head": {
+      "value": "27a67242cad155a2767f5a25a423ca4ec3e3c274",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-08f83491db73dacfd861b9d9"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-04-12T19:19:11Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-08f83491db73dacfd861b9d9"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/MaxOhn/rosu-pp",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/MaxOhn/rosu-pp/releases/latest",
+      "etag": null,
+      "detail": "No retrievable latest release; not proof of no releases",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/MaxOhn/rosu-pp/commits/main",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
+}

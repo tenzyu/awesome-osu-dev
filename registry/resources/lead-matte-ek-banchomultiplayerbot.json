@@ -1,0 +1,58 @@
+{
+  "id": "lead-matte-ek-banchomultiplayerbot",
+  "name": "BanchoMultiplayerBot",
+  "url": "https://github.com/matte-ek/banchomultiplayerbot",
+  "category": "network",
+  "kind": "project",
+  "description": "C# host rotation bot built on BanchoSharp, osu.NET and rosu-pp",
+  "tags": [
+    "csharp",
+    "lobby",
+    "multiplayer"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "depends-on",
+      "target": "osu-dotnet"
+    },
+    {
+      "type": "depends-on",
+      "target": "bancho-sharp"
+    },
+    {
+      "type": "depends-on",
+      "target": "rosu-pp"
+    }
+  ],
+  "limitations": "Lobby administration only; verify API access rules",
+  "origins": [
+    "directory:tournaments",
+    "round:v2"
+  ],
+  "repository_id": "gh-bd87a7858ec5897abebc",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-207ee0ecec0a465ea1a0b2a9",
+    "ev-c77f7257edcd3d239832c863"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

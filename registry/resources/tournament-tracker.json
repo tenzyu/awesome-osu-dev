@@ -1,0 +1,44 @@
+{
+  "id": "tournament-tracker",
+  "name": "Community Tournament Tracker",
+  "url": "https://github.com/Hiviexd/tournament-tracker",
+  "category": "tournament",
+  "kind": "project",
+  "description": "Tournament correspondence service with a documented API and mappool compliance workflow",
+  "tags": [
+    "api",
+    "compliance",
+    "tournament"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Runtime behavior, current compatibility and reuse terms not independently tested.",
+  "origins": [
+    "directory:awesome-tournaments-web",
+    "directory:tournaments"
+  ],
+  "repository_id": "gh-875bae54905c13a53887",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-ad49c2efb59fde8d038c8e3d"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

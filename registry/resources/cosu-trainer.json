@@ -1,0 +1,50 @@
+{
+  "id": "cosu-trainer",
+  "name": "cosu-trainer",
+  "url": "https://github.com/hwsmm/cosutrainer",
+  "category": "practice",
+  "kind": "project",
+  "description": "Linux CLI and GUI for editing local beatmap speed and difficulty",
+  "tags": [
+    "cli",
+    "linux",
+    "practice",
+    "rate-change"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "osu-trainer"
+    }
+  ],
+  "limitations": "Use manual offline file operations; not live memory-reading integration.",
+  "origins": [
+    "directory:osucord",
+    "directory:osucord-web"
+  ],
+  "repository_id": "gh-0a7e383dc5631999e393",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-c966eb47b79f1ae6da558f9b"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

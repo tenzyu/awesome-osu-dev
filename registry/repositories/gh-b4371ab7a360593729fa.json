@@ -1,0 +1,71 @@
+{
+  "id": "gh-b4371ab7a360593729fa",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "752859453",
+  "path": "osu-tournament-rating/otr-processor",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3065458b67137c1b947e97bf"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3065458b67137c1b947e97bf"
+    },
+    "created_at": {
+      "value": "2024-02-05T01:13:04Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3065458b67137c1b947e97bf"
+    },
+    "pushed_at": {
+      "value": "2026-10-06T18:55:23Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3065458b67137c1b947e97bf"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3065458b67137c1b947e97bf"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3065458b67137c1b947e97bf"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3065458b67137c1b947e97bf"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-3065458b67137c1b947e97bf"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/osu-tournament-rating/otr-processor",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

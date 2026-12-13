@@ -1,0 +1,1554 @@
+{
+  "github:697148582": {
+    "provider": "github",
+    "provider_id": "697148582",
+    "name": "Curstantine/osu_helper_script",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-d45bf9f060336232"
+    ],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1115675817": {
+    "provider": "github",
+    "provider_id": "1115675817",
+    "name": "Ohdmire/osu_lazer_dedupe",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-2dfb7e0dce25497e"
+    ],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1422621206": {
+    "provider": "github",
+    "provider_id": "1422621206",
+    "name": "RiaLnN/SkinForge",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-47e078077dbd1419"
+    ],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:490636051": {
+    "provider": "github",
+    "provider_id": "490636051",
+    "name": "tmokenc/osu-linux-launcher",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-4765a5a0710bf0a3"
+    ],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1423560900": {
+    "provider": "github",
+    "provider_id": "1423560900",
+    "name": "X4vi3/osu-collector-lazer",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-935769e15f3c4b4b"
+    ],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1422432628": {
+    "provider": "github",
+    "provider_id": "1422432628",
+    "name": "RiaLnN/lazer2stable",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-f1300134db764133"
+    ],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:601001399": {
+    "provider": "github",
+    "provider_id": "601001399",
+    "name": "alanda1/osuLazerBracketGen",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1412750332": {
+    "provider": "github",
+    "provider_id": "1412750332",
+    "name": "Illyavrs/Resonance",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1485077921": {
+    "provider": "github",
+    "provider_id": "1485077921",
+    "name": "RiaLnN/osu-lazer-presence",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-e8e601bf8933af19"
+    ],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      },
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1364401326": {
+    "provider": "github",
+    "provider_id": "1364401326",
+    "name": "useruuuu925/osu-song-manager",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-825a758b8d289d2c"
+    ],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:854447716": {
+    "provider": "github",
+    "provider_id": "854447716",
+    "name": "jansenmtan/osu-lazer-scrobbler",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:828169286": {
+    "provider": "github",
+    "provider_id": "828169286",
+    "name": "nanashi-1/osu-lazer-manager-ui",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1354640253": {
+    "provider": "github",
+    "provider_id": "1354640253",
+    "name": "xuan-yuan159/osulazer-collection-view",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-001b82207700d48d"
+    ],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1421485515": {
+    "provider": "github",
+    "provider_id": "1421485515",
+    "name": "yamoomd/Osu-Beatmap-SeekWoman",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1412748106": {
+    "provider": "github",
+    "provider_id": "1412748106",
+    "name": "Illyavrs/Kaleidoscope",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:769380376": {
+    "provider": "github",
+    "provider_id": "769380376",
+    "name": "brokedev/osucraft-lazer",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1425871276": {
+    "provider": "github",
+    "provider_id": "1425871276",
+    "name": "Ludeo/hashi",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1345882665": {
+    "provider": "github",
+    "provider_id": "1345882665",
+    "name": "Mammmth/Curosu",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1343503740": {
+    "provider": "github",
+    "provider_id": "1343503740",
+    "name": "omoidesu/Curosu",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1148532756": {
+    "provider": "github",
+    "provider_id": "1148532756",
+    "name": "xFGhoul/Sakura",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:542793652": {
+    "provider": "github",
+    "provider_id": "542793652",
+    "name": "boraarslan/osu_zipifier",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:604380824": {
+    "provider": "github",
+    "provider_id": "604380824",
+    "name": "GabrielDTB/osu_beatmap",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1407015716": {
+    "provider": "github",
+    "provider_id": "1407015716",
+    "name": "RRJJ0/Beatforge",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:742870789": {
+    "provider": "github",
+    "provider_id": "742870789",
+    "name": "lxl66566/beatmap-downloader",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1004042217": {
+    "provider": "github",
+    "provider_id": "1004042217",
+    "name": "Paladynee/osu-beatmap-parser",
+    "state": "unresolved",
+    "resource_ids": [
+      "lead-paladynee-osu-beatmap-parser"
+    ],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1249388643": {
+    "provider": "github",
+    "provider_id": "1249388643",
+    "name": "Nik1am/osu_beatmapset_downloader",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1485381213": {
+    "provider": "github",
+    "provider_id": "1485381213",
+    "name": "mfaridn03/osumusicplayer",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:910641636": {
+    "provider": "github",
+    "provider_id": "910641636",
+    "name": "Paladynee/osu_beatmap_checker",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:658393520": {
+    "provider": "github",
+    "provider_id": "658393520",
+    "name": "Ace4896/osu-unplayed-beatmaps",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:343980798": {
+    "provider": "github",
+    "provider_id": "343980798",
+    "name": "adlerosn/osu-beatmapset-completion",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1228042684": {
+    "provider": "github",
+    "provider_id": "1228042684",
+    "name": "heckkerl/TsunDere-project",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:890021338": {
+    "provider": "github",
+    "provider_id": "890021338",
+    "name": "caseycapetola/osu2itg",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-a23a56b01cea7249"
+    ],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:107840832": {
+    "provider": "github",
+    "provider_id": "107840832",
+    "name": "ekrctb/list-maps",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1344767823": {
+    "provider": "github",
+    "provider_id": "1344767823",
+    "name": "yaowan233/osu-beatmap-preview-standalone",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1125734896": {
+    "provider": "github",
+    "provider_id": "1125734896",
+    "name": "Nicelife1450/osu-downloader",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1177426386": {
+    "provider": "github",
+    "provider_id": "1177426386",
+    "name": "esutarosa/osu-mapper-indexer",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1431516266": {
+    "provider": "github",
+    "provider_id": "1431516266",
+    "name": "tempted14/osuflow",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:667034109": {
+    "provider": "github",
+    "provider_id": "667034109",
+    "name": "RugiSerl/osu2mp3",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:326026361": {
+    "provider": "github",
+    "provider_id": "326026361",
+    "name": "kuragarimoe/sekkei",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:441008203": {
+    "provider": "github",
+    "provider_id": "441008203",
+    "name": "shinobu-uwu/oszdl",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1272148451": {
+    "provider": "github",
+    "provider_id": "1272148451",
+    "name": "Redstonexs/Osu-Beatmap-Seekman",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:719551700": {
+    "provider": "github",
+    "provider_id": "719551700",
+    "name": "112batuhan/osu-beatmap-parser",
+    "state": "unresolved",
+    "resource_ids": [
+      "lead-112batuhan-osu-beatmap-parser"
+    ],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1298215425": {
+    "provider": "github",
+    "provider_id": "1298215425",
+    "name": "Yaetrna/osu-collection-downloader",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-f10e782e8ae89bc6"
+    ],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1271051537": {
+    "provider": "github",
+    "provider_id": "1271051537",
+    "name": "ZiCheng0133/Osu-Beatmap-Seekman",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1273448171": {
+    "provider": "github",
+    "provider_id": "1273448171",
+    "name": "ZHAO20060708/Osu-Beatmap-Seekman",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1332242407": {
+    "provider": "github",
+    "provider_id": "1332242407",
+    "name": "astral-0619/osu-beatmap-preview",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1333937728": {
+    "provider": "github",
+    "provider_id": "1333937728",
+    "name": "L1rics06/osu-beatmap-preview",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:163688368": {
+    "provider": "github",
+    "provider_id": "163688368",
+    "name": "ArniDagur/osuparse",
+    "state": "unresolved",
+    "resource_ids": [
+      "lead-arnidagur-osuparse"
+    ],
+    "observations": [
+      {
+        "query": "osu beatmap language:Rust stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:189684776": {
+    "provider": "github",
+    "provider_id": "189684776",
+    "name": "Wieku/rplpa",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-a7c232401a39c26f"
+    ],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:188128695": {
+    "provider": "github",
+    "provider_id": "188128695",
+    "name": "blamebutton/ORPA",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:632032597": {
+    "provider": "github",
+    "provider_id": "632032597",
+    "name": "r10nw7fd3/libcircles",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:814606965": {
+    "provider": "github",
+    "provider_id": "814606965",
+    "name": "epsilorne/OsuReplayParser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:423248113": {
+    "provider": "github",
+    "provider_id": "423248113",
+    "name": "memsdm05/replay",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:613157510": {
+    "provider": "github",
+    "provider_id": "613157510",
+    "name": "clarks03/replay-parser-testing",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:669523675": {
+    "provider": "github",
+    "provider_id": "669523675",
+    "name": "AfterCoffee69/osu-replay-parser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:710118806": {
+    "provider": "github",
+    "provider_id": "710118806",
+    "name": "MuTong233/osu-replay-parser-cli",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:201512299": {
+    "provider": "github",
+    "provider_id": "201512299",
+    "name": "cmyui/osu-replay-parser",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-f6769b3831f99590"
+    ],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:64110217": {
+    "provider": "github",
+    "provider_id": "64110217",
+    "name": "Ugrend/osu_replay_parser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:416872882": {
+    "provider": "github",
+    "provider_id": "416872882",
+    "name": "mertdogan12/osu-replay-parser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:908973294": {
+    "provider": "github",
+    "provider_id": "908973294",
+    "name": "marklove5102/Osu-Replay-Parser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:876856024": {
+    "provider": "github",
+    "provider_id": "876856024",
+    "name": "LarsBollmann/osu_replay_parser",
+    "state": "accepted",
+    "resource_ids": [
+      "lars-osu-replay-parser"
+    ],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:558517869": {
+    "provider": "github",
+    "provider_id": "558517869",
+    "name": "Euro20179/osr.py",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:847188646": {
+    "provider": "github",
+    "provider_id": "847188646",
+    "name": "OMetaVR/OSU-replay-playback",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:154725962": {
+    "provider": "github",
+    "provider_id": "154725962",
+    "name": "PinkySmile/osureplay-parser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1347445453": {
+    "provider": "github",
+    "provider_id": "1347445453",
+    "name": "NotJansel/osu-replay-parser-kotlin",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1301533412": {
+    "provider": "github",
+    "provider_id": "1301533412",
+    "name": "remeliah/osr-rs",
+    "state": "accepted",
+    "resource_ids": [
+      "osr-rs"
+    ],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:773687830": {
+    "provider": "github",
+    "provider_id": "773687830",
+    "name": "NerdFleury/osu-parser",
+    "state": "accepted",
+    "resource_ids": [
+      "nerdfleury-osu-parser"
+    ],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:489715490": {
+    "provider": "github",
+    "provider_id": "489715490",
+    "name": "liumw-git2/fauzanardhz",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:461365385": {
+    "provider": "github",
+    "provider_id": "461365385",
+    "name": "ghbstart163c/fauzanardhz",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:839902879": {
+    "provider": "github",
+    "provider_id": "839902879",
+    "name": "olamushroom/parse-osr",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:757770943": {
+    "provider": "github",
+    "provider_id": "757770943",
+    "name": "my-angel-double-time/osu-thumb-maker",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:91265101": {
+    "provider": "github",
+    "provider_id": "91265101",
+    "name": "blimmo/osu-replay-parser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:751130321": {
+    "provider": "github",
+    "provider_id": "751130321",
+    "name": "Stedoss/osu-replay-parser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:466425086": {
+    "provider": "github",
+    "provider_id": "466425086",
+    "name": "cat0nis/osu-replay-parser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:97890411": {
+    "provider": "github",
+    "provider_id": "97890411",
+    "name": "jiangmf/osu-replay-parser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:313057278": {
+    "provider": "github",
+    "provider_id": "313057278",
+    "name": "gajrajgchouhan/osu-replay-parser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:305441072": {
+    "provider": "github",
+    "provider_id": "305441072",
+    "name": "lv-zheng/osu-replay-parser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:146140742": {
+    "provider": "github",
+    "provider_id": "146140742",
+    "name": "rpolley/osu-replay-parser",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu replay parser stars:0 fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:239928948": {
+    "provider": "github",
+    "provider_id": "239928948",
+    "name": "AmpereJackalope/osu-appimage",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:583497991": {
+    "provider": "github",
+    "provider_id": "583497991",
+    "name": "rezemoe/osu-scoreforger",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:600885659": {
+    "provider": "github",
+    "provider_id": "600885659",
+    "name": "rezemoe/osu-scoreforger-gui",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:762024770": {
+    "provider": "github",
+    "provider_id": "762024770",
+    "name": "Dorkreamer/osu-updater",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-5d1577e86d54f886"
+    ],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:507386379": {
+    "provider": "github",
+    "provider_id": "507386379",
+    "name": "osuAkatsuki/PPCalculator",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:328516000": {
+    "provider": "github",
+    "provider_id": "328516000",
+    "name": "Hexality/osu-ruleset-installer_old",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:387238500": {
+    "provider": "github",
+    "provider_id": "387238500",
+    "name": "Iceotaku/DELTA3",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1250787036": {
+    "provider": "github",
+    "provider_id": "1250787036",
+    "name": "plutonyumm/lazerbar",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1103833133": {
+    "provider": "github",
+    "provider_id": "1103833133",
+    "name": "Cai1Hsu/osu-presence",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:196062161": {
+    "provider": "github",
+    "provider_id": "196062161",
+    "name": "matteofo/lazerify",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:221137694": {
+    "provider": "github",
+    "provider_id": "221137694",
+    "name": "RepEpic/osu-deploy",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:551805738": {
+    "provider": "github",
+    "provider_id": "551805738",
+    "name": "xyqyear/BeatmapRemover",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:1095304234": {
+    "provider": "github",
+    "provider_id": "1095304234",
+    "name": "OSCUA/ppcalc",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:560147813": {
+    "provider": "github",
+    "provider_id": "560147813",
+    "name": "JacksonChen666/osu-lazer-room-bot",
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-8be4e6eefde43bdf"
+    ],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:510396396": {
+    "provider": "github",
+    "provider_id": "510396396",
+    "name": "osuAkatsuki/gosu-pp",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  },
+  "github:454616043": {
+    "provider": "github",
+    "provider_id": "454616043",
+    "name": "blobnom/gosu-pp",
+    "state": "unresolved",
+    "resource_ids": [],
+    "observations": [
+      {
+        "query": "osu lazer stars:0 archived:true fork:true",
+        "page": 1,
+        "observed_at": "2026-12-13",
+        "receipt": "discovery/receipts/connector-search.json"
+      }
+    ],
+    "decision": null
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "osu-autotiming",
+  "name": "osu-autotiming",
+  "url": "https://github.com/Dekovner/osu-autotiming",
+  "category": "audio",
+  "kind": "project",
+  "description": "Audio-to-timing-point estimator handling tempo changes, offsets and metrical structure",
+  "tags": [
+    "audio",
+    "beat-tracking",
+    "bpm",
+    "python",
+    "timing"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Ranked timing is an approximate benchmark reference; BASS redistribution conditions apply.",
+  "origins": [
+    "seed:autotiming"
+  ],
+  "repository_id": "gh-ae2274bb36844e051edc",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-64f47e3b86c41c63f6d2ed8a"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-9af761ddbb0ae5091dc37c7c",
+      "capability": "timing.estimate",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "agnostic"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-64f47e3b86c41c63f6d2ed8a"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Ranked timing is an approximate benchmark reference; BASS redistribution conditions apply."
+      ]
+    }
+  ]
+}

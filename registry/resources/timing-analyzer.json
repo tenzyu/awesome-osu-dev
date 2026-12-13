@@ -1,0 +1,39 @@
+{
+  "id": "timing-analyzer",
+  "name": "Timing Analyzer",
+  "url": "https://osu.ppy.sh/users/126198",
+  "category": "audio",
+  "kind": "project",
+  "description": "statementreply profile lists Timing Analyzer 0.32.4 and BPM/offset detection",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Indexed profile; earlier guessed GitHub link not verified Historical lead only; primary source not revalidated in this pass.",
+  "origins": [
+    "seed:timing_analyzer"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-26fc56962be2b3059f82ba62"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

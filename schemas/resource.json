@@ -1,0 +1,491 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "format": "uri"
+    },
+    "category": {
+      "enum": [
+        "official",
+        "engines",
+        "rulesets",
+        "parsing",
+        "difficulty",
+        "replay",
+        "retrieval",
+        "ml",
+        "generation",
+        "coaching",
+        "practice",
+        "experiment",
+        "mapping",
+        "audio",
+        "rendering",
+        "input",
+        "latency",
+        "testing",
+        "storage",
+        "datasets",
+        "network",
+        "tournament",
+        "streaming",
+        "sdk",
+        "research"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "component",
+        "dataset",
+        "documentation",
+        "library",
+        "model",
+        "model-weights",
+        "package",
+        "paper",
+        "project",
+        "research-code"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "rulesets": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "std",
+          "taiko",
+          "catch",
+          "mania",
+          "all",
+          "custom",
+          "agnostic",
+          "unknown"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "license": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "weights": {
+          "type": "string",
+          "minLength": 1
+        },
+        "data": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resources": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "code",
+        "weights",
+        "data",
+        "resources"
+      ],
+      "additionalProperties": false
+    },
+    "status": {
+      "enum": [
+        "unknown",
+        "not-archived",
+        "experimental",
+        "historical",
+        "archived",
+        "discontinued",
+        "active"
+      ]
+    },
+    "verification": {
+      "enum": [
+        "discovered",
+        "documented",
+        "source-verified",
+        "execution-verified"
+      ]
+    },
+    "last_verified": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "last_checked": {
+      "type": "string",
+      "format": "date"
+    },
+    "curated": {
+      "type": "boolean"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "parent": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "enum": [
+              "alternative-to",
+              "binds",
+              "builds-on",
+              "component-of",
+              "depends-on",
+              "fork-of",
+              "package-of",
+              "produced-by",
+              "related-to",
+              "used-by",
+              "validates-against",
+              "superseded-by",
+              "recommended-alternative"
+            ]
+          },
+          "target": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        },
+        "required": [
+          "type",
+          "target"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origins": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "repository_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "legacy_clients": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "stable",
+          "lazer",
+          "tourney",
+          "alternative",
+          "agnostic",
+          "unknown"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "uniqueItems": true
+    },
+    "relevance": {
+      "enum": [
+        "accepted",
+        "unresolved",
+        "rejected"
+      ]
+    },
+    "assertions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "capability": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "enum": [
+                  "lazer",
+                  "stable",
+                  "tourney",
+                  "format",
+                  "api",
+                  "other",
+                  "client-independent",
+                  "alternative"
+                ]
+              },
+              "facet": {
+                "enum": [
+                  "client-independent",
+                  "file-read",
+                  "file-write",
+                  "native-ruleset",
+                  "native-runtime",
+                  "other",
+                  "semantic-parity",
+                  "semantic-reference",
+                  "storage-read",
+                  "storage-write",
+                  "telemetry",
+                  "upstream-derived"
+                ]
+              },
+              "subject_version": {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "exact",
+                      "range",
+                      "unspecified"
+                    ]
+                  },
+                  "value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "scheme": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "kind",
+                  "value",
+                  "scheme"
+                ],
+                "additionalProperties": false
+              },
+              "target_version": {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "exact",
+                      "range",
+                      "unspecified"
+                    ]
+                  },
+                  "value": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "scheme": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "kind",
+                  "value",
+                  "scheme"
+                ],
+                "additionalProperties": false
+              },
+              "rulesets": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "platforms": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "constraints": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "target",
+              "facet",
+              "subject_version",
+              "target_version",
+              "rulesets",
+              "platforms",
+              "constraints"
+            ],
+            "additionalProperties": false
+          },
+          "outcome": {
+            "enum": [
+              "not-applicable",
+              "partial",
+              "supported",
+              "unknown",
+              "unsupported"
+            ]
+          },
+          "verification": {
+            "enum": [
+              "discovered",
+              "documented",
+              "source-verified",
+              "execution-verified"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true
+          },
+          "last_verified": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "disposition": {
+            "enum": [
+              "current",
+              "stale",
+              "conflicting",
+              "superseded"
+            ]
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "capability",
+          "scope",
+          "outcome",
+          "verification",
+          "evidence_ids",
+          "last_verified",
+          "disposition",
+          "limitations"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "url",
+    "category",
+    "kind",
+    "description",
+    "tags",
+    "rulesets",
+    "license",
+    "status",
+    "verification",
+    "last_verified",
+    "last_checked",
+    "curated",
+    "aliases",
+    "parent",
+    "relations",
+    "limitations",
+    "origins",
+    "repository_id",
+    "legacy_clients",
+    "evidence_ids",
+    "relevance",
+    "assertions"
+  ],
+  "additionalProperties": false
+}

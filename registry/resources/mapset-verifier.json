@@ -1,0 +1,85 @@
+{
+  "id": "mapset-verifier",
+  "name": "Mapset Verifier",
+  "url": "https://github.com/Naxesss/MapsetVerifier",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Extensible beatmap QA application for quantifiable ranking and structural issues",
+  "tags": [
+    "mapping",
+    "plugin",
+    "ranking-criteria",
+    "validation"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "GPL-3.0",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "False positives and negatives possible; inspect ruleset-specific coverage.",
+  "origins": [
+    "directory:circlepeople",
+    "directory:cl8n",
+    "directory:osucord",
+    "directory:osucord-web"
+  ],
+  "repository_id": "gh-cca5efed48314f245811",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-ba56ac46dcb45123f4fc3d1f",
+    "ev-41284a2ad5a078af4bf27ab9"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-df765ee1b71bb16be70fcfad",
+      "capability": "mapping.validate",
+      "scope": {
+        "target": "other",
+        "facet": "other",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-ba56ac46dcb45123f4fc3d1f"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "False positives and negatives possible; inspect ruleset-specific coverage."
+      ]
+    }
+  ]
+}

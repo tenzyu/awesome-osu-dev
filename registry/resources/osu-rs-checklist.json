@@ -1,0 +1,50 @@
+{
+  "id": "osu-rs-checklist",
+  "name": "osu-rs PORT-CHECKLIST",
+  "url": "https://github.com/nevihub/osu-rs/blob/main/docs/PORT-CHECKLIST.md",
+  "category": "testing",
+  "kind": "documentation",
+  "description": "Port coverage checklist reports 212 of 264 in-scope rows PROVEN under its own golden-test definition",
+  "tags": [
+    "golden",
+    "reference-engine",
+    "verification"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": "osu-rs",
+  "relations": [
+    {
+      "type": "component-of",
+      "target": "osu-rs"
+    }
+  ],
+  "limitations": "Author report; golden files excluded from clean clones; 212 denotes test coverage, not independent execution. Previous 200/264 observation superseded by this retrieved snapshot.",
+  "origins": [
+    "round:v2",
+    "seed:osu_rs_checklist"
+  ],
+  "repository_id": "gh-9f62d3ad896b377a20da",
+  "legacy_clients": [
+    "alternative"
+  ],
+  "evidence_ids": [
+    "ev-5ebadf6f6ccc6e7a525e370a",
+    "ev-ec6dd7f892c946c2f94eef57"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

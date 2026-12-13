@@ -1,0 +1,71 @@
+{
+  "id": "gh-11aca247355e53588e3b",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "53522468",
+  "path": "GameTechDev/PresentMon",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 2746,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b8906b89e6df5821093872a1"
+    },
+    "forks": {
+      "value": 213,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b8906b89e6df5821093872a1"
+    },
+    "created_at": {
+      "value": "2016-03-09T18:44:16Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b8906b89e6df5821093872a1"
+    },
+    "pushed_at": {
+      "value": "2026-12-11T22:03:12Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b8906b89e6df5821093872a1"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b8906b89e6df5821093872a1"
+    },
+    "language": {
+      "value": "C++",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b8906b89e6df5821093872a1"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b8906b89e6df5821093872a1"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b8906b89e6df5821093872a1"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/GameTechDev/PresentMon",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

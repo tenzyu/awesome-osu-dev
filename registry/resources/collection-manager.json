@@ -1,0 +1,46 @@
+{
+  "id": "collection-manager",
+  "name": "CollectionManager",
+  "url": "https://github.com/Piotrekol/CollectionManager",
+  "category": "storage",
+  "kind": "project",
+  "description": "Creates, edits and exports beatmap collections for library-management workflows",
+  "tags": [
+    "collection",
+    "database",
+    "storage"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Verify current lazer collection support before integration.",
+  "origins": [
+    "directory:circlepeople",
+    "directory:cl8n",
+    "directory:osucord",
+    "directory:osucord-web"
+  ],
+  "repository_id": "gh-5a2941449bfcd109e518",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-3aa7e42fef4e34e2a628a30f"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

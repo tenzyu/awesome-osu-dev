@@ -1,0 +1,80 @@
+{
+  "id": "osu-dreamer",
+  "name": "osu!dreamer",
+  "url": "https://github.com/jaswon/osu-dreamer",
+  "category": "generation",
+  "kind": "model",
+  "description": "Diffusion-based beatmap generation research implementation",
+  "tags": [
+    "diffusion",
+    "generation",
+    "python"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Check weight and audio rights separately.",
+  "origins": [
+    "citation:mirex-chart"
+  ],
+  "repository_id": "gh-8ffb1ddf1fa39823dae9",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-9ab15e9eb0e2d78a4dd6579f",
+    "ev-cda42e79c5bb61d7fd8d4c0e"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-e428202efea4e075bdca803b",
+      "capability": "generation.beatmap",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-9ab15e9eb0e2d78a4dd6579f"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Check weight and audio rights separately."
+      ]
+    }
+  ]
+}

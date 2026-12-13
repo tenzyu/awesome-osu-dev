@@ -1,0 +1,65 @@
+{
+  "id": "gh-933055976d515c62c861",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "357941765",
+  "path": "OliBomby/Mapping_Tools_Core",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 4,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-59ce4a0a48913e365e519d58"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-59ce4a0a48913e365e519d58"
+    },
+    "created_at": {
+      "value": "2021-04-14T14:51:44Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-59ce4a0a48913e365e519d58"
+    },
+    "pushed_at": {
+      "value": "2025-07-15T11:58:18Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-59ce4a0a48913e365e519d58"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-59ce4a0a48913e365e519d58"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-59ce4a0a48913e365e519d58"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-59ce4a0a48913e365e519d58"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/OliBomby/Mapping_Tools_Core",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "lead-helloyeew-freedom-dive",
+  "name": "freedom dive",
+  "url": "https://github.com/HelloYeew/freedom-dive",
+  "category": "network",
+  "kind": "project",
+  "description": "Historical community server support code for custom ruleset score submission",
+  "tags": [
+    "custom-ruleset",
+    "network"
+  ],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author points to sunset notice; no account-connected or private-server use recommended",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-63397ee41fa9b21a1ac4",
+  "legacy_clients": [
+    "alternative"
+  ],
+  "evidence_ids": [
+    "ev-3a4d6fde1df28ef38c9e0387",
+    "ev-0174487701e6c3bc298e6812"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

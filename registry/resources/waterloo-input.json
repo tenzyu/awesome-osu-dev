@@ -1,0 +1,45 @@
+{
+  "id": "waterloo-input",
+  "name": "Investigating Osu! (2026)",
+  "url": "https://hdl.handle.net/10012/23782",
+  "category": "research",
+  "kind": "paper",
+  "description": "University thesis reporting interviews with community members about spatiotemporal input demands, devices and strategies",
+  "tags": [
+    "hci",
+    "motor-control",
+    "paper",
+    "skill"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Abstract reports 20 community interviews plus developer interview; not a controlled motor-learning intervention.",
+  "origins": [
+    "citation",
+    "seed:waterloo"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-99ac7c5439aaf9072341aac0"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

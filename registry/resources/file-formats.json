@@ -1,0 +1,44 @@
+{
+  "id": "file-formats",
+  "name": "osu! file formats",
+  "url": "https://osu.ppy.sh/wiki/en/Client/File_formats",
+  "category": "official",
+  "kind": "documentation",
+  "description": "Official entry point for beatmap, storyboard, replay and archive format specifications",
+  "tags": [
+    "documentation",
+    "file-formats",
+    "parser"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Format docs may not cover all internal extensions.",
+  "origins": [
+    "reference"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-792322a7c53e4a94a2e57251"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

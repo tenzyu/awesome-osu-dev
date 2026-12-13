@@ -1,0 +1,71 @@
+{
+  "id": "gh-aeb795d913d6581b159a",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1379524850",
+  "path": "NeekoVN/osra",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-709fbd9eef92303d78f3be0b"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-709fbd9eef92303d78f3be0b"
+    },
+    "created_at": {
+      "value": "2026-09-21T10:36:24Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-709fbd9eef92303d78f3be0b"
+    },
+    "pushed_at": {
+      "value": "2026-11-30T14:49:33Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-709fbd9eef92303d78f3be0b"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-709fbd9eef92303d78f3be0b"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-709fbd9eef92303d78f3be0b"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-709fbd9eef92303d78f3be0b"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-709fbd9eef92303d78f3be0b"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/NeekoVN/osra",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

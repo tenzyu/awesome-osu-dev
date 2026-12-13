@@ -1,0 +1,38 @@
+{
+  "id": "gh-504f5c18f25a4f1da756",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": null,
+  "path": "Beamographic/rush",
+  "aliases": [],
+  "resolution": "provisional",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-89595bcbc4237ecbd1cb6030"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-89595bcbc4237ecbd1cb6030"
+    },
+    "pushed_at": {
+      "value": "2026-09-26",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-89595bcbc4237ecbd1cb6030"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-89595bcbc4237ecbd1cb6030"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-89595bcbc4237ecbd1cb6030"
+    }
+  },
+  "attempts": {}
+}

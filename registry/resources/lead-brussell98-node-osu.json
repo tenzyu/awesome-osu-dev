@@ -1,0 +1,44 @@
+{
+  "id": "lead-brussell98-node-osu",
+  "name": "node-osu",
+  "url": "https://github.com/brussell98/node-osu",
+  "category": "sdk",
+  "kind": "project",
+  "description": "Node.js wrapper for osu! API v1",
+  "tags": [
+    "api-v1",
+    "javascript"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Legacy API only; use v2 for new integrations",
+  "origins": [
+    "directory:cl8n",
+    "round:v2"
+  ],
+  "repository_id": "gh-ad1d12583e20b6dd0228",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-43fb0601e36df21b59cfe88b",
+    "ev-e479fde84746a8e372771999"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

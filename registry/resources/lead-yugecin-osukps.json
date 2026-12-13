@@ -1,0 +1,45 @@
+{
+  "id": "lead-yugecin-osukps",
+  "name": "osukps",
+  "url": "https://github.com/yugecin/osukps",
+  "category": "streaming",
+  "kind": "project",
+  "description": "Configurable keystate and key-rate display for rhythm games",
+  "tags": [
+    "input",
+    "overlay",
+    "streaming"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Broadcast and offline measurement only; not physical latency measurement",
+  "origins": [
+    "directory:cl8n",
+    "round:v2"
+  ],
+  "repository_id": "gh-2081c1b71f73e5e94af9",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-fe5a8082ee3204b3c95fcd48",
+    "ev-339d7f1dc2f358c31f50ee4e"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

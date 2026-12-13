@@ -1,0 +1,79 @@
+{
+  "id": "gh-resource-935769e15f3c4b4b",
+  "name": "osu-collector-lazer",
+  "url": "https://github.com/X4vi3/osu-collector-lazer",
+  "category": "storage",
+  "kind": "project",
+  "description": "Filter collection difficulties and import to lazer",
+  "tags": [
+    "rust",
+    "collection",
+    "import"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Documented features only; version and runtime behavior not independently tested.",
+  "origins": [
+    "round:release-initial"
+  ],
+  "repository_id": "gh-935769e15f3c4b4b6ba0",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-1cb8daf03121b150374e5ccd"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-9eda1a59ba61585bcdf59343",
+      "capability": "storage.collection",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-1cb8daf03121b150374e5ccd"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documented features only; version and runtime behavior not independently tested."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "mapmatcher",
+  "name": "OsuMapMatcher",
+  "url": "https://github.com/Ayreth/OsuMapMatcher",
+  "category": "retrieval",
+  "kind": "project",
+  "description": "Structural whole-map retrieval with weighted similarity, negative examples, divergence and constrained steering",
+  "tags": [
+    "ann",
+    "contrastive-retrieval",
+    "pattern-search",
+    "python",
+    "similarity"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Song selection and offline research only; some mods are not modeled.",
+  "origins": [
+    "seed:mapmatcher",
+    "seed:mapmatcher_v3"
+  ],
+  "repository_id": "gh-bdd8ae3b5f4633869cc2",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-507619adb95098cdeafd222e",
+    "ev-d97f03d5472abe3dfda5ae51"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-6b429fe28d4cf0a70679d6e4",
+      "capability": "pattern.constrained-retrieve",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Whole-map structural retrieval"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-507619adb95098cdeafd222e"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Song selection and offline research only; some mods are not modeled."
+      ]
+    },
+    {
+      "id": "as-66aa61613bb8808c02d9b5e6",
+      "capability": "pattern.retrieve",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-507619adb95098cdeafd222e"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Song selection and offline research only; some mods are not modeled."
+      ]
+    }
+  ]
+}

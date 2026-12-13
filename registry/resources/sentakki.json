@@ -1,0 +1,43 @@
+{
+  "id": "sentakki",
+  "name": "sentakki",
+  "url": "https://github.com/LumpBloom7/sentakki",
+  "category": "rulesets",
+  "kind": "project",
+  "description": "Maimai-inspired custom ruleset with dedicated gameplay and editing examples",
+  "tags": [
+    "custom-ruleset",
+    "editor",
+    "gameplay"
+  ],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Difficulty and performance calculation are listed as unfinished.",
+  "origins": [
+    "github:primary-readme"
+  ],
+  "repository_id": "gh-936a13fe6b16f133284c",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-65cc3e2fb83731e0be56a9f7"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

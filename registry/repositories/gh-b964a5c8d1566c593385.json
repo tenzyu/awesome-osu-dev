@@ -1,0 +1,33 @@
+{
+  "id": "gh-b964a5c8d1566c593385",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": null,
+  "path": "maotovisk/map-wizard",
+  "aliases": [],
+  "resolution": "provisional",
+  "fork_of": null,
+  "observations": {
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a4ed8ddba8c6b2a43a77df19"
+    },
+    "pushed_at": {
+      "value": "2024-09-21",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a4ed8ddba8c6b2a43a77df19"
+    },
+    "language": {
+      "value": "Svelte",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a4ed8ddba8c6b2a43a77df19"
+    },
+    "default_branch": {
+      "value": "dev",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-a4ed8ddba8c6b2a43a77df19"
+    }
+  },
+  "attempts": {}
+}

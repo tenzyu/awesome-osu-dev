@@ -1,0 +1,45 @@
+{
+  "id": "lead-spartanplume-tosurnament",
+  "name": "Tosurnament",
+  "url": "https://github.com/spartanplume/tosurnament",
+  "category": "tournament",
+  "kind": "project",
+  "description": "Discord bot for tournament spreadsheet coordination",
+  "tags": [
+    "discord",
+    "spreadsheet",
+    "tournament"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Specific integration behavior not executed",
+  "origins": [
+    "directory:tournaments",
+    "round:v2"
+  ],
+  "repository_id": "gh-716bf9ce02c66cddf35a",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-0666fb34ab825131448bb447",
+    "ev-d6fa7590eea38865c4f4f4dc"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

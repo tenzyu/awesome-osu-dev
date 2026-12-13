@@ -1,0 +1,106 @@
+name: Registry maintenance
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: registry-maintenance
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      propose: ${{ steps.patch.outputs.propose }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - run: python -m pip install -r requirements-dev.txt
+      - name: Resume bounded discovery and refresh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/registry-review"
+          status=0
+          python scripts/operations.py --report "$RUNNER_TEMP/registry-review/operation.json" --discovery-budget 15 --refresh-budget 300 || status=$?
+          test "$status" = 0 || test "$status" = 2
+      - name: Verify generated changes
+        run: |
+          python scripts/catalog.py build
+          python scripts/catalog.py check
+          python -m unittest discover -s tests -v
+          node --test tests/search.test.mjs
+          node evals/retrieval.mjs "$RUNNER_TEMP/registry-review/retrieval.json"
+      - name: Prepare allowlisted review patch
+        id: patch
+        run: |
+          git add -- registry/ discovery/ README.md docs/catalog.md docs/catalog-index.json docs/coverage.md site/data.json site/catalog.html site/manifest.json
+          python scripts/publication.py check-staged
+          python scripts/publication.py audit
+          git diff --cached --binary > "$RUNNER_TEMP/registry-review/registry.patch"
+          git rev-parse HEAD > "$RUNNER_TEMP/registry-review/base.txt"
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          from pathlib import Path
+          folder=Path(os.environ['RUNNER_TEMP'])/'registry-review'
+          report=json.loads((folder/'operation.json').read_text())
+          eligible=bool(report['successful_observations'] and (folder/'registry.patch').stat().st_size)
+          print('propose='+str(eligible).lower())
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: registry-review
+          path: ${{ runner.temp }}/registry-review/
+          retention-days: 14
+  propose:
+    needs: prepare
+    if: vars.REGISTRY_MAINTENANCE_PR == 'true' && needs.prepare.outputs.propose == 'true' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: true
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: registry-review
+          path: ${{ runner.temp }}/registry-review
+      - name: Open a review PR (never merge or approve)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          patchdir="$RUNNER_TEMP/registry-review"
+          # Don't overwrite unreviewed work or propose a patch on a stale base.
+          pending=$(gh pr list --base "$DEFAULT_BRANCH" --state open --limit 100 --json headRefName,isCrossRepository --jq '[.[] | select(.isCrossRepository == false and (.headRefName | startswith("automation/registry-")))] | length')
+          if [ "$pending" != 0 ]; then echo 'An automation PR is awaiting review; retain this run as an artifact.'; exit 0; fi
+          test "$(cat "$patchdir/base.txt")" = "$(git rev-parse HEAD)"
+          test "$(git ls-remote origin "refs/heads/$DEFAULT_BRANCH" | cut -f1)" = "$(git rev-parse HEAD)"
+          python scripts/publication.py check-patch "$patchdir/registry.patch"
+          git apply --check --index "$patchdir/registry.patch"
+          git apply --index "$patchdir/registry.patch"
+          python scripts/publication.py check-staged
+          python scripts/publication.py audit
+          git diff --cached --quiet && exit 0
+          branch="automation/registry-${RUN_ID}-${RUN_ATTEMPT}"
+          git switch -c "$branch"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore(registry): refresh public metadata and discovery receipts'
+          git push origin "HEAD:refs/heads/$branch"
+          gh pr create --base "$DEFAULT_BRANCH" --head "$branch" --title 'chore(registry): refresh public observations' --body 'Bounded maintenance results. The prepare job validated the generated registry and retrieval regressions. Review the diff and the registry-review artifact, including incomplete partitions and failed observations. No candidate is admitted solely from a search result. Approve or rerun PR CI as required before merging.'

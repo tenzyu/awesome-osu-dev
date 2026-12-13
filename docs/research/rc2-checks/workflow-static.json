@@ -1,0 +1,27 @@
+{
+  "maintenance.yml": {
+    "jobs": [
+      "prepare",
+      "propose"
+    ],
+    "yaml_parsed": true,
+    "pinned_uses": true
+  },
+  "validate.yml": {
+    "jobs": [
+      "catalog",
+      "awesome-lint",
+      "pages-build",
+      "deploy-pages"
+    ],
+    "yaml_parsed": true,
+    "pinned_uses": true
+  },
+  "links.yml": {
+    "jobs": [
+      "links"
+    ],
+    "yaml_parsed": true,
+    "pinned_uses": true
+  }
+}

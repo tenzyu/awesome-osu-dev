@@ -1,0 +1,45 @@
+{
+  "id": "lead-tcnoco-tcno-osu-cleaner",
+  "name": "TcNo osu Cleaner",
+  "url": "https://github.com/tcnoco/tcno-osu-cleaner",
+  "category": "storage",
+  "kind": "project",
+  "description": "C# tool to remove or move selected unused beatmap assets",
+  "tags": [
+    "assets",
+    "beatmap",
+    "storage"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Potentially destructive; preserve backups; not a verified lazer CAS tool",
+  "origins": [
+    "directory:osucord",
+    "round:v2"
+  ],
+  "repository_id": "gh-0b5d8afb402f731ceab3",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-444b4362be7520c44522abd0",
+    "ev-a8f140fa5043a6210d96e954"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

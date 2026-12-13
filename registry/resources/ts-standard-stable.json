@@ -1,0 +1,51 @@
+{
+  "id": "ts-standard-stable",
+  "name": "osu-standard-stable",
+  "url": "https://github.com/kionell/osu-standard-stable",
+  "category": "difficulty",
+  "kind": "library",
+  "description": "TypeScript port of standard conversion, mod application and difficulty/performance calculations based on lazer source",
+  "tags": [
+    "difficulty",
+    "mod-handling",
+    "pp",
+    "typescript"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "builds-on",
+      "target": "osu-classes"
+    }
+  ],
+  "limitations": "README claims precision; pinned upstream parity and compatibility with current PP reworks not independently checked.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-dfe3f5d2e3885f5728f5",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-cb2fb3bfc9e46c6e2b0f728f",
+    "ev-8728e71e390be341554f49fc",
+    "ev-5cf49e374a5fc8134f9f0d9b"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

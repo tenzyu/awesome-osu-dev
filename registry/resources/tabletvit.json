@@ -1,0 +1,43 @@
+{
+  "id": "tabletvit",
+  "name": "tabletvit",
+  "url": "https://files.shav.it/osu/tablet/",
+  "category": "input",
+  "kind": "project",
+  "description": "Author documentation for custom tablet firmware and hardware-specific report-rate and filtering options",
+  "tags": [
+    "firmware",
+    "hid",
+    "tablet"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Catalog-only hardware research reference; flashing can damage devices, firmware rights and physical performance unverified.",
+  "origins": [
+    "web-search"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-b573cc77f1620f6c964d8ae2"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

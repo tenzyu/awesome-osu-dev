@@ -1,0 +1,85 @@
+{
+  "id": "bobert-tokens",
+  "name": "BoBERT token encoder",
+  "url": "https://github.com/token03/bobert/blob/master/core/model.py",
+  "category": "ml",
+  "kind": "component",
+  "description": "BobertEncoder.encode exposes packed contextual tokens and optional global-layer token outputs for downstream segment experiments",
+  "tags": [
+    "embedding",
+    "local-pattern",
+    "token-level",
+    "transformer"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "source-verified",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": "bobert",
+  "relations": [
+    {
+      "type": "component-of",
+      "target": "bobert"
+    }
+  ],
+  "limitations": "Whole-map context, section pooling and adapter semantics differ from independent crop embeddings.",
+  "origins": [
+    "component:bobert"
+  ],
+  "repository_id": "gh-251a943874b39adb2951",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-ef25635943cb845132c248e8"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-cc9ba4f651eb2820d4b1dbaa",
+      "capability": "embedding.object",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "all"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-ef25635943cb845132c248e8"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Whole-map context, section pooling and adapter semantics differ from independent crop embeddings."
+      ]
+    }
+  ]
+}

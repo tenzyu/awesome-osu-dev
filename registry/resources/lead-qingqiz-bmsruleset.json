@@ -1,0 +1,45 @@
+{
+  "id": "lead-qingqiz-bmsruleset",
+  "name": "BmsRuleset",
+  "url": "https://github.com/QingQiz/BmsRuleset",
+  "category": "rulesets",
+  "kind": "project",
+  "description": "Ruleset for BMS-family chart formats with single-play and double-play layouts",
+  "tags": [
+    "bms",
+    "chart-import",
+    "custom-ruleset"
+  ],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "AGPL-3.0",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Version-specific DLL; study in isolated offline client; independent compatibility untested",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-ec09d7373d99db84977f",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-34570d57eeee43a5df2e629c",
+    "ev-88d603d572c2f80fc591c6ff",
+    "ev-16bde26063c0b711cdb5dc35"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

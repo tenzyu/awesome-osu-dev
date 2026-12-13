@@ -1,0 +1,43 @@
+{
+  "id": "osu-dotnet",
+  "name": "osu.NET",
+  "url": "https://github.com/minisbett/osu.NET",
+  "category": "sdk",
+  "kind": "library",
+  "description": "C# osu! API v2 wrapper supporting public-scope endpoints and .NET hosting integration",
+  "tags": [
+    "api-v2",
+    "dotnet",
+    "nuget"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "LGPL-3.0",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README explicitly limits endpoint scopes; full API parity not verified.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-fce3184704f49b0e3f0b",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-060a0b0cd2a62bbf1d32b3f6"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,114 @@
+{
+  "id": "gh-resource-001b82207700d48d",
+  "name": "osulazer-collection-view",
+  "url": "https://github.com/xuan-yuan159/osulazer-collection-view",
+  "category": "storage",
+  "kind": "project",
+  "description": "Rust Realm reader and collection export",
+  "tags": [
+    "rust",
+    "collection",
+    "realm"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Documented features only; version and runtime behavior not independently tested.",
+  "origins": [
+    "round:release-initial"
+  ],
+  "repository_id": "gh-001b82207700d48daff1",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-1704c92b1f6c864f8205d683"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-8090a793f36112f6b160b2b2",
+      "capability": "storage.realm.read",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-1704c92b1f6c864f8205d683"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documented features only; version and runtime behavior not independently tested."
+      ]
+    },
+    {
+      "id": "as-8b1fdf8a28cd649fa71a6871",
+      "capability": "storage.collection",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-1704c92b1f6c864f8205d683"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documented features only; version and runtime behavior not independently tested."
+      ]
+    }
+  ]
+}

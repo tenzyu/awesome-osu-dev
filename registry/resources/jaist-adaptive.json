@@ -1,0 +1,39 @@
+{
+  "id": "jaist-adaptive",
+  "name": "JAIST adaptive practice thesis",
+  "url": "https://hdl.handle.net/10119/15957",
+  "category": "research",
+  "kind": "paper",
+  "description": "2019 thesis: adaptive rhythm-game practice; small study and desired control comparison not completed",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Not established as osu standard experiment; no proof of product absence; text extraction only Historical lead only; primary source not revalidated in this pass.",
+  "origins": [
+    "seed:jaist"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-53d8ba05176daed745ea5e39"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

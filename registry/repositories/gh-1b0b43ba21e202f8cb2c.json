@@ -1,0 +1,65 @@
+{
+  "id": "gh-1b0b43ba21e202f8cb2c",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "522668421",
+  "path": "SailorSnoW/osr-parser",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9bb5971aaeaa4cef3313cf14"
+    },
+    "pushed_at": {
+      "value": "2025-03-02T01:23:29Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9bb5971aaeaa4cef3313cf14"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9bb5971aaeaa4cef3313cf14"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9bb5971aaeaa4cef3313cf14"
+    },
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9bb5971aaeaa4cef3313cf14"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9bb5971aaeaa4cef3313cf14"
+    },
+    "created_at": {
+      "value": "2022-08-08T18:46:03Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-9bb5971aaeaa4cef3313cf14"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/SailorSnoW/osr-parser",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

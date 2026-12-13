@@ -1,0 +1,23 @@
+name: Correct registry information
+description: Report a wrong, outdated, duplicate or incompatible resource.
+title: 'Correction: '
+body:
+  - type: input
+    id: resource
+    attributes:
+      label: Resource ID or public URL
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Incorrect claim and expected correction
+      description: Include exact versions and public evidence. Do not post private data or credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Primary source and observed date
+    validations:
+      required: true

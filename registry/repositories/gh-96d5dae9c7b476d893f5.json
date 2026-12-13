@@ -1,0 +1,65 @@
+{
+  "id": "gh-96d5dae9c7b476d893f5",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "876856024",
+  "path": "LarsBollmann/osu_replay_parser",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32f52af49a5031eea4247569"
+    },
+    "pushed_at": {
+      "value": "2024-11-03T18:56:49Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32f52af49a5031eea4247569"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32f52af49a5031eea4247569"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32f52af49a5031eea4247569"
+    },
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32f52af49a5031eea4247569"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32f52af49a5031eea4247569"
+    },
+    "created_at": {
+      "value": "2024-10-22T17:02:31Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-32f52af49a5031eea4247569"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/LarsBollmann/osu_replay_parser",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

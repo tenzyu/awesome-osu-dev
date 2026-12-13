@@ -1,0 +1,85 @@
+{
+  "id": "osu-diffusion",
+  "name": "osu-diffusion",
+  "url": "https://github.com/OliBomby/osu-diffusion",
+  "category": "generation",
+  "kind": "research-code",
+  "description": "Transformer-backed diffusion for generating standard hit-object coordinates from rhythm and spacing",
+  "tags": [
+    "diffusion",
+    "generation",
+    "geometry",
+    "python"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "builds-on",
+      "target": "mapperator"
+    }
+  ],
+  "limitations": "Historical precursor and related work to Mapperatorinator.",
+  "origins": [
+    "dependency:mapperatorinator"
+  ],
+  "repository_id": "gh-ec4dc35e279d05c852f8",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-ea98bcc6ffe175904815be40"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-9cdf0f7f802eff4df3d66407",
+      "capability": "generation.beatmap",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-ea98bcc6ffe175904815be40"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Historical precursor and related work to Mapperatorinator."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "gh-resource-a23a56b01cea7249",
+  "name": "osu2itg",
+  "url": "https://github.com/caseycapetola/osu2itg",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Rust converter from osu!standard beatmaps to playable ITG charts",
+  "tags": [
+    "rust",
+    "conversion",
+    "beatmap"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Conversion fidelity not independently tested.",
+  "origins": [
+    "round:release-initial"
+  ],
+  "repository_id": "gh-a23a56b01cea7249c4a6",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-e8aed7c512be9bbb79e0f667"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-921c9f510a7e501409b43979",
+      "capability": "mapping.convert",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-e8aed7c512be9bbb79e0f667"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Conversion fidelity not independently tested."
+      ]
+    }
+  ]
+}

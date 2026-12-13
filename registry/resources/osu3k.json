@@ -1,0 +1,46 @@
+{
+  "id": "osu3k",
+  "name": "osu!3k",
+  "url": "https://github.com/catears124/osu-3k",
+  "category": "datasets",
+  "kind": "dataset",
+  "description": "Dataset description linking replay, rendered video and metadata for 3000 plays",
+  "tags": [
+    "dataset",
+    "multimodal",
+    "replay",
+    "video"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [
+    "osu!3k Dataset"
+  ],
+  "parent": null,
+  "relations": [],
+  "limitations": "Rights and consent not independently established; reference only, not a recommendation to train or redistribute.",
+  "origins": [
+    "github:primary-readme"
+  ],
+  "repository_id": "gh-45851d6e1c2d43aa12ef",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-c2f2e52c03dd6de1f9e77d31"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,45 @@
+{
+  "id": "qualifier-brackets",
+  "name": "Lazer qualifier bracket generator",
+  "url": "https://github.com/DRCallaghan/osu-lazer-qualifier-results-bracket-generator",
+  "category": "tournament",
+  "kind": "project",
+  "description": "Generates bracket.json for the lazer tournament client from qualifier results",
+  "tags": [
+    "bracket",
+    "cli",
+    "tournament"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Runtime behavior, current compatibility and reuse terms not independently tested.",
+  "origins": [
+    "directory:awesome-tournaments-web",
+    "directory:tournaments"
+  ],
+  "repository_id": "gh-401659dcb98511e7c95d",
+  "legacy_clients": [
+    "tourney",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-80e0e2e05144273a2d622b80"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

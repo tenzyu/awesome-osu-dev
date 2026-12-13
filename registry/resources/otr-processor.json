@@ -1,0 +1,81 @@
+{
+  "id": "otr-processor",
+  "name": "o!TR processor",
+  "url": "https://github.com/osu-tournament-rating/otr-processor",
+  "category": "tournament",
+  "kind": "library",
+  "description": "Rust Plackett-Luce rating engine for historical osu! tournament data",
+  "tags": [
+    "plackett-luce",
+    "rating",
+    "rust",
+    "tournament"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Rating model assumptions and data permissions need separate assessment.",
+  "origins": [
+    "maintainer:osu-tournament-rating"
+  ],
+  "repository_id": "gh-b4371ab7a360593729fa",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-ca480c25feeb6b6937ff2ecf",
+    "ev-395139fffdbd3467484563e0"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-47f7148b12bce6cf2e044f94",
+      "capability": "rating.calculate",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-ca480c25feeb6b6937ff2ecf"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Rating model assumptions and data permissions need separate assessment."
+      ]
+    }
+  ]
+}

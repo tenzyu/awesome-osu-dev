@@ -1,0 +1,81 @@
+{
+  "id": "revision-analyzer",
+  "name": "osu-map-analyzer (Novereem)",
+  "url": "https://github.com/Novereem/osu-map-analyzer",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Browser-side comparison of beatmap revisions, strain timelines and mapping statistics",
+  "tags": [
+    "diff",
+    "mapping",
+    "revision",
+    "strain",
+    "typescript"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Runtime behavior, current compatibility and reuse terms not independently tested.",
+  "origins": [
+    "seed:revision_analyzer"
+  ],
+  "repository_id": "gh-50e5d98351b2bbd51e88",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-2fb4ff8672bac913f643dc79"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-98ecd25e2fa418fef501dff8",
+      "capability": "mapping.revision-compare",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-2fb4ff8672bac913f643dc79"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Runtime behavior, current compatibility and reuse terms not independently tested."
+      ]
+    }
+  ]
+}

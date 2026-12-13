@@ -1,0 +1,45 @@
+{
+  "id": "api-v2",
+  "name": "osu! API v2",
+  "url": "https://osu.ppy.sh/docs/",
+  "category": "official",
+  "kind": "documentation",
+  "description": "Official OAuth and API endpoint documentation for permitted metadata integrations",
+  "tags": [
+    "api",
+    "documentation",
+    "oauth"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Retrieved documentation dated 2026-08-06; check latest terms before access; no bulk harvesting.",
+  "origins": [
+    "directory:awesome-tournaments-web",
+    "reference",
+    "seed:api"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-e8c64ef44972c064640afe03"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

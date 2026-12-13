@@ -1,0 +1,39 @@
+{
+  "id": "lead-maotovisk-mapwizard",
+  "name": "MapWizard",
+  "url": "https://github.com/maotovisk/MapWizard",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Repository surfaced by capability search; inspect primary source before use",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Repository-name discovery only; functionality, legality, safety, license and maintenance are not established. Not a recommendation.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-680751cfc632a2f8b7cf",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-e3e9321c6c9ed4d2affa2ce2"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

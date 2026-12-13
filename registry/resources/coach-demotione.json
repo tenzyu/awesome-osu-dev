@@ -1,0 +1,48 @@
+{
+  "id": "coach-demotione",
+  "name": "DeMotione osu! coach",
+  "url": "https://github.com/DeMotione/osu-coach",
+  "category": "coaching",
+  "kind": "project",
+  "description": "Replay-based skill measurement, goal-specific practice search and training plans",
+  "tags": [
+    "irt",
+    "practice",
+    "python",
+    "recommendation",
+    "skill-estimation"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "DeMotione/osu-coach"
+  ],
+  "parent": null,
+  "relations": [],
+  "limitations": "Experimental rating calibration has limitations; no clinical or causal learning claim.",
+  "origins": [
+    "seed:coach"
+  ],
+  "repository_id": "gh-c31ce4e7f69b24ecaddd",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-f2e19cfa90b53e35ad373b8b",
+    "ev-b51a21cc3506d80a6f644f88"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

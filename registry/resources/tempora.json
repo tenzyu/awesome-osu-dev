@@ -1,0 +1,44 @@
+{
+  "id": "tempora",
+  "name": "Tempora",
+  "url": "https://github.com/teamkongehund/Tempora",
+  "category": "audio",
+  "kind": "project",
+  "description": "GUI for aligning recordings with a variable-tempo metronome by editing timing points",
+  "tags": [
+    "audio",
+    "tempo",
+    "timing"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Does not warp the source audio.",
+  "origins": [
+    "directory:osucord",
+    "directory:osucord-web"
+  ],
+  "repository_id": "gh-2e06f9b2bca0730b07bb",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-001d3679ace786e3d7163135"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

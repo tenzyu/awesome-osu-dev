@@ -1,0 +1,82 @@
+{
+  "id": "mapperator",
+  "name": "Mapperator",
+  "url": "https://github.com/mappingtools/Mapperator",
+  "category": "retrieval",
+  "kind": "library",
+  "description": "Library for rhythm and spacing pattern retrieval and geometric reconstruction of playable beatmaps",
+  "tags": [
+    "geometry",
+    "local-pattern",
+    "pattern-search",
+    "retrieval"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "License unresolved; inspect terms before copying code or building a corpus.",
+  "origins": [
+    "directory:circlepeople",
+    "seed:mapperator"
+  ],
+  "repository_id": "gh-f9e2f244ff31f2725bec",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-83ff8549bdae39e37fe870b0",
+    "ev-7c1677c313eed1d1b055abec"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-af1348a1b2567c58bc4146d4",
+      "capability": "pattern.retrieve",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-83ff8549bdae39e37fe870b0"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "License unresolved; inspect terms before copying code or building a corpus."
+      ]
+    }
+  ]
+}

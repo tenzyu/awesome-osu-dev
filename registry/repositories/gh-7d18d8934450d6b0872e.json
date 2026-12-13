@@ -1,0 +1,71 @@
+{
+  "id": "gh-7d18d8934450d6b0872e",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "420381237",
+  "path": "kionell/osu-taiko-stable",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6bd606d065a324199a90b629"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6bd606d065a324199a90b629"
+    },
+    "pushed_at": {
+      "value": "2025-04-06T19:50:33Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6bd606d065a324199a90b629"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6bd606d065a324199a90b629"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6bd606d065a324199a90b629"
+    },
+    "stars": {
+      "value": 7,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6bd606d065a324199a90b629"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6bd606d065a324199a90b629"
+    },
+    "created_at": {
+      "value": "2021-10-23T10:29:09Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6bd606d065a324199a90b629"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/kionell/osu-taiko-stable",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

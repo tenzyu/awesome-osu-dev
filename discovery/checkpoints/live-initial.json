@@ -1,0 +1,32 @@
+{
+  "plan_hash": "9459d412344f6c5367e7487a6d4bed334b45924e1bbcdc61f853eb72f70a5d1d",
+  "plan": {
+    "queries": [
+      "osu lazer stars:0 fork:true"
+    ],
+    "start": "2020-01-01",
+    "end": "2026-12-13",
+    "per_page": 100
+  },
+  "tasks": [
+    {
+      "query": "osu lazer stars:0 fork:true",
+      "start": "2020-01-01",
+      "end": "2026-12-13",
+      "page": 1,
+      "state": "pending"
+    }
+  ],
+  "receipts": [
+    {
+      "query": "osu lazer stars:0 fork:true created:2020-01-01..2026-12-13",
+      "page": 1,
+      "observed_at": "2026-12-13T09:57:18Z",
+      "status": 0,
+      "total_count": null,
+      "incomplete_results": null,
+      "items": [],
+      "error": "transport failure: URLError"
+    }
+  ]
+}

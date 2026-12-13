@@ -1,0 +1,79 @@
+{
+  "id": "osu-beatmap-parser",
+  "name": "osu-beatmap-parser",
+  "url": "https://docs.rs/crate/osu-beatmap-parser/latest/builds",
+  "category": "parsing",
+  "kind": "package",
+  "description": "Rust beatmap parser package documented by its published crate builds",
+  "tags": [
+    "beatmap",
+    "parser",
+    "rust"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Build listing verified, API and source scope not audited; candidate only.",
+  "origins": [
+    "registry"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-f0a3d803c1827995dc9d2bbe"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-324ef81acc61d5ce794cbe1e",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-f0a3d803c1827995dc9d2bbe"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Build listing verified, API and source scope not audited; candidate only."
+      ]
+    }
+  ]
+}

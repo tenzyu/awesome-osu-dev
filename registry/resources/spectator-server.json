@@ -1,0 +1,44 @@
+{
+  "id": "spectator-server",
+  "name": "osu-server-spectator",
+  "url": "https://github.com/ppy/osu-server-spectator",
+  "category": "network",
+  "kind": "project",
+  "description": "Official server implementation for transporting spectator data between clients",
+  "tags": [
+    "network",
+    "protocol",
+    "spectator"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Reference for authorized server development, not live competitive assistance.",
+  "origins": [
+    "github:primary-readme"
+  ],
+  "repository_id": "gh-33327ca46e422eb1367d",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-e5ed717dfecff9a6c1c1b664",
+    "ev-b5c1aad20f42ec537d2d3152"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

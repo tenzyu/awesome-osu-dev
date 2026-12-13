@@ -1,0 +1,11 @@
+{
+  "id": "ev-3e51a9a642069a8fb03d5a9c",
+  "url": "https://github.com/ppy/osu/blob/master/osu.Game/Screens/Edit/LegacyEditorBeatmapPatcher.cs",
+  "claim": "Official patcher applying differences between serialized legacy beatmap states to editor state",
+  "level": "source-verified",
+  "blob_sha": "06f2279ce0c88460e29d70da68e1f4bab1f5eeb9",
+  "locator": "LegacyEditorBeatmapPatcher.Patch(byte[], byte[])",
+  "checked_at": "2026-12-13",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

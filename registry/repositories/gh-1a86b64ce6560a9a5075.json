@@ -1,0 +1,71 @@
+{
+  "id": "gh-1a86b64ce6560a9a5075",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1363218930",
+  "path": "jonathant09/osu-local-profiles",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "AGPL-3.0",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+    },
+    "pushed_at": {
+      "value": "2026-12-13T06:43:35Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+    },
+    "stars": {
+      "value": 11,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+    },
+    "forks": {
+      "value": 4,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+    },
+    "created_at": {
+      "value": "2026-09-09T21:09:33Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/jonathant09/osu-local-profiles",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

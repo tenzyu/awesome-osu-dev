@@ -1,0 +1,78 @@
+{
+  "id": "gh-resource-310fe73efffbc63e",
+  "name": "echosu",
+  "url": "https://github.com/notsoli/echosu",
+  "category": "audio",
+  "kind": "project",
+  "description": "Copy samples and hitsounds between beatmaps including slider edges",
+  "tags": [
+    "rust",
+    "hitsound"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Documented features only; version and runtime behavior not independently tested.",
+  "origins": [
+    "round:release-initial"
+  ],
+  "repository_id": "gh-310fe73efffbc63eaa30",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-0304df49531ae595e89df445"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-229e4e3fb68933acde06bfb8",
+      "capability": "audio.hitsound",
+      "scope": {
+        "target": "format",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-0304df49531ae595e89df445"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documented features only; version and runtime behavior not independently tested."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "node": "v22.16.0",
+  "algorithm": "field-weighted lexical BM25-like; no stemming; expert plan supplied",
+  "summary": {
+    "raw": {
+      "known_positive_recall10": 0.625,
+      "misses": [
+        "q05",
+        "q10",
+        "q13",
+        "q14",
+        "q15",
+        "q16"
+      ]
+    },
+    "expert": {
+      "known_positive_recall10": 1,
+      "misses": []
+    }
+  },
+  "queries": [
+    {
+      "id": "q01",
+      "group": "replay-rust",
+      "lang": "en",
+      "required": [
+        "osr-rs"
+      ],
+      "raw": [
+        "osr-rs",
+        "sailor-osr-parser",
+        "lars-osu-replay-parser",
+        "nerdfleury-osu-parser",
+        "osu-db",
+        "osuparse",
+        "rosu-pp",
+        "lead-486c-osr-parser",
+        "slider-py",
+        "lead-theregoesmysanity-osumissanalyzer"
+      ],
+      "expert": [
+        "osr-rs",
+        "rosu-pp"
+      ]
+    },
+    {
+      "id": "q02",
+      "group": "reference-host",
+      "lang": "en",
+      "required": [
+        "lazer-oracle",
+        "tapweave-reference"
+      ],
+      "raw": [
+        "tapweave-reference",
+        "lazer-oracle",
+        "osu",
+        "tapweave",
+        "score-processor",
+        "osu-rs",
+        "framework",
+        "replayviewer-js",
+        "legacy-hit-policy-tests",
+        "nuget-game"
+      ],
+      "expert": [
+        "tapweave-reference",
+        "lazer-oracle",
+        "osu",
+        "score-processor",
+        "replayviewer-js",
+        "tapweave",
+        "nuget-game",
+        "tapweave-status",
+        "osu-tools",
+        "osu-rs"
+      ]
+    },
+    {
+      "id": "q03",
+      "group": "object-embedding",
+      "lang": "en",
+      "required": [
+        "bobert-tokens"
+      ],
+      "raw": [
+        "bobert-tokens",
+        "osut5",
+        "osu-diffusion",
+        "beat-learning",
+        "osubert",
+        "cm3p",
+        "mapperatorinator",
+        "bobert",
+        "legacy-hit-policy-tests",
+        "critique"
+      ],
+      "expert": [
+        "bobert-tokens",
+        "osut5",
+        "osu-diffusion",
+        "osubert",
+        "bobert",
+        "cm3p",
+        "legacy-hit-policy-tests",
+        "osu-py-sheepposu",
+        "replay-predictor",
+        "cm3p-dataset"
+      ]
+    },
+    {
+      "id": "q04",
+      "group": "local-embedding",
+      "lang": "en",
+      "required": [
+        "cm3p-local"
+      ],
+      "raw": [
+        "cm3p-local",
+        "cm3p",
+        "project-riz-dataset",
+        "beatmap-atlas",
+        "cm3p-dataset",
+        "osu3k",
+        "lead-sailorsnow-osu-beatmap-parser",
+        "osuparse",
+        "aimmod",
+        "rosu-map"
+      ],
+      "expert": [
+        "cm3p-local",
+        "cm3p",
+        "bobert",
+        "cm3p-dataset",
+        "project-riz-dataset",
+        "beatmap-atlas",
+        "bobert-tokens",
+        "rekosu",
+        "patternizer",
+        "osubert"
+      ]
+    },
+    {
+      "id": "q05",
+      "group": "contrastive-search",
+      "lang": "en",
+      "required": [
+        "mapmatcher"
+      ],
+      "raw": [
+        "osu-skills-rs",
+        "mania-skill-analyzer",
+        "pool-compliance-api",
+        "osu-pulse",
+        "stream-detector",
+        "coach-irt",
+        "coach-demotione",
+        "skillpicker",
+        "waterloo-input",
+        "beatinsight"
+      ],
+      "expert": [
+        "mapmatcher",
+        "osu-pulse",
+        "beatmap-atlas",
+        "rekosu",
+        "map-analyzer-rust",
+        "learning-paper",
+        "mapperator",
+        "bobert",
+        "lead-northgreen-osu-map-render",
+        "map-wizard-legacy"
+      ]
+    },
+    {
+      "id": "q06",
+      "group": "audio-timing",
+      "lang": "en",
+      "required": [
+        "osu-autotiming",
+        "bpm-timing-analyzer"
+      ],
+      "raw": [
+        "osu-autotiming",
+        "tempora",
+        "bpm-timing-analyzer",
+        "file-formats",
+        "storybrew",
+        "osu-wiki",
+        "o2lazer-audio",
+        "hitsound-utilities",
+        "osutop",
+        "project-riz-dataset"
+      ],
+      "expert": [
+        "bpm-timing-analyzer",
+        "tempora",
+        "osu-autotiming",
+        "timing-analyzer",
+        "stream-detector",
+        "presentmon",
+        "osra",
+        "replay-report-analyzer",
+        "o2lazer-audio",
+        "rhythm-latency"
+      ]
+    },
+    {
+      "id": "q07",
+      "group": "beatmap-rust",
+      "lang": "en",
+      "required": [
+        "rosu-map"
+      ],
+      "raw": [
+        "lead-sailorsnow-osu-beatmap-parser",
+        "rosu-map",
+        "beatmap-constructor",
+        "osu-beatmap-parser",
+        "osuparse",
+        "map-analyzer-rust",
+        "lead-mappingtools-osu-collaboration-bot",
+        "sailor-osr-parser",
+        "osu-db",
+        "osu-skills-rs"
+      ],
+      "expert": [
+        "rosu-map",
+        "osu-beatmap-parser",
+        "lead-sailorsnow-osu-beatmap-parser",
+        "osuparse",
+        "nerdfleury-osu-parser",
+        "sailor-osr-parser",
+        "lars-osu-replay-parser",
+        "osu-db",
+        "lead-486c-osr-parser",
+        "rosu-v2"
+      ]
+    },
+    {
+      "id": "q08",
+      "group": "mapping-validation",
+      "lang": "en",
+      "required": [
+        "mv-custom-checks"
+      ],
+      "raw": [
+        "mv-custom-checks",
+        "mapset-verifier",
+        "lead-mchecah-maniacheck",
+        "lead-hiviexd-mvtaikochecks",
+        "sentakki",
+        "o2lazer",
+        "lead-gsculerlor-cytosu",
+        "lead-jorolf-pippidon",
+        "fpsosu",
+        "lead-lumpbloom7-hishigata"
+      ],
+      "expert": [
+        "mv-custom-checks",
+        "mapset-verifier",
+        "lead-mchecah-maniacheck",
+        "lead-hiviexd-mvtaikochecks",
+        "lead-jorolf-pippidon",
+        "lead-darkchii-score-inspector-extension",
+        "pool-compliance-api",
+        "sentakki",
+        "o2lazer",
+        "lead-gsculerlor-cytosu"
+      ]
+    },
+    {
+      "id": "q09",
+      "group": "historical-rating",
+      "lang": "en",
+      "required": [
+        "otr-replay"
+      ],
+      "raw": [
+        "otr-replay",
+        "osuparsers-cs",
+        "collection-manager",
+        "osu-db",
+        "tournament-tracker",
+        "lead-vncommunityleague-vcl-tournament-overlay-gosumemory",
+        "lead-vncommunityleague-vcl-tournament-overlay-tosu",
+        "otr-processor",
+        "lead-spartanplume-tosurnament",
+        "lead-hburn7-brigitta"
+      ],
+      "expert": [
+        "otr-replay",
+        "otr-processor",
+        "score-processor",
+        "osuparsers-cs",
+        "collection-manager",
+        "osu-db",
+        "tournament-tracker",
+        "lead-vncommunityleague-vcl-tournament-overlay-gosumemory",
+        "lead-vncommunityleague-vcl-tournament-overlay-tosu",
+        "lead-spartanplume-tosurnament"
+      ]
+    },
+    {
+      "id": "q10",
+      "group": "revision-comparison",
+      "lang": "en",
+      "required": [
+        "revision-analyzer"
+      ],
+      "raw": [
+        "cm3p-local",
+        "unpredictability",
+        "beatinsight",
+        "osu-trainer",
+        "parsecore",
+        "cosu-trainer",
+        "osu-pp-calculator-ts",
+        "osu",
+        "osu-tools",
+        "rosu-pp"
+      ],
+      "expert": [
+        "revision-analyzer",
+        "osu-pp-calculator-ts",
+        "lead-jamuwu-osu-strain",
+        "strain-tapping",
+        "rosu-pp",
+        "osu-beatmap-parser",
+        "lead-sailorsnow-osu-beatmap-parser",
+        "lead-fukutotojido-beatmap-viewer-web",
+        "lead-112batuhan-osu-beatmap-parser",
+        "lead-paladynee-osu-beatmap-parser"
+      ]
+    },
+    {
+      "id": "q11",
+      "group": "attempt-recovery",
+      "lang": "en",
+      "required": [
+        "attempt-log-recovery"
+      ],
+      "raw": [
+        "lead-flezzonkeys-mania2mp4",
+        "osu3k",
+        "attempt-log-recovery",
+        "replay-report-analyzer",
+        "replay-predictor",
+        "lead-speechless-10308-mania-replay-renderer",
+        "lars-osu-replay-parser",
+        "lead-sortedcord-mania-replay-master",
+        "osrparse",
+        "lead-nico69lmao-osu-mania-replay-renderer"
+      ],
+      "expert": [
+        "attempt-log-recovery",
+        "performance-analyzer",
+        "local-profiles",
+        "replay-report-analyzer",
+        "replay-predictor",
+        "lead-speechless-10308-mania-replay-renderer",
+        "lars-osu-replay-parser",
+        "lead-sortedcord-mania-replay-master",
+        "osrparse",
+        "lead-nico69lmao-osu-mania-replay-renderer"
+      ]
+    },
+    {
+      "id": "q12",
+      "group": "mapping-validation",
+      "lang": "en",
+      "required": [
+        "lead-hiviexd-mvtaikochecks"
+      ],
+      "raw": [
+        "lead-hiviexd-mvtaikochecks",
+        "mapset-verifier",
+        "mv-custom-checks",
+        "lead-mchecah-maniacheck",
+        "mappool-checker",
+        "alchyr-taiko-editor",
+        "ts-taiko-stable",
+        "skin-checker",
+        "taikonation",
+        "lead-francesco149-oppai-ng"
+      ],
+      "expert": [
+        "lead-hiviexd-mvtaikochecks",
+        "mv-custom-checks",
+        "mapset-verifier",
+        "lead-mchecah-maniacheck",
+        "lead-francesco149-oppai-ng",
+        "alchyr-taiko-editor",
+        "ts-taiko-stable",
+        "taikonation",
+        "pool-compliance-api",
+        "lead-l3lackshark-gosumemory"
+      ]
+    },
+    {
+      "id": "q13",
+      "group": "reference-host",
+      "lang": "ja",
+      "required": [
+        "lazer-oracle",
+        "tapweave-reference"
+      ],
+      "raw": [],
+      "expert": [
+        "tapweave-reference",
+        "lazer-oracle",
+        "replayviewer-js",
+        "score-processor",
+        "tapweave",
+        "osu",
+        "tapweave-status",
+        "osu-rs",
+        "nuget-game",
+        "osu-tools"
+      ]
+    },
+    {
+      "id": "q14",
+      "group": "local-embedding",
+      "lang": "ja",
+      "required": [
+        "cm3p-local"
+      ],
+      "raw": [],
+      "expert": [
+        "cm3p-local",
+        "bobert",
+        "cm3p-dataset",
+        "beatmap-atlas",
+        "bobert-tokens",
+        "rekosu",
+        "patternizer",
+        "osubert",
+        "cm3p",
+        "beatinsight"
+      ]
+    },
+    {
+      "id": "q15",
+      "group": "contrastive-search",
+      "lang": "ja",
+      "required": [
+        "mapmatcher"
+      ],
+      "raw": [],
+      "expert": [
+        "mapmatcher",
+        "osu-pulse",
+        "beatmap-atlas",
+        "rekosu",
+        "map-analyzer-rust",
+        "learning-paper",
+        "mapperator",
+        "bobert",
+        "lead-northgreen-osu-map-render",
+        "map-wizard-legacy"
+      ]
+    },
+    {
+      "id": "q16",
+      "group": "historical-rating",
+      "lang": "ja",
+      "required": [
+        "otr-replay"
+      ],
+      "raw": [],
+      "expert": [
+        "otr-replay",
+        "otr-processor",
+        "osuparsers-cs",
+        "collection-manager",
+        "osu-db",
+        "tournament-tracker",
+        "lead-vncommunityleague-vcl-tournament-overlay-gosumemory",
+        "lead-vncommunityleague-vcl-tournament-overlay-tosu",
+        "lead-spartanplume-tosurnament",
+        "lead-hburn7-brigitta"
+      ]
+    }
+  ]
+}

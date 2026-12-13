@@ -1,0 +1,43 @@
+{
+  "id": "lead-zanthous-sticks",
+  "name": "Sticks",
+  "url": "https://github.com/zanthous/Sticks",
+  "category": "rulesets",
+  "kind": "research-code",
+  "description": "External dual-analogue-controller ruleset prototype",
+  "tags": [
+    "controller",
+    "custom-ruleset"
+  ],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "source-available (noncommercial; see LICENSE.md)",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Source-available noncommercial terms per README; not permissive OSS; offline reference only",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-96cdd90c9dceae82dba7",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-72d2cabdba8a4ee2b377fabb",
+    "ev-78f4e7b965ddafac1adf8616"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

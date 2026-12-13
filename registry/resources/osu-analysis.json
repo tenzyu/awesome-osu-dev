@@ -1,0 +1,84 @@
+{
+  "id": "osu-analysis",
+  "name": "osu_analysis",
+  "url": "https://github.com/abraker-osu/osu_analysis",
+  "category": "replay",
+  "kind": "library",
+  "description": "Pandas-oriented Python library for beatmap, replay and score analysis in standard and mania",
+  "tags": [
+    "dataframe",
+    "parser",
+    "python",
+    "replay-analysis"
+  ],
+  "rulesets": [
+    "std",
+    "mania"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Last-push age and version compatibility require evaluation.",
+  "origins": [
+    "forum:2025063"
+  ],
+  "repository_id": "gh-d9de1ea80ce903d4f016",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-66340fd5551c19230ae1e2bb",
+    "ev-fe4769c0e7aa447d94cd626c",
+    "ev-46df8dd150f4fa410488a398"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-85986c054aa44c869ec94c72",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std",
+          "mania"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-66340fd5551c19230ae1e2bb"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Last-push age and version compatibility require evaluation."
+      ]
+    }
+  ]
+}

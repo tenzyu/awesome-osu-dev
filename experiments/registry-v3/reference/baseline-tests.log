@@ -1,0 +1,40 @@
+check: 264 records; 170 selected; schema, evidence, relations and projections OK
+test_actual_catalog (test_catalog.CatalogTest.test_actual_catalog) ... ok
+test_capability_regressions (test_catalog.CatalogTest.test_capability_regressions) ... ok
+test_curated_markdown_count (test_catalog.CatalogTest.test_curated_markdown_count) ... ok
+test_dangling_relation (test_catalog.CatalogTest.test_dangling_relation) ... ok
+test_determinism_and_current_projections (test_catalog.CatalogTest.test_determinism_and_current_projections) ... ok
+test_documentation_not_source (test_catalog.CatalogTest.test_documentation_not_source) ... ok
+test_duplicate_alias (test_catalog.CatalogTest.test_duplicate_alias) ... ok
+test_duplicate_id (test_catalog.CatalogTest.test_duplicate_id) ... ok
+test_duplicate_json_keys (test_catalog.CatalogTest.test_duplicate_json_keys) ... ok
+test_duplicate_url (test_catalog.CatalogTest.test_duplicate_url) ... ok
+test_fake_exec (test_catalog.CatalogTest.test_fake_exec) ... ok
+test_missing_parent (test_catalog.CatalogTest.test_missing_parent) ... ok
+test_parent_cycle (test_catalog.CatalogTest.test_parent_cycle) ... ok
+test_schema_unknown_field (test_catalog.CatalogTest.test_schema_unknown_field) ... ok
+test_stale_generated_output_fails (test_catalog.CatalogTest.test_stale_generated_output_fails) ... stale generated output: README.md; run build
+ok
+test_unknown_category (test_catalog.CatalogTest.test_unknown_category) ... ok
+test_unverified_recommendation (test_catalog.CatalogTest.test_unverified_recommendation) ... ok
+test_404 (test_catalog.LinkTest.test_404) ... ok
+test_fallback_head_false_404 (test_catalog.LinkTest.test_fallback_head_false_404) ... ok
+test_nonpublic (test_catalog.LinkTest.test_nonpublic) ... ok
+test_offline (test_catalog.LinkTest.test_offline) ... ok
+test_rate_limit (test_catalog.LinkTest.test_rate_limit) ... ok
+test_unsupported_scheme (test_catalog.LinkTest.test_unsupported_scheme) ... ok
+test_confirmed_fork_not_recommended (test_discovery_round.DiscoveryRoundTest.test_confirmed_fork_not_recommended) ... ok
+test_duplicate_or_missing_hit (test_discovery_round.DiscoveryRoundTest.test_duplicate_or_missing_hit) ... ok
+test_fabricated_promotion (test_discovery_round.DiscoveryRoundTest.test_fabricated_promotion) ... ok
+test_future_record_additions_preserve_history (test_discovery_round.DiscoveryRoundTest.test_future_record_additions_preserve_history) ... ok
+test_no_evidence_for_retrieval (test_discovery_round.DiscoveryRoundTest.test_no_evidence_for_retrieval) ... ok
+test_round_actual (test_discovery_round.DiscoveryRoundTest.test_round_actual) ... ok
+test_wrong_identity (test_discovery_round.DiscoveryRoundTest.test_wrong_identity) ... ok
+test_wrong_novelty_count (test_discovery_round.DiscoveryRoundTest.test_wrong_novelty_count) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 1.459s
+
+OK
+build: 264 records; 170 selected; schema, evidence, relations and projections OK
+check: 264 records; 170 selected; schema, evidence, relations and projections OK

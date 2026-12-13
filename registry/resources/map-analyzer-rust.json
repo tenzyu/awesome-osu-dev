@@ -1,0 +1,39 @@
+{
+  "id": "map-analyzer-rust",
+  "name": "osu-map-analyzer (Rust)",
+  "url": "https://hanami.yorunoken.com/map-analyzer",
+  "category": "retrieval",
+  "kind": "project",
+  "description": "Rust stream and jump analyzer library 0.2.9",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Reports and dataset tools under development Historical lead only; primary source not revalidated in this pass.",
+  "origins": [
+    "seed:rust_analyzer"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-9c88cff374daeee87dac0d5e"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

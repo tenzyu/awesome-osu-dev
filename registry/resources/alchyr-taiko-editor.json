@@ -1,0 +1,44 @@
+{
+  "id": "alchyr-taiko-editor",
+  "name": "Taiko Editor (Alchyr)",
+  "url": "https://osu.ppy.sh/community/forums/topics/1373230",
+  "category": "mapping",
+  "kind": "project",
+  "description": "External taiko editor with multi-difficulty editing, collaborative mapping and function-based SV generation",
+  "tags": [
+    "editor",
+    "mapping",
+    "sv",
+    "taiko"
+  ],
+  "rulesets": [
+    "taiko"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author forum describes v4.1.4 (2026-02-26); current builds and source terms unknown.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-ec8ee3633910fcb243b18168"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bancho-sharp",
+  "name": "BanchoSharp",
+  "url": "https://github.com/hburn7/BanchoSharp",
+  "category": "network",
+  "kind": "library",
+  "description": "C# Bancho IRC client with events and multiplayer administration support",
+  "tags": [
+    "csharp",
+    "irc",
+    "multiplayer"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Authorized administrative use only.",
+  "origins": [
+    "directory:tournaments"
+  ],
+  "repository_id": "gh-fb4314b5a5725a80d2ed",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-add6cff271623f3ed6615601"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

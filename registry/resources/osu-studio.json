@@ -1,0 +1,47 @@
+{
+  "id": "osu-studio",
+  "name": "osu! Studio",
+  "url": "https://github.com/sk1pti/osu_studio",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Offline-oriented Windows mapping toolkit for file structure validation, map editing and rate/fragment transformations",
+  "tags": [
+    "assets",
+    "lint",
+    "mapping",
+    "rate"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author notes linter is structural, not a guarantee of rankability or client compatibility; no execution",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-49590d4c6ebd4260c923",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-1c8e70876aedd9b14b18a751",
+    "ev-6f78099768574c5556a9317b",
+    "ev-e228193b6895b74bd1d53644"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

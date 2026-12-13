@@ -1,0 +1,44 @@
+{
+  "id": "presentmon",
+  "name": "PresentMon",
+  "url": "https://github.com/GameTechDev/PresentMon",
+  "category": "latency",
+  "kind": "project",
+  "description": "Windows graphics performance instrumentation for CPU, GPU and display-frame timing",
+  "tags": [
+    "frame-timing",
+    "latency",
+    "rendering",
+    "telemetry"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Adjacent general-purpose tool, not an osu-specific physical photon measurement.",
+  "origins": [
+    "seed:presentmon"
+  ],
+  "repository_id": "gh-11aca247355e53588e3b",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-cab9e5993da43cc93bc1e779"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

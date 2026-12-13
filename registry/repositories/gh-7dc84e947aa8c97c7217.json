@@ -1,0 +1,65 @@
+{
+  "id": "gh-7dc84e947aa8c97c7217",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "97154739",
+  "path": "RoanH/osuSkinChecker",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 25,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be077be2a2009e42a63aa6f6"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be077be2a2009e42a63aa6f6"
+    },
+    "pushed_at": {
+      "value": "2024-02-13T00:04:48Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be077be2a2009e42a63aa6f6"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be077be2a2009e42a63aa6f6"
+    },
+    "language": {
+      "value": "Java",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be077be2a2009e42a63aa6f6"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be077be2a2009e42a63aa6f6"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-be077be2a2009e42a63aa6f6"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/RoanH/osuSkinChecker",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

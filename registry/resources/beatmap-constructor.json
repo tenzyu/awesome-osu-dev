@@ -1,0 +1,43 @@
+{
+  "id": "beatmap-constructor",
+  "name": "osu-AutoBeatmapConstructor",
+  "url": "https://github.com/firedigger/osu-AutoBeatmapConstructor",
+  "category": "practice",
+  "kind": "project",
+  "description": "Configurable pattern-training beatmap generator that remaps selected sections of a base map",
+  "tags": [
+    "geometry",
+    "practice",
+    "stimulus-generation"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Use authorized local beatmaps.",
+  "origins": [
+    "seed:constructor"
+  ],
+  "repository_id": "gh-099f02963d7e0f1a38d1",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-1a9251086459082cdc95663a"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

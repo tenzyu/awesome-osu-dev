@@ -1,0 +1,65 @@
+{
+  "id": "gh-5a2941449bfcd109e518",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "87834231",
+  "path": "Piotrekol/CollectionManager",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 326,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+    },
+    "forks": {
+      "value": 20,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+    },
+    "created_at": {
+      "value": "2017-04-10T16:39:28Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+    },
+    "pushed_at": {
+      "value": "2026-09-30T17:06:13Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/Piotrekol/CollectionManager",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

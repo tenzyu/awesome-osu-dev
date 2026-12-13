@@ -1,0 +1,45 @@
+{
+  "id": "osr2mp4-core",
+  "name": "osr2mp4-core",
+  "url": "https://github.com/uyitroa/osr2mp4-core",
+  "category": "streaming",
+  "kind": "library",
+  "description": "Underlying replay video converter linked by osr2mp4-app, with Cython curve and FFmpeg writer extensions",
+  "tags": [
+    "cython",
+    "rendering",
+    "replay",
+    "video"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Historical code; feature description corroborated by GUI project README; not tested.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-b9cbbda11bff2a800b55",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-6898cbba56bd7d5caec26c14",
+    "ev-a7ab0c2535d097898390fa66"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

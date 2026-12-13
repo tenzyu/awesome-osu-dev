@@ -1,0 +1,39 @@
+{
+  "id": "hitsound-utilities",
+  "name": "Hitsound Utilities",
+  "url": "https://tools.osuck.net/tool/6b12f3d1f749530a03e89fcf",
+  "category": "audio",
+  "kind": "project",
+  "description": "Indexed directory entry: hitsound copying, mismatch detection, missing samples and late audio sample checks",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Direct page retrieval failed; indexed description only Historical lead only; primary source not revalidated in this pass.",
+  "origins": [
+    "seed:hitsound_util"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-af3c2ecb2d3760a49d4cb7b4"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

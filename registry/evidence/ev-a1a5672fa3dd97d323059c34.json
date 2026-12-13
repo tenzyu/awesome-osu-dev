@@ -1,0 +1,11 @@
+{
+  "id": "ev-a1a5672fa3dd97d323059c34",
+  "url": "https://github.com/ppy/osu-framework/blob/master/osu.Framework/Timing/FramedClock.cs",
+  "claim": "Frame-sampled clock abstraction for interpreting timing observations and deterministic test scheduling",
+  "level": "source-verified",
+  "blob_sha": "f69ee6d724d7a08a6d0048f142fd5d2973c9a82d",
+  "locator": "FramedClock, ProcessFrame",
+  "checked_at": "2026-12-13",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

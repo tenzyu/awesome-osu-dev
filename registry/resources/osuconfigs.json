@@ -1,0 +1,39 @@
+{
+  "id": "osuconfigs",
+  "name": "osuconfigs",
+  "url": "https://osuconfigs.com/about",
+  "category": "input",
+  "kind": "project",
+  "description": "Player setup histories and replay-derived metrics",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Observational; not randomized device effects Historical lead only; primary source not revalidated in this pass.",
+  "origins": [
+    "seed:configs"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-08fde8f2eb8c76384beaae28"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

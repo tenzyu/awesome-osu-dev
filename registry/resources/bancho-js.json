@@ -1,0 +1,44 @@
+{
+  "id": "bancho-js",
+  "name": "bancho.js",
+  "url": "https://github.com/ThePooN/bancho.js",
+  "category": "network",
+  "kind": "library",
+  "description": "Bancho IRC library for chat and authorized multiplayer lobby administration",
+  "tags": [
+    "irc",
+    "javascript",
+    "multiplayer",
+    "network"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Observe service rules, rate limits and credential boundaries.",
+  "origins": [
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-2e62760bdf8afb0ff117",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-ecc6704a646027d701a771b5"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

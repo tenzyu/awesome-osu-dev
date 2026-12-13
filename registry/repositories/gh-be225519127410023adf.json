@@ -1,0 +1,89 @@
+{
+  "id": "gh-be225519127410023adf",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "610363667",
+  "path": "tosuapp/tosu",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 607,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+    },
+    "forks": {
+      "value": 53,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+    },
+    "created_at": {
+      "value": "2023-03-06T16:13:52Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+    },
+    "pushed_at": {
+      "value": "2026-12-12T14:43:09Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+    },
+    "detected_license": {
+      "value": "LGPL-3.0",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v4.27.0",
+        "published_at": "2026-12-12T14:50:38Z"
+      },
+      "observed_at": "2026-12-13",
+      "receipt": "ev-6c89db95f3fdcb1eafa3031b"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/tosuapp/tosu",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/tosuapp/tosu/releases/latest",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "osu-skills-rs",
+  "name": "osu_skills_rs",
+  "url": "https://github.com/Kuuuube/osu_skills_rs",
+  "category": "difficulty",
+  "kind": "library",
+  "description": "Discovery lead: Rust implementation of osu!Skills referenced by osu!Pulse",
+  "tags": [
+    "difficulty",
+    "rust",
+    "skill"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Referenced by the service; repository documentation could not be retrieved.",
+  "origins": [
+    "dependency:osu-pulse"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-231050dc00e13a0921b40415"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

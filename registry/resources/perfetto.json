@@ -1,0 +1,44 @@
+{
+  "id": "perfetto",
+  "name": "Perfetto Clock Sync",
+  "url": "https://perfetto.dev/docs/concepts/clock-sync",
+  "category": "latency",
+  "kind": "documentation",
+  "description": "Multi-clock trace synchronization documentation for cross-layer latency experiments",
+  "tags": [
+    "clock",
+    "latency",
+    "tracing"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "General tracing reference, not an osu!-specific integration or proof of physical latency.",
+  "origins": [
+    "seed:perfetto"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-4a57302d4960f9c814aaa4ed",
+    "ev-0f7b1a4e4e47fdd5ea9f4fc5"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

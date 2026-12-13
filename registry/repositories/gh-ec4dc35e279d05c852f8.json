@@ -1,0 +1,65 @@
+{
+  "id": "gh-ec4dc35e279d05c852f8",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "683131220",
+  "path": "OliBomby/osu-diffusion",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 50,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-11039990a233541c8e34ad5d"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-11039990a233541c8e34ad5d"
+    },
+    "created_at": {
+      "value": "2023-08-25T17:13:22Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-11039990a233541c8e34ad5d"
+    },
+    "pushed_at": {
+      "value": "2025-03-16T13:38:31Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-11039990a233541c8e34ad5d"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-11039990a233541c8e34ad5d"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-11039990a233541c8e34ad5d"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-11039990a233541c8e34ad5d"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/OliBomby/osu-diffusion",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

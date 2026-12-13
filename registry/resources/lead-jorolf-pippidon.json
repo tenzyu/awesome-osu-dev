@@ -1,0 +1,43 @@
+{
+  "id": "lead-jorolf-pippidon",
+  "name": "pippidon",
+  "url": "https://github.com/jorolf/pippidon",
+  "category": "rulesets",
+  "kind": "research-code",
+  "description": "Example custom ruleset project for studying lazer extension architecture",
+  "tags": [
+    "custom-ruleset",
+    "example"
+  ],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Historical reference; API compatibility not verified; offline source study only",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-1cd80105ba096935e8db",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-41b86f0dbc45241e7b4533f7",
+    "ev-e6e583d37b592a83453ece98"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

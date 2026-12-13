@@ -1,0 +1,78 @@
+{
+  "id": "gh-resource-1fa38a656c490390",
+  "name": "hitsmith",
+  "url": "https://github.com/nkzwsn/hitsmith",
+  "category": "audio",
+  "kind": "project",
+  "description": "Rust hitsound workstation",
+  "tags": [
+    "rust",
+    "hitsound"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Documented features only; version and runtime behavior not independently tested.",
+  "origins": [
+    "round:release-initial"
+  ],
+  "repository_id": "gh-1fa38a656c490390963b",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-7eeaaa02f18e12ffc0ff0d45"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-c95d0843595ba161a72975af",
+      "capability": "audio.hitsound",
+      "scope": {
+        "target": "format",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-7eeaaa02f18e12ffc0ff0d45"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documented features only; version and runtime behavior not independently tested."
+      ]
+    }
+  ]
+}

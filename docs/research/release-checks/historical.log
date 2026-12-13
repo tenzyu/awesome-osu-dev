@@ -1,0 +1,46 @@
+model {"resources": 264, "repositories": 201, "linked_resources": 216, "metadata_rows": 52, "repo_metadata_coverage": 52, "resources_with_joined_metadata": 66, "additional_join_coverage": 14, "metadata_conflicts": [], "legacy_unknown_clients": 102, "legacy_curated": 170, "verification": {"documented": 192, "source-verified": 8, "discovered": 64}, "legacy_tag_count": 230, "ambiguous_names": {"osu-beatmap-parser": ["lead-112batuhan-osu-beatmap-parser", "lead-paladynee-osu-beatmap-parser", "osu-beatmap-parser"], "osuparse": ["lead-arnidagur-osuparse", "osuparse"], "osu-wacom-pen-toggle": ["lead-fikser0-osu-wacom-pen-toggle", "lead-lukecupr-osu-wacom-pen-toggle"]}, "roundtrip_equal": true, "fork_distinct": true}
+summary {
+  "readme_raw": {
+    "known_positive_recall_at_5": 0.5625,
+    "known_positive_recall_at_10": 0.5625,
+    "known_positive_recall_all": 0.6875,
+    "en_recall10": 0.75,
+    "ja_recall10": 0.0,
+    "group_macro_recall10": 0.590909
+  },
+  "flat_raw": {
+    "known_positive_recall_at_5": 0.5625,
+    "known_positive_recall_at_10": 0.625,
+    "known_positive_recall_all": 0.75,
+    "en_recall10": 0.833333,
+    "ja_recall10": 0.0,
+    "group_macro_recall10": 0.636364
+  },
+  "structured_raw": {
+    "known_positive_recall_at_5": 0.625,
+    "known_positive_recall_at_10": 0.625,
+    "known_positive_recall_all": 0.75,
+    "en_recall10": 0.833333,
+    "ja_recall10": 0.0,
+    "group_macro_recall10": 0.681818
+  },
+  "structured_expert_plan": {
+    "known_positive_recall_at_5": 1.0,
+    "known_positive_recall_at_10": 1.0,
+    "known_positive_recall_all": 1.0,
+    "en_recall10": 1.0,
+    "ja_recall10": 1.0,
+    "group_macro_recall10": 1.0
+  }
+}
+checks {'pre_top3': ['osr-rs'], 'post_top3': [], 'removed_target': 'osr-rs', 'null_stars_last': True, 'exact_version_scope': True, 'no_native_inference': True}
+sizes {'full_index_json_bytes': 492857, 'compact_projection_bytes': 105714, 'rich_projection_bytes': 135778}
+PASS: read-only identity roundtrip and behavior probes
+{
+  raw: {
+    known_positive_recall10: 0.625,
+    misses: [ 'q05', 'q10', 'q13', 'q14', 'q15', 'q16' ]
+  },
+  expert: { known_positive_recall10: 1, misses: [] }
+}
+PASS: frozen fixture and reference integrity, FTS5 and JS metrics/rankings, projection bytes

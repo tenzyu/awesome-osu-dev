@@ -1,0 +1,51 @@
+{
+  "id": "coach-irt",
+  "name": "osu! coach Star-Scale IRT",
+  "url": "https://github.com/DeMotione/osu-coach/blob/main/docs/star-scale-irt.md",
+  "category": "experiment",
+  "kind": "component",
+  "description": "Experimental skill measurement engine using item-response-theory-inspired rating and difficulty calibration",
+  "tags": [
+    "experiment",
+    "irt",
+    "psychometrics",
+    "skill-estimation"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": "coach-demotione",
+  "relations": [
+    {
+      "type": "component-of",
+      "target": "coach-demotione"
+    }
+  ],
+  "limitations": "Experimental; population calibration and individual reading/slider scales have documented limitations.",
+  "origins": [
+    "component:coach-demotione",
+    "seed:coach_irt",
+    "seed:irt_v3"
+  ],
+  "repository_id": "gh-c31ce4e7f69b24ecaddd",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-a581b7ae43765183d333e7b1"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

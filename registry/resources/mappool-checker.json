@@ -1,0 +1,44 @@
+{
+  "id": "mappool-checker",
+  "name": "Mappool Compliance Checker",
+  "url": "https://github.com/hburn7/mappool-compliance-checker",
+  "category": "tournament",
+  "kind": "project",
+  "description": "Checks proposed tournament map pools against official content-usage conditions",
+  "tags": [
+    "compliance",
+    "tournament",
+    "validation"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Use organizer-approved workflows and current rules.",
+  "origins": [
+    "directory:awesome-tournaments-web",
+    "directory:tournaments"
+  ],
+  "repository_id": "gh-b7fd12d7e6840436d0b3",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-cd538c3a5c06d43c96040ced"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

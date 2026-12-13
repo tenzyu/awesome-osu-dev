@@ -1,0 +1,45 @@
+{
+  "id": "improvement-companion",
+  "name": "osu-improvement-companion",
+  "url": "https://github.com/monogutsy/osu-improvement-companion",
+  "category": "coaching",
+  "kind": "project",
+  "description": "OAuth-integrated osu!Hub practice planner and replay analysis web application",
+  "tags": [
+    "coaching",
+    "practice",
+    "replay"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README claims only; service health, privacy implementation and feature depth unverified",
+  "origins": [
+    "round:v2",
+    "seed:improvement"
+  ],
+  "repository_id": "gh-9aa3ff09a7699c83c3d0",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-f14a35b9e1d837bb6d9eda6e",
+    "ev-b8e9782679460ec65c4269a8"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

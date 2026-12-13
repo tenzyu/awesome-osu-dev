@@ -1,0 +1,51 @@
+{
+  "id": "ts-taiko-stable",
+  "name": "osu-taiko-stable",
+  "url": "https://github.com/kionell/osu-taiko-stable",
+  "category": "difficulty",
+  "kind": "library",
+  "description": "TypeScript port of taiko conversion, mod application and difficulty/performance calculations based on lazer source",
+  "tags": [
+    "difficulty",
+    "mod-handling",
+    "pp",
+    "typescript"
+  ],
+  "rulesets": [
+    "taiko"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "builds-on",
+      "target": "osu-classes"
+    }
+  ],
+  "limitations": "README claims precision; pinned upstream parity and compatibility with current PP reworks not independently checked.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-7d18d8934450d6b0872e",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-9c55cdda07809500b40da225",
+    "ev-6d7afac1e3b5d0adc75aa3e3",
+    "ev-65e71c55747f9433e0deb171"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

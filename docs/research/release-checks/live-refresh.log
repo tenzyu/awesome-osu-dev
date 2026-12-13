@@ -1,0 +1,8 @@
+{
+  "attempts": {
+    "transient-failure": 1
+  },
+  "requests": 1
+}
+Run python scripts/catalog.py build then check. No remote writes.
+exit=2

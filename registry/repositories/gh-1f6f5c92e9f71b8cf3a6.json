@@ -1,0 +1,33 @@
+{
+  "id": "gh-1f6f5c92e9f71b8cf3a6",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": null,
+  "path": "486c/osr-parser",
+  "aliases": [],
+  "resolution": "provisional",
+  "fork_of": null,
+  "observations": {
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b7bc308ff2b2002f9565c33a"
+    },
+    "pushed_at": {
+      "value": "2025-09-14",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b7bc308ff2b2002f9565c33a"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b7bc308ff2b2002f9565c33a"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-b7bc308ff2b2002f9565c33a"
+    }
+  },
+  "attempts": {}
+}

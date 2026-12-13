@@ -1,0 +1,45 @@
+{
+  "id": "lead-jamuwu-osu-strain",
+  "name": "osu-strain",
+  "url": "https://github.com/jamuwu/osu-strain",
+  "category": "difficulty",
+  "kind": "project",
+  "description": "Chunked aim and speed strain extraction using pyttanko",
+  "tags": [
+    "cli",
+    "python",
+    "strain"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Historical difficulty algorithm; not current lazer strain",
+  "origins": [
+    "directory:cl8n",
+    "round:v2"
+  ],
+  "repository_id": "gh-fa441e994fe09173835b",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-07b33a50df6970f9168be888",
+    "ev-9d3317966c7dbb0c027ed3fe"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

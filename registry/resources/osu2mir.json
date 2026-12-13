@@ -1,0 +1,46 @@
+{
+  "id": "osu2mir",
+  "name": "Osu2MIR / osu2beat2025",
+  "url": "https://github.com/ziyunliu4444/osu2mir",
+  "category": "datasets",
+  "kind": "research-code",
+  "description": "Beat and downbeat annotation extraction pipeline and curated subset for music-information-retrieval research",
+  "tags": [
+    "annotations",
+    "audio",
+    "beat-tracking",
+    "dataset"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "osu2beat2025"
+  ],
+  "parent": null,
+  "relations": [],
+  "limitations": "Annotations only in standalone release; do not bulk-download audio or maps without permission.",
+  "origins": [
+    "paper:2509.12667"
+  ],
+  "repository_id": "gh-61f18bde2da1bf6729ef",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-f5d4a2f896ac6694c7354447"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

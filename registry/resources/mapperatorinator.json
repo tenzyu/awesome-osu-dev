@@ -1,0 +1,92 @@
+{
+  "id": "mapperatorinator",
+  "name": "Mapperatorinator",
+  "url": "https://github.com/OliBomby/Mapperatorinator",
+  "category": "generation",
+  "kind": "model",
+  "description": "Spectrogram-conditioned beatmap generation and automated modding framework supporting all modes",
+  "tags": [
+    "audio",
+    "diffusion",
+    "generation",
+    "mapping",
+    "python",
+    "transformer"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "builds-on",
+      "target": "osut5"
+    },
+    {
+      "type": "builds-on",
+      "target": "osu-diffusion"
+    }
+  ],
+  "limitations": "Use only authorized audio/maps; not a claim of ranked quality or eligibility.",
+  "origins": [
+    "seed:mapperatorinator"
+  ],
+  "repository_id": "gh-34533665b3b686145a75",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-66462e8fe418df97ade5520f",
+    "ev-0355c67f4456b51abd3fe531"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-3162f778c8e34d8a565b9077",
+      "capability": "generation.beatmap",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "all"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-66462e8fe418df97ade5520f"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Use only authorized audio/maps; not a claim of ranked quality or eligibility."
+      ]
+    }
+  ]
+}

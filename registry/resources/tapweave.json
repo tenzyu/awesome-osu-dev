@@ -1,0 +1,51 @@
+{
+  "id": "tapweave",
+  "name": "Tapweave",
+  "url": "https://github.com/Martin-Karsten/tapweave",
+  "category": "engines",
+  "kind": "project",
+  "description": "Odin and WebAssembly standard-compatible browser engine with pinned upstream validation",
+  "tags": [
+    "gameplay",
+    "odin",
+    "reference-engine",
+    "wasm"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "validates-against",
+      "target": "osu"
+    }
+  ],
+  "limitations": "Full upstream acceptance and release-browser certification not established. Reference execution conditions and version compatibility require independent review.",
+  "origins": [
+    "prior-research",
+    "seed:tapweave"
+  ],
+  "repository_id": "gh-72bd18b6271e252821d0",
+  "legacy_clients": [
+    "alternative"
+  ],
+  "evidence_ids": [
+    "ev-bb2893a4b7583478ce0dbf22",
+    "ev-e516d1e0486dbff20fd06507"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

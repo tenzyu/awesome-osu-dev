@@ -1,0 +1,46 @@
+{
+  "id": "slider-py",
+  "name": "slider",
+  "url": "https://pypi.org/project/slider/",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Python utilities for manipulating osu! files and data",
+  "tags": [
+    "beatmap",
+    "parser",
+    "python"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "LGPL-3.0-or-later",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "llllllllll/slider"
+  ],
+  "parent": null,
+  "relations": [],
+  "limitations": "PyPI metadata snapshot 0.8.4; repository README fetch failed.",
+  "origins": [
+    "directory:circlepeople",
+    "registry"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-bcf663e2a06d88aaa414263d"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

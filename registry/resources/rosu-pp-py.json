@@ -1,0 +1,52 @@
+{
+  "id": "rosu-pp-py",
+  "name": "rosu-pp-py",
+  "url": "https://github.com/MaxOhn/rosu-pp-py",
+  "category": "difficulty",
+  "kind": "library",
+  "description": "PyO3 bindings exposing rosu-pp calculators to Python data-analysis workflows",
+  "tags": [
+    "bindings",
+    "difficulty",
+    "pp",
+    "python"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "rosu_pp_py"
+  ],
+  "parent": null,
+  "relations": [
+    {
+      "type": "binds",
+      "target": "rosu-pp"
+    }
+  ],
+  "limitations": "Runtime behavior, current compatibility and reuse terms not independently tested.",
+  "origins": [
+    "dependency:rosu-pp",
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-098992dbeda60803f271",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-5e1b813eab055bca8f057c20"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

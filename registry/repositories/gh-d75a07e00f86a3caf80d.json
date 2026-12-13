@@ -1,0 +1,71 @@
+{
+  "id": "gh-d75a07e00f86a3caf80d",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "286320844",
+  "path": "MiraiSubject/passport-osu",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d5197ebb5397112635af356"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d5197ebb5397112635af356"
+    },
+    "pushed_at": {
+      "value": "2024-09-26T13:17:54Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d5197ebb5397112635af356"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d5197ebb5397112635af356"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d5197ebb5397112635af356"
+    },
+    "stars": {
+      "value": 8,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d5197ebb5397112635af356"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d5197ebb5397112635af356"
+    },
+    "created_at": {
+      "value": "2020-08-09T21:38:24Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-1d5197ebb5397112635af356"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/MiraiSubject/passport-osu",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

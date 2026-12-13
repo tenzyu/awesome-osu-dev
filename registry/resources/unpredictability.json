@@ -1,0 +1,44 @@
+{
+  "id": "unpredictability",
+  "name": "osu-beatmap-unpredictability",
+  "url": "https://github.com/Setsukou727/osu-beatmap-unpredictability",
+  "category": "retrieval",
+  "kind": "research-code",
+  "description": "Experimental metric for beatmap pattern diversity and unpredictability",
+  "tags": [
+    "difficulty",
+    "geometry",
+    "pattern",
+    "unpredictability"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Not independently calibrated against player performance.",
+  "origins": [
+    "seed:unpredictability"
+  ],
+  "repository_id": "gh-e71bb5cdc755128d5820",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-8acddf51d7bc1a7cf10be8fc"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

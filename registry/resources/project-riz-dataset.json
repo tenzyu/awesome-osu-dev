@@ -1,0 +1,44 @@
+{
+  "id": "project-riz-dataset",
+  "name": "project-riz/osu-beatmaps",
+  "url": "https://huggingface.co/datasets/project-riz/osu-beatmaps",
+  "category": "datasets",
+  "kind": "dataset",
+  "description": "Documented corpus of audio paired with embedded beatmap charts and metadata",
+  "tags": [
+    "audio",
+    "beatmap",
+    "dataset",
+    "multimodal"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "osu-terms",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Research-only card; contains third-party copyrighted audio and user-generated maps. Catalog reference only; no download or training recommendation.",
+  "origins": [
+    "registry"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-5e4ad5b4f8630b9ebfa83685"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

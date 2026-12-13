@@ -1,0 +1,39 @@
+{
+  "id": "pool-compliance-api",
+  "name": "Mappool Compliance API",
+  "url": "https://tcomm.hivie.tn/mappool-compliance",
+  "category": "tournament",
+  "kind": "project",
+  "description": "Content permission check for tournament maps",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Not statistical skill coverage evaluation Historical lead only; primary source not revalidated in this pass.",
+  "origins": [
+    "seed:pool_compliance"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-3acb23b7e19e60777c410214"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cm3p-dataset",
+  "name": "CM3P-Embeddings-244K",
+  "url": "https://huggingface.co/datasets/OliBomby/CM3P-Embeddings-244K",
+  "category": "datasets",
+  "kind": "dataset",
+  "description": "Published Parquet dataset card for precomputed CM3P embeddings",
+  "tags": [
+    "dataset",
+    "embedding",
+    "local-embedding",
+    "parquet"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [
+    "CM3P-Embeddings"
+  ],
+  "parent": null,
+  "relations": [
+    {
+      "type": "produced-by",
+      "target": "cm3p"
+    }
+  ],
+  "limitations": "Card shows 244k rows; data contents, rights and permitted downstream uses unverified; reference only.",
+  "origins": [
+    "model-traversal",
+    "seed:cm3p_data"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-a571a7eb3c8b6ebf516ed353"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

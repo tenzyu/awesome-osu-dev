@@ -1,0 +1,155 @@
+{
+  "id": "rosu-map",
+  "name": "rosu-map",
+  "url": "https://github.com/MaxOhn/rosu-map",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Rust beatmap encoder and decoder with a DecodeBeatmap trait for selective section parsing",
+  "tags": [
+    "beatmap",
+    "parser",
+    "rust",
+    "serialization"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Check format-version coverage for newer lazer formats.",
+  "origins": [
+    "dependency:rosu-pp",
+    "registry:docs.rs"
+  ],
+  "repository_id": "gh-7b1ae02c6ab80793e66c",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-b2d3944158199cd8a35ee02a",
+    "ev-635166339cddcf5530033809",
+    "ev-91261846d40022af5b7d19e4"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-5eb76af260c6209771170252",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-b2d3944158199cd8a35ee02a"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Check format-version coverage for newer lazer formats."
+      ]
+    },
+    {
+      "id": "as-d691278fd30f6ad7d85a706e",
+      "capability": "beatmap.encode",
+      "scope": {
+        "target": "format",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-b2d3944158199cd8a35ee02a"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Check format-version coverage for newer lazer formats."
+      ]
+    },
+    {
+      "id": "as-fe713f0bdeb55e86909706cd",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "lazer",
+        "facet": "upstream-derived",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "exact",
+          "value": "8bd65d9938a10fc42e6409501b0282f0fa4a25ef",
+          "scheme": "literal"
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Pinned source port; not runtime parity"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-b2d3944158199cd8a35ee02a"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Check format-version coverage for newer lazer formats."
+      ]
+    }
+  ]
+}

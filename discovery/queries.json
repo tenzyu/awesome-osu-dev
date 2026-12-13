@@ -1,0 +1,16 @@
+{
+  "queries": [
+    "osu in:name,description,readme fork:true archived:false",
+    "osu in:name,description,readme fork:true archived:true",
+    "osu in:name,description stars:0 fork:true",
+    "osu lazer stars:0 fork:true",
+    "osu replay parser fork:true",
+    "osu beatmap editor fork:true",
+    "osu mapping hitsound fork:true",
+    "osu ruleset fork:true",
+    "osu tablet firmware fork:true",
+    "osu beatmap embedding fork:true",
+    "osu tournament tools fork:true"
+  ],
+  "scope": "GitHub repository search only; other source adapters and independently sampled holdouts are still pending. Query families overlap; identity deduplication is mandatory. No stars minimum. Do not treat the search corpus as a complete census."
+}

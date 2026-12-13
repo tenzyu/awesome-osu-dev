@@ -1,0 +1,44 @@
+{
+  "id": "patternizer",
+  "name": "Beatmap-Patternizer",
+  "url": "https://github.com/coremaze/Beatmap-Patternizer",
+  "category": "generation",
+  "kind": "research-code",
+  "description": "Reconstructs a beatmap using supplied local singletap/aim pattern files",
+  "tags": [
+    "generation",
+    "geometry",
+    "pattern",
+    "python"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author cautions other pattern types may work poorly.",
+  "origins": [
+    "seed:patternizer"
+  ],
+  "repository_id": "gh-8ade142de2edc47f2e15",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-618d5c4fd1ba0070eacae586"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

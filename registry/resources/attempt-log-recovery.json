@@ -1,0 +1,87 @@
+{
+  "id": "attempt-log-recovery",
+  "name": "osu-local-profiles attempt recovery",
+  "url": "https://github.com/jonathant09/osu-local-profiles/blob/main/CHANGELOG.md",
+  "category": "storage",
+  "kind": "component",
+  "description": "Session-log ingestion recovers the existence of incomplete attempts not represented by saved replay files",
+  "tags": [
+    "attempts",
+    "local-storage",
+    "logs",
+    "missing-data"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "AGPL-3.0",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": "local-profiles",
+  "relations": [
+    {
+      "type": "component-of",
+      "target": "local-profiles"
+    }
+  ],
+  "limitations": "One reported session had 54 starts, 45 counted plays and 19 saved replays; input frames cannot be inferred from that count.",
+  "origins": [
+    "component:local-profiles",
+    "seed:attempts",
+    "seed:attempts_v3"
+  ],
+  "repository_id": "gh-1a86b64ce6560a9a5075",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-d4094136dd1b162dde222ee5"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-edc3e7d07ce45d492592d584",
+      "capability": "practice.attempt-log",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "all"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d4094136dd1b162dde222ee5"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "One reported session had 54 starts, 45 counted plays and 19 saved replays; input frames cannot be inferred from that count."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "osut5",
+  "name": "osuT5",
+  "url": "https://github.com/gyataro/osuT5",
+  "category": "generation",
+  "kind": "research-code",
+  "description": "Transformer encoder-decoder mapping spectrograms to hit-object events",
+  "tags": [
+    "generation",
+    "python",
+    "spectrogram",
+    "transformer"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Precursor to Mapperatorinator; check checkpoint terms.",
+  "origins": [
+    "dependency:mapperatorinator"
+  ],
+  "repository_id": "gh-1a3a830a3c2e44df03fa",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-8714ab5fa2dade8b27847f1e"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-ea51bb711011ade78b29dee2",
+      "capability": "generation.beatmap",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-8714ab5fa2dade8b27847f1e"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Precursor to Mapperatorinator; check checkpoint terms."
+      ]
+    }
+  ]
+}

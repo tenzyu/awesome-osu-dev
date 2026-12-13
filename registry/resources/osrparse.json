@@ -1,0 +1,83 @@
+{
+  "id": "osrparse",
+  "name": "osrparse",
+  "url": "https://github.com/kszlim/osu-replay-parser",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Python reader and writer for OSR replay data and compressed input streams",
+  "tags": [
+    "lzma",
+    "parser",
+    "python",
+    "replay"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "osu-replay-parser"
+  ],
+  "parent": null,
+  "relations": [],
+  "limitations": "Alias: osu-replay-parser; validate extension support for target lazer build.",
+  "origins": [
+    "directory:cl8n"
+  ],
+  "repository_id": "gh-f023dab1933ca5e42f36",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-f27728b2a5c1ee82123ddbb7",
+    "ev-e50b8daf07946ac9fbad02fe"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-92f58fdc8eb22f7c306fc0ef",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-f27728b2a5c1ee82123ddbb7"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Alias: osu-replay-parser; validate extension support for target lazer build."
+      ]
+    }
+  ]
+}

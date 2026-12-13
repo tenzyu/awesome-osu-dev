@@ -1,0 +1,46 @@
+{
+  "id": "performance-analyzer",
+  "name": "osu! Performance Analyzer",
+  "url": "https://github.com/abraker-osu/osu-play-analyzer",
+  "category": "experiment",
+  "kind": "research-code",
+  "description": "Multi-replay pattern and motion analysis with HDF5 session storage and experimental task generation",
+  "tags": [
+    "experiment",
+    "kinematics",
+    "pattern",
+    "python",
+    "replay-analysis"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Custom score processing is not a verified official judgement reference.",
+  "origins": [
+    "seed:performance_analyzer"
+  ],
+  "repository_id": "gh-04a4ad4cb87b3ab8f789",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-c5a1bd1eab2996788e3c999c",
+    "ev-e6a6f2261aa65c8dbb6f684b"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

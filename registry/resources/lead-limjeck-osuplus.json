@@ -1,0 +1,47 @@
+{
+  "id": "lead-limjeck-osuplus",
+  "name": "osuplus",
+  "url": "https://github.com/limjeck/osuplus",
+  "category": "sdk",
+  "kind": "project",
+  "description": "Historical osu! website enhancements for leaderboard filtering and PP display",
+  "tags": [
+    "browser",
+    "score",
+    "userscript"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Website/API compatibility not verified",
+  "origins": [
+    "directory:circlepeople",
+    "directory:cl8n",
+    "round:v2"
+  ],
+  "repository_id": "gh-33edeecc1553e355353f",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-428ee87129c762d053537ecf",
+    "ev-bb96497645bac493737ac317",
+    "ev-305d130643291bfda000f8e9"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

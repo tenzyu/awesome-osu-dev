@@ -1,0 +1,51 @@
+{
+  "id": "map-wizard-legacy",
+  "name": "map-wizard",
+  "url": "https://github.com/maotovisk/map-wizard",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Cross-platform Tauri mapping utility prototype with hitsound copying and metadata management",
+  "tags": [
+    "hitsound",
+    "linux",
+    "mapping",
+    "tauri"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "superseded-by",
+      "target": "lead-maotovisk-mapwizard"
+    }
+  ],
+  "limitations": "Archived project README redirects to MapWizard; successor README not retrieved.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-b964a5c8d1566c593385",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-b0f003096f849ef422f0f945",
+    "ev-a4ed8ddba8c6b2a43a77df19",
+    "ev-d2214c86877f8746618892d8"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

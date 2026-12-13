@@ -1,0 +1,65 @@
+{
+  "id": "gh-310fe73efffbc63eaa30",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1141574121",
+  "path": "notsoli/echosu",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f4734fd0913f4a3f6d18744c"
+    },
+    "pushed_at": {
+      "value": "2026-01-25T19:50:03Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f4734fd0913f4a3f6d18744c"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f4734fd0913f4a3f6d18744c"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f4734fd0913f4a3f6d18744c"
+    },
+    "created_at": {
+      "value": "2026-01-25T03:01:24Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f4734fd0913f4a3f6d18744c"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f4734fd0913f4a3f6d18744c"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-f4734fd0913f4a3f6d18744c"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/notsoli/echosu",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

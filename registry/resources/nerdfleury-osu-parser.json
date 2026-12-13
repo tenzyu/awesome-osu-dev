@@ -1,0 +1,80 @@
+{
+  "id": "nerdfleury-osu-parser",
+  "name": "osu-parser",
+  "url": "https://github.com/NerdFleury/osu-parser",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Rust replay parser limited to osu!standard according to its README",
+  "tags": [
+    "osr",
+    "replay",
+    "rust"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Brief README; API details and supported replay versions unverified.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-ae88df7c59a229b1906a",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-1cb66d65d0feb7cdbf60a905",
+    "ev-88a2d8d4d1756fa85c65645f"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-b8e30aae019c294990a2e29a",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-1cb66d65d0feb7cdbf60a905"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Brief README; API details and supported replay versions unverified."
+      ]
+    }
+  ]
+}

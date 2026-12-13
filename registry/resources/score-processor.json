@@ -1,0 +1,53 @@
+{
+  "id": "score-processor",
+  "name": "ScoreProcessor",
+  "url": "https://github.com/ppy/osu/blob/master/osu.Game/Rulesets/Scoring/ScoreProcessor.cs",
+  "category": "replay",
+  "kind": "component",
+  "description": "Official score-state processor exposing judgement-driven score, accuracy and replay-reset state",
+  "tags": [
+    "csharp",
+    "judgement",
+    "reference-engine",
+    "score"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "source-verified",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": "osu",
+  "relations": [
+    {
+      "type": "component-of",
+      "target": "osu"
+    }
+  ],
+  "limitations": "Scoring state is not equivalent to full input-to-output gameplay semantics.",
+  "origins": [
+    "component:osu",
+    "directory:circlepeople",
+    "directory:cl8n",
+    "directory:osucord",
+    "seed:score_processor"
+  ],
+  "repository_id": "gh-f0b82bf4e3c3d68a386b",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-af781a3f537d2b01474712c6"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

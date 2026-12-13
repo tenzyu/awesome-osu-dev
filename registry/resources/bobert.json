@@ -1,0 +1,87 @@
+{
+  "id": "bobert",
+  "name": "BoBERT",
+  "url": "https://github.com/token03/bobert",
+  "category": "ml",
+  "kind": "model",
+  "description": "Bidirectional beatmap representation model with local and global attention, crop contrast and a CPU-oriented distilled encoder",
+  "tags": [
+    "distillation",
+    "embedding",
+    "python",
+    "similarity",
+    "transformer"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "depends-on",
+      "target": "parsecore"
+    }
+  ],
+  "limitations": "README excludes AR, CS, OD and HP inputs; verify weight and training-data rights separately.",
+  "origins": [
+    "seed:bobert"
+  ],
+  "repository_id": "gh-251a943874b39adb2951",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-c97ac3467f7e66c3eda5dc64",
+    "ev-4e71c26d2649fc28bf7a4622"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-c0c71c5c99596ceeccfa6409",
+      "capability": "embedding.map",
+      "scope": {
+        "target": "client-independent",
+        "facet": "client-independent",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "all"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-c97ac3467f7e66c3eda5dc64"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "README excludes AR, CS, OD and HP inputs; verify weight and training-data rights separately."
+      ]
+    }
+  ]
+}

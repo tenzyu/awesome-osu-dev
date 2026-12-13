@@ -1,0 +1,44 @@
+{
+  "id": "osra",
+  "name": "OSRA",
+  "url": "https://github.com/NeekoVN/osra",
+  "category": "replay",
+  "kind": "project",
+  "description": "Browser-side replay telemetry including aim/tap desynchronization, cursor kinematics and timing distributions",
+  "tags": [
+    "kinematics",
+    "replay-analysis",
+    "timing",
+    "wasm"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Inferred causes and reconstructed judgement are not direct observations.",
+  "origins": [
+    "github:primary-readme"
+  ],
+  "repository_id": "gh-aeb795d913d6581b159a",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-c40e9cd4e4425a20e48118be"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

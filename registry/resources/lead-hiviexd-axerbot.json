@@ -1,0 +1,45 @@
+{
+  "id": "lead-hiviexd-axerbot",
+  "name": "AxerBot",
+  "url": "https://github.com/hiviexd/axerbot",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Discord bot with mapping and modding features",
+  "tags": [
+    "discord",
+    "mapping",
+    "modding"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Detailed command/API behavior not independently confirmed",
+  "origins": [
+    "directory:osucord",
+    "round:v2"
+  ],
+  "repository_id": "gh-23f70150c27107cbf42d",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-ee0dcce6386dfed1d6b63819",
+    "ev-a4842c5d922f8f4868e41990"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

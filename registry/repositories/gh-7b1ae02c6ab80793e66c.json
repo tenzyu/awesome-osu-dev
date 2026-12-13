@@ -1,0 +1,70 @@
+{
+  "id": "gh-7b1ae02c6ab80793e66c",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "729214661",
+  "path": "MaxOhn/rosu-map",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+    },
+    "pushed_at": {
+      "value": "2025-04-07T11:46:06Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+    },
+    "stars": {
+      "value": 12,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+    },
+    "forks": {
+      "value": 5,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+    },
+    "created_at": {
+      "value": "2023-12-08T16:44:33Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "transient-failure",
+      "at": "2026-12-13T09:57:19Z",
+      "source": "https://api.github.com/repos/MaxOhn/rosu-map",
+      "etag": null,
+      "detail": "transport failure: URLError",
+      "fields": []
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/MaxOhn/rosu-map/releases/latest",
+      "etag": null,
+      "detail": "No retrievable latest release; not proof of no releases",
+      "fields": []
+    }
+  }
+}

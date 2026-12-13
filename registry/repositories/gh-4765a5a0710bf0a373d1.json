@@ -1,0 +1,65 @@
+{
+  "id": "gh-4765a5a0710bf0a373d1",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "490636051",
+  "path": "tmokenc/osu-linux-launcher",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+    },
+    "created_at": {
+      "value": "2022-05-10T09:49:45Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+    },
+    "pushed_at": {
+      "value": "2022-05-10T13:44:08Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/tmokenc/osu-linux-launcher",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

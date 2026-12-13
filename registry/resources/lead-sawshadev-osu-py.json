@@ -1,0 +1,39 @@
+{
+  "id": "lead-sawshadev-osu-py",
+  "name": "osu.py",
+  "url": "https://github.com/sawshadev/osu.py",
+  "category": "sdk",
+  "kind": "project",
+  "description": "Discovery lead: Async Python API wrapper",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Directory link only; not a recommendation or verified feature claim.",
+  "origins": [
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-5547e4b5ecbdaf109da6",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-4c9667cd7ba9de14bdebfd50"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

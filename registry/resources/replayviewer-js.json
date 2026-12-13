@@ -1,0 +1,86 @@
+{
+  "id": "replayviewer-js",
+  "name": "replayviewer-js",
+  "url": "https://github.com/daladal/replayviewer-js",
+  "category": "replay",
+  "kind": "library",
+  "description": "TypeScript replay parser, re-judging engine and synchronized canvas renderer for all four rulesets",
+  "tags": [
+    "headless",
+    "judgement",
+    "rendering",
+    "replay-analysis",
+    "typescript"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "replayviewer.com (engine)"
+  ],
+  "parent": null,
+  "relations": [],
+  "limitations": "Not an independently validated official replay oracle.",
+  "origins": [
+    "directory:osuck",
+    "seed:replayviewer"
+  ],
+  "repository_id": "gh-ecd60bd44fcbbb270029",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-54d4b0241d58c886b45480cf",
+    "ev-f3bd2854a37515c4fe3dc6b9"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-668acd973f81853e3c148238",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "all"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-54d4b0241d58c886b45480cf"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Not an independently validated official replay oracle."
+      ]
+    }
+  ]
+}

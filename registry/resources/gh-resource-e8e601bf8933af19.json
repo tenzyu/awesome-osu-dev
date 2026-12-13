@@ -1,0 +1,82 @@
+{
+  "id": "gh-resource-e8e601bf8933af19",
+  "name": "osu-lazer-presence",
+  "url": "https://github.com/RiaLnN/osu-lazer-presence",
+  "category": "streaming",
+  "kind": "project",
+  "description": "Linux Hyprland window-title based Discord Rich Presence for osu!lazer",
+  "tags": [
+    "linux",
+    "rust",
+    "discord",
+    "telemetry"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Hyprland only, documented behavior not independently tested.",
+  "origins": [
+    "round:release-initial"
+  ],
+  "repository_id": "gh-e8e601bf8933af194a95",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-0a771b323f97de68e19561cc"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-ef91de99e8e15d9fb8c2757c",
+      "capability": "telemetry.read",
+      "scope": {
+        "target": "lazer",
+        "facet": "telemetry",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "linux"
+        ],
+        "constraints": [
+          "Hyprland window title; not general compositor support"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-0a771b323f97de68e19561cc"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Hyprland only, documented behavior not independently tested."
+      ]
+    }
+  ]
+}

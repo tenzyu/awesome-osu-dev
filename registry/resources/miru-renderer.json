@@ -1,0 +1,45 @@
+{
+  "id": "miru-renderer",
+  "name": "Miru Renderer",
+  "url": "https://osu.ppy.sh/community/forums/topics/2202714",
+  "category": "streaming",
+  "kind": "project",
+  "description": "Web osu!mania replay video renderer with skin and HUD customization and optional desktop uploader",
+  "tags": [
+    "mania",
+    "rendering",
+    "replay",
+    "video"
+  ],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author forum announcement 2026-05-03; automatic uploader then supported stable only; present service state and source/license not verified.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-bd6ebaa61868152de95b427c"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

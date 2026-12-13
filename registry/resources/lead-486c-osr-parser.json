@@ -1,0 +1,50 @@
+{
+  "id": "lead-486c-osr-parser",
+  "name": "osr-parser (486c fork)",
+  "url": "https://github.com/486c/osr-parser",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Fork of SailorSnoW/osr-parser with identical retrieved README blob",
+  "tags": [
+    "osr",
+    "replay",
+    "rust"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "fork-of",
+      "target": "sailor-osr-parser"
+    }
+  ],
+  "limitations": "Fork metadata verified; code divergence not audited; use parent as main recommendation",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-1f6f5c92e9f71b8cf3a6",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-bbd3c598c624c742190c1a5e",
+    "ev-c1c8fe913f80b9ef13e126db",
+    "ev-b7bc308ff2b2002f9565c33a"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

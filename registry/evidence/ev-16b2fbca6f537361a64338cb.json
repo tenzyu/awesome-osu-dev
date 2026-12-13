@@ -1,0 +1,11 @@
+{
+  "id": "ev-16b2fbca6f537361a64338cb",
+  "url": "https://github.com/ppy/osu/blob/master/osu.Game/Scoring/Legacy/LegacyScoreDecoder.cs",
+  "claim": "Official version-aware replay decoder with beatmap hash resolution and legacy score semantics",
+  "level": "source-verified",
+  "blob_sha": "c16922442d6bca403c828009efa0d8a49a19d2e2",
+  "locator": "LegacyScoreDecoder.Parse(Stream)",
+  "checked_at": "2026-12-13",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

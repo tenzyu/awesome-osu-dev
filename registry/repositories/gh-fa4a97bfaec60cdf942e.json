@@ -1,0 +1,71 @@
+{
+  "id": "gh-fa4a97bfaec60cdf942e",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1323043528",
+  "path": "ranelb/osu-critique",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d1b34bc6dd69f039dd76b974"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d1b34bc6dd69f039dd76b974"
+    },
+    "pushed_at": {
+      "value": "2026-12-08T12:15:48Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d1b34bc6dd69f039dd76b974"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d1b34bc6dd69f039dd76b974"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d1b34bc6dd69f039dd76b974"
+    },
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d1b34bc6dd69f039dd76b974"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d1b34bc6dd69f039dd76b974"
+    },
+    "created_at": {
+      "value": "2026-08-04T14:29:16Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-d1b34bc6dd69f039dd76b974"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/ranelb/osu-critique",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

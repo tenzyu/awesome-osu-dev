@@ -1,0 +1,44 @@
+{
+  "id": "osu-pp-calculator-ts",
+  "name": "osu-pp-calculator",
+  "url": "https://github.com/kionell/osu-pp-calculator",
+  "category": "difficulty",
+  "kind": "library",
+  "description": "TypeScript calculation library with custom clock rate, beatmap strain and replay simulation outputs",
+  "tags": [
+    "pp",
+    "simulation",
+    "strain",
+    "typescript"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README describes October 2022 calculator revisions; not a current PP reference.",
+  "origins": [
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-aa071157508597dce93e",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-e1468565419c08fb48da2c4f"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

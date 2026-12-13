@@ -1,0 +1,45 @@
+{
+  "id": "lead-hburn7-brigitta",
+  "name": "Brigitta",
+  "url": "https://github.com/hburn7/brigitta",
+  "category": "tournament",
+  "kind": "project",
+  "description": "IRC client designed for osu! tournament referees with documented .NET 9 runtime",
+  "tags": [
+    "irc",
+    "referee",
+    "tournament"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author reports reduced maintenance capacity; not an active-maintenance guarantee",
+  "origins": [
+    "directory:tournaments",
+    "round:v2"
+  ],
+  "repository_id": "gh-8371b94de43dcb8ffb75",
+  "legacy_clients": [
+    "tourney"
+  ],
+  "evidence_ids": [
+    "ev-896a18eeed9da30c508219e8",
+    "ev-7ea6d442441ec86594ec7c04"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

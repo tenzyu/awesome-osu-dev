@@ -1,0 +1,71 @@
+{
+  "id": "gh-d9de1ea80ce903d4f016",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "335173858",
+  "path": "abraker-osu/osu_analysis",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-73ca1a287b2ad11d3360655c"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-73ca1a287b2ad11d3360655c"
+    },
+    "pushed_at": {
+      "value": "2024-12-15T22:47:39Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-73ca1a287b2ad11d3360655c"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-73ca1a287b2ad11d3360655c"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-73ca1a287b2ad11d3360655c"
+    },
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-73ca1a287b2ad11d3360655c"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-73ca1a287b2ad11d3360655c"
+    },
+    "created_at": {
+      "value": "2021-02-02T05:01:02Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-73ca1a287b2ad11d3360655c"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/abraker-osu/osu_analysis",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

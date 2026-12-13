@@ -1,0 +1,45 @@
+{
+  "id": "mapping-tools-core",
+  "name": "Mapping Tools Core",
+  "url": "https://github.com/OliBomby/Mapping_Tools_Core",
+  "category": "sdk",
+  "kind": "library",
+  "description": "Reusable C# core behind Mapping Tools, published as MappingTools.Core",
+  "tags": [
+    "csharp",
+    "geometry",
+    "library",
+    "mapping"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Runtime behavior, current compatibility and reuse terms not independently tested.",
+  "origins": [
+    "dependency:mapping-tools",
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-933055976d515c62c861",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-f9da332b3c5bba9230f44fdf"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

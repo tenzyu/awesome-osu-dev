@@ -1,0 +1,79 @@
+{
+  "id": "gh-resource-d45bf9f060336232",
+  "name": "osu_helper_script",
+  "url": "https://github.com/Curstantine/osu_helper_script",
+  "category": "storage",
+  "kind": "project",
+  "description": "Linux utility for installing updating and removing specific lazer releases and generating desktop entries",
+  "tags": [
+    "linux",
+    "launcher",
+    "installation"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Historical instructions; compatibility with current packaging unverified.",
+  "origins": [
+    "round:release-initial"
+  ],
+  "repository_id": "gh-d45bf9f06033623254c8",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-6fa8d29e815e9981de0ac3d5"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-1d722e69e8220ab913d77006",
+      "capability": "client.launch",
+      "scope": {
+        "target": "lazer",
+        "facet": "other",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "linux"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-6fa8d29e815e9981de0ac3d5"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Historical instructions; compatibility with current packaging unverified."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "strain-tapping",
+  "name": "Strain (jonathah)",
+  "url": "https://osu.ppy.sh/community/forums/topics/2236045?start=unread",
+  "category": "practice",
+  "kind": "project",
+  "description": "Standalone Windows tapping practice application measuring key rate, consistency, alternation and key balance",
+  "tags": [
+    "offline",
+    "practice",
+    "stamina",
+    "tapping"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author forum announcement dated 2026-08-17; training transfer unverified, repository URL not confirmed.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-a4ca61047d802267df47d9e3"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gh-d45bf9f06033623254c8",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "697148582",
+  "path": "Curstantine/osu_helper_script",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+    },
+    "created_at": {
+      "value": "2023-09-27T06:44:56Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+    },
+    "pushed_at": {
+      "value": "2024-01-30T13:17:34Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/Curstantine/osu_helper_script",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

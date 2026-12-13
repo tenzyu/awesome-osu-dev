@@ -1,0 +1,46 @@
+{
+  "id": "ultimate-analyzer",
+  "name": "Ultimate osu! Analyzer",
+  "url": "https://github.com/abraker95/ultimate_osu_analyzer",
+  "category": "replay",
+  "kind": "research-code",
+  "description": "Historical GUI and embedded analysis console for studying patterns, player performance and PP development",
+  "tags": [
+    "kinematics",
+    "pattern",
+    "python",
+    "replay-analysis"
+  ],
+  "rulesets": [
+    "std",
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Historical research reference; do not reproduce bulk collection features.",
+  "origins": [
+    "forum:984307"
+  ],
+  "repository_id": "gh-8addeb188fe92a3f2739",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-de10e2dd444471626ba6b721",
+    "ev-70d5e5aa490867bbd10e6a04"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

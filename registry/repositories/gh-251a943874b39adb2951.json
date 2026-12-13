@@ -1,0 +1,89 @@
+{
+  "id": "gh-251a943874b39adb2951",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1055891771",
+  "path": "token03/bobert",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84e522ba2bbba67098bef228"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84e522ba2bbba67098bef228"
+    },
+    "pushed_at": {
+      "value": "2026-12-10T00:46:48Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84e522ba2bbba67098bef228"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84e522ba2bbba67098bef228"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84e522ba2bbba67098bef228"
+    },
+    "stars": {
+      "value": 17,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84e522ba2bbba67098bef228"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84e522ba2bbba67098bef228"
+    },
+    "created_at": {
+      "value": "2025-09-13T01:43:19Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-84e522ba2bbba67098bef228"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "search-catalog-v15",
+        "published_at": "2026-10-21T04:12:02Z"
+      },
+      "observed_at": "2026-12-13",
+      "receipt": "ev-7da77d52ade15874d6c656f6"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/token03/bobert",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/token03/bobert/releases/latest",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    }
+  }
+}

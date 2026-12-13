@@ -1,0 +1,114 @@
+{
+  "id": "gh-resource-a7c232401a39c26f",
+  "name": "rplpa",
+  "url": "https://github.com/Wieku/rplpa",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Go library for parsing and writing osu! replay files",
+  "tags": [
+    "go",
+    "replay",
+    "serialization"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Exact replay revisions unverified.",
+  "origins": [
+    "round:release-initial"
+  ],
+  "repository_id": "gh-a7c232401a39c26f9140",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-d1679ccaa08f3948e2d06288"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-b9f0d436e17dafc3e2b6615f",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d1679ccaa08f3948e2d06288"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Exact replay revisions unverified."
+      ]
+    },
+    {
+      "id": "as-45a9d0d78e95a1e0a266628d",
+      "capability": "replay.encode",
+      "scope": {
+        "target": "format",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d1679ccaa08f3948e2d06288"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Exact replay revisions unverified."
+      ]
+    }
+  ]
+}

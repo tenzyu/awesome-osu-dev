@@ -1,0 +1,45 @@
+{
+  "id": "beatinsight",
+  "name": "BeatInsight",
+  "url": "https://github.com/HaikonCF/BeatInsight",
+  "category": "retrieval",
+  "kind": "project",
+  "description": "Local beatmap analysis with pattern, section and skill-pressure classification",
+  "tags": [
+    "classification",
+    "difficulty",
+    "pattern",
+    "section"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Windows; version 3.0.1 description says classification still being calibrated; offline analysis only.",
+  "origins": [
+    "seed:beatinsight"
+  ],
+  "repository_id": "gh-c289da29dc992d557bd3",
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-8902cf739cd8b1ac18e32b08"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

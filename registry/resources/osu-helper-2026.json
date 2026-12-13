@@ -1,0 +1,46 @@
+{
+  "id": "osu-helper-2026",
+  "name": "osu!helper (2026)",
+  "url": "https://github.com/vysedevs/osuhelper",
+  "category": "coaching",
+  "kind": "project",
+  "description": "Windows skill assessment, map recommendation and local replay inspection companion",
+  "tags": [
+    "coaching",
+    "offline",
+    "recommendation",
+    "replay"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Includes in-game overlays and live coaching; not recommended for competitive use. Offline capabilities documented; no behavior or source-level parity verified. Connector reported a 64-character digest outside this schema; no SHA-1 asserted.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-ffad2e9794b16107b172",
+  "legacy_clients": [
+    "stable"
+  ],
+  "evidence_ids": [
+    "ev-449089dea7f5faf660412af8",
+    "ev-97514f4e02c08d2180f72bb5",
+    "ev-c723c54009c0580b403f0ee3"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

@@ -1,0 +1,82 @@
+{
+  "id": "lars-osu-replay-parser",
+  "name": "osu_replay_parser",
+  "url": "https://github.com/LarsBollmann/osu_replay_parser",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Pure Rust replay parser with a byte-buffer API and no declared system dependencies",
+  "tags": [
+    "osr",
+    "replay",
+    "rust"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "source-verified",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Documentation only; version and runtime behavior not independently tested. Exported symbols checked; parsing correctness and support of edge cases not run.",
+  "origins": [
+    "round:v2"
+  ],
+  "repository_id": "gh-96d5dae9c7b476d893f5",
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-c0a5f22ada4f70627d4c54d9",
+    "ev-44f2ac1bde127cd96d0fa0fa",
+    "ev-37a70afd8be3885dff7b5df7",
+    "ev-ce80f7b680c6e121b99d6c8e"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-b090b3a36f880fb61a722e95",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-44f2ac1bde127cd96d0fa0fa"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "Documentation only; version and runtime behavior not independently tested. Exported symbols checked; parsing correctness and support of edge cases not run."
+      ]
+    }
+  ]
+}

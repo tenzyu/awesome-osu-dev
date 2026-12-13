@@ -1,0 +1,71 @@
+{
+  "id": "gh-34533665b3b686145a75",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "804458911",
+  "path": "OliBomby/Mapperatorinator",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-82a5572a0be2a9d13860e853"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-82a5572a0be2a9d13860e853"
+    },
+    "pushed_at": {
+      "value": "2026-11-13T22:30:36Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-82a5572a0be2a9d13860e853"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-82a5572a0be2a9d13860e853"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-82a5572a0be2a9d13860e853"
+    },
+    "stars": {
+      "value": 669,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-82a5572a0be2a9d13860e853"
+    },
+    "forks": {
+      "value": 89,
+      "observed_at": "2026-12-13",
+      "receipt": "ev-82a5572a0be2a9d13860e853"
+    },
+    "created_at": {
+      "value": "2024-05-22T16:17:47Z",
+      "observed_at": "2026-12-13",
+      "receipt": "ev-82a5572a0be2a9d13860e853"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-13",
+      "source": "https://api.github.com/repos/OliBomby/Mapperatorinator",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

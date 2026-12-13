@@ -1,0 +1,39 @@
+{
+  "id": "lead-shockpast-akatsuki-pp-js",
+  "name": "akatsuki-pp-js",
+  "url": "https://github.com/shockpast/akatsuki-pp-js",
+  "category": "difficulty",
+  "kind": "project",
+  "description": "Discovery lead: JavaScript PP bindings",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "discovered",
+  "last_verified": null,
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Directory link only; not a recommendation or verified feature claim.",
+  "origins": [
+    "directory:circlepeople"
+  ],
+  "repository_id": "gh-54ceb83681bdc5470382",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-de88a9920f230aecafb97b0b"
+  ],
+  "relevance": "unresolved",
+  "assertions": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mirex-chart",
+  "name": "MIREX 2026 Rhythm Game Chart Generation",
+  "url": "https://music-ir.org/mirex/wiki/2026%3ARhythm_Game_Chart_Generation",
+  "category": "research",
+  "kind": "documentation",
+  "description": "Task bibliography and research entry point for comparing rhythm-game chart generators",
+  "tags": [
+    "benchmark",
+    "bibliography",
+    "generation",
+    "paper"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Task description, not a claim of completed evaluation or unrestricted dataset access.",
+  "origins": [
+    "citation"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-021db00b22129a562975aa39"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

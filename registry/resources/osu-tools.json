@@ -1,0 +1,45 @@
+{
+  "id": "osu-tools",
+  "name": "osu-tools",
+  "url": "https://github.com/ppy/osu-tools",
+  "category": "difficulty",
+  "kind": "project",
+  "description": "Official command-line difficulty and performance tooling for reference calculations",
+  "tags": [
+    "cli",
+    "difficulty",
+    "pp",
+    "reference-engine"
+  ],
+  "rulesets": [
+    "all"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Master may differ from live deployment.",
+  "origins": [
+    "seed:osu_tools"
+  ],
+  "repository_id": "gh-31158f264058d5f09b84",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-417832f5716cf3d5aa814ace",
+    "ev-f42ca4b886cbff2ef051e3e9"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

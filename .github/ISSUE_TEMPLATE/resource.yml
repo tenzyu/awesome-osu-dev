@@ -1,0 +1,22 @@
+name: Suggest a resource
+description: Suggest a developer or research resource for the index.
+title: 'Resource: '
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Primary URL
+    validations:
+      required: true
+  - type: textarea
+    id: capability
+    attributes:
+      label: Technical capability and evidence
+      description: Explain what can be reused or studied and link documentation or implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Known limitations, license and status
+      description: Unknown is acceptable. Do not claim independent execution unless reproduced.

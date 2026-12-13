@@ -1,0 +1,51 @@
+{
+  "id": "framed-clock",
+  "name": "osu.Framework FramedClock",
+  "url": "https://github.com/ppy/osu-framework/blob/master/osu.Framework/Timing/FramedClock.cs",
+  "category": "latency",
+  "kind": "component",
+  "description": "Frame-sampled clock abstraction for interpreting timing observations and deterministic test scheduling",
+  "tags": [
+    "clock",
+    "csharp",
+    "frame-timing"
+  ],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "not-archived",
+  "verification": "source-verified",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": "framework",
+  "relations": [
+    {
+      "type": "component-of",
+      "target": "framework"
+    }
+  ],
+  "limitations": "Frame time is not a hardware sampling or photon timestamp.",
+  "origins": [
+    "component:framework",
+    "directory:circlepeople",
+    "directory:cl8n",
+    "seed:framed_clock"
+  ],
+  "repository_id": "gh-450ac9c68e1df0f7cfe5",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-a1a5672fa3dd97d323059c34"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

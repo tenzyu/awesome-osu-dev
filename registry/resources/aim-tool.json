@@ -1,0 +1,46 @@
+{
+  "id": "aim-tool",
+  "name": "osu! aim tool",
+  "url": "https://github.com/abraker-osu/osu_aim_tool",
+  "category": "experiment",
+  "kind": "research-code",
+  "description": "Parameterized aim experiments with hit variance plotted against BPM and note distance",
+  "tags": [
+    "experiment",
+    "motor-learning",
+    "python",
+    "stimulus-generation",
+    "variance"
+  ],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "MIT",
+    "weights": "not-applicable",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Rejects plays with over 10 percent misses; selection bias must be considered.",
+  "origins": [
+    "seed:aim_tool"
+  ],
+  "repository_id": "gh-745934d7a0a88bd8bef0",
+  "legacy_clients": [
+    "unknown"
+  ],
+  "evidence_ids": [
+    "ev-aadcb953d2f8308248b640eb",
+    "ev-b517303a0571258e5b88315d"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}

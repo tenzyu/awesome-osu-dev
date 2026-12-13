@@ -1,0 +1,79 @@
+{
+  "id": "gh-resource-8be4e6eefde43bdf",
+  "name": "osu-lazer-room-bot",
+  "url": "https://github.com/JacksonChen666/osu-lazer-room-bot",
+  "category": "network",
+  "kind": "project",
+  "description": "Bot for hosting public lazer rooms with automatic match starts and playlist difficulty limits",
+  "tags": [
+    "multiplayer",
+    "lobby",
+    "bot"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "archived",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README indicates abandoned status; historical reference only.",
+  "origins": [
+    "round:release-initial"
+  ],
+  "repository_id": "gh-8be4e6eefde43bdf6768",
+  "legacy_clients": [
+    "lazer"
+  ],
+  "evidence_ids": [
+    "ev-b686a201a600060feec09222"
+  ],
+  "relevance": "accepted",
+  "assertions": [
+    {
+      "id": "as-ae22bfd6512fb6e9f621a6c6",
+      "capability": "network.lobby",
+      "scope": {
+        "target": "lazer",
+        "facet": "other",
+        "subject_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-b686a201a600060feec09222"
+      ],
+      "last_verified": "2026-12-13",
+      "disposition": "current",
+      "limitations": [
+        "README indicates abandoned status; historical reference only."
+      ]
+    }
+  ]
+}

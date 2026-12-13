@@ -1,0 +1,46 @@
+{
+  "id": "ossapi",
+  "name": "ossapi",
+  "url": "https://pypi.org/project/ossapi/",
+  "category": "sdk",
+  "kind": "library",
+  "description": "Python API wrapper with synchronous and asynchronous API v2 clients and legacy API support",
+  "tags": [
+    "api",
+    "oauth",
+    "python"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-13",
+  "last_checked": "2026-12-13",
+  "curated": true,
+  "aliases": [
+    "circleguard/ossapi"
+  ],
+  "parent": null,
+  "relations": [],
+  "limitations": "Package description verified; repository README fetch failed; use permitted API access.",
+  "origins": [
+    "directory:circlepeople",
+    "registry"
+  ],
+  "repository_id": null,
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "evidence_ids": [
+    "ev-19d873b9474f77037366fbbc"
+  ],
+  "relevance": "accepted",
+  "assertions": []
+}
