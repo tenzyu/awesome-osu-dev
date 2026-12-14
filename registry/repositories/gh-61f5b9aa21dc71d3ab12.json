@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 9,
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-6db805ddf613f593bc7621b0"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-6db805ddf613f593bc7621b0"
+    },
+    "created_at": {
+      "value": "2019-10-14T20:07:10Z",
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-6db805ddf613f593bc7621b0"
+    },
+    "pushed_at": {
+      "value": "2020-11-25T19:16:34Z",
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-6db805ddf613f593bc7621b0"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-6db805ddf613f593bc7621b0"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-6db805ddf613f593bc7621b0"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-6db805ddf613f593bc7621b0"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-6db805ddf613f593bc7621b0"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.2",
+        "published_at": "2019-11-04T21:40:47Z"
+      },
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-6a50d33136e34781d4a0620b"
+    },
+    "default_branch_head": {
+      "value": "1a2e034546dc061aa6c9a0f6893a71b4d790e9a6",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-ac672ea0b012bab2ad19e7f6"
+    },
+    "default_branch_commit_at": {
+      "value": "2020-11-25T19:16:33Z",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-ac672ea0b012bab2ad19e7f6"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:23Z",
+      "source": "https://api.github.com/repos/Axyss/bin",
+      "etag": "W/\"8cadd1dd0ae4934ca94d3fb404a894e6efa79545a73cc51454d053cd75440497\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/Axyss/bin/releases/latest",
+      "etag": "W/\"a23e59b53d18a9bfbbb2337e7f7ff9d0168f3a7de85efa9f6a1dc2bfb29eacf5\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/Axyss/bin/commits/master",
+      "etag": "W/\"3c99459a161625202d7878ef352533f93037d2cb09381b98efa7614c6ce55062\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

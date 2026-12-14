@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-f31390a22566fc2338647839"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-f31390a22566fc2338647839"
+    },
+    "created_at": {
+      "value": "2019-05-22T23:45:39Z",
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-f31390a22566fc2338647839"
+    },
+    "pushed_at": {
+      "value": "2019-06-03T11:19:37Z",
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-f31390a22566fc2338647839"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-f31390a22566fc2338647839"
+    },
+    "language": {
+      "value": "Go",
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-f31390a22566fc2338647839"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-f31390a22566fc2338647839"
+    },
+    "detected_license": {
+      "value": "MPL-2.0",
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-f31390a22566fc2338647839"
+    },
+    "default_branch_head": {
+      "value": "e8fbdbee0d15eaf51587e5434507dc454fd0a5d4",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-114a13cbf86249be6f2b723b"
+    },
+    "default_branch_commit_at": {
+      "value": "2019-06-03T11:19:26Z",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-114a13cbf86249be6f2b723b"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:26Z",
+      "source": "https://api.github.com/repos/blamebutton/ORPA",
+      "etag": "W/\"2f275445711647e5555f5797da052235a3b1a033cdd90a693c277ee1a90530e3\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/blamebutton/ORPA/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/blamebutton/ORPA/commits/master",
+      "etag": "W/\"3b8493164f1bd078e4760bd4e1117af075ef83631965ae78518efc41c00d5307\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

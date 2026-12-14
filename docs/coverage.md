@@ -9,7 +9,7 @@ Research snapshot: **2026-12-14**. This is a bounded discovery pass, not a censu
 | Catalog only | 197 |
 | Distinct repository names (including leads) | 313 |
 | Component records | 13 |
-| Records with repository metadata | 308 |
+| Records with repository metadata | 326 |
 | Records with directory-origin evidence | 109 |
 | Records without an attached seed ID (not proof of global novelty) | 306 |
 | Original seed evidence records retained | 92 |
@@ -167,39 +167,39 @@ Full returned lists, baseline identities, retrieval failures and reconciled IDs:
 
 ## Registry operational coverage
 
-Snapshot ID: `9b4990610f8f18abc9f0d23bdf3b87ab65bad5c4597a16bdb693c468f6dee8a1`
+Snapshot ID: `a9c6bf4bc05e838ce90b860e79004c25a324de52e736fc9596c1739c2efd565d`
 
-Resolved repository identities: 311/313. Confirmed zero-star repositories: 93. Scoped assertions: 176 across 124 resources.
+Resolved repository identities: 311/313. Confirmed zero-star repositories: 106. Scoped assertions: 176 across 124 resources.
 
 | Repository metadata field | Known | Denominator |
 | --- | ---: | ---: |
-| stars | 293 | 313 |
-| forks | 293 | 313 |
-| created_at | 292 | 313 |
-| pushed_at | 293 | 313 |
-| archived | 293 | 313 |
-| language | 281 | 313 |
-| default_branch | 293 | 313 |
-| detected_license | 196 | 313 |
-| latest_release | 138 | 313 |
-| default_branch_head | 293 | 313 |
-| default_branch_commit_at | 293 | 313 |
+| stars | 311 | 313 |
+| forks | 311 | 313 |
+| created_at | 310 | 313 |
+| pushed_at | 311 | 313 |
+| archived | 311 | 313 |
+| language | 297 | 313 |
+| default_branch | 311 | 313 |
+| detected_license | 208 | 313 |
+| latest_release | 143 | 313 |
+| default_branch_head | 307 | 313 |
+| default_branch_commit_at | 307 | 313 |
 
-Freshness evaluated at the stored snapshot cutoff `2026-12-14T06:32:55Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
+Freshness evaluated at the stored snapshot cutoff `2026-12-14T09:39:30Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
 
 | Field | Fresh | Stale | Unknown |
 | --- | ---: | ---: | ---: |
-| stars | 293 | 0 | 20 |
-| forks | 293 | 0 | 20 |
-| created_at | 292 | 0 | 21 |
-| pushed_at | 293 | 0 | 20 |
-| archived | 293 | 0 | 20 |
-| language | 281 | 0 | 32 |
-| default_branch | 293 | 0 | 20 |
-| detected_license | 196 | 0 | 117 |
-| latest_release | 138 | 0 | 175 |
-| default_branch_head | 293 | 0 | 20 |
-| default_branch_commit_at | 293 | 0 | 20 |
+| stars | 311 | 0 | 2 |
+| forks | 311 | 0 | 2 |
+| created_at | 310 | 0 | 3 |
+| pushed_at | 311 | 0 | 2 |
+| archived | 311 | 0 | 2 |
+| language | 297 | 0 | 16 |
+| default_branch | 311 | 0 | 2 |
+| detected_license | 208 | 0 | 105 |
+| latest_release | 143 | 0 | 170 |
+| default_branch_head | 307 | 0 | 6 |
+| default_branch_commit_at | 307 | 0 | 6 |
 
 Candidate decision states: `{"accepted": 210, "rejected": 27, "unresolved": 4559}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
 

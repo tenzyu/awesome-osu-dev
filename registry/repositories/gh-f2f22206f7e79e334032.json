@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:20Z",
+      "receipt": "ev-bc36edbfc970e831927403d4"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:20Z",
+      "receipt": "ev-bc36edbfc970e831927403d4"
+    },
+    "created_at": {
+      "value": "2022-08-05T20:56:24Z",
+      "observed_at": "2026-12-14T09:39:20Z",
+      "receipt": "ev-bc36edbfc970e831927403d4"
+    },
+    "pushed_at": {
+      "value": "2022-08-25T20:11:20Z",
+      "observed_at": "2026-12-14T09:39:20Z",
+      "receipt": "ev-bc36edbfc970e831927403d4"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T09:39:20Z",
+      "receipt": "ev-bc36edbfc970e831927403d4"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T09:39:20Z",
+      "receipt": "ev-bc36edbfc970e831927403d4"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T09:39:20Z",
+      "receipt": "ev-bc36edbfc970e831927403d4"
+    },
+    "default_branch_head": {
+      "value": "f00e82a911d100f6e4074788a943ab6ccdea2c41",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-9557a8155d03499145fe5fdc"
+    },
+    "default_branch_commit_at": {
+      "value": "2022-08-25T20:11:08Z",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-9557a8155d03499145fe5fdc"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:20Z",
+      "source": "https://api.github.com/repos/486c/osu-topscores-parser",
+      "etag": "W/\"4e40094ac380447b12c4be3e7ffc19393dcff0cc8a924574c33eec8942460147\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/486c/osu-topscores-parser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/486c/osu-topscores-parser/commits/main",
+      "etag": "W/\"63475a79975f6b5ad1b5499e90717166cb38c2c712592e4205ff763727375df6\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

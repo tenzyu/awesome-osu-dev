@@ -9,6 +9,65 @@
   ],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 28,
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-b26ae6dc3beb96f908730633"
+    },
+    "forks": {
+      "value": 7,
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-b26ae6dc3beb96f908730633"
+    },
+    "created_at": {
+      "value": "2019-01-29T16:04:16Z",
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-b26ae6dc3beb96f908730633"
+    },
+    "pushed_at": {
+      "value": "2025-04-24T16:37:47Z",
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-b26ae6dc3beb96f908730633"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-b26ae6dc3beb96f908730633"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-b26ae6dc3beb96f908730633"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-b26ae6dc3beb96f908730633"
+    },
+    "detected_license": {
+      "value": "Unlicense",
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-b26ae6dc3beb96f908730633"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:28Z",
+      "source": "https://api.github.com/repos/kovaxis/osu-db",
+      "etag": "W/\"f4e9d3dfad8c8e63320424a9cea88ac87f5bdeaf358d7b397f511e526b683eae\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
 }

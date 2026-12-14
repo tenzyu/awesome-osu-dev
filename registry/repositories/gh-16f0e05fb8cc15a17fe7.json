@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-10fe6340a80d748d1a0986e3"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-10fe6340a80d748d1a0986e3"
+    },
+    "created_at": {
+      "value": "2016-04-22T22:18:12Z",
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-10fe6340a80d748d1a0986e3"
+    },
+    "pushed_at": {
+      "value": "2016-04-23T15:10:14Z",
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-10fe6340a80d748d1a0986e3"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-10fe6340a80d748d1a0986e3"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-10fe6340a80d748d1a0986e3"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-10fe6340a80d748d1a0986e3"
+    },
+    "default_branch_head": {
+      "value": "385e4e7b78fd32ad8cd86fb5adadda751717d94c",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-740232d5a5185c9b63825771"
+    },
+    "default_branch_commit_at": {
+      "value": "2016-04-23T15:09:02Z",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-740232d5a5185c9b63825771"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:21Z",
+      "source": "https://api.github.com/repos/Art1xFX/osu-api",
+      "etag": "W/\"95f5456c85fe99259d69e9e9e1a27c045958cad426ccf7ba18875d2b8c880dce\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/Art1xFX/osu-api/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/Art1xFX/osu-api/commits/master",
+      "etag": "W/\"d7c5ced00d767f611f617f77ba5b4227b3647578b89c6ded052f0523b51f8806\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

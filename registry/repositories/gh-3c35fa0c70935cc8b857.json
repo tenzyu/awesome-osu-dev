@@ -7,6 +7,98 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-c4bd2b2f6fac80ecb2aa686b"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-c4bd2b2f6fac80ecb2aa686b"
+    },
+    "created_at": {
+      "value": "2026-11-08T13:52:07Z",
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-c4bd2b2f6fac80ecb2aa686b"
+    },
+    "pushed_at": {
+      "value": "2026-12-13T08:21:04Z",
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-c4bd2b2f6fac80ecb2aa686b"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-c4bd2b2f6fac80ecb2aa686b"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-c4bd2b2f6fac80ecb2aa686b"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T09:39:23Z",
+      "receipt": "ev-c4bd2b2f6fac80ecb2aa686b"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v2026.11.29.16",
+        "published_at": "2026-11-29T11:28:51Z"
+      },
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-03b9466f037c025311a37c4e"
+    },
+    "default_branch_head": {
+      "value": "6185ef37f64fdbb0c87e17d0f42698c11188a254",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-6e1752eb148dea04b912babd"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-13T08:20:54Z",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-6e1752eb148dea04b912babd"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:23Z",
+      "source": "https://api.github.com/repos/Begisso/Danmakusu",
+      "etag": "W/\"3364a4282c8d5a6835d993d6e2579c09d877f7cd8f3feeb082e8318439cc5c1f\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/Begisso/Danmakusu/releases/latest",
+      "etag": "W/\"76c8bc0489d32ccdf7f673738aaa2b13e1c2b16af7279019e1e6f54b7e313a02\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/Begisso/Danmakusu/commits/main",
+      "etag": "W/\"90fbaf672e0dd0f88c55c67ce5fbe2cb0e3ae652502db8a027f81c6fc6bab146\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

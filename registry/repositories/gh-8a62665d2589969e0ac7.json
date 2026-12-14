@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:22Z",
+      "receipt": "ev-396844e88d465ff1051dbfc3"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:22Z",
+      "receipt": "ev-396844e88d465ff1051dbfc3"
+    },
+    "created_at": {
+      "value": "2021-12-03T15:28:25Z",
+      "observed_at": "2026-12-14T09:39:22Z",
+      "receipt": "ev-396844e88d465ff1051dbfc3"
+    },
+    "pushed_at": {
+      "value": "2022-06-17T01:47:24Z",
+      "observed_at": "2026-12-14T09:39:22Z",
+      "receipt": "ev-396844e88d465ff1051dbfc3"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T09:39:22Z",
+      "receipt": "ev-396844e88d465ff1051dbfc3"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-14T09:39:22Z",
+      "receipt": "ev-396844e88d465ff1051dbfc3"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:39:22Z",
+      "receipt": "ev-396844e88d465ff1051dbfc3"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T09:39:22Z",
+      "receipt": "ev-396844e88d465ff1051dbfc3"
+    },
+    "default_branch_head": {
+      "value": "98737dc48412f06c8c26d392f1a1bfeaca613764",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-002ba5055450bf226597186f"
+    },
+    "default_branch_commit_at": {
+      "value": "2022-06-17T01:47:22Z",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-002ba5055450bf226597186f"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:22Z",
+      "source": "https://api.github.com/repos/Avimitin/osu-data-query",
+      "etag": "W/\"c08224516bf4e2da32c805c748505389d2cb5df6916eb694c0d13e008ed91831\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/Avimitin/osu-data-query/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/Avimitin/osu-data-query/commits/master",
+      "etag": "W/\"9b21bb870b587550762a80899c71073870650444f934b6d2aca134029c17aa2b\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

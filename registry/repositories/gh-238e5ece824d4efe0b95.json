@@ -7,6 +7,65 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-0b8b1bd0f959b6e5c7cb2bcb"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-0b8b1bd0f959b6e5c7cb2bcb"
+    },
+    "created_at": {
+      "value": "2020-01-16T16:24:53Z",
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-0b8b1bd0f959b6e5c7cb2bcb"
+    },
+    "pushed_at": {
+      "value": "2020-01-18T16:31:44Z",
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-0b8b1bd0f959b6e5c7cb2bcb"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-0b8b1bd0f959b6e5c7cb2bcb"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-0b8b1bd0f959b6e5c7cb2bcb"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-0b8b1bd0f959b6e5c7cb2bcb"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-14T09:39:28Z",
+      "receipt": "ev-0b8b1bd0f959b6e5c7cb2bcb"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:28Z",
+      "source": "https://api.github.com/repos/kifiles/osu-replay-parser",
+      "etag": "W/\"c77998e0f642c39ce8d2f8419b2b65fac8419089d26417ab64373a69cbd20bf4\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
 }

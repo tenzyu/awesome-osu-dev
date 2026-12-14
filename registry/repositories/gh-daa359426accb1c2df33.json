@@ -7,6 +7,82 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:24Z",
+      "receipt": "ev-e201fb4b19d23f8ecd96e5b7"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:24Z",
+      "receipt": "ev-e201fb4b19d23f8ecd96e5b7"
+    },
+    "created_at": {
+      "value": "2020-05-16T10:43:25Z",
+      "observed_at": "2026-12-14T09:39:24Z",
+      "receipt": "ev-e201fb4b19d23f8ecd96e5b7"
+    },
+    "pushed_at": {
+      "value": "2020-12-06T18:20:44Z",
+      "observed_at": "2026-12-14T09:39:24Z",
+      "receipt": "ev-e201fb4b19d23f8ecd96e5b7"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T09:39:24Z",
+      "receipt": "ev-e201fb4b19d23f8ecd96e5b7"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:39:24Z",
+      "receipt": "ev-e201fb4b19d23f8ecd96e5b7"
+    },
+    "default_branch_head": {
+      "value": "4b6404f5528ca1ca159d00b4cb2393877f0c86b8",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-61adc8f73e6445328653d212"
+    },
+    "default_branch_commit_at": {
+      "value": "2020-12-06T18:20:39Z",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-61adc8f73e6445328653d212"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:24Z",
+      "source": "https://api.github.com/repos/Blade12629/OsuBeatmapPackInfos",
+      "etag": "W/\"be36f404f3bd373bd44a3dab793e4b202a581f01c98997e2f58bb3f7efbec3d5\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/Blade12629/OsuBeatmapPackInfos/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/Blade12629/OsuBeatmapPackInfos/commits/master",
+      "etag": "W/\"b3c076a95089acad43070e744c50827a277f6db0c8aac96cff56669c7f23a1c4\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }
