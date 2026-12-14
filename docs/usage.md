@@ -48,7 +48,16 @@ python scripts/maintenance.py refresh --repo remeliah/osr-rs --force --budget 3
 
 A nonzero maintenance result may mean a partial run, budget exhaustion, transport failure or a rate limit; inspect the checkpoint and attempts. Never interpret a failed page as an empty page. Keep unsuccessful receipts. A successful refresh observes repository metadata, latest public non-prerelease release, and default-branch head; 404 is not proof of deletion or no releases. Last push is not the same as a code commit, release, or maintenance guarantee. Field-level freshness is derived from observation dates. API data is not license permission. Network-free builds use the stored observations.
 
-New raw candidates stay in `discovery/candidates.json` until reviewed. A review is a JSON array of `{candidate_id, decision, reason, record}` objects; `decision` is `accept` or `reject` (reject omits `record`). `record` is a resource object following `schemas/legacy-projection.json`, with actual evidence, no invented client claims, and a repository matching the candidate. Run `python scripts/maintenance.py admit review.json`. Replaying the same accepted review is a no-op. Use `python scripts/maintenance.py add-resource record.json` for a manually researched resource (including non-GitHub sources). The canonical output lives in `registry/`, not in the review file. Review changes before committing. Other registries, forums and paper sources are collected through manual evidence-backed admission in this release; automated harvesting is GitHub-only.
+New raw candidates stay in the discovery ledger until reviewed. Use the
+[snapshot-bound canonical admission workflow](triage.md) for accept, reject or
+defer decisions. It stages and validates the entire graph before publishing
+local changes, including identity, scoped assertions and evidence. The legacy
+catalog JSON is a read-only compatibility projection, not the admission input.
+The older review-array format is intentionally rejected: it cannot carry a
+snapshot precondition or a bound decision receipt. For manually researched
+non-candidate resources, the existing `maintenance.py add-resource`
+compatibility command uses the same staged validation boundary. Other source
+families still require evidence-backed manual research.
 
 ## Scheduled maintenance
 

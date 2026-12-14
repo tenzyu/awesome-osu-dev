@@ -238,9 +238,14 @@ def prepare_public(root, candidates, api, limit, at=None):
 
 def ready(root, candidates, focus=(), limit=20):
     ledger = load_public(root, candidates)
-    return [{**row, 'preparation': ledger['items'][row['candidate_id']]}
-            for row in queue(candidates, focus)
-            if ledger['items'].get(row['candidate_id'], {}).get('state') == 'prepared'][:limit]
+    rows = [{**row, 'preparation':ledger['items'][row['candidate_id']],
+             **({'deferred':candidates[row['candidate_id']]['deferred']}
+                if 'deferred' in candidates[row['candidate_id']] else {})}
+            for row in queue(candidates,focus)
+            if ledger['items'].get(row['candidate_id'],{}).get('state')=='prepared']
+    # Do not repeatedly review an already diagnosed blocker ahead of fresh work.
+    rows.sort(key=lambda r:'deferred' in r)
+    return rows[:limit]
 
 
 def main():

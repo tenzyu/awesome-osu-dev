@@ -10,7 +10,6 @@ ROOT=Path(__file__).resolve().parents[1]
 LEVEL={'discovered':0,'documented':1,'source-verified':2,'execution-verified':3}
 PATH=re.compile(r'^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$')
 ID=re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
-FIELDS=('stars','forks','created_at','pushed_at','archived','language','default_branch','detected_license','latest_release','default_branch_head','default_branch_commit_at')
 FACETS={'native-ruleset','native-runtime','file-read','file-write','storage-read','storage-write','telemetry','semantic-reference','semantic-parity','upstream-derived','client-independent','other'}
 OUTCOMES={'supported','partial','unsupported','unknown','not-applicable'}
 
@@ -42,6 +41,111 @@ def valid_path(s): return isinstance(s,str) and PATH.fullmatch(s) and all(v not 
 def observed(value,at,receipt): return {'value':value,'observed_at':at,'receipt':receipt}
 def obs(repo,key): return repo.get('observations',{}).get(key,{}).get('value')
 
+def load_candidates(root):
+    path = Path(root) / 'discovery/candidates.json'
+    return read(path) if path.exists() else {}
+
+
+def candidate_links(reg):
+    links = {}
+    for resource in reg.resources.values():
+        repo = reg.repos.get(resource['repository_id'])
+        if repo and repo['provider_id']:
+            links.setdefault('github:'+repo['provider_id'], set()).add(resource['id'])
+    return links
+
+
+def sync_candidate(reg, cs, cid, links=None):
+    """Materialize inverse links from canonical repository/resource ownership."""
+    c = cs[cid]
+    c['resource_ids'] = sorted((candidate_links(reg) if links is None else links).get(cid, set()))
+    if c['state'] not in ('rejected','conflict'):
+        c['state'] = ('accepted' if any(reg.resources[r]['relevance']=='accepted'
+                                       for r in c['resource_ids']) else 'unresolved')
+    if c['state'] != 'unresolved':
+        c.pop('deferred',None)
+
+
+def sync_candidates(reg):
+    cs = load_candidates(reg.root)
+    before = digest(cs)
+    links = candidate_links(reg)
+    for cid in cs:
+        sync_candidate(reg, cs, cid, links)
+    if digest(cs) != before:
+        write(reg.root/'discovery/candidates.json', cs)
+
+
+def candidate_errors(reg):
+    """Check the whole discovery/identity/resource graph, including reverse links."""
+    cs = load_candidates(reg.root)
+    if not isinstance(cs, dict):
+        return ['candidate ledger must be an object']
+    validator = Draft202012Validator(read(reg.root/'schemas/candidate.json'))
+    links = candidate_links(reg)
+    errors = []
+    receipts = {}
+    for cid, c in cs.items():
+        structural = list(validator.iter_errors(c))
+        if structural:
+            errors.extend('candidate '+cid+': '+e.message for e in structural)
+            continue
+        if cid != 'github:'+c['provider_id'] or not valid_path(c['name']):
+            errors.append('invalid candidate identity '+cid)
+        if set(c['resource_ids']) != links.get(cid, set()):
+            errors.append('candidate/resource identity links disagree '+cid)
+        accepted = any(reg.resources.get(r, {}).get('relevance') == 'accepted'
+                       for r in c['resource_ids'])
+        if c['state'] != 'conflict' and (c['state'] == 'accepted') != accepted:
+            errors.append('candidate acceptance disagrees with resources '+cid)
+        for o in c['observations']:
+            try:
+                timestamp(o['observed_at'])
+                rel = o['receipt']
+                if rel not in receipts:
+                    receipts[rel] = read(reg.root/rel)
+                receipt = receipts[rel]
+                # The one historical connector receipt stores multiple pages.
+                pages = receipt.get('queries', [receipt])
+                if not any(p.get('query') == o['query'] and p.get('page') == o['page']
+                           and any(str(i.get('id') if isinstance(i, dict) else i[1]) == c['provider_id']
+                                   for i in p.get('items', [])) for p in pages):
+                    errors.append('candidate observation not in receipt '+cid)
+            except (OSError, ValueError, TypeError, KeyError, IndexError):
+                errors.append('invalid candidate observation receipt '+cid)
+        if 'review' in c:
+            rev = c['review']
+            evidence = [reg.evidence.get(e, {}) for e in rev['evidence_ids']]
+            if not all(e.get('access') == 'retrieved' and
+                       e.get('source_type') not in ('directory','repository-metadata','inherited-ledger')
+                       for e in evidence):
+                errors.append('review lacks retrieved primary evidence '+cid)
+            if c['state'] == 'accepted' and not set(rev['evidence_ids']) <= {
+                    e for r in c['resource_ids'] for e in reg.resources.get(r, {}).get('evidence_ids', [])}:
+                errors.append('accepted review evidence outside linked resources '+cid)
+    # Preparation records are independently strict; bind new review provenance
+    # to the captured bytes rather than asserting that a mutable URL is current.
+    if not errors:
+        from triage import load_public
+        try:
+            ledger = load_public(reg.root, cs)['items']
+            for cid, c in cs.items():
+                deferred = c.get('deferred')
+                if deferred and ledger.get(cid,{}).get('source',{}).get('sha256') != deferred['preparation_sha256']:
+                    errors.append('deferred review preparation mismatch '+cid)
+                review = c.get('review')
+                if review and review['preparation_sha256'] is not None:
+                    src = ledger.get(cid, {}).get('source', {})
+                    if (src.get('sha256') != review['preparation_sha256'] or
+                        not any(reg.evidence[e]['url'] == src.get('url') and
+                                reg.evidence[e]['blob_sha'] == src.get('blob_sha')
+                                for e in review['evidence_ids'])):
+                        errors.append('review preparation evidence mismatch '+cid)
+        except (OSError, ValueError, TypeError, KeyError) as e:
+            errors.append('invalid preparation ledger: '+str(e))
+    return errors
+
+
 def repo_id(path): return 'gh-'+hashlib.sha256(path.lower().encode()).hexdigest()[:20]
 def new_repo(path,provider_id=None):
     if not valid_path(path): raise ValueError('invalid GitHub path')
@@ -52,6 +156,11 @@ class Registry:
         self.root=Path(root); self.dir=self.root/'registry'
         self.taxonomy=read(self.dir/'taxonomy.json')
         self.vocabulary=read(self.dir/'capabilities.json')
+        self.policy=read(self.root/'schemas/metadata-policy.json')
+        self.field_endpoints={field:endpoint for endpoint,rule in self.policy['endpoints'].items()
+                              for field in rule['fields']}
+        if len(self.field_endpoints)!=sum(len(r['fields']) for r in self.policy['endpoints'].values()):
+            raise ValueError('duplicate metadata policy field')
         self.repos=self.load_dir('repositories');self.resources=self.load_dir('resources');self.evidence=self.load_dir('evidence')
     def load_dir(self,part):
         rows={}
@@ -122,7 +231,7 @@ class Registry:
             for field,ob in r['observations'].items():
                 try: timestamp(ob['observed_at'])
                 except (ValueError,TypeError):errors.append('bad observation date '+i)
-                if field not in FIELDS:errors.append('unknown observation field '+field)
+                if field not in self.field_endpoints:errors.append('unknown observation field '+field)
                 if ob['receipt'] not in self.evidence:errors.append('missing observation receipt '+i)
                 value=ob['value']
                 if field in {'stars','forks'} and (type(value) is not int or value<0):errors.append('invalid count '+i)
@@ -154,25 +263,25 @@ class Registry:
                     if a['verification']=='execution-verified' and not any(e.get('source_type')=='execution-report' and e.get('locator') for e in support):errors.append('assertion execution proof missing '+a['id'])
         for eid,e in self.evidence.items():
             if eid!='ev-'+digest({k:v for k,v in e.items() if k!='id'})[:24]:errors.append('evidence content hash mismatch '+eid)
-        return errors
+        return errors + candidate_errors(self)
     def metadata_quality(self, repos):
         # Deterministic report as of the most recent stored observation/attempt.
         # The interactive engine evaluates individual fields against wall time.
         dates=[timestamp(o['observed_at']) for r in repos for o in r['observations'].values()]+[timestamp(a['at']) for r in repos for a in r['attempts'].values()]
-        cutoff=max(dates,default=datetime(1970,1,1,tzinfo=timezone.utc));counts={k:{'fresh':0,'stale':0,'unknown':0} for k in FIELDS}
+        cutoff=max(dates,default=datetime(1970,1,1,tzinfo=timezone.utc));counts={k:{'fresh':0,'stale':0,'unknown':0} for k in self.field_endpoints}
         for r in repos:
-            for k in FIELDS:
-                o=r['observations'].get(k);ep='release' if k=='latest_release' else 'commit' if k.startswith('default_branch_') else 'repository';a=r['attempts'].get(ep)
+            for k in self.field_endpoints:
+                o=r['observations'].get(k);ep=self.field_endpoints[k];a=r['attempts'].get(ep)
                 if o is None:state='unknown'
                 else:
                     unconfirmed=a and a['state'] in ('ok','not-modified') and timestamp(a['at'])>=timestamp(o['observed_at']) and k not in a['fields']
-                    state='stale' if unconfirmed or (cutoff-timestamp(o['observed_at'])).total_seconds()>86400*(14 if ep=='release' else 7) else 'fresh'
+                    state='stale' if unconfirmed or (cutoff-timestamp(o['observed_at'])).total_seconds()>86400*self.policy['endpoints'][ep]['days'] else 'fresh'
                 counts[k][state]+=1
         return {'as_of':cutoff.isoformat().replace('+00:00','Z'),'fields':counts}
     def coverage(self):
         rows=list(self.resources.values());used={r['repository_id'] for r in rows if r['repository_id']};repos=[self.repos[i] for i in sorted(used)]
-        candpath=self.root/'discovery/candidates.json';cs=read(candpath) if candpath.exists() else {}
-        return {'resources':len(rows),'repositories':len(repos),'selected':sum(e['curated'] and not obs(self.repos.get(e['repository_id'],{}),'archived') for e in rows),'verification':dict(Counter(r['verification'] for r in rows)), 'metadata_known':{k:sum(k in r['observations'] for r in repos) for k in FIELDS},'metadata_quality':self.metadata_quality(repos),'zero_star_repositories':sum(obs(r,'stars')==0 for r in repos),'resolved_repositories':sum(r['provider_id'] is not None for r in repos),'compatibility_asserted_resources':sum(bool(r['assertions']) for r in rows),'assertions':sum(len(r['assertions']) for r in rows),'candidate_states':dict(Counter(c['state'] for c in cs.values())),'coverage_limit':'Bounded sources; unresolved and unseen resources may exist. No global absence or saturation claim.'}
+        cs=load_candidates(self.root)
+        return {'resources':len(rows),'repositories':len(repos),'selected':sum(e['curated'] and not obs(self.repos.get(e['repository_id'],{}),'archived') for e in rows),'verification':dict(Counter(r['verification'] for r in rows)), 'metadata_known':{k:sum(k in r['observations'] for r in repos) for k in self.field_endpoints},'metadata_quality':self.metadata_quality(repos),'zero_star_repositories':sum(obs(r,'stars')==0 for r in repos),'resolved_repositories':sum(r['provider_id'] is not None for r in repos),'compatibility_asserted_resources':sum(bool(r['assertions']) for r in rows),'assertions':sum(len(r['assertions']) for r in rows),'candidate_states':dict(Counter(c['state'] for c in cs.values())),'coverage_limit':'Bounded sources; unresolved and unseen resources may exist. No global absence or saturation claim.'}
     def snapshot(self):
         rows=[]
         for r in self.resources.values():
@@ -181,7 +290,7 @@ class Registry:
             e['metadata_evidence']=[self.evidence[x] for x in sorted({o['receipt'] for o in (repo or {}).get('observations',{}).values()})]
             if repo and obs(repo,'archived'):e['curated']=False
             rows.append(e)
-        rows.sort(key=lambda r:r['id']);obj={'schema_version':3,'query_engine_sha256':hashlib.sha256((self.root/'site/search.mjs').read_bytes()).hexdigest(),'taxonomy':self.taxonomy,'vocabulary':self.vocabulary,'records':rows,'repositories':sorted(self.repos.values(),key=lambda x:x['id']),'coverage':self.coverage()}
+        rows.sort(key=lambda r:r['id']);obj={'schema_version':3,'query_engine_sha256':hashlib.sha256((self.root/'site/search.mjs').read_bytes()).hexdigest(),'taxonomy':self.taxonomy,'vocabulary':self.vocabulary,'query_schema':read(self.root/'schemas/query.json'),'metadata_policy':self.policy,'records':rows,'repositories':sorted(self.repos.values(),key=lambda x:x['id']),'coverage':self.coverage()}
         return {'snapshot_id':digest(obj),**obj}
 
 

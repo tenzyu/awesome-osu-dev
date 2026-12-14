@@ -10,27 +10,16 @@ import sys
 from urllib.parse import urlsplit, urlunsplit
 from jsonschema import Draft202012Validator, FormatChecker
 from discovery_round import render_round
-from registry import Registry, obs, digest, dumps
+from registry import Registry, obs, digest, dumps, read as read_json, LEVEL
 import hashlib, os, tempfile, base64
 
 ROOT = Path(__file__).resolve().parents[1]
-LEVEL = {'discovered': 0, 'documented': 1, 'source-verified': 2, 'execution-verified': 3}
 RELATED = [
     ('cl8n/awesome-osu', 'https://github.com/cl8n/awesome-osu', 'Historical general-purpose list.'),
     ('CirclePeople/osu-list', 'https://github.com/CirclePeople/osu-list', 'Community projects and developer libraries.'),
     ('osu! Game Resources', 'https://resources.osucord.moe/', 'Community-facing tools and guides.'),
     ('Osuck Tools', 'https://tools.osuck.net/', 'General tool discovery directory.'),
     ('Awesome osu! tournaments', 'https://awesome-osu.subject.moe/', 'Tournament-specific resources.')]
-
-def read_json(path):
-    def unique_keys(pairs):
-        result = {}
-        for k, v in pairs:
-            if k in result:
-                raise ValueError(f'duplicate JSON key: {k}')
-            result[k] = v
-        return result
-    return json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=unique_keys)
 
 def canonical_url(url):
     p = urlsplit(url)
@@ -219,6 +208,7 @@ def projections(t, entries, root=ROOT):
     reg=Registry(root);snap=reg.snapshot();cov=snap['coverage']
     candidates=load_candidates(root)
     triage_counts=public_counts(candidates,load_public(root,candidates))
+    deferred_count=sum(c['state']=='unresolved' and 'deferred' in c for c in candidates.values())
     # One self-contained query snapshot; compatibility JSON is generated only, never edited.
     readme=markdown_readme(t,entries)
     md=markdown_catalog(t,entries)
@@ -228,7 +218,7 @@ def projections(t, entries, root=ROOT):
     extra += ['',f"Freshness evaluated at the stored snapshot cutoff `{quality['as_of']}` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.",'','| Field | Fresh | Stale | Unknown |','| --- | ---: | ---: | ---: |']
     extra += [f"| {k} | {v['fresh']} | {v['stale']} | {v['unknown']} |" for k,v in quality['fields'].items()]
     extra += ['', 'Candidate decision states: `'+json.dumps(cov['candidate_states'],sort_keys=True)+'`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.','']
-    extra += ['Pending candidate evidence preparation: '+json.dumps(triage_counts,sort_keys=True)+'. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).','']
+    extra += ['Pending candidate evidence preparation: '+json.dumps(triage_counts,sort_keys=True)+'. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).',f'Prepared candidates with recorded semantic review blockers: {deferred_count}.','']
     out={'README.md':readme,'docs/catalog.md':md,'docs/catalog-index.json':json.dumps({'schema_version':1,'taxonomy':t,'records':sorted(entries,key=lambda x:x['id'])},ensure_ascii=False,indent=2)+'\n','docs/coverage.md':coverage(t,entries,root)+'\n'.join(extra),'site/data.json':dumps(snap),'site/catalog.html':offline_html(root,snap)}
     assets={str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((root/'site').glob('*')) if p.is_file() and p.name not in {'data.json','manifest.json','catalog.html'}}
     assets.update({k:hashlib.sha256(v.encode()).hexdigest() for k,v in out.items()})

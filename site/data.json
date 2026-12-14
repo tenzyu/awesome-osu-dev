@@ -1,7 +1,7 @@
 {
-  "snapshot_id": "ee6580c467761254abc55b6773642a01558cbca2eea5053db4ee5a801f24b339",
+  "snapshot_id": "4b341b97efc3158ada965c0dbec586347443dd37e301049b9d3a64062cf0eab8",
   "schema_version": 3,
-  "query_engine_sha256": "6765847309324c484cfb56470717918356ee00eb3d77d65f595125f21332adc0",
+  "query_engine_sha256": "2c1bada8da9a40c946676b9abebd3b99037434f392ab12078ef7bf218e493fbf",
   "taxonomy": {
     "official": "Official Projects",
     "engines": "Game Engines and Alternative Clients",
@@ -333,6 +333,175 @@
         "譜面 変換"
       ]
     }
+  },
+  "query_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "text": {
+        "type": "string",
+        "maxLength": 8192
+      },
+      "capabilities": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "uniqueItems": true
+      },
+      "unknown_policy": {
+        "enum": [
+          "exclude",
+          "include",
+          "separate"
+        ]
+      },
+      "allow_partial": {
+        "type": "boolean"
+      },
+      "sort": {
+        "enum": [
+          "relevance",
+          "name",
+          "stars-desc",
+          "stars-asc",
+          "pushed-desc",
+          "pushed-asc",
+          "release-desc"
+        ]
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 500
+      },
+      "cursor": {
+        "type": "string"
+      },
+      "group_by": {
+        "enum": [
+          "resource",
+          "repository"
+        ]
+      },
+      "filters": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "category": {
+            "$ref": "#/$defs/list"
+          },
+          "language": {
+            "$ref": "#/$defs/list"
+          },
+          "rulesets": {
+            "$ref": "#/$defs/list"
+          },
+          "license": {
+            "$ref": "#/$defs/list"
+          },
+          "verification": {
+            "$ref": "#/$defs/list"
+          },
+          "relevance": {
+            "$ref": "#/$defs/list"
+          },
+          "curated": {
+            "type": "boolean"
+          },
+          "archived": {
+            "type": "boolean"
+          },
+          "stars_min": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "stars_max": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "pushed_after": {
+            "type": "string",
+            "format": "date"
+          },
+          "compatibility": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "target": {
+                "type": "string"
+              },
+              "facet": {
+                "type": "string"
+              },
+              "target_version": {
+                "type": "string"
+              },
+              "subject_version": {
+                "type": "string"
+              },
+              "rulesets": {
+                "$ref": "#/$defs/list"
+              },
+              "platforms": {
+                "$ref": "#/$defs/list"
+              }
+            }
+          },
+          "repository_license": {
+            "$ref": "#/$defs/list"
+          }
+        }
+      }
+    },
+    "$defs": {
+      "list": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "metadata_policy": {
+    "endpoints": {
+      "repository": {
+        "days": 7,
+        "fields": [
+          "stars",
+          "forks",
+          "created_at",
+          "pushed_at",
+          "archived",
+          "language",
+          "default_branch",
+          "detected_license"
+        ],
+        "priority_missing": [
+          "stars",
+          "archived",
+          "pushed_at"
+        ]
+      },
+      "release": {
+        "days": 14,
+        "fields": [
+          "latest_release"
+        ],
+        "priority_missing": []
+      },
+      "commit": {
+        "days": 7,
+        "fields": [
+          "default_branch_head",
+          "default_branch_commit_at"
+        ],
+        "priority_missing": []
+      }
+    },
+    "retry_days": 1
   },
   "records": [
     {
