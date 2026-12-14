@@ -6,7 +6,105 @@
   "path": "circleguard/circleparse",
   "aliases": [],
   "resolution": "resolved",
-  "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "fork_of": "gh-f023dab1933ca5e42f36",
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8ccee4b1c586a323965f01cd"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8ccee4b1c586a323965f01cd"
+    },
+    "created_at": {
+      "value": "2019-01-10T22:26:30Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8ccee4b1c586a323965f01cd"
+    },
+    "pushed_at": {
+      "value": "2021-01-27T02:58:05Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8ccee4b1c586a323965f01cd"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8ccee4b1c586a323965f01cd"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8ccee4b1c586a323965f01cd"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8ccee4b1c586a323965f01cd"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8ccee4b1c586a323965f01cd"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v6.4.1",
+        "published_at": "2020-12-23T15:59:12Z"
+      },
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2735da82fa94c2635e2b04d0"
+    },
+    "default_branch_head": {
+      "value": "1087c6c059c8115f438f4557a4c3f80c7e1984b2",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-03f9b2fa5ae497b9c79b8f0c"
+    },
+    "default_branch_commit_at": {
+      "value": "2021-01-27T02:58:02Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-03f9b2fa5ae497b9c79b8f0c"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/circleguard/circleparse",
+      "etag": "\"e118777793c93814f9267e82a10b6578bac17889a9d721b38451080a4f079bae\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/circleguard/circleparse/releases/latest",
+      "etag": "\"57e125ff467a6046682a79ca982988d2b97d3e44fb5577817f5e9add6fc60201\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/circleguard/circleparse/commits/master",
+      "etag": "\"cec35f3deefba552d67aeae379f4c0d8dbe456c0dba55a3b0bb13c4d6c6d3d79\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

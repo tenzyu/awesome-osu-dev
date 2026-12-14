@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dd842806f9351189f86cacca"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dd842806f9351189f86cacca"
+    },
+    "created_at": {
+      "value": "2026-08-26T14:40:06Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dd842806f9351189f86cacca"
+    },
+    "pushed_at": {
+      "value": "2026-08-26T14:40:49Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dd842806f9351189f86cacca"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dd842806f9351189f86cacca"
+    },
+    "language": {
+      "value": "Kotlin",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dd842806f9351189f86cacca"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dd842806f9351189f86cacca"
+    },
+    "default_branch_head": {
+      "value": "98ca8a33568cdd733c4d58836929b62895d016bc",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-f569cd5ff8a6f061b785ba9c"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-04-06T14:43:55Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-f569cd5ff8a6f061b785ba9c"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/NotJansel/osu-replay-parser-kotlin",
+      "etag": "\"d3b780b69d194388d2b050f9647a78bf3db6575459ea23d043c103208ba594e2\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/NotJansel/osu-replay-parser-kotlin/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/NotJansel/osu-replay-parser-kotlin/commits/master",
+      "etag": "\"2f05a6fbb2c5e920870129a3a6515810aca1416dc0bee5eff97b147524ed9bf7\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

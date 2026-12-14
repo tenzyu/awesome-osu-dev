@@ -57,6 +57,14 @@
       "value": "2026-12-08T16:36:00Z",
       "observed_at": "2026-12-13T17:00:30Z",
       "receipt": "ev-f76b8a5544454f3f70067b6a"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.2.0",
+        "published_at": "2026-12-08T17:20:40Z"
+      },
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-85288fc2190ea782c2b81e9e"
     }
   },
   "attempts": {
@@ -78,12 +86,14 @@
       ]
     },
     "release": {
-      "state": "transient-failure",
-      "at": "2026-12-13",
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
       "source": "https://api.github.com/repos/RiaLnN/SkinForge/releases/latest",
-      "etag": null,
-      "detail": "No retrievable latest release; not proof of no releases",
-      "fields": []
+      "etag": "\"6f3458cf3eec2ffa224503c0da1f3e0b12cad167feff7789bd9bb1c689aa9831\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
     },
     "commit": {
       "state": "ok",

@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-06e3d4d50d0fda6e8f7074d3"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-06e3d4d50d0fda6e8f7074d3"
+    },
+    "created_at": {
+      "value": "2026-09-21T06:13:18Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-06e3d4d50d0fda6e8f7074d3"
+    },
+    "pushed_at": {
+      "value": "2026-11-15T01:21:40Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-06e3d4d50d0fda6e8f7074d3"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-06e3d4d50d0fda6e8f7074d3"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-06e3d4d50d0fda6e8f7074d3"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-06e3d4d50d0fda6e8f7074d3"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-06e3d4d50d0fda6e8f7074d3"
+    },
+    "default_branch_head": {
+      "value": "f1078dc2c3ade589178050624f7618761028736f",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-e5e72c87298a5f6cd33fc86c"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-15T01:22:48Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-e5e72c87298a5f6cd33fc86c"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/FAJIFBEFJHA/osu-hitsound-editor",
+      "etag": "\"d642f5dec5796b2ec524ebb29ff38caae8265551099dc00b45bfae4be0be3c94\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/FAJIFBEFJHA/osu-hitsound-editor/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/FAJIFBEFJHA/osu-hitsound-editor/commits/main",
+      "etag": "\"974253b1150753caae6e4d985a8a52574dc48d65cd3c9ba0952147fc626cb1f1\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

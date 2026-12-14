@@ -6,7 +6,89 @@
   "path": "mangofnt/BeatmapExporter",
   "aliases": [],
   "resolution": "resolved",
-  "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "fork_of": "gh-41eb98c76e628afe9035",
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-597fb6121b9917195000fefc"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-597fb6121b9917195000fefc"
+    },
+    "created_at": {
+      "value": "2023-05-22T15:52:15Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-597fb6121b9917195000fefc"
+    },
+    "pushed_at": {
+      "value": "2023-03-26T20:28:01Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-597fb6121b9917195000fefc"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-597fb6121b9917195000fefc"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-597fb6121b9917195000fefc"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-597fb6121b9917195000fefc"
+    },
+    "default_branch_head": {
+      "value": "4d625f04de0661b6c405934e0fa324fd16d56aee",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-36f8fe823be10dc713908908"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-03-26T20:21:57Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-36f8fe823be10dc713908908"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/mangofnt/BeatmapExporter",
+      "etag": "\"54cbf77a8dd29b5a276fe2fb1e4d04a35c49d54ccdae0d6783e1ebb9deac09b1\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/mangofnt/BeatmapExporter/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/mangofnt/BeatmapExporter/commits/main",
+      "etag": "\"76b3a3cc78322c239337d4bbc57a4a7405bbca5a3b4e471c88e8d1665c3d0ab0\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

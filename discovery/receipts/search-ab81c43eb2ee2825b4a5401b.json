@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2017-06-23..2022-03-18",
+  "page": 1,
+  "observed_at": "2026-12-14T04:38:21Z",
+  "status": 200,
+  "total_count": 12239,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "KillaBoi/osu-rx",
+      "id": "275989248",
+      "description": "osu!standard relax hack",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Apollo-P/osu",
+      "id": "308635505",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Fr0stium/osu",
+      "id": "387019263",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cadyM/osu-stem-academy-2019",
+      "id": "201295924",
+      "description": "Source code for teaching Web Design summer camp in 2019.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "oulib-swc/osu-github-collaboration-2017-12-18",
+      "id": "114684413",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gryslik/osu_cse3521_spring2022",
+      "id": "439768185",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "coozieki/osu-ranked-lobbies",
+      "id": "435137253",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "iamapig120/osu",
+      "id": "240915285",
+      "description": "web rhythm game http://osugame.online/",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-hedaoos/webinar",
+      "id": "234182602",
+      "description": "Repo for webinar collaboration",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ariyaran/osu-rx",
+      "id": "426603036",
+      "description": " osu!standard relax hack ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jacobzipper/osuhack",
+      "id": "104603410",
+      "description": "Osu! hack that auto SS's your beatmaps",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cs261-f20/recitation-5",
+      "id": "306488855",
+      "description": "Analyzing the runtime complexity of dynamic array insertion",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zainkai/CS381",
+      "id": "95493718",
+      "description": "Haskell programming CS381 SUMMER 2017 OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cs261-f20/recitation-4",
+      "id": "304477016",
+      "description": "Broken linked list code for recitation exercise #4",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lapank/CS467-Tower-Defense",
+      "id": "449016842",
+      "description": "OSU Capstone Group Project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "xSkyyy/Asahi",
+      "id": "359420262",
+      "description": "avatar, bancho & /web/ server hybrid for osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "BenJilks/WebOsu",
+      "id": "127260736",
+      "description": "HTML5 Osu web client",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wkiri/cs161-website",
+      "id": "231273087",
+      "description": "Course website for CS 161 at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ryanwholey/employee-award-portal",
+      "id": "166885254",
+      "description": "Web application for OSU capstone",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "4773n0x/osu-Tool",
+      "id": "96684059",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "NafeeJ/osu-keep",
+      "id": "409749992",
+      "description": "Keep playing, Keep your profile data. (wip)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Scynthius/Pomodoro_Timer",
+      "id": "275206756",
+      "description": "OSU CS340 Team 1 Project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bonochof/osusowake-alchemical",
+      "id": "151044376",
+      "description": "Ideathon & Hackathon Project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Yentis/SnipeBot",
+      "id": "193157990",
+      "description": "osu! snipe bot for discord",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hoppingsg/osu",
+      "id": "98255460",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "senior-web-developer/OSU",
+      "id": "172442182",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jamer244/Osu",
+      "id": "245265827",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "xchu3000/osu",
+      "id": "351617182",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Osyrion/OSU",
+      "id": "343330730",
+      "description": "OSU projects",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Esenel19/Osu",
+      "id": "464231353",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Sinitor/OSU",
+      "id": "457072767",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ZapZapBoy/osu-hack",
+      "id": "352243216",
+      "description": "This is actually not a REAL osu!hack, this is DELETING your osu! folder.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "FanchPlantardBouley/OSU",
+      "id": "149284710",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cry8wolf9/osu",
+      "id": "228093702",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "CCCatherine/OSU",
+      "id": "220340212",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sambios/osu",
+      "id": "284034663",
+      "description": "OS utilities",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "aunkerrr/Osu",
+      "id": "418160720",
+      "description": "Intresting game about balls or circles.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jasongonzalez3333/OSU",
+      "id": "327450535",
+      "description": "Project-1",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tctruong94/OSU",
+      "id": "145401662",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "CongOSU/OSU",
+      "id": "121702798",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kagamikuro/osu",
+      "id": "120805510",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Rodddd/OSU",
+      "id": "161779457",
+      "description": "Game",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Kebaru/Osu",
+      "id": "431353100",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "soyoonC/osu",
+      "id": "445695610",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "remicartier/osu",
+      "id": "107145732",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "remiru/osu",
+      "id": "159285017",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mcduxkz/osu",
+      "id": "163617465",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "labheshpopli/osu",
+      "id": "295392757",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "truongh10/OSU",
+      "id": "436394021",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SharkyV21/osu",
+      "id": "137360554",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "henryhuangbc/osu",
+      "id": "405505596",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "alexhatal/osu",
+      "id": "334932685",
+      "description": "Občanské sdružení ÚRAZ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "KraftingStudio/osu",
+      "id": "133009309",
+      "description": "A simple osu! remake.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "avacciteleagiopvtltd/osu",
+      "id": "161761099",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lloopy123123543/OSU",
+      "id": "322660386",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Gazzirovka/osu",
+      "id": "247431825",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "K0rte/osu",
+      "id": "434596999",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cyntzie/osu",
+      "id": "102235521",
+      "description": "osua",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pixelrazor/osu",
+      "id": "159713609",
+      "description": "Go wrapper for osu! API",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "forestdesu/osu",
+      "id": "267825187",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sponceu87/osu",
+      "id": "232237609",
+      "description": "osu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "yoss1OwO/osu",
+      "id": "421601573",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "huberre/osu",
+      "id": "232947509",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuenon/osu",
+      "id": "370988202",
+      "description": "rank",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "grantmcdermott/osu",
+      "id": "107650143",
+      "description": "Presentation at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Layounou/osu",
+      "id": "131852794",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "moog2001/osu",
+      "id": "457771058",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kiserd/osu",
+      "id": "440270376",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Albadit/osu",
+      "id": "306334049",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "GameKawaii/osu",
+      "id": "132484833",
+      "description": "...",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nexacorp/osu",
+      "id": "195157897",
+      "description": "OSU (OpenSecurity Utils) repository.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MrTom6677/OSU",
+      "id": "138280317",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zt4123/OSU",
+      "id": "153725816",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Deletrius366/osu",
+      "id": "270391688",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "saud991/OSU",
+      "id": "225130501",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ohev23/osu",
+      "id": "190102309",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Unexposurex/OSU",
+      "id": "335657368",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "GoldenFredd1/osu",
+      "id": "421158464",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ultimatemen/osu",
+      "id": "465504251",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Davidozzooo/osu",
+      "id": "345960392",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "qgb1151521/osu",
+      "id": "186965332",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OsuriaTheWolf/Osu",
+      "id": "288183245",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Yuzuru1/osu",
+      "id": "380801101",
+      "description": "Yes",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zhengy2/osu",
+      "id": "107494678",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "khrystianc/OSU",
+      "id": "208172508",
+      "description": "School",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Illumase/osu",
+      "id": "147537024",
+      "description": "My Osu stuff",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "aalmberg/osu",
+      "id": "251540918",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cransford/OSU",
+      "id": "411532591",
+      "description": "Repository for OSU coursework",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "qq706432800/osu",
+      "id": "363663039",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kolekelley2/osu",
+      "id": "115852207",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "VisionistJavascript/osu",
+      "id": "265987810",
+      "description": "For APCS: A recreation of the rhythm game osu osu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SuzuneIzuchi/OSU",
+      "id": "140022351",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "iiiNTACT/osu",
+      "id": "169529095",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jarrygg/osu",
+      "id": "285546544",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "holzberj/osu",
+      "id": "232471317",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "avinod25/OSU",
+      "id": "293713277",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mister-f/OSU",
+      "id": "128615982",
+      "description": "Programming Assignments for OSU CS",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "royalkirin/osu",
+      "id": "247539310",
+      "description": "OSU email",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "darky01/osu",
+      "id": "222159573",
+      "description": "skin",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "trettier/osu",
+      "id": "362639004",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

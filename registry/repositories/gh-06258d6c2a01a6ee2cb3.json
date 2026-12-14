@@ -7,6 +7,98 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 13,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-7b8d15ad3a0498a8499b5b68"
+    },
+    "forks": {
+      "value": 7,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-7b8d15ad3a0498a8499b5b68"
+    },
+    "created_at": {
+      "value": "2017-06-04T12:49:24Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-7b8d15ad3a0498a8499b5b68"
+    },
+    "pushed_at": {
+      "value": "2023-04-02T22:29:37Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-7b8d15ad3a0498a8499b5b68"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-7b8d15ad3a0498a8499b5b68"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-7b8d15ad3a0498a8499b5b68"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-7b8d15ad3a0498a8499b5b68"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "first_release",
+        "published_at": "2017-06-04T16:59:44Z"
+      },
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-24d4ffc435ab77e287047201"
+    },
+    "default_branch_head": {
+      "value": "6339032513d4a9c9b571d4badcd5740e845342c0",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-637f22a380e254a40bc75f39"
+    },
+    "default_branch_commit_at": {
+      "value": "2017-06-04T18:59:40Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-637f22a380e254a40bc75f39"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Awlexus/python-osu-parser",
+      "etag": "\"ef3d088d9d19328a0e106ed339520a24fd306951fc8c221523101b67dff0acce\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Awlexus/python-osu-parser/releases/latest",
+      "etag": "\"f22b8b9e760def83c01b494a4c508b2bc98c10fdc7176a649736581a1b3dcc6a\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Awlexus/python-osu-parser/commits/master",
+      "etag": "\"8b923854bdcb33f2b0d258631a0bd7d3508242387d0b9baaebf82c6924278d2a\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

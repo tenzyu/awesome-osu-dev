@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0c5b81a27b9a375b0621113e"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0c5b81a27b9a375b0621113e"
+    },
+    "created_at": {
+      "value": "2026-04-18T20:54:01Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0c5b81a27b9a375b0621113e"
+    },
+    "pushed_at": {
+      "value": "2026-04-22T15:51:27Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0c5b81a27b9a375b0621113e"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0c5b81a27b9a375b0621113e"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0c5b81a27b9a375b0621113e"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0c5b81a27b9a375b0621113e"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0c5b81a27b9a375b0621113e"
+    },
+    "default_branch_head": {
+      "value": "ab3fbc892b27d2fb21c3dcee5fed900adfc5ecc9",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-ce74b9860b77740e49380dc2"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-04-22T15:51:27Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-ce74b9860b77740e49380dc2"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Error44s/osukit",
+      "etag": "\"a2c858c822f9d9193d684b1822c3967d7605d56ae1f0a6f08c7debfd89728d53\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Error44s/osukit/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Error44s/osukit/commits/main",
+      "etag": "\"e722e02506e89a117c007cfdc5a7bb67503e3b15526a505c26971bae98444365\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

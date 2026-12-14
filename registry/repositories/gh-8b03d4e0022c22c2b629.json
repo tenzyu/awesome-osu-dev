@@ -6,7 +6,95 @@
   "path": "Azuuryy/Modosu",
   "aliases": [],
   "resolution": "resolved",
-  "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "fork_of": "gh-d380292d9bebd64a5f8e",
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-db91f5d393ecb8652c373d7a"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-db91f5d393ecb8652c373d7a"
+    },
+    "created_at": {
+      "value": "2026-10-14T07:17:42Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-db91f5d393ecb8652c373d7a"
+    },
+    "pushed_at": {
+      "value": "2026-10-15T07:44:32Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-db91f5d393ecb8652c373d7a"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-db91f5d393ecb8652c373d7a"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-db91f5d393ecb8652c373d7a"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-db91f5d393ecb8652c373d7a"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-db91f5d393ecb8652c373d7a"
+    },
+    "default_branch_head": {
+      "value": "5224a4d2dddfecd2a5bcc73e8828e3cb4c829fbe",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-5670bc34eb1931e0a8b3f338"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-14T09:15:10Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-5670bc34eb1931e0a8b3f338"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Azuuryy/Modosu",
+      "etag": "\"a2254fd87ff902c3dff0300554741047bb9008d7327e178ddffd3a6fa2d7091f\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Azuuryy/Modosu/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Azuuryy/Modosu/commits/master",
+      "etag": "\"aeff28361f49ccd33488f595101a830b6838d87300116b4cacc748c6d0ac2d75\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:true created:2022-03-19..2026-12-12",
+  "page": 6,
+  "observed_at": "2026-12-14T04:38:21Z",
+  "status": 200,
+  "total_count": 674,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "Moxie-Archive/Personalize-PsychEngine",
+      "id": "608429503",
+      "description": "Stupid Custom Rewrite Psych Engine",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "JacksonChen666/osu-lazer-room-bot",
+      "id": "560147813",
+      "description": "Automatic public room bot for your osu lazer",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "vuvuvu/bingbingbongo",
+      "id": "648395824",
+      "description": "https://eikamikiku.github.io/bongocat-fighter/",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "SoraSushi776/MTPIDM001-Introduction",
+      "id": "1154191552",
+      "description": "Introduction Level of DLMTP",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "blahai/dots-hyprland",
+      "id": "767679719",
+      "description": "Modern, accessible desktop configuration. ",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Danmyrer/GrooveGlide",
+      "id": "604114394",
+      "description": "\"Groove Glide\" ist ein Rhythmus-Spiel, bei dem du eine Plattform bewegst, um fallende Noten im Takt der Musik zu treffen.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OpenBeavs/Microsoft-SSO-Test-App",
+      "id": "1089836545",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jasonsbrar/osu-4k-mistake-watcher",
+      "id": "1014014083",
+      "description": "A python app to identify tapping mistakes with 4k in osu! standard",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Powerlearnproject/se-day1-assignment-osumahezra",
+      "id": "938137670",
+      "description": "software-engineering-august-2024-cohort-se_day1_assignment-SE_Day1 created by GitHub Classroom",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "alejandro-pineda05/complicaus",
+      "id": "1025198779",
+      "description": "Repositorio con las soluciones de los CompliCAUS, competición creada por miembros del CAUS",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "AzlanCoding/tappu-tappu",
+      "id": "1011677387",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Hongda-OSU/DocoGPT",
+      "id": "794381618",
+      "description": "Simple document analysis, summarization, and Q&A using Retrieval-Augmented Generation with LLMs.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "catlinux-utils/catlinux-hyprland-config-old",
+      "id": "812257468",
+      "description": "Modern, feature-rich and accessible desktop configuration. ",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "AJ-Protzel/Winter-2026-CS557-Computer-Graphics-Shaders",
+      "id": "1135908391",
+      "description": "Graduate coursework (OSU CS 557) — GLSL vertex and fragment shaders: lighting, noise, and procedural texturing.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Alpha-Dolphin/WordClouds",
+      "id": "508935884",
+      "description": "3 word cloud generators using only Java util components, only OSU util components, and both.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-450-nilsstreedain/project3",
+      "id": "876436175",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-492-nilsstreedain/assignment2",
+      "id": "920281707",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "AJ-Protzel/Spring-2026-CS561-Software-Engineering-Methods",
+      "id": "1209971150",
+      "description": "Graduate coursework (OSU CS 561) — team Git workflows, issue-driven development, Playwright testing, and formal code inspection.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Foxden-Game-Studio/hit-the-beat-v2.0",
+      "id": "1204154820",
+      "description": "Hit the Beat, a rhythm game to learn how to play drums",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuTitanic/titanic-pp-rs",
+      "id": "723883289",
+      "description": "osu! difficulty and pp calculation, specifically for relax & autopilot",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "lgc2333/lyrics-maker",
+      "id": "1248403409",
+      "description": "Just an AI slop.",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "devosu/event-feed",
+      "id": "854855993",
+      "description": "A platform for Ohio State students to keep up with the various happenings around campus.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "hotfur/DeepBench",
+      "id": "655847100",
+      "description": "Benchmarking Deep Learning operations on different hardware",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "AJ-Protzel/Spring-2025-CS565-Human-Computer-Interaction",
+      "id": "958149204",
+      "description": "Graduate coursework (OSU CS 565) — user research, journey mapping, heuristic evaluation, paper prototyping, and usability testing.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "cynkhme/end-4-dots-hyprland-nix",
+      "id": "1054901165",
+      "description": "Rice built for usability",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "CS-492-nilsstreedain/assignment3",
+      "id": "923306993",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "goldic342/dots-hyprland",
+      "id": "1014421769",
+      "description": "Rice built for usability",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "chushi0/rmc",
+      "id": "792680770",
+      "description": "A music game",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-325-nilsstreedain/HW2",
+      "id": "480958055",
+      "description": "Homework 2",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Powerlearnproject/se-assignment-day-2-git-and-github-osumahezra",
+      "id": "939518559",
+      "description": "software-engineering-august-2024-cohort-se-assignment-day-2-git-and-github-se-day-2-git-and-github created by GitHub Classroom",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "0xybo/dots-hyprland",
+      "id": "1269333542",
+      "description": "Usability-first dotfiles | personal config",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "partcleda/OpenTimer",
+      "id": "937407715",
+      "description": "A High-performance Timing Analysis Tool for VLSI Systems",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "spaceofnova/dots-hyprland-windowrule-fix",
+      "id": "953819865",
+      "description": "This is a fix to the deprecation of windowrulev1 in hyprland.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Emiya173/dots-hyprland",
+      "id": "1165296581",
+      "description": "Usability-first dotfiles",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "yoyooije/dots-hyprland",
+      "id": "1304763547",
+      "description": "Usability-first dotfiles",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "kepalakubik/dots-hyprland",
+      "id": "1223817629",
+      "description": "Usability-first dotfiles (forked for my personal needs)",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Qazcto7/dots-hyprland",
+      "id": "1402221952",
+      "description": "Usability-first dotfiles",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Markism-JA/dots-hyprland",
+      "id": "1108349991",
+      "description": "uhh questioning the meaning of dotfiles",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "nekrotikat/dots-hyprland",
+      "id": "1026455761",
+      "description": "Rice built for usability",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "CS-290-nilsstreedain/assignment-1",
+      "id": "576527062",
+      "description": "Assignment 1",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "MayaChen350/kotlin-bindables",
+      "id": "1133262751",
+      "description": "[THIRD-PARTY ARCHIVE] Bindables library for kotlin",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-bsli/learn-c",
+      "id": "700556477",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/lil_boat",
+      "id": "883984909",
+      "description": "Lil Boat CAD",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-pulse-legacy/.github",
+      "id": "583086921",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/depth_converter",
+      "id": "788714156",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/Comm_Capstone",
+      "id": "887405048",
+      "description": "Base C Class for IVC capstone",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "AJ-Protzel/Spring-2025-CS540-Database-Management-Systems",
+      "id": "958149866",
+      "description": "Graduate coursework (OSU CS 540) — relational algebra, a C++ binary storage manager, hash indexing, query optimization, and concurrency control.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_rviz",
+      "id": "538206606",
+      "description": "ROS2 RVIZ Plugin for the Riptide Vehicle control stack",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "YFHD-osu/ESP32-WOW",
+      "id": "565890096",
+      "description": "Wake On Wan with ESP32 web server",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-bsli/bsli.space",
+      "id": "836972795",
+      "description": "Website for the Buckeye Space Launch Initiative",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-Sustainability-Office/SolarTrailerCamera",
+      "id": "487064079",
+      "description": "python script we're using to automatically upload photos from our solar trailer to our box account",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-irai/frontend-legacy",
+      "id": "983029287",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-457-nilsstreedain/project2",
+      "id": "924386344",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "saiqulhaq/cloudfront-nginx-proxy",
+      "id": "678217118",
+      "description": "A lightweight kubernetes deployable nginx-based caching reverse proxy",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "AJ-Protzel/Winter-2025-CS512-Data-Science-Tools-Programming",
+      "id": "1347993778",
+      "description": "Graduate coursework (OSU CS 512) — data science tooling: pandas, SQL/SQLite, PySpark, and an end-to-end data-wrangling project.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "allanlaal/BeatManipulator",
+      "id": "821006721",
+      "description": "beat swapping powered by AI",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "manogna7/final-project-team-3",
+      "id": "811083585",
+      "description": "final-project-team-50 created by GitHub Classroom",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "CS-450-nilsstreedain/project4",
+      "id": "882846987",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-450-nilsstreedain/final",
+      "id": "899861076",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-Norge/ont-web-2025",
+      "id": "1093186511",
+      "description": "The website of the Norwegian tournament series o!NT in the rhythm game osu!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Holdi601/3DHeat-Extractors",
+      "id": "1400151834",
+      "description": "Moved: each tool now has its own repository - 3DHeat-GameFiles, -GameCapture, -UnrealExporter, -CS2, -Watcher",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-450-nilsstreedain/project6",
+      "id": "895396995",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-bsli/legacy-flight-computer",
+      "id": "624690420",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ALiu-OSU/Color-Of-Life",
+      "id": "1101482349",
+      "description": "Download for a game project made for VR.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/behaviortree_vscode_extension",
+      "id": "847110639",
+      "description": "A VSCode extension which provides graphical support for editing and (hopefully) debugging XML for the BehaviorTree.CPP library.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_controller_simulink",
+      "id": "611960033",
+      "description": "Repository containing Simulink files for the new controller",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/downwards_facing_camera",
+      "id": "751669923",
+      "description": "It's finally happening",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/riptide_kill_switch",
+      "id": "489122167",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-tournament-rating/otr-scripts",
+      "id": "1002477089",
+      "description": "Internal scripts used by the otr platform",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/vectornav",
+      "id": "645474453",
+      "description": "ROS Interface for the VectorNav IMU/GPS",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-uwrt/LCCV",
+      "id": "751670290",
+      "description": "LibCamera wrapper library for OpenCV",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-uwrt/riptide_fw_bridge",
+      "id": "749484815",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "scorpio-robot/far_planner",
+      "id": "1123716792",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "johnpc/airbnb-pricing-cli",
+      "id": "1128564543",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-457-nilsstreedain/project5",
+      "id": "934515139",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "yan-930521/Proj.Nova",
+      "id": "1012951632",
+      "description": "Persona-Driven Memory Evolution in Adaptive Task-Processing AI Agents",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-450-jackhart/Project-3",
+      "id": "708234687",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-450-nilsstreedain/project5",
+      "id": "888327634",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "popcat19/PopCat19",
+      "id": "995610393",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/simple_ros2_spinnaker_driver",
+      "id": "697987793",
+      "description": "A simple ROS2 driver for FLIR cameras using the Spinnaker SDK",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "crzzx1/MMMU",
+      "id": "1058792777",
+      "description": "Reference copy of MMMU-Benchmark/MMMU for multimodal model evaluation.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "schneidergithub/MMMU",
+      "id": "1195807138",
+      "description": "This repo contains evaluation code for the paper \"MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI\"",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Atsu-osu/bancho-web",
+      "id": "536837571",
+      "description": "Modified guweb",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-uwrt/riptide_yolo",
+      "id": "541261751",
+      "description": "YOLOv5 + ROS2 object detection package",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "CS-290-nilsstreedain/assignment-2",
+      "id": "576527805",
+      "description": "Assignment 2",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "IdahoLabUnsupported/Wetlands_Geoprocessor",
+      "id": "811430945",
+      "description": "This model evaluates water purification results and estimates cost to install a surface flow constructed wetlands.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-480-nilsstreedain/assignment-final",
+      "id": "994434611",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-CAR-MSL/quarto-academic-site-template",
+      "id": "1156629705",
+      "description": "Minimal Quarto template for personal academic websites",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-290-nilsstreedain/assignment-4",
+      "id": "576528410",
+      "description": "Assignment 4",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-wams/Networks-for-WordPress",
+      "id": "600227938",
+      "description": "Networks for WordPress plugin - manage multiple Networks from one WordPress installation",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "kolocuz/FNF-PlusPlusEngine",
+      "id": "1317142520",
+      "description": "Engine based on Psych 1.0.4 with greater compatibility, more improved features, and availability for Mobile",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "l16by/awesome-pub-forka",
+      "id": "678902409",
+      "description": "A topic-centric list of high-quality open datasets in public domains. By everyone, for everyone!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "hers-lab-osu-cascades/BatHub_Trend",
+      "id": "1225035106",
+      "description": "Trend Analysis for the Northwest Bat Hub",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "CS-450-nilsstreedain/project2",
+      "id": "872265435",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-290-nilsstreedain/assignment-5",
+      "id": "576529303",
+      "description": "Assignment 5",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "CS-290-nilsstreedain/assignment-3",
+      "id": "576528137",
+      "description": "Assignment 3",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "gsisinna/cs-video-courses",
+      "id": "497865800",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Almia23/cs-video-courses",
+      "id": "543459460",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "virajsabhaya23/cs-video-courses",
+      "id": "544350232",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "aycaaksoy/cs-video-courses",
+      "id": "515937873",
+      "description": "List of Computer Science courses with video lectures.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    }
+  ],
+  "error": null
+}

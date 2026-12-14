@@ -7,6 +7,82 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aa09b1b29405a50411f8ed0c"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aa09b1b29405a50411f8ed0c"
+    },
+    "created_at": {
+      "value": "2024-12-27T12:33:18Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aa09b1b29405a50411f8ed0c"
+    },
+    "pushed_at": {
+      "value": "2021-04-01T00:54:03Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aa09b1b29405a50411f8ed0c"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aa09b1b29405a50411f8ed0c"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aa09b1b29405a50411f8ed0c"
+    },
+    "default_branch_head": {
+      "value": "861e638cf92318abc1a6b8101ba200cee5545874",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0c790f5f7de3477faaa09040"
+    },
+    "default_branch_commit_at": {
+      "value": "2021-04-01T00:54:03Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0c790f5f7de3477faaa09040"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/marklove5102/Osu-Replay-Parser",
+      "etag": "\"6dd9271129dd5783f991a16858c6b21e86207d8667d1dfc221dfb9d81887d076\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/marklove5102/Osu-Replay-Parser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/marklove5102/Osu-Replay-Parser/commits/master",
+      "etag": "\"0ff8f050d77035ad844f6935015f42e5f86884ee6dc0331f8909399ce233e23b\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

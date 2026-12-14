@@ -7,6 +7,98 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-183cf32f1c11cdfce8dd5e32"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-183cf32f1c11cdfce8dd5e32"
+    },
+    "created_at": {
+      "value": "2026-02-24T12:04:42Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-183cf32f1c11cdfce8dd5e32"
+    },
+    "pushed_at": {
+      "value": "2026-03-03T14:32:25Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-183cf32f1c11cdfce8dd5e32"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-183cf32f1c11cdfce8dd5e32"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-183cf32f1c11cdfce8dd5e32"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-183cf32f1c11cdfce8dd5e32"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.0",
+        "published_at": "2026-03-02T16:12:01Z"
+      },
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d5c799ba67b8cf4c60de0be4"
+    },
+    "default_branch_head": {
+      "value": "31c9ce9bec15fe99fdaa04c8f50f0a0994bd31dc",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-00d236fbbd6465bd84a15f83"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-03-02T16:20:43Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-00d236fbbd6465bd84a15f83"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/ParleStargazer/osu-replay-parser",
+      "etag": "\"4ea315e2650ad7863fe4cad2127fcbd62b0ace570b08f8380b0206eaf528ac0f\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/ParleStargazer/osu-replay-parser/releases/latest",
+      "etag": "\"9876113c12d6f6e605f749862a6df8be1a573867c207bb0f9fca29b1bd01363e\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/ParleStargazer/osu-replay-parser/commits/main",
+      "etag": "\"2ce7e5659bf95257bea78107bec7c27fb133164e3b4ace9cb8ab64bcaf574e67\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

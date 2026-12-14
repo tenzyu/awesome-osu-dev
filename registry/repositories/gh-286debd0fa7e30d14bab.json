@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-1a125597521380cd574f7677"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-1a125597521380cd574f7677"
+    },
+    "created_at": {
+      "value": "2018-07-19T21:28:48Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-1a125597521380cd574f7677"
+    },
+    "pushed_at": {
+      "value": "2018-07-20T15:37:28Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-1a125597521380cd574f7677"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-1a125597521380cd574f7677"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-1a125597521380cd574f7677"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-1a125597521380cd574f7677"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-1a125597521380cd574f7677"
+    },
+    "default_branch_head": {
+      "value": "1e7d8ba8929eb6991cf0b29710a90b9f67af9411",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-10c6736596b06c1c8709413c"
+    },
+    "default_branch_commit_at": {
+      "value": "2018-07-20T15:31:15Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-10c6736596b06c1c8709413c"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/osufx/osu-webed",
+      "etag": "\"3ae5fb547eb7fbbf785d4be6e2e57c1d140305aaa297a386dd782e2152e182f6\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/osufx/osu-webed/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/osufx/osu-webed/commits/master",
+      "etag": "\"7504f0eb5356f0539ad189e1de1528c6f0d8784b7ad6f0670771f4b80f8b2b31\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

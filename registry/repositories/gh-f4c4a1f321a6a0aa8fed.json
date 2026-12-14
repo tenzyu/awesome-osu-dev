@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 4,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-457fc40800f45ac7a024d657"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-457fc40800f45ac7a024d657"
+    },
+    "created_at": {
+      "value": "2020-01-12T04:48:57Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-457fc40800f45ac7a024d657"
+    },
+    "pushed_at": {
+      "value": "2023-09-10T15:47:32Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-457fc40800f45ac7a024d657"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-457fc40800f45ac7a024d657"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-457fc40800f45ac7a024d657"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-457fc40800f45ac7a024d657"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-457fc40800f45ac7a024d657"
+    },
+    "default_branch_head": {
+      "value": "9827a5d25345e8726016cdce285d23d0922eefe8",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-384dc407c5f856c408742ce9"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-09-10T15:46:46Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-384dc407c5f856c408742ce9"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/minhducsun2002/node-osr-parser",
+      "etag": "\"dbaa22d96b59cf60d60a02543c6dc289a651913a75a7cc8aa0a211b896f42d3b\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/minhducsun2002/node-osr-parser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/minhducsun2002/node-osr-parser/commits/master",
+      "etag": "\"2c5eaec4c34c3fa10a9e7de3478bafcb2433f198767ab238e8e858078cb9dfdd\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

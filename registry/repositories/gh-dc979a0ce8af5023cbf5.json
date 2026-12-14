@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8910ac0014c6fc7e9c762cba"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8910ac0014c6fc7e9c762cba"
+    },
+    "created_at": {
+      "value": "2023-03-13T02:20:47Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8910ac0014c6fc7e9c762cba"
+    },
+    "pushed_at": {
+      "value": "2023-03-13T04:03:26Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8910ac0014c6fc7e9c762cba"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8910ac0014c6fc7e9c762cba"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8910ac0014c6fc7e9c762cba"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8910ac0014c6fc7e9c762cba"
+    },
+    "default_branch_head": {
+      "value": "2dd3486c3cf00e482ce10460ea06daced2f74bfa",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-fbae8bd1d2f09a6ea71ffee0"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-03-13T04:03:24Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-fbae8bd1d2f09a6ea71ffee0"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/clarks03/replay-parser-testing",
+      "etag": "\"bd07499223fd493ab33cdabe9c10f95585f68ec182c41ee3ead3007d4d387710\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/clarks03/replay-parser-testing/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/clarks03/replay-parser-testing/commits/main",
+      "etag": "\"d7724022220b1eb4a854d92fad03879ddbaaa7b77fb495d050ffcbe2d1c85f91\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

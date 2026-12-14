@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 9,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0738f6a8b7d8e32a7f00dfe4"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0738f6a8b7d8e32a7f00dfe4"
+    },
+    "created_at": {
+      "value": "2026-08-31T15:45:47Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0738f6a8b7d8e32a7f00dfe4"
+    },
+    "pushed_at": {
+      "value": "2026-12-12T00:26:36Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0738f6a8b7d8e32a7f00dfe4"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0738f6a8b7d8e32a7f00dfe4"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0738f6a8b7d8e32a7f00dfe4"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0738f6a8b7d8e32a7f00dfe4"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0738f6a8b7d8e32a7f00dfe4"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.5.0",
+        "published_at": "2026-12-12T00:29:53Z"
+      },
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d9d7e62f9c708e2e267ee63a"
+    },
+    "default_branch_head": {
+      "value": "fa343a2a269933cd3f7482963317fefaf0758191",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-e9eb1cc96e57505988d57da6"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-12T00:26:15Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-e9eb1cc96e57505988d57da6"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/frankhjwx/FruitsAtelier",
+      "etag": "\"ecc673171fb0a50f8fa22084d8fc10e12ef68c8da3c53d4aed0671399da5d497\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/frankhjwx/FruitsAtelier/releases/latest",
+      "etag": "\"ea6f9c450dbb4c40c21aed9b6accb0968b4bb94176329821566abf851cb7ea51\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/frankhjwx/FruitsAtelier/commits/main",
+      "etag": "\"42b05731c386e2db3bbe8c89d423af6bc671befd88020a5f6de9dd7a61865f91\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }
