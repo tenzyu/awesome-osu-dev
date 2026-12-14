@@ -1,0 +1,79 @@
+{
+  "id": "gh-resource-434644049",
+  "name": "osu-data-query (Avimitin)",
+  "url": "https://github.com/Avimitin/osu-data-query",
+  "category": "sdk",
+  "kind": "library",
+  "description": "Rust BeatmapQuery builder constructing legacy get_beatmaps requests by set ID, beatmap ID or mode and parsing osu! beatmapset links.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "source-verified",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Only the beatmap query component inspected; no complete API coverage or live compatibility. Static source inspection only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-434644049-assertion-1",
+      "capability": "api.client",
+      "scope": {
+        "target": "api",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "98737dc48412f06c8c26d392f1a1bfeaca613764",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "legacy get_beatmaps query"
+        ]
+      },
+      "outcome": "partial",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-557791d70c3d857d71dad011"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Only the beatmap query component inspected; no complete API coverage or live compatibility.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-8a62665d2589969e0ac7",
+  "evidence_ids": [
+    "ev-55737d317d4406b88c31114a",
+    "ev-557791d70c3d857d71dad011"
+  ],
+  "relevance": "accepted"
+}

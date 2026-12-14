@@ -1,0 +1,17 @@
+{
+  "id": "ev-496c24dbe1d8b768eaf442e1",
+  "url": "https://github.com/Sheppsu/osu.py/blob/6589e998fd859bd16cca60d970430ea588ca6629/setup.py",
+  "claim": "Pinned packaging manifest declares osu.py and repository Sheppsu/osu.py; version is dynamic (not executed).",
+  "level": "documented",
+  "blob_sha": "f0e8ec998da1788d413971e63fe2fbd6892a443b",
+  "locator": "static packaging name and repository metadata",
+  "checked_at": "2026-12-14",
+  "source_type": "primary-document",
+  "access": "retrieved",
+  "identity": {
+    "kind": "pypi-manifest",
+    "name": "osu.py",
+    "version": null,
+    "repository": "Sheppsu/osu.py"
+  }
+}

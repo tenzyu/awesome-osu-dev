@@ -4,14 +4,14 @@ Research snapshot: **2026-12-14**. This is a bounded discovery pass, not a censu
 
 | Metric | Count |
 | --- | ---: |
-| Catalog records | 358 |
+| Catalog records | 378 |
 | Selected for README | 178 |
-| Catalog only | 180 |
-| Distinct repository names (including leads) | 295 |
+| Catalog only | 200 |
+| Distinct repository names (including leads) | 319 |
 | Component records | 13 |
-| Records with repository metadata | 308 |
+| Records with repository metadata | 332 |
 | Records with directory-origin evidence | 109 |
-| Records without an attached seed ID (not proof of global novelty) | 289 |
+| Records without an attached seed ID (not proof of global novelty) | 309 |
 | Original seed evidence records retained | 92 |
 | Seed IDs linked to catalog records | 73 |
 | Seed IDs retained as contextual evidence only | 19 |
@@ -21,8 +21,8 @@ Research snapshot: **2026-12-14**. This is a bounded discovery pass, not a censu
 | Level | Count |
 | --- | ---: |
 | discovered | 62 |
-| documented | 286 |
-| source-verified | 10 |
+| documented | 297 |
+| source-verified | 19 |
 | execution-verified | 0 |
 
 ## Category coverage
@@ -31,28 +31,28 @@ Research snapshot: **2026-12-14**. This is a bounded discovery pass, not a censu
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Official Projects | 8 | 7 | 0 | 8 | 0 | 0 |
 | Game Engines and Alternative Clients | 6 | 4 | 0 | 6 | 0 | 0 |
-| Custom Rulesets | 13 | 7 | 1 | 12 | 0 | 0 |
-| Parsers and Serialization | 30 | 12 | 3 | 23 | 4 | 0 |
+| Custom Rulesets | 18 | 7 | 1 | 17 | 0 | 0 |
+| Parsers and Serialization | 35 | 12 | 3 | 23 | 9 | 0 |
 | Difficulty and Performance | 25 | 14 | 5 | 20 | 0 | 0 |
-| Replay Analysis and Simulation | 30 | 13 | 1 | 27 | 2 | 0 |
-| Pattern Recognition and Retrieval | 12 | 8 | 3 | 9 | 0 | 0 |
+| Replay Analysis and Simulation | 31 | 13 | 1 | 27 | 3 | 0 |
+| Pattern Recognition and Retrieval | 14 | 8 | 3 | 10 | 1 | 0 |
 | Machine Learning and Foundation Models | 9 | 5 | 3 | 5 | 1 | 0 |
 | Generative Modeling | 7 | 6 | 0 | 7 | 0 | 0 |
 | Player Modeling and Coaching | 12 | 7 | 2 | 10 | 0 | 0 |
 | Practice Tools | 10 | 4 | 3 | 7 | 0 | 0 |
 | Motor Learning and Experimental Methods | 3 | 3 | 0 | 3 | 0 | 0 |
-| Mapping and Editing | 31 | 12 | 2 | 28 | 1 | 0 |
+| Mapping and Editing | 32 | 12 | 2 | 29 | 1 | 0 |
 | Timing and Audio | 8 | 3 | 2 | 6 | 0 | 0 |
 | Skinning and Rendering | 13 | 5 | 1 | 12 | 0 | 0 |
 | Input Devices and Drivers | 12 | 2 | 9 | 3 | 0 | 0 |
 | Latency and Performance | 8 | 7 | 0 | 7 | 1 | 0 |
 | Testing and Verification | 8 | 6 | 0 | 7 | 1 | 0 |
-| Storage and Library Management | 27 | 10 | 3 | 24 | 0 | 0 |
-| Datasets and Research Artifacts | 6 | 2 | 0 | 6 | 0 | 0 |
+| Storage and Library Management | 28 | 10 | 3 | 25 | 0 | 0 |
+| Datasets and Research Artifacts | 7 | 2 | 0 | 7 | 0 | 0 |
 | Networking and Multiplayer | 7 | 5 | 0 | 7 | 0 | 0 |
 | Tournament Tools | 17 | 6 | 9 | 8 | 0 | 0 |
 | Streaming and Video Production | 20 | 10 | 6 | 14 | 0 | 0 |
-| Developer Libraries and SDKs | 22 | 14 | 3 | 19 | 0 | 0 |
+| Developer Libraries and SDKs | 26 | 14 | 3 | 21 | 2 | 0 |
 | Papers and Research | 14 | 6 | 6 | 8 | 0 | 0 |
 
 ## Retained record origin coverage by category
@@ -63,28 +63,28 @@ These counts measure the incremental contents of this index relative to the atta
 | --- | ---: | ---: | ---: | ---: |
 | Official Projects | 3 | 5 | 6 | 5 |
 | Game Engines and Alternative Clients | 3 | 3 | 1 | 3 |
-| Custom Rulesets | 0 | 13 | 0 | 12 |
-| Parsers and Serialization | 1 | 29 | 5 | 26 |
+| Custom Rulesets | 0 | 18 | 0 | 17 |
+| Parsers and Serialization | 1 | 34 | 5 | 31 |
 | Difficulty and Performance | 1 | 24 | 11 | 19 |
-| Replay Analysis and Simulation | 4 | 26 | 8 | 25 |
-| Pattern Recognition and Retrieval | 6 | 6 | 6 | 4 |
+| Replay Analysis and Simulation | 4 | 27 | 8 | 26 |
+| Pattern Recognition and Retrieval | 6 | 8 | 6 | 6 |
 | Machine Learning and Foundation Models | 3 | 6 | 0 | 3 |
 | Generative Modeling | 2 | 5 | 1 | 5 |
 | Player Modeling and Coaching | 8 | 4 | 1 | 2 |
 | Practice Tools | 2 | 8 | 4 | 5 |
 | Motor Learning and Experimental Methods | 3 | 0 | 0 | 0 |
-| Mapping and Editing | 3 | 28 | 8 | 26 |
+| Mapping and Editing | 3 | 29 | 8 | 27 |
 | Timing and Audio | 4 | 4 | 1 | 4 |
 | Skinning and Rendering | 0 | 13 | 5 | 12 |
 | Input Devices and Drivers | 1 | 11 | 1 | 3 |
 | Latency and Performance | 7 | 1 | 2 | 1 |
 | Testing and Verification | 6 | 2 | 4 | 2 |
-| Storage and Library Management | 3 | 24 | 4 | 23 |
-| Datasets and Research Artifacts | 1 | 5 | 0 | 5 |
+| Storage and Library Management | 3 | 25 | 4 | 24 |
+| Datasets and Research Artifacts | 1 | 6 | 0 | 6 |
 | Networking and Multiplayer | 0 | 7 | 4 | 7 |
 | Tournament Tools | 2 | 15 | 11 | 8 |
 | Streaming and Video Production | 0 | 20 | 10 | 14 |
-| Developer Libraries and SDKs | 0 | 22 | 15 | 19 |
+| Developer Libraries and SDKs | 0 | 26 | 15 | 23 |
 | Papers and Research | 6 | 8 | 1 | 7 |
 
 ## Directory overlap and marginal discovery yield
@@ -167,42 +167,42 @@ Full returned lists, baseline identities, retrieval failures and reconciled IDs:
 
 ## Registry operational coverage
 
-Snapshot ID: `f040918dd09d1904922ea92c156755b539d072d22f6e34dcbf4162c9a02ce32c`
+Snapshot ID: `2437ddeb1b481e1ef982b543ebb7735afa197b30ebbbb34a3b30b240985ef31c`
 
-Resolved repository identities: 293/295. Confirmed zero-star repositories: 93. Scoped assertions: 165 across 114 resources.
+Resolved repository identities: 317/319. Confirmed zero-star repositories: 108. Scoped assertions: 179 across 127 resources.
 
 | Repository metadata field | Known | Denominator |
 | --- | ---: | ---: |
-| stars | 293 | 295 |
-| forks | 293 | 295 |
-| created_at | 292 | 295 |
-| pushed_at | 293 | 295 |
-| archived | 293 | 295 |
-| language | 281 | 295 |
-| default_branch | 293 | 295 |
-| detected_license | 196 | 295 |
-| latest_release | 138 | 295 |
-| default_branch_head | 293 | 295 |
-| default_branch_commit_at | 293 | 295 |
+| stars | 317 | 319 |
+| forks | 317 | 319 |
+| created_at | 316 | 319 |
+| pushed_at | 317 | 319 |
+| archived | 317 | 319 |
+| language | 303 | 319 |
+| default_branch | 317 | 319 |
+| detected_license | 213 | 319 |
+| latest_release | 144 | 319 |
+| default_branch_head | 308 | 319 |
+| default_branch_commit_at | 308 | 319 |
 
-Freshness evaluated at the stored snapshot cutoff `2026-12-14T06:32:55Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
+Freshness evaluated at the stored snapshot cutoff `2026-12-14T09:51:48Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
 
 | Field | Fresh | Stale | Unknown |
 | --- | ---: | ---: | ---: |
-| stars | 293 | 0 | 2 |
-| forks | 293 | 0 | 2 |
-| created_at | 292 | 0 | 3 |
-| pushed_at | 293 | 0 | 2 |
-| archived | 293 | 0 | 2 |
-| language | 281 | 0 | 14 |
-| default_branch | 293 | 0 | 2 |
-| detected_license | 196 | 0 | 99 |
-| latest_release | 138 | 0 | 157 |
-| default_branch_head | 293 | 0 | 2 |
-| default_branch_commit_at | 293 | 0 | 2 |
+| stars | 317 | 0 | 2 |
+| forks | 317 | 0 | 2 |
+| created_at | 316 | 0 | 3 |
+| pushed_at | 317 | 0 | 2 |
+| archived | 317 | 0 | 2 |
+| language | 303 | 0 | 16 |
+| default_branch | 317 | 0 | 2 |
+| detected_license | 213 | 0 | 106 |
+| latest_release | 144 | 0 | 175 |
+| default_branch_head | 308 | 0 | 11 |
+| default_branch_commit_at | 308 | 0 | 11 |
 
-Candidate decision states: `{"accepted": 192, "rejected": 16, "unresolved": 4588}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
+Candidate decision states: `{"accepted": 216, "rejected": 27, "unresolved": 4553}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
 
-Pending candidate evidence preparation: {"prepared": 121, "unattempted": 4447, "unresolved": 20}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
-Prepared candidates with recorded semantic review blockers: 75.
+Pending candidate evidence preparation: {"prepared": 89, "unattempted": 4444, "unresolved": 20}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
+Prepared candidates with recorded semantic review blockers: 89.
 Pending fork comparisons at captured child/parent revisions: {"different-tree": 22, "same-tree": 2}. Equal tracked trees are not a decision; different trees are not a functional difference claim.

@@ -1,0 +1,11 @@
+{
+  "id": "ev-54bf933c959c345110db0e4b",
+  "url": "https://github.com/olamushroom/parse-osr/blob/e13535e66ee4502a5513c4ae4a969a0a5743390d/src/parser.js",
+  "claim": "parse reads little-endian replay header fields and optionally decompresses the LZMA replay payload.",
+  "level": "source-verified",
+  "blob_sha": "df36b5ba45c092bfea0c0de831c0155e86e54aba",
+  "locator": "parse, parseLE, parseStr",
+  "checked_at": "2026-12-14",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

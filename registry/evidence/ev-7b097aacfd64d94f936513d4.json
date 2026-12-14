@@ -1,0 +1,17 @@
+{
+  "id": "ev-7b097aacfd64d94f936513d4",
+  "url": "https://api.github.com/repos/negamartin/osu-db",
+  "claim": "Requested path negamartin/osu-db resolves to public repository kovaxis/osu-db with provider ID 168183800.",
+  "level": "documented",
+  "blob_sha": null,
+  "locator": "id, full_name, private",
+  "checked_at": "2026-12-14",
+  "source_type": "repository-metadata",
+  "access": "retrieved",
+  "identity": {
+    "kind": "github-repository",
+    "requested": "negamartin/osu-db",
+    "path": "kovaxis/osu-db",
+    "provider_id": "168183800"
+  }
+}

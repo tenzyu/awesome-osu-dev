@@ -1,0 +1,90 @@
+{
+  "id": "gh-resource-839902879",
+  "name": "parse-osr",
+  "url": "https://www.npmjs.com/package/parse-osr",
+  "category": "replay",
+  "kind": "package",
+  "description": "JavaScript .osr parser with optional LZMA replay payload decoding and structured replay fields.",
+  "tags": [
+    "javascript",
+    "npm",
+    "replay",
+    "parser",
+    "lzma"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "archived",
+  "verification": "source-verified",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Pinned source inspection only. Full compatibility, malformed-input handling, numeric precision and published artifact equivalence are unverified. Repository observed archived.",
+  "origins": [
+    "review:prepared-2026-12-14-resume"
+  ],
+  "legacy_clients": [
+    "stable"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-839902879-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "e13535e66ee4502a5513c4ae4a969a0a5743390d",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          ".osr header and optional LZMA payload"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-54bf933c959c345110db0e4b",
+        "ev-d12a43ee0921086463c7da05"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Pinned source inspection only. Full compatibility, malformed-input handling, numeric precision and published artifact equivalence are unverified. Repository observed archived.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-b7182055f68219fbd6d0",
+  "evidence_ids": [
+    "ev-f1f297c662f217c28cf6395f",
+    "ev-45ccabe34fa38ba99a32f8f3",
+    "ev-b539d21f4272a9d848c92975",
+    "ev-369271af09609826c995af89",
+    "ev-54bf933c959c345110db0e4b",
+    "ev-d12a43ee0921086463c7da05"
+  ],
+  "relevance": "accepted"
+}

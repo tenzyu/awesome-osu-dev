@@ -1,0 +1,79 @@
+{
+  "id": "gh-resource-188128695",
+  "name": "ORPA (blamebutton)",
+  "url": "https://github.com/blamebutton/ORPA",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Go replay parser reading binary replay fields and LZMA payload; exported ReplayData initializes actions as an empty slice.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "source-verified",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Partial replay decoding: no populated action sequence in the inspected export. Static source inspection only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "stable"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-188128695-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "e8fbdbee0d15eaf51587e5434507dc454fd0a5d4",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "binary replay header and payload; no exported action sequence"
+        ]
+      },
+      "outcome": "partial",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-db803c1d7dd3173fb6bd166c"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Partial replay decoding: no populated action sequence in the inspected export.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-51b7f17daa0d8b144a97",
+  "evidence_ids": [
+    "ev-da00a98e06c4c3449a12e712",
+    "ev-db803c1d7dd3173fb6bd166c"
+  ],
+  "relevance": "accepted"
+}

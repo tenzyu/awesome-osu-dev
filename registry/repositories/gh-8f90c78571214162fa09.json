@@ -1,0 +1,100 @@
+{
+  "id": "gh-8f90c78571214162fa09",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "12124023",
+  "path": "AsakuraFuuko/osuComponents",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-34f6d9a33a410deb1c3445f3"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-34f6d9a33a410deb1c3445f3"
+    },
+    "created_at": {
+      "value": "2013-08-15T01:55:15Z",
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-34f6d9a33a410deb1c3445f3"
+    },
+    "pushed_at": {
+      "value": "2013-06-23T18:09:25Z",
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-34f6d9a33a410deb1c3445f3"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-34f6d9a33a410deb1c3445f3"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-34f6d9a33a410deb1c3445f3"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-34f6d9a33a410deb1c3445f3"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-14T09:39:21Z",
+      "receipt": "ev-34f6d9a33a410deb1c3445f3"
+    },
+    "default_branch_head": {
+      "value": "0cac21b757bc7ae3eb19865d1668bc9687a0c64e",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-7309d2f59689cf8bf5940f74"
+    },
+    "default_branch_commit_at": {
+      "value": "2013-06-23T18:08:56Z",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-7309d2f59689cf8bf5940f74"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:21Z",
+      "source": "https://api.github.com/repos/AsakuraFuuko/osuComponents",
+      "etag": "W/\"a2249381dad34c9e3e82f78990272c9b0956a8a93506177b4ce1db75f7faf5cd\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/AsakuraFuuko/osuComponents/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/AsakuraFuuko/osuComponents/commits/master",
+      "etag": "W/\"ce73e1f05fe52867e59bd24c87b6d7929cf0bec6546f9dec21f8eb73dda3edd1\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
+}

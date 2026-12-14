@@ -1,0 +1,79 @@
+{
+  "id": "gh-resource-234361737",
+  "name": "osu-replay-parser (kifiles)",
+  "url": "https://github.com/kifiles/osu-replay-parser",
+  "category": "parsing",
+  "kind": "project",
+  "description": "Python .osr metadata parser reading hashes, score fields, mods, life bar and timestamp with a standard-mode score branch.",
+  "tags": [],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "source-verified",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Compressed action decoding and score ID reads are commented out; CLI reads at most 10 KiB. Static source inspection only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "stable"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-234361737-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "248ccc070c1f50d48b16b0689305557b75d5e20e",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "header/metadata only; no action stream"
+        ]
+      },
+      "outcome": "partial",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-5d19fa000371ca138175e417"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Compressed action decoding and score ID reads are commented out; CLI reads at most 10 KiB.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-238e5ece824d4efe0b95",
+  "evidence_ids": [
+    "ev-1fa5ed196ad1b52116f8b5e9",
+    "ev-5d19fa000371ca138175e417"
+  ],
+  "relevance": "accepted"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ev-40063ad04181bc1be4085795",
+  "url": "https://github.com/memsdm05/replay/blob/64b87444b0c68dd8db2660638408973ac8037e1f/replay.go",
+  "claim": "Go .osr library implementing New and Marshal, life graph, score fields and LZMA action parsing/encoding.",
+  "level": "source-verified",
+  "blob_sha": "5830af90539713d427711b0194781380cdb0e822",
+  "locator": "New, Marshal, createActions, parseGraph, parseActions (lines 57-203)",
+  "checked_at": "2026-12-14",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

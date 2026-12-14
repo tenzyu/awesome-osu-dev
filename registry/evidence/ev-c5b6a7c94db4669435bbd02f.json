@@ -1,0 +1,17 @@
+{
+  "id": "ev-c5b6a7c94db4669435bbd02f",
+  "url": "https://github.com/kovaxis/osu-db/blob/4cc3b836e1ee0e29eeadc7acad6e38824dd67243/Cargo.toml",
+  "claim": "Manifest declares osu-db version 0.2.1 and repository https://github.com/negamartin/osu-db.",
+  "level": "documented",
+  "blob_sha": "b4ab17d8eedacd5d780424328507d2f2af55be2e",
+  "locator": "[package] name, version, repository",
+  "checked_at": "2026-12-14",
+  "source_type": "primary-document",
+  "access": "retrieved",
+  "identity": {
+    "kind": "cargo-manifest",
+    "name": "osu-db",
+    "version": "0.2.1",
+    "repository": "negamartin/osu-db"
+  }
+}

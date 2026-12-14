@@ -23,7 +23,7 @@
   "status": "unknown",
   "verification": "documented",
   "last_verified": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "curated": true,
   "aliases": [],
   "parent": null,
@@ -37,7 +37,11 @@
     "agnostic"
   ],
   "evidence_ids": [
-    "ev-6baba2d8c8054a4a2c32239c"
+    "ev-496c24dbe1d8b768eaf442e1",
+    "ev-6baba2d8c8054a4a2c32239c",
+    "ev-9e299fc5fbab7a59073146d6",
+    "ev-9ea48e00963e0c9f7feaf87f",
+    "ev-c0392651e3df633004556f9d"
   ],
   "relevance": "accepted",
   "assertions": []

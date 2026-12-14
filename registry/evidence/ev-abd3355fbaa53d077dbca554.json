@@ -1,0 +1,17 @@
+{
+  "id": "ev-abd3355fbaa53d077dbca554",
+  "url": "https://pypi.org/pypi/aiosu/3.0.1/json",
+  "claim": "PyPI published package metadata identifies aiosu 3.0.1 and repository NiceAesth/aiosu.",
+  "level": "documented",
+  "blob_sha": null,
+  "locator": "info.name, info.version, info.project_urls / home_page",
+  "checked_at": "2026-12-14",
+  "source_type": "package-registry",
+  "access": "retrieved",
+  "identity": {
+    "kind": "pypi-registry",
+    "name": "aiosu",
+    "version": "3.0.1",
+    "repository": "NiceAesth/aiosu"
+  }
+}

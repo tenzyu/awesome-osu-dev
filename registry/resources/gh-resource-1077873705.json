@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-1077873705",
+  "name": "osu-fusion-ruleset (ccolem25)",
+  "url": "https://github.com/ccolem25/osu-fusion-ruleset",
+  "category": "rulesets",
+  "kind": "project",
+  "description": "Experimental osu!lazer ruleset suite documenting osu!Scratch (mania/taiko) and osu!ModDrop (standard/catch).",
+  "tags": [],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "No official mode, score or judgment parity claim. Pinned documentation only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "lazer"
+  ],
+  "assertions": [],
+  "repository_id": "gh-45037ef0d280f0778f1c",
+  "evidence_ids": [
+    "ev-f1fdf04a9e95564ebb80d03d"
+  ],
+  "relevance": "accepted"
+}

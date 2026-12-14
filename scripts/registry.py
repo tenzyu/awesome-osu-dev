@@ -6,9 +6,9 @@ from pathlib import Path
 from datetime import datetime, timezone
 from collections import Counter
 from jsonschema import Draft202012Validator, FormatChecker
+from identity import identity_errors, review_evidence, valid_path
 ROOT=Path(__file__).resolve().parents[1]
 LEVEL={'discovered':0,'documented':1,'source-verified':2,'execution-verified':3}
-PATH=re.compile(r'^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$')
 ID=re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
 FACETS={'native-ruleset','native-runtime','file-read','file-write','storage-read','storage-write','telemetry','semantic-reference','semantic-parity','upstream-derived','client-independent','other'}
 OUTCOMES={'supported','partial','unsupported','unknown','not-applicable'}
@@ -37,7 +37,6 @@ def timestamp(s):
     if len(s)>10 and v.tzinfo is None: raise ValueError('timestamp requires offset')
     return v.replace(tzinfo=timezone.utc) if v.tzinfo is None else v
 
-def valid_path(s): return isinstance(s,str) and PATH.fullmatch(s) and all(v not in {'.','..'} for v in s.split('/'))
 def observed(value,at,receipt): return {'value':value,'observed_at':at,'receipt':receipt}
 def obs(repo,key): return repo.get('observations',{}).get(key,{}).get('value')
 
@@ -113,16 +112,21 @@ def candidate_errors(reg):
                     errors.append('candidate observation not in receipt '+cid)
             except (OSError, ValueError, TypeError, KeyError, IndexError):
                 errors.append('invalid candidate observation receipt '+cid)
-        if 'review' in c:
-            rev = c['review']
+        reviews = c.get('reviews', [])
+        if len({r['digest'] for r in reviews}) != len(reviews):
+            errors.append('duplicate review digest '+cid)
+        for rev in reviews:
             evidence = [reg.evidence.get(e, {}) for e in rev['evidence_ids']]
-            if not all(e.get('access') == 'retrieved' and
-                       e.get('source_type') not in ('directory','repository-metadata','inherited-ledger')
-                       for e in evidence):
+            if (not all(review_evidence(e) for e in evidence) or
+                    not any(e.get('source_type') != 'repository-metadata' for e in evidence)):
                 errors.append('review lacks retrieved primary evidence '+cid)
-            if c['state'] == 'accepted' and not set(rev['evidence_ids']) <= {
-                    e for r in c['resource_ids'] for e in reg.resources.get(r, {}).get('evidence_ids', [])}:
-                errors.append('accepted review evidence outside linked resources '+cid)
+            rid = rev['resource_id']
+            if c['state'] == 'accepted':
+                if rid not in c['resource_ids'] or reg.resources.get(rid, {}).get('relevance') != 'accepted' or not set(rev['evidence_ids']) <= set(
+                        reg.resources.get(rid, {}).get('evidence_ids', [])):
+                    errors.append('accepted review evidence outside target resource '+cid)
+            elif c['state'] == 'rejected' and (rid is not None or len(reviews) != 1):
+                errors.append('rejected candidate has resource or multiple reviews '+cid)
     # Preparation records are independently strict; bind new review provenance
     # to the captured bytes rather than asserting that a mutable URL is current.
     if not errors:
@@ -133,8 +137,9 @@ def candidate_errors(reg):
                 deferred = c.get('deferred')
                 if deferred and ledger.get(cid,{}).get('source',{}).get('sha256') != deferred['preparation_sha256']:
                     errors.append('deferred review preparation mismatch '+cid)
-                review = c.get('review')
-                if review and review['preparation_sha256'] is not None:
+                for review in c.get('reviews', []):
+                    if review['preparation_sha256'] is None:
+                        continue
                     src = ledger.get(cid, {}).get('source', {})
                     if (src.get('sha256') != review['preparation_sha256'] or
                         not any(reg.evidence[e]['url'] == src.get('url') and
@@ -198,7 +203,7 @@ class Registry:
         entries=[]
         for r in self.resources.values():
             e=copy.deepcopy(r);repo=self.repos.get(e.pop('repository_id'));e['repository']=repo['path'] if repo else None
-            e['clients']=e.pop('legacy_clients');e['evidence']=[{k:v for k,v in self.evidence[eid].items() if k!='id'} for eid in e.pop('evidence_ids')]
+            e['clients']=e.pop('legacy_clients');e['evidence']=[{k:v for k,v in self.evidence[eid].items() if k not in ('id','identity')} for eid in e.pop('evidence_ids')]
             for key in ('relevance','assertions'):e.pop(key)
             # Historical v2 field shape; latest provider observations are separate in site data.
             e['repository_metadata']=None
@@ -263,7 +268,7 @@ class Registry:
                     if a['verification']=='execution-verified' and not any(e.get('source_type')=='execution-report' and e.get('locator') for e in support):errors.append('assertion execution proof missing '+a['id'])
         for eid,e in self.evidence.items():
             if eid!='ev-'+digest({k:v for k,v in e.items() if k!='id'})[:24]:errors.append('evidence content hash mismatch '+eid)
-        return errors + candidate_errors(self)
+        return errors + identity_errors(self) + candidate_errors(self)
     def metadata_quality(self, repos):
         # Deterministic report as of the most recent stored observation/attempt.
         # The interactive engine evaluates individual fields against wall time.

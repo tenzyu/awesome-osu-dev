@@ -1,0 +1,104 @@
+{
+  "id": "gh-10e13c1d7f4ebffb62c5",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "453726169",
+  "path": "bloodnighttw/WhateverOsu",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-fb5cb887cd446579b9ccbd1c"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-fb5cb887cd446579b9ccbd1c"
+    },
+    "created_at": {
+      "value": "2022-01-30T15:57:55Z",
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-fb5cb887cd446579b9ccbd1c"
+    },
+    "pushed_at": {
+      "value": "2024-02-04T10:28:14Z",
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-fb5cb887cd446579b9ccbd1c"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-fb5cb887cd446579b9ccbd1c"
+    },
+    "language": {
+      "value": "Kotlin",
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-fb5cb887cd446579b9ccbd1c"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:39:26Z",
+      "receipt": "ev-fb5cb887cd446579b9ccbd1c"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "1.2",
+        "published_at": "2022-02-01T13:15:45Z"
+      },
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-e6a522422e3cb90b42e36c8e"
+    },
+    "default_branch_head": {
+      "value": "419cf517154acd0242d607153211d23eb2beab95",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-0c43b806777cf6eccf7017f5"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-10-19T17:23:56Z",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-0c43b806777cf6eccf7017f5"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:26Z",
+      "source": "https://api.github.com/repos/bloodnighttw/WhateverOsu",
+      "etag": "W/\"f82e1f569624f1d48dc171415778b0a1945f68d11faaf9f0646d8f0100290240\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/bloodnighttw/WhateverOsu/releases/latest",
+      "etag": "W/\"78c5ee6e6bd9df968cc85e7ac4fe16362f20ca3f8426b49782550142ef900525\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/bloodnighttw/WhateverOsu/commits/master",
+      "etag": "W/\"15ca4bca630342649dd319cf017dd348b2a3d01d2b727cf41690e559553d5a1c\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
+}

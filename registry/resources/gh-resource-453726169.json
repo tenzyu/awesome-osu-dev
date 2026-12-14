@@ -1,0 +1,78 @@
+{
+  "id": "gh-resource-453726169",
+  "name": "WhateverOsu (bloodnighttw)",
+  "url": "https://github.com/bloodnighttw/WhateverOsu",
+  "category": "sdk",
+  "kind": "library",
+  "description": "Library documenting connections to osu! API v2 and ppaddict.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Endpoint coverage, authentication and current compatibility unverified. Pinned documentation only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-453726169-assertion-1",
+      "capability": "api.client",
+      "scope": {
+        "target": "api",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "419cf517154acd0242d607153211d23eb2beab95",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "README identifies API v2 integration"
+        ]
+      },
+      "outcome": "partial",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-3d2be126406c251b7cb1d8ed"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Endpoint coverage, authentication and current compatibility unverified.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-10e13c1d7f4ebffb62c5",
+  "evidence_ids": [
+    "ev-3d2be126406c251b7cb1d8ed"
+  ],
+  "relevance": "accepted"
+}

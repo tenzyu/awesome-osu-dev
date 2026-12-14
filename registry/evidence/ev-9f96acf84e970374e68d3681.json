@@ -1,0 +1,11 @@
+{
+  "id": "ev-9f96acf84e970374e68d3681",
+  "url": "https://github.com/ChaquonC/Osu-Beatmap-Discovery/blob/672adf999c193f182941ca2881c273d385f162ba/back/app/tools/beatmap_search.py",
+  "claim": "beatmap_search validates a query and calls osu_client.search_beatmapsets with normalized query fields.",
+  "level": "source-verified",
+  "blob_sha": "60c455f1fbd6f97c51117da30591e837efa7544e",
+  "locator": "beatmap_search, beatmap_search_tool",
+  "checked_at": "2026-12-14",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

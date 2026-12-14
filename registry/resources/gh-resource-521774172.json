@@ -1,0 +1,79 @@
+{
+  "id": "gh-resource-521774172",
+  "name": "osu-topscores-parser (486c)",
+  "url": "https://github.com/486c/osu-topscores-parser",
+  "category": "sdk",
+  "kind": "project",
+  "description": "Python utility querying legacy osu! rankings, get_user_best, get_user and get_beatmaps, filtering score dates and inserting rows into Google Sheets.",
+  "tags": [],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "source-verified",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Legacy API and spreadsheet credentials required; no current live endpoint verification. Static source inspection only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-521774172-assertion-1",
+      "capability": "api.client",
+      "scope": {
+        "target": "api",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "f00e82a911d100f6e4074788a943ab6ccdea2c41",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "legacy public rankings and API v1 score/user/beatmap queries"
+        ]
+      },
+      "outcome": "partial",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-bd99b391cb32880c95ea2302"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Legacy API and spreadsheet credentials required; no current live endpoint verification.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-f2f22206f7e79e334032",
+  "evidence_ids": [
+    "ev-befb2b984f783ca1b8620b4a",
+    "ev-bd99b391cb32880c95ea2302"
+  ],
+  "relevance": "accepted"
+}

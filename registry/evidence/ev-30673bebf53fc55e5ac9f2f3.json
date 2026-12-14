@@ -1,0 +1,17 @@
+{
+  "id": "ev-30673bebf53fc55e5ac9f2f3",
+  "url": "https://api.github.com/repos/NiceAesth/aiosu",
+  "claim": "Public GitHub repository resolution returns provider ID 532362517 and path NiceAesth/aiosu.",
+  "level": "documented",
+  "blob_sha": null,
+  "locator": "id, full_name, private, visibility",
+  "checked_at": "2026-12-14",
+  "source_type": "repository-metadata",
+  "access": "retrieved",
+  "identity": {
+    "kind": "github-repository",
+    "requested": "NiceAesth/aiosu",
+    "path": "NiceAesth/aiosu",
+    "provider_id": "532362517"
+  }
+}

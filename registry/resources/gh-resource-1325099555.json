@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-1325099555",
+  "name": "trace (ariflan159)",
+  "url": "https://github.com/ariflan159/trace",
+  "category": "rulesets",
+  "kind": "project",
+  "description": "Custom osu! ruleset derived from tau, documenting distinct scythe-based gameplay and its own releases.",
+  "tags": [],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Derived implementation; no official score parity claim. Pinned documentation only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "lazer"
+  ],
+  "assertions": [],
+  "repository_id": "gh-5ddb9abb8fa78d3099fd",
+  "evidence_ids": [
+    "ev-2ae8f32e06d033c4eb8ac261"
+  ],
+  "relevance": "accepted"
+}

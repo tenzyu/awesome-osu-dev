@@ -1,0 +1,71 @@
+{
+  "id": "gh-02f07a0d1ba684277ffd",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "423248113",
+  "path": "memsdm05/replay",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:29Z",
+      "receipt": "ev-561c1054214c2411e11e5251"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:29Z",
+      "receipt": "ev-561c1054214c2411e11e5251"
+    },
+    "created_at": {
+      "value": "2021-10-31T20:00:42Z",
+      "observed_at": "2026-12-14T09:39:29Z",
+      "receipt": "ev-561c1054214c2411e11e5251"
+    },
+    "pushed_at": {
+      "value": "2021-11-05T01:04:52Z",
+      "observed_at": "2026-12-14T09:39:29Z",
+      "receipt": "ev-561c1054214c2411e11e5251"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T09:39:29Z",
+      "receipt": "ev-561c1054214c2411e11e5251"
+    },
+    "language": {
+      "value": "Go",
+      "observed_at": "2026-12-14T09:39:29Z",
+      "receipt": "ev-561c1054214c2411e11e5251"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:39:29Z",
+      "receipt": "ev-561c1054214c2411e11e5251"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T09:39:29Z",
+      "receipt": "ev-561c1054214c2411e11e5251"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:29Z",
+      "source": "https://api.github.com/repos/memsdm05/replay",
+      "etag": "W/\"3bec258922a9e907f7eb11ed32cf070f1142c6ddeaef0b09cafcfc1ab4ab5ee1\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

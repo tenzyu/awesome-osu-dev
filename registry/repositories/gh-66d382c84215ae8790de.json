@@ -1,0 +1,110 @@
+{
+  "id": "gh-66d382c84215ae8790de",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "532362517",
+  "path": "NiceAesth/aiosu",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 25,
+      "observed_at": "2026-12-14T09:46:49Z",
+      "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-14T09:46:49Z",
+      "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+    },
+    "created_at": {
+      "value": "2022-09-03T20:04:31Z",
+      "observed_at": "2026-12-14T09:46:49Z",
+      "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+    },
+    "pushed_at": {
+      "value": "2026-12-07T20:56:08Z",
+      "observed_at": "2026-12-14T09:46:49Z",
+      "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T09:46:49Z",
+      "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T09:46:49Z",
+      "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:46:49Z",
+      "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+    },
+    "detected_license": {
+      "value": "AGPL-3.0",
+      "observed_at": "2026-12-14T09:46:49Z",
+      "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v3.0.1",
+        "published_at": "2026-11-09T22:24:09Z"
+      },
+      "observed_at": "2026-12-14T09:46:51Z",
+      "receipt": "ev-2517d7ee4ddd0facab3adcd6"
+    },
+    "default_branch_head": {
+      "value": "3457d523b972f18ce2e5a1fde9243ca70eff1fae",
+      "observed_at": "2026-12-14T09:46:51Z",
+      "receipt": "ev-9aeaa11fda70582759076459"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-01T17:07:48Z",
+      "observed_at": "2026-12-14T09:46:51Z",
+      "receipt": "ev-9aeaa11fda70582759076459"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:46:49Z",
+      "source": "https://api.github.com/repos/NiceAesth/aiosu",
+      "etag": "W/\"b04ff6f7053f0c55adae63a37431207a4d3fbf4681ac214c13dcf6fc03d3b610\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T09:46:51Z",
+      "source": "https://api.github.com/repos/NiceAesth/aiosu/releases/latest",
+      "etag": "W/\"8bbec6dbe67642ead6b6331b137c9695140c20d07c8938065306480c3268c53f\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T09:46:51Z",
+      "source": "https://api.github.com/repos/NiceAesth/aiosu/commits/master",
+      "etag": "W/\"7086a1ade7769a8d029adbfe0cc251a63127e6dcf915f7dc5e75c60d34a78250\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
+}

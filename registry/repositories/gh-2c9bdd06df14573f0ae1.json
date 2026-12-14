@@ -1,0 +1,79 @@
+{
+  "id": "gh-2c9bdd06df14573f0ae1",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "169496125",
+  "path": "Liam-DeVoe/ossapi",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 120,
+      "observed_at": "2026-12-14T09:46:50Z",
+      "receipt": "ev-c43c699f68d70f31c586f513"
+    },
+    "forks": {
+      "value": 20,
+      "observed_at": "2026-12-14T09:46:50Z",
+      "receipt": "ev-c43c699f68d70f31c586f513"
+    },
+    "created_at": {
+      "value": "2019-02-07T00:04:40Z",
+      "observed_at": "2026-12-14T09:46:50Z",
+      "receipt": "ev-c43c699f68d70f31c586f513"
+    },
+    "pushed_at": {
+      "value": "2026-07-31T14:29:01Z",
+      "observed_at": "2026-12-14T09:46:50Z",
+      "receipt": "ev-c43c699f68d70f31c586f513"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T09:46:50Z",
+      "receipt": "ev-c43c699f68d70f31c586f513"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T09:46:50Z",
+      "receipt": "ev-c43c699f68d70f31c586f513"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:46:50Z",
+      "receipt": "ev-c43c699f68d70f31c586f513"
+    },
+    "detected_license": {
+      "value": "AGPL-3.0",
+      "observed_at": "2026-12-14T09:46:50Z",
+      "receipt": "ev-c43c699f68d70f31c586f513"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:46:50Z",
+      "source": "https://api.github.com/repos/Liam-DeVoe/ossapi",
+      "etag": "W/\"12aa42ac98c46b58aabe8e7a1c2ac8e92b665c99da0dd386f16648e45a4de610\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "rate-limited",
+      "at": "2026-12-14T09:46:51Z",
+      "source": "https://api.github.com/repos/Liam-DeVoe/ossapi/releases/latest",
+      "etag": null,
+      "detail": "rate limit; resume after reset",
+      "fields": []
+    }
+  }
+}

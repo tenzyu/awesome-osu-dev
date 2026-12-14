@@ -22,7 +22,7 @@
   "status": "unknown",
   "verification": "documented",
   "last_verified": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "curated": true,
   "aliases": [
     "circleguard/ossapi"
@@ -34,12 +34,16 @@
     "directory:circlepeople",
     "registry"
   ],
-  "repository_id": null,
+  "repository_id": "gh-2c9bdd06df14573f0ae1",
   "legacy_clients": [
     "agnostic"
   ],
   "evidence_ids": [
-    "ev-19d873b9474f77037366fbbc"
+    "ev-19d873b9474f77037366fbbc",
+    "ev-241e8b9bfef75a5096ee94d1",
+    "ev-65a993eb9d1db08a3dfa9d18",
+    "ev-adc5c4d002cf43e2a903484f",
+    "ev-cb526d5e75fe8407ba87cdcc"
   ],
   "relevance": "accepted",
   "assertions": []

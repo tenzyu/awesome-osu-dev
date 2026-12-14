@@ -1,0 +1,100 @@
+{
+  "id": "gh-45037ef0d280f0778f1c",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1077873705",
+  "path": "ccolem25/osu-fusion-ruleset",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-5b30e2016c701b99ebcdfeaf"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-5b30e2016c701b99ebcdfeaf"
+    },
+    "created_at": {
+      "value": "2025-10-16T21:41:06Z",
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-5b30e2016c701b99ebcdfeaf"
+    },
+    "pushed_at": {
+      "value": "2026-07-09T20:53:03Z",
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-5b30e2016c701b99ebcdfeaf"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-5b30e2016c701b99ebcdfeaf"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-5b30e2016c701b99ebcdfeaf"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-5b30e2016c701b99ebcdfeaf"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-5b30e2016c701b99ebcdfeaf"
+    },
+    "default_branch_head": {
+      "value": "1a4aec0585de6667668c117afc21a3a52f66a66a",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-2564f027af99b873a1d51073"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-07-09T20:52:20Z",
+      "observed_at": "2026-12-14T09:39:30Z",
+      "receipt": "ev-2564f027af99b873a1d51073"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:27Z",
+      "source": "https://api.github.com/repos/ccolem25/osu-fusion-ruleset",
+      "etag": "W/\"f2d1348362c70ebea56fc88bcca958871d2e2041c419f4590ba6a093e8df9473\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/ccolem25/osu-fusion-ruleset/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:30Z",
+      "source": "https://api.github.com/repos/ccolem25/osu-fusion-ruleset/commits/main",
+      "etag": "W/\"5d1567aa9d5b28aae7f342c9fc89c8b0f9eee94c06e2774174ab5cf29fc1fe8d\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
+}

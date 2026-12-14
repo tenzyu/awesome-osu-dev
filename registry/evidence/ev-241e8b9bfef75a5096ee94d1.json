@@ -1,0 +1,17 @@
+{
+  "id": "ev-241e8b9bfef75a5096ee94d1",
+  "url": "https://github.com/Liam-DeVoe/ossapi/blob/73ac46bdc003f285a54c1cd408fd7396e661bb2a/pyproject.toml",
+  "claim": "Pinned packaging manifest declares ossapi and repository liam-devoe/ossapi; version is dynamic (not executed).",
+  "level": "documented",
+  "blob_sha": "f1afe76ebe9ae39498cf8d0bd2612dbc66e280cb",
+  "locator": "static packaging name and repository metadata",
+  "checked_at": "2026-12-14",
+  "source_type": "primary-document",
+  "access": "retrieved",
+  "identity": {
+    "kind": "pypi-manifest",
+    "name": "ossapi",
+    "version": null,
+    "repository": "liam-devoe/ossapi"
+  }
+}

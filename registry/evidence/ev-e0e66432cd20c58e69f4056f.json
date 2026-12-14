@@ -1,0 +1,11 @@
+{
+  "id": "ev-e0e66432cd20c58e69f4056f",
+  "url": "https://github.com/Coosu/OSharp.Beatmap/blob/0e057373de67c340cab3ec42eec4aedbd7cb587b/OsuFile.cs",
+  "claim": "OsuFile.ReadFromFileAsync and internal line-oriented reading paths load osu map files and external storyboard files.",
+  "level": "source-verified",
+  "blob_sha": "87f16280bd3ad829d68d5228f3a5e9a4f6e99d68",
+  "locator": "ReadFromFileAsync and stream reading methods",
+  "checked_at": "2026-12-14",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

@@ -123,7 +123,7 @@ class AdmissionTest(unittest.TestCase):
         self.assertEqual(c['state'],'accepted')
         self.assertEqual(c['resource_ids'],[d['resource']['id']])
         self.assertEqual(self.reg.resources[d['resource']['id']]['assertions'][0]['evidence_ids'],[ev])
-        self.assertEqual(c['review']['evidence_ids'],[ev])
+        self.assertEqual(c['reviews'][0]['evidence_ids'],[ev])
         self.assertEqual(self.reg.validate(),[])
         before=self.fingerprint()
         self.assertEqual(A.apply(self.reg,b),{'applied':0,'replayed':1})
@@ -137,7 +137,7 @@ class AdmissionTest(unittest.TestCase):
         c=R.load_candidates(self.root)[self.cid]
         self.assertEqual(c['state'],'rejected')
         self.assertEqual(c['observations'],before)
-        self.assertTrue(c['review']['evidence_ids'])
+        self.assertTrue(c['reviews'][0]['evidence_ids'])
         self.assertFalse(self.reg.validate())
 
     def test_stale_and_duplicate_changeset_refused(self):
@@ -186,6 +186,152 @@ class AdmissionTest(unittest.TestCase):
                 A.apply(self.reg,self.changeset(d))
         self.assertEqual(calls,2)
         self.assertEqual(before,self.fingerprint())
+
+
+    def association_fixture(self):
+        d = self.decision()
+        c = self.cs[self.cid]
+        src = self.ledger[self.cid]['source']
+        name = 'fixture-admission-package'
+        declared = 'fixture/old-admission-demo'
+        old = copy.deepcopy(d['resource'])
+        old.update(id='fixture-package-resource', url='https://docs.rs/'+name+'/latest/',
+                   repository_id=None, relevance='accepted', last_checked='2026-12-12',
+                   last_verified='2026-12-12', evidence_ids=[self.reg.add_evidence(dict(self.evidence(self.cid),
+                       url='https://docs.rs/'+name+'/latest/',blob_sha=None,
+                       source_type='package-registry',locator='synthetic package record',
+                       checked_at='2026-12-12'))])
+        self.reg.save('resources',old)
+        ev = self.evidence(self.cid)
+        identity = [
+            dict(ev,url='https://crates.io/api/v1/crates/'+name,blob_sha=None,
+                 source_type='package-registry',locator='crate.repository',
+                 identity={'kind':'cargo-registry','name':name,'repository':declared}),
+            dict(ev,url=src['url'].rsplit('/',1)[0]+'/Cargo.toml',blob_sha='b'*40,
+                 locator='package',identity={'kind':'cargo-manifest','name':name,
+                 'version':'1.0.0','repository':declared}),
+            dict(ev,url='https://api.github.com/repos/'+declared,blob_sha=None,
+                 source_type='repository-metadata',locator='id, full_name',
+                 identity={'kind':'github-repository','requested':declared,
+                 'path':c['name'],'provider_id':c['provider_id']})]
+        return old, {'candidate_id':self.cid,'decision':'associate','resource_id':old['id'],
+                     'reason':'synthetic package and repository observations',
+                     'evidence':[ev,*identity]}
+
+    def test_association_preserves_resource_and_replays(self):
+        old,d = self.association_fixture()
+        before = self.fingerprint()
+        rejected = copy.deepcopy(self.decision())
+        rejected['resource'].update(id=old['id'],url=old['url'])
+        with self.assertRaisesRegex(ValueError,'resource identity conflict'):
+            A.apply(self.reg,self.changeset(rejected))
+        self.assertEqual(before,self.fingerprint())
+        batch = self.changeset(d)
+        self.assertEqual(A.apply(self.reg,batch),{'applied':1,'replayed':0})
+        new = self.reg.resources[old['id']]
+        self.assertEqual({k:v for k,v in old.items() if k not in ('repository_id','evidence_ids','last_checked')},
+                         {k:v for k,v in new.items() if k not in ('repository_id','evidence_ids','last_checked')})
+        self.assertTrue(set(old['evidence_ids']) < set(new['evidence_ids']))
+        self.assertEqual(new['last_checked'],max(e['checked_at'] for e in d['evidence']))
+        self.assertGreater(new['last_checked'],old['last_checked'])
+        c = R.load_candidates(self.root)[self.cid]
+        self.assertEqual(c['resource_ids'],[old['id']])
+        self.assertEqual(c['state'],'accepted')
+        self.assertEqual(self.reg.validate(),[])
+        before = self.fingerprint()
+        self.assertEqual(A.apply(self.reg,batch),{'applied':0,'replayed':1})
+        self.assertEqual(before,self.fingerprint())
+
+    def test_association_refuses_duplicate_published_package_and_wrong_target(self):
+        old,d = self.association_fixture()
+        before = self.fingerprint()
+        create = self.decision()
+        create['evidence'] = d['evidence']
+        with self.assertRaisesRegex(ValueError,'duplicate published package identity'):
+            A.apply(self.reg,self.changeset(create))
+        self.assertEqual(before,self.fingerprint())
+        for target,pattern in [('missing-fixture','unknown association resource'),
+                               ('bobert','different package identity')]:
+            wrong = dict(d,resource_id=target)
+            with self.assertRaisesRegex(ValueError,pattern):
+                A.apply(self.reg,self.changeset(wrong))
+            self.assertEqual(before,self.fingerprint())
+        stale = self.changeset(d)
+        stale['base']='0'*64
+        with self.assertRaisesRegex(ValueError,'stale admission base'):
+            A.apply(self.reg,stale)
+        self.assertEqual(before,self.fingerprint())
+
+    def test_accepted_repository_can_admit_distinct_published_package_and_replay_history(self):
+        old, first = self.association_fixture()
+        batch1 = self.changeset(first)
+        A.apply(self.reg,batch1)
+        before = self.fingerprint()
+        unbound = self.decision()
+        with self.assertRaisesRegex(ValueError,'additional resource requires'):
+            A.apply(self.reg,self.changeset(unbound))
+        self.assertEqual(self.fingerprint(),before)
+        second = self.decision()
+        second['resource']['url'] = 'https://docs.rs/fixture-second-package/latest/'
+        second['evidence'] = copy.deepcopy(first['evidence'])
+        for e in second['evidence']:
+            f=e.get('identity',{})
+            if f.get('kind') in ('cargo-registry','cargo-manifest'):
+                f['name']='fixture-second-package'
+                if f['kind']=='cargo-registry':
+                    e['url']='https://crates.io/api/v1/crates/fixture-second-package'
+                else:
+                    e['url']=e['url'].replace('/Cargo.toml','/other/Cargo.toml')
+                    e['blob_sha']='c'*40
+        batch2 = self.changeset(second)
+        self.assertEqual(A.apply(self.reg,batch2),{'applied':1,'replayed':0})
+        c=R.load_candidates(self.root)[self.cid]
+        self.assertEqual(set(c['resource_ids']),{old['id'],second['resource']['id']})
+        self.assertEqual([r['resource_id'] for r in c['reviews']],
+                         [old['id'],second['resource']['id']])
+        self.assertEqual(self.reg.validate(),[])
+        before=self.fingerprint()
+        for batch in (batch1,batch2):
+            self.assertEqual(A.apply(self.reg,batch),{'applied':0,'replayed':1})
+        self.assertEqual(self.fingerprint(),before)
+        # Review provenance may not be attributed to another linked resource.
+        cs=R.load_candidates(self.root)
+        cs[self.cid]['reviews'][1]['resource_id']=old['id']
+        R.write(self.root/'discovery/candidates.json',cs)
+        self.assertIn('outside target resource',' '.join(self.reg.validate()))
+
+    def test_accepted_repository_allows_explicit_component_not_repository_reject(self):
+        first=self.decision()
+        A.apply(self.reg,self.changeset(first))
+        second=self.decision()
+        second['resource'].update(id='fixture-child-component',kind='component',
+             parent=first['resource']['id'],url=first['resource']['url']+'/child',
+             relations=[{'type':'component-of','target':first['resource']['id']}])
+        A.apply(self.reg,self.changeset(second))
+        self.assertEqual(len(R.load_candidates(self.root)[self.cid]['reviews']),2)
+        rejected={'candidate_id':self.cid,'decision':'reject','reason':'fixture',
+                  'evidence':[self.evidence(self.cid)]}
+        before=self.fingerprint()
+        with self.assertRaisesRegex(ValueError,'terminal or conflicting'):
+            A.apply(self.reg,self.changeset(rejected))
+        self.assertEqual(self.fingerprint(),before)
+
+    def test_association_io_failure_restores_exact_live_bytes(self):
+        old,d = self.association_fixture()
+        before = self.fingerprint()
+        calls=0
+        def fault(dst,value):
+            nonlocal calls
+            R.write(dst,value)
+            if Path(dst).is_relative_to(self.root):
+                calls+=1
+                if calls==2:
+                    raise OSError('injected association failure')
+        with patch.object(A,'write',side_effect=fault):
+            with self.assertRaisesRegex(OSError,'injected association failure'):
+                A.apply(self.reg,self.changeset(d))
+        self.assertEqual(before,self.fingerprint())
+        self.assertEqual(self.reg.resources[old['id']],old)
 
 
 if __name__ == '__main__':

@@ -1,0 +1,71 @@
+{
+  "id": "gh-a0ff822cd93446d0cf91",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "119212730",
+  "path": "brichar01/OSUpatternDB",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-9a6fb600068334a0d7062a31"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-9a6fb600068334a0d7062a31"
+    },
+    "created_at": {
+      "value": "2018-01-27T23:53:38Z",
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-9a6fb600068334a0d7062a31"
+    },
+    "pushed_at": {
+      "value": "2018-01-27T23:57:19Z",
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-9a6fb600068334a0d7062a31"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-9a6fb600068334a0d7062a31"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-9a6fb600068334a0d7062a31"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-9a6fb600068334a0d7062a31"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T09:39:27Z",
+      "receipt": "ev-9a6fb600068334a0d7062a31"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:39:27Z",
+      "source": "https://api.github.com/repos/brichar01/OSUpatternDB",
+      "etag": "W/\"77596129029a3eeb93406bc17cf33e8768e7bf10f31394e10b5ce4fd7d993819\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

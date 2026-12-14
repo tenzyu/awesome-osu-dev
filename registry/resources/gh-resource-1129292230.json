@@ -1,0 +1,86 @@
+{
+  "id": "gh-resource-1129292230",
+  "name": "Osu-Beatmap-Discovery",
+  "url": "https://github.com/ChaquonC/Osu-Beatmap-Discovery",
+  "category": "retrieval",
+  "kind": "project",
+  "description": "Prototype LLM tool-dispatch backend for querying osu! beatmapsets through aiosu.",
+  "tags": [
+    "python",
+    "llm",
+    "beatmap",
+    "search",
+    "api"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "archived",
+  "verification": "source-verified",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Archived prototype. Static call path only; API connectivity, model quality, credentials, retrieval relevance and deployed operation are unverified.",
+  "origins": [
+    "review:prepared-2026-12-14-resume"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1129292230-assertion-1",
+      "capability": "api.client",
+      "scope": {
+        "target": "api",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "672adf999c193f182941ca2881c273d385f162ba",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "beatmapset search via aiosu"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-9f96acf84e970374e68d3681"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Archived prototype. Static call path only; API connectivity, model quality, credentials, retrieval relevance and deployed operation are unverified.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-8ab5f3a94e351c04ef82",
+  "evidence_ids": [
+    "ev-aee4ad3824b502bfa13480f1",
+    "ev-9f96acf84e970374e68d3681",
+    "ev-c6143b4be45c56df2d4f7a97"
+  ],
+  "relevance": "accepted"
+}

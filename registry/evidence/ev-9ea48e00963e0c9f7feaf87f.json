@@ -1,0 +1,17 @@
+{
+  "id": "ev-9ea48e00963e0c9f7feaf87f",
+  "url": "https://pypi.org/pypi/osu.py/4.3.1/json",
+  "claim": "PyPI published package metadata identifies osu.py 4.3.1 and repository Sheppsu/osu.py.",
+  "level": "documented",
+  "blob_sha": null,
+  "locator": "info.name, info.version, info.project_urls / home_page",
+  "checked_at": "2026-12-14",
+  "source_type": "package-registry",
+  "access": "retrieved",
+  "identity": {
+    "kind": "pypi-registry",
+    "name": "osu.py",
+    "version": "4.3.1",
+    "repository": "Sheppsu/osu.py"
+  }
+}

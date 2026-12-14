@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-264414879",
+  "name": "OsuBeatmapPackInfos (Blade12629)",
+  "url": "https://github.com/Blade12629/OsuBeatmapPackInfos",
+  "category": "datasets",
+  "kind": "dataset",
+  "description": "Data artifact documenting beatmap pack lists for Standard, Spotlights, Theme and Artist/Album.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Ongoing refresh and completeness unverified. Pinned documentation only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [],
+  "repository_id": "gh-daa359426accb1c2df33",
+  "evidence_ids": [
+    "ev-ead41b71fdd1c718d5f3598d"
+  ],
+  "relevance": "accepted"
+}

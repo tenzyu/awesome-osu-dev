@@ -829,14 +829,18 @@
         "receipt": "discovery/receipts/connector-search.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README usage opens a beatmap and exposes approach rate and hit objects; exact client compatibility unverified.",
-    "review": {
-      "digest": "444599dc1e127d38d3fb28bbc143e2be3a174fcc4c140bbdd84a972697bd934d",
-      "evidence_ids": [
-        "ev-1cf88e7ed2900db0f5093ccf"
-      ],
-      "preparation_sha256": "4666bbb0e5e4053b61db1942e987f450e3a3edd1a31423e49b727e72d910bafb"
-    }
+    "decision": null,
+    "reviews": [
+      {
+        "digest": "444599dc1e127d38d3fb28bbc143e2be3a174fcc4c140bbdd84a972697bd934d",
+        "evidence_ids": [
+          "ev-1cf88e7ed2900db0f5093ccf"
+        ],
+        "preparation_sha256": "4666bbb0e5e4053b61db1942e987f450e3a3edd1a31423e49b727e72d910bafb",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README usage opens a beatmap and exposes approach rate and hit objects; exact client compatibility unverified.",
+        "resource_id": "lead-112batuhan-osu-beatmap-parser"
+      }
+    ]
   },
   "github:1298215425": {
     "provider": "github",
@@ -902,7 +906,12 @@
         "receipt": "discovery/receipts/connector-search.json"
       }
     ],
-    "decision": null
+    "decision": null,
+    "deferred": {
+      "digest": "b49cd685c10cec9eb3bdac923a2abcb142d7371062cb2ac9d084c62f1364f7df",
+      "preparation_sha256": "abaf8831e553784d2fce5a7e0dab80242beb610bade1f81484293914dda1a2c3",
+      "reason": "README documents four-mode beatmap preview; provider metadata identifies fork of indexed 2710165659/osu-beatmap-preview. Compare pinned source trees and ancestry."
+    }
   },
   "github:1333937728": {
     "provider": "github",
@@ -973,8 +982,10 @@
     "provider": "github",
     "provider_id": "188128695",
     "name": "blamebutton/ORPA",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-188128695"
+    ],
     "observations": [
       {
         "query": "osu replay parser stars:0 fork:true",
@@ -991,11 +1002,18 @@
     ],
     "decision": null,
     "description": "OSU! Replay Parser",
-    "deferred": {
-      "digest": "03bdc658ec3a51a93c1ccb9cddd23a659def21241fb50c8fd04edf32183bfba5",
-      "preparation_sha256": "05375ea417aa2429e016005ccdd4caea0b45eee67e65cf0c472d92998cdf98ac",
-      "reason": "README names replay parser and API token only; inspect source before asserting parser functionality."
-    }
+    "reviews": [
+      {
+        "digest": "cd52d6b5525aea7d176f31a2051249fedb62107e8969c1b917c6be8b5d9ec400",
+        "evidence_ids": [
+          "ev-da00a98e06c4c3449a12e712",
+          "ev-db803c1d7dd3173fb6bd166c"
+        ],
+        "preparation_sha256": "05375ea417aa2429e016005ccdd4caea0b45eee67e65cf0c472d92998cdf98ac",
+        "reason": "Pinned source establishes a bounded implementation beyond README evidence.",
+        "resource_id": "gh-resource-188128695"
+      }
+    ]
   },
   "github:632032597": {
     "provider": "github",
@@ -1019,15 +1037,19 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. README exposes a parsing API; exact format revisions, mode coverage and completeness are not established.",
+    "decision": null,
     "description": "osu! Replay parser",
-    "review": {
-      "digest": "6f8c2abb955954769f604313906faa0afc5b49568ba77c5abc854ddc8c55f4b1",
-      "evidence_ids": [
-        "ev-9e4a1c86ae35afd741f47dfe"
-      ],
-      "preparation_sha256": "897a31dc9309e00c53fdbc473135868eec7089f89c3f45be2f6c490ccbbc7a7b"
-    }
+    "reviews": [
+      {
+        "digest": "6f8c2abb955954769f604313906faa0afc5b49568ba77c5abc854ddc8c55f4b1",
+        "evidence_ids": [
+          "ev-9e4a1c86ae35afd741f47dfe"
+        ],
+        "preparation_sha256": "897a31dc9309e00c53fdbc473135868eec7089f89c3f45be2f6c490ccbbc7a7b",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. README exposes a parsing API; exact format revisions, mode coverage and completeness are not established.",
+        "resource_id": "gh-resource-632032597"
+      }
+    ]
   },
   "github:814606965": {
     "provider": "github",
@@ -1058,8 +1080,10 @@
     "provider": "github",
     "provider_id": "423248113",
     "name": "memsdm05/replay",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-423248113"
+    ],
     "observations": [
       {
         "query": "osu replay parser stars:0 fork:true",
@@ -1076,11 +1100,18 @@
     ],
     "decision": null,
     "description": "A Go library for parsing osu! replays",
-    "deferred": {
-      "digest": "ca6828241131e0914a6fa953aa60d99a2db1dffb14b74f752183f71ca51d667b",
-      "preparation_sha256": "2a5614ba3312df3238ab4f45d8d0b89d3ae89ae1c8c22e2404d9d11ee13417c0",
-      "reason": "README only calls this an osu replay parser; inspect implementation and scope before claim."
-    }
+    "reviews": [
+      {
+        "digest": "5e5d95327c7dd5c30032ad7f5417882f5593ff06d7c59e2aaa74852f68d0f47c",
+        "evidence_ids": [
+          "ev-2e9333088f20a5e8bc9b127e",
+          "ev-40063ad04181bc1be4085795"
+        ],
+        "preparation_sha256": "2a5614ba3312df3238ab4f45d8d0b89d3ae89ae1c8c22e2404d9d11ee13417c0",
+        "reason": "Pinned source establishes a bounded implementation beyond README evidence.",
+        "resource_id": "gh-resource-423248113"
+      }
+    ]
   },
   "github:613157510": {
     "provider": "github",
@@ -1104,15 +1135,19 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. WIP documentation only; completeness and format versions unverified.",
+    "decision": null,
     "description": "wip replay parser for osu!",
-    "review": {
-      "digest": "d9ef246a63a206f6e5e92ba35fd0771fecbf706335f7dff08e4f016d461d7327",
-      "evidence_ids": [
-        "ev-e46073015edbb208c4646027"
-      ],
-      "preparation_sha256": "5c82e9c7ec144101033b5cdba966d959e6ab3ef3438354b7008dc8a4d90aefd3"
-    }
+    "reviews": [
+      {
+        "digest": "d9ef246a63a206f6e5e92ba35fd0771fecbf706335f7dff08e4f016d461d7327",
+        "evidence_ids": [
+          "ev-e46073015edbb208c4646027"
+        ],
+        "preparation_sha256": "5c82e9c7ec144101033b5cdba966d959e6ab3ef3438354b7008dc8a4d90aefd3",
+        "reason": "Retrieved pinned README documents a relevant technical resource. WIP documentation only; completeness and format versions unverified.",
+        "resource_id": "gh-resource-613157510"
+      }
+    ]
   },
   "github:669523675": {
     "provider": "github",
@@ -1136,17 +1171,21 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. The inspected formula uses 300/100/50/miss counts; applicability to other modes and zero-denominator handling are not established. No execution verification.",
+    "decision": null,
     "description": ".osr files parser with GUI",
-    "review": {
-      "digest": "750b465a217e9b85cfca2cc101583d54a3c5b6d6526eafe77c0c0b056797928b",
-      "evidence_ids": [
-        "ev-986c129b088a49242ea1d9e5",
-        "ev-ad10b74f53273b5940410eba",
-        "ev-f8d71c288df134b6002ecb3c"
-      ],
-      "preparation_sha256": "c61e89eb8d94d841a011808cb979199fe1cf22729581afaa53e71495bfd6490b"
-    }
+    "reviews": [
+      {
+        "digest": "750b465a217e9b85cfca2cc101583d54a3c5b6d6526eafe77c0c0b056797928b",
+        "evidence_ids": [
+          "ev-986c129b088a49242ea1d9e5",
+          "ev-ad10b74f53273b5940410eba",
+          "ev-f8d71c288df134b6002ecb3c"
+        ],
+        "preparation_sha256": "c61e89eb8d94d841a011808cb979199fe1cf22729581afaa53e71495bfd6490b",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. The inspected formula uses 300/100/50/miss counts; applicability to other modes and zero-denominator handling are not established. No execution verification.",
+        "resource_id": "gh-resource-669523675"
+      }
+    ]
   },
   "github:710118806": {
     "provider": "github",
@@ -1170,15 +1209,19 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README identifies dependency and CLI purpose only; no additional implementation or full decode claim.",
+    "decision": null,
     "description": "An osu! replay file parser CLI based on kszlim's replay parser",
-    "review": {
-      "digest": "eec9eb8d434329e6b1c9ff35fff1b7feef9b98ca4a7a981ae424755f52694331",
-      "evidence_ids": [
-        "ev-5efaa46b5e3d5998745a1b69"
-      ],
-      "preparation_sha256": "d25e7fa902673cd142da0e422e7f703ac554eb99a10f8834cd54b13f42f2c127"
-    }
+    "reviews": [
+      {
+        "digest": "eec9eb8d434329e6b1c9ff35fff1b7feef9b98ca4a7a981ae424755f52694331",
+        "evidence_ids": [
+          "ev-5efaa46b5e3d5998745a1b69"
+        ],
+        "preparation_sha256": "d25e7fa902673cd142da0e422e7f703ac554eb99a10f8834cd54b13f42f2c127",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README identifies dependency and CLI purpose only; no additional implementation or full decode claim.",
+        "resource_id": "gh-resource-710118806"
+      }
+    ]
   },
   "github:201512299": {
     "provider": "github",
@@ -1255,15 +1298,19 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Exact fields, supported modes and versions not established.",
+    "decision": null,
     "description": "Parses .osr files",
-    "review": {
-      "digest": "a2c6b663ad5604c64b0a2612aed81e60d6818634bb3ca2f298815b011b3a1bd6",
-      "evidence_ids": [
-        "ev-8628d01ed9d215a7f6113df6"
-      ],
-      "preparation_sha256": "1aea9948a32945cd5d1eedbab369dbf47e674b7f79d2ec6586d2fe48af6c34a6"
-    }
+    "reviews": [
+      {
+        "digest": "a2c6b663ad5604c64b0a2612aed81e60d6818634bb3ca2f298815b011b3a1bd6",
+        "evidence_ids": [
+          "ev-8628d01ed9d215a7f6113df6"
+        ],
+        "preparation_sha256": "1aea9948a32945cd5d1eedbab369dbf47e674b7f79d2ec6586d2fe48af6c34a6",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Exact fields, supported modes and versions not established.",
+        "resource_id": "gh-resource-416872882"
+      }
+    ]
   },
   "github:908973294": {
     "provider": "github",
@@ -1287,15 +1334,19 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. No full frame decoding or mode coverage established.",
+    "decision": null,
     "description": "Quick replay information parser I wrote based on Osu! Documentation",
-    "review": {
-      "digest": "95007df50bcb4e8a6594d6bf962633ba24cb456575c506215ae0440f0ddb9a1b",
-      "evidence_ids": [
-        "ev-8f7d205df66b3d95f795ba10"
-      ],
-      "preparation_sha256": "38be5d58b991150ba0b831b68ec84eec8cd437ab9479545f85ad0ca19931e531"
-    }
+    "reviews": [
+      {
+        "digest": "95007df50bcb4e8a6594d6bf962633ba24cb456575c506215ae0440f0ddb9a1b",
+        "evidence_ids": [
+          "ev-8f7d205df66b3d95f795ba10"
+        ],
+        "preparation_sha256": "38be5d58b991150ba0b831b68ec84eec8cd437ab9479545f85ad0ca19931e531",
+        "reason": "Retrieved pinned README documents a relevant technical resource. No full frame decoding or mode coverage established.",
+        "resource_id": "gh-resource-908973294"
+      }
+    ]
   },
   "github:876856024": {
     "provider": "github",
@@ -1372,15 +1423,19 @@
         "receipt": "discovery/receipts/search-9a0e92b5be6274a8f2253d3e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Rapid prototype; README says buggy and unoptimized, no parity or complete mod support.",
+    "decision": null,
     "description": "An osu replay parser and playback tool (PROOF OF CONCEPT)",
-    "review": {
-      "digest": "5abbeaddb5fbb87d1748cb75193e87dd8e1592d4486eb796517e9de1d26f75f0",
-      "evidence_ids": [
-        "ev-9246f3cb1c4e0056ec464491"
-      ],
-      "preparation_sha256": "c0ffe5e3dc93b4a4999be03c3a5298b5d7918a2a876bb2738cdecb4e4cf2ec51"
-    }
+    "reviews": [
+      {
+        "digest": "5abbeaddb5fbb87d1748cb75193e87dd8e1592d4486eb796517e9de1d26f75f0",
+        "evidence_ids": [
+          "ev-9246f3cb1c4e0056ec464491"
+        ],
+        "preparation_sha256": "c0ffe5e3dc93b4a4999be03c3a5298b5d7918a2a876bb2738cdecb4e4cf2ec51",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Rapid prototype; README says buggy and unoptimized, no parity or complete mod support.",
+        "resource_id": "gh-resource-847188646"
+      }
+    ]
   },
   "github:154725962": {
     "provider": "github",
@@ -1429,14 +1484,18 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Metadata only; no full replay frame decoding, exact release coverage or parity claim.",
-    "review": {
-      "digest": "9e66fd7c44b25546ec3694200c659e3be7093d3a3f274832a57b38e8de8b48e2",
-      "evidence_ids": [
-        "ev-d13255b6978a526c21dbd32c"
-      ],
-      "preparation_sha256": "56632e27e75713d3a245affbd6e11187c845b6b0c0ce04f5f35e78ce7cdb289f"
-    }
+    "decision": null,
+    "reviews": [
+      {
+        "digest": "9e66fd7c44b25546ec3694200c659e3be7093d3a3f274832a57b38e8de8b48e2",
+        "evidence_ids": [
+          "ev-d13255b6978a526c21dbd32c"
+        ],
+        "preparation_sha256": "56632e27e75713d3a245affbd6e11187c845b6b0c0ce04f5f35e78ce7cdb289f",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Metadata only; no full replay frame decoding, exact release coverage or parity claim.",
+        "resource_id": "gh-resource-1347445453"
+      }
+    ]
   },
   "github:1301533412": {
     "provider": "github",
@@ -1548,8 +1607,10 @@
     "provider": "github",
     "provider_id": "839902879",
     "name": "olamushroom/parse-osr",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-839902879"
+    ],
     "observations": [
       {
         "query": "osu replay parser stars:0 fork:true",
@@ -1572,11 +1633,22 @@
     ],
     "decision": null,
     "description": "A simple parser for osu! replay (.osr) file format.",
-    "deferred": {
-      "digest": "1de0d3ade1df1918b5ea7bbea95b274810458bfc7519409c4cfde82676f7a334",
-      "preparation_sha256": "15b6e07bb2d55f9201abdba8daf34397a31e5ee61f660a6958be6093e69159b6",
-      "reason": "README points to a wiki only; retrieve primary wiki/source at identifiable revisions before capability claims."
-    }
+    "reviews": [
+      {
+        "digest": "9a185a0f10c58435cd9c2fa15dfce010ae0dfe5beeb9d24e18e2ca038f0d4b28",
+        "evidence_ids": [
+          "ev-f1f297c662f217c28cf6395f",
+          "ev-45ccabe34fa38ba99a32f8f3",
+          "ev-b539d21f4272a9d848c92975",
+          "ev-369271af09609826c995af89",
+          "ev-54bf933c959c345110db0e4b",
+          "ev-d12a43ee0921086463c7da05"
+        ],
+        "preparation_sha256": "15b6e07bb2d55f9201abdba8daf34397a31e5ee61f660a6958be6093e69159b6",
+        "reason": "Pinned primary source demonstrates implementation at the captured revision; no execution or broader compatibility claim.",
+        "resource_id": "gh-resource-839902879"
+      }
+    ]
   },
   "github:757770943": {
     "provider": "github",
@@ -1601,9 +1673,9 @@
     "decision": null,
     "description": "An osu! replay parser designed to automate the process of making a youtube thumbnail",
     "deferred": {
-      "digest": "a9d3e2990c6ad122aeeafc01ec71d242bdccb1bc87219e61a13ca9330f0686d7",
+      "digest": "c90d4f376bd62f1847006dad28005c6e5ed584c20bd80317eb46dd7121c35c44",
       "preparation_sha256": "e9e0bedf5478e9b86ea1d5209967693eed06fcf999ded72e3f0d2483d1584acc",
-      "reason": "README describes thumbnail automation purpose only; inspect actual replay/media pipeline before capability claims."
+      "reason": "Pinned Program.cs (blob 24092bc26040246209cea09883017420d54d7a0a) contains only a Hello World entry point; captured tree contains project/solution files and README, no demonstrated replay or thumbnail pipeline. Revisit after substantive implementation appears at a new revision."
     }
   },
   "github:91265101": {
@@ -1713,9 +1785,9 @@
     "decision": null,
     "description": "Parser for osr (osu! replays) file format",
     "deferred": {
-      "digest": "ae61c404eac621ca88459c0b1c69dc42adcde134e17e61838dae09c462463d8b",
+      "digest": "7707f2288dc55846e5d05a304deb3403648dcbeba5e2a9da5c5d1ab5f1b0954f",
       "preparation_sha256": "d00688d6c6dcb4c68eb1b6952bd2e60aef5cf1fdc77b3a9f95e7344d4cb51750",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README bytes match abraker95 osrparse fork; compare parent and actual source."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child ac6fadf9e8c9b689cebcc18a792745cb9a5ff4fc and parent 5b54404d29d5bd9a988b30ea090d572ff7e17bd5: 26 differing paths (3 child-only, 16 parent-only, 7 shared-path changes), including osrparse/replay.py, osrparse/enums.py and package/test layout. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:313057278": {
@@ -1741,9 +1813,9 @@
     "decision": null,
     "description": "Parser for osr (osu! replays) file format",
     "deferred": {
-      "digest": "f5bc5a5aa4f98673106e23dfad6497bd4f7cb88adfc83dea92609d5ee63e6ca0",
+      "digest": "cd87ecc731c232fce37156468d43f315cf7bf314385b2733dcdc0c56896ba2d7",
       "preparation_sha256": "fb7a1e0718f504e98fa240e12fb2b522f5d7fca4879c8487727cd42c20ab82b6",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README bytes match several osrparse forks; inspect lineage/source delta versus indexed osrparse."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child a1fbeab25ae84e3e6cdd988e37091a2d815a708a and parent 5b54404d29d5bd9a988b30ea090d572ff7e17bd5: 26 differing paths (3 child-only, 16 parent-only, 7 shared-path changes), including osrparse/replay.py, osrparse/enums.py and package/test layout. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:305441072": {
@@ -1769,9 +1841,9 @@
     "decision": null,
     "description": "Parser for osr (osu! replays) file format",
     "deferred": {
-      "digest": "66165f04fe76bc9046e57337e26572172b88ebff91738ad7f25c07cba575972c",
+      "digest": "26a76be03ade518de56ef4be76d3c966d141c6e51fa6e345e1f68d4a601dd054",
       "preparation_sha256": "fb7a1e0718f504e98fa240e12fb2b522f5d7fca4879c8487727cd42c20ab82b6",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README bytes match several osrparse forks; inspect actual fork changes."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child a1fbeab25ae84e3e6cdd988e37091a2d815a708a and parent 5b54404d29d5bd9a988b30ea090d572ff7e17bd5: 26 differing paths (3 child-only, 16 parent-only, 7 shared-path changes), including osrparse/replay.py, osrparse/enums.py and package/test layout. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:146140742": {
@@ -2249,9 +2321,9 @@
     "decision": null,
     "description": "Port of osu! lazer's difficulty and performance calculator in go, modified for Akatsuki",
     "deferred": {
-      "digest": "0cdb2ce7503e10b2334734f3acccd52fb5c5f66187b9ebadd60edf7339ed643d",
+      "digest": "cbeca03f916dbbd01deb52d3c4f4abbfa221005fb9c2c857eed4bf3bdc30cb52",
       "preparation_sha256": "fe48fa21c7747cabe9134fb196a6796b76b663f907fe3893d4101e82c6db1f75",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README bytes identical to l3lackShark gosu-pp; compare actual fork delta versus indexed gosu-pp."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child ffb6003e46a13f7a094aa1dd5280ce12ddae40cd and parent ddbbe4c2c6262122766f026b9192fec55f39a72c: 31 differing paths (0 child-only, 0 parent-only, 31 shared-path changes), including beatmap object/parser and curve Go files. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:454616043": {
@@ -4486,8 +4558,10 @@
     "provider": "github",
     "provider_id": "88325531",
     "name": "llllllllll/slider",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "slider-py"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:false created:2008-01-01..2026-12-12",
@@ -4515,7 +4589,21 @@
       }
     ],
     "decision": null,
-    "description": "Utilities for working with osu! files and data"
+    "description": "Utilities for working with osu! files and data",
+    "reviews": [
+      {
+        "digest": "878e208dd1563bad7afcc039f46e21d1332099711f8a957be68f7414877f8a37",
+        "evidence_ids": [
+          "ev-76e942dbd244d2c02e9aea72",
+          "ev-be24445db27abcb214e8db59",
+          "ev-2feb3efaf6b92ab838f8264f",
+          "ev-39114a5397950b9480bbd478"
+        ],
+        "preparation_sha256": "3c05fc4177c52389b21179cf09eeeeb09e0f2f5caaeb740065c85b5d074ae496",
+        "reason": "Published PyPI coordinate, pinned packaging manifest and public GitHub provider identity agree; preserve existing resource and historical claims. No release equivalence inferred.",
+        "resource_id": "slider-py"
+      }
+    ]
   },
   "github:283343516": {
     "provider": "github",
@@ -5064,8 +5152,10 @@
     "provider": "github",
     "provider_id": "169496125",
     "name": "Liam-DeVoe/ossapi",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "ossapi"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:false created:2008-01-01..2026-12-12",
@@ -5093,7 +5183,21 @@
       }
     ],
     "decision": null,
-    "description": "The definitive python wrapper for the osu! api"
+    "description": "The definitive python wrapper for the osu! api",
+    "reviews": [
+      {
+        "digest": "7ca118f2186571b9338333854645623c631bdcde0caa520a8539abd2b350f657",
+        "evidence_ids": [
+          "ev-cb526d5e75fe8407ba87cdcc",
+          "ev-65a993eb9d1db08a3dfa9d18",
+          "ev-241e8b9bfef75a5096ee94d1",
+          "ev-adc5c4d002cf43e2a903484f"
+        ],
+        "preparation_sha256": "95bca08723129127f3ea4812b7f924420751fd312fa49e90c3f3aca877e27ff0",
+        "reason": "Published PyPI coordinate, pinned packaging manifest and public GitHub provider identity agree; preserve existing resource and historical claims. No release equivalence inferred.",
+        "resource_id": "ossapi"
+      }
+    ]
   },
   "github:57603030": {
     "provider": "github",
@@ -13573,7 +13677,12 @@
       }
     ],
     "decision": null,
-    "description": "A collection of custom osu!lazer mods that ive made"
+    "description": "A collection of custom osu!lazer mods that ive made",
+    "deferred": {
+      "digest": "33c71f19d20d821a064cb330314106e33eb0cee004eee80ea0aa417871f90882",
+      "preparation_sha256": "da7721c10bfb12171fceb2f2d11d04a2dd3eea7c07e809d670428922e76e8245",
+      "reason": "README identifies custom mods without implemented behavior. Inspect pinned source and offline/competitive-use boundary."
+    }
   },
   "github:1458608586": {
     "provider": "github",
@@ -13801,8 +13910,10 @@
     "provider": "github",
     "provider_id": "1484947953",
     "name": "ApigeonAPE/osu-Ruleset-ProfileManage",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-1484947953"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -13818,7 +13929,18 @@
       }
     ],
     "decision": null,
-    "description": "a ruleset that make lazer able to manage, switch and bind profiles"
+    "description": "a ruleset that make lazer able to manage, switch and bind profiles",
+    "reviews": [
+      {
+        "digest": "685e96a9cf99af5b73fdf92dcdd33a47fcf27eaec51bf7cb9b4921373e6a7a40",
+        "evidence_ids": [
+          "ev-4599e456f98f15bfdd33da5a"
+        ],
+        "preparation_sha256": "9a922f5af3248b3d78eafd6e2b78821ff7edb125d5581da54fadcbeb96ca117f",
+        "reason": "Pinned documentation identifies an independently relevant technical artifact; claims restricted to documented behavior.",
+        "resource_id": "gh-resource-1484947953"
+      }
+    ]
   },
   "github:1277590968": {
     "provider": "github",
@@ -13923,15 +14045,19 @@
         "receipt": "discovery/receipts/search-ad9a66f56aa21e45923f14a8.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. Documented read-only source behavior and backup are author claims, not verified safety guarantees; collection writes require stable to be closed and exact Realm schema compatibility is unverified.",
+    "decision": null,
     "description": "把 osu!lazer 的谱面和收藏夹迁移到 osu!stable 的工具（WinForms + Realm 只读 + collection.db 兼容）",
-    "review": {
-      "digest": "aea075d8d3e23f717e21225ff6212f026f37bf5c8d33dab5b79393044794405a",
-      "evidence_ids": [
-        "ev-2d088e7a88cef72587bf7fe1"
-      ],
-      "preparation_sha256": "980e58135d8c16fe9125ac9eb7c99847e648f78c2e175e7a63227a2916a43610"
-    }
+    "reviews": [
+      {
+        "digest": "aea075d8d3e23f717e21225ff6212f026f37bf5c8d33dab5b79393044794405a",
+        "evidence_ids": [
+          "ev-2d088e7a88cef72587bf7fe1"
+        ],
+        "preparation_sha256": "980e58135d8c16fe9125ac9eb7c99847e648f78c2e175e7a63227a2916a43610",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. Documented read-only source behavior and backup are author claims, not verified safety guarantees; collection writes require stable to be closed and exact Realm schema compatibility is unverified.",
+        "resource_id": "gh-resource-1417314626"
+      }
+    ]
   },
   "github:1246849949": {
     "provider": "github",
@@ -14131,7 +14257,12 @@
       }
     ],
     "decision": null,
-    "description": "osu!lazer plugin (ruleset) that brings osu!tourney to lazer"
+    "description": "osu!lazer plugin (ruleset) that brings osu!tourney to lazer",
+    "deferred": {
+      "digest": "5758d4558cf11d03f24c44f60d254a5546477a73f9c16d6adc271d0fd4a681ff",
+      "preparation_sha256": "5697cb2d19720caf6311398bb2972a8529dbfb5e748899666fe766cfe1da60f4",
+      "reason": "README points to fuyukiSmkw releases and warns against online use. Compare implementation and establish offline-only scope."
+    }
   },
   "github:342531323": {
     "provider": "github",
@@ -14713,8 +14844,10 @@
     "provider": "github",
     "provider_id": "1077873705",
     "name": "ccolem25/osu-fusion-ruleset",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-1077873705"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -14730,7 +14863,18 @@
       }
     ],
     "decision": null,
-    "description": "Next-generation cross-mode gameplay for osu!lazer. This repository hosts a suite of experimental, community-driven rulesets for osu!lazer, focused on merging core mechanics from multiple official game modes to create entirely new rhythmic challenges"
+    "description": "Next-generation cross-mode gameplay for osu!lazer. This repository hosts a suite of experimental, community-driven rulesets for osu!lazer, focused on merging core mechanics from multiple official game modes to create entirely new rhythmic challenges",
+    "reviews": [
+      {
+        "digest": "3caa1340c64c9e615a3b337971539d8b3b07e1494aaf909248e0870656d92ab8",
+        "evidence_ids": [
+          "ev-f1fdf04a9e95564ebb80d03d"
+        ],
+        "preparation_sha256": "2a6dc3ce9ad2bcb2b9f253762346f9f2bb0bed355113373b95be97bc1a3ac79c",
+        "reason": "Pinned documentation identifies an independently relevant technical artifact; claims restricted to documented behavior.",
+        "resource_id": "gh-resource-1077873705"
+      }
+    ]
   },
   "github:1222341983": {
     "provider": "github",
@@ -15876,9 +16020,9 @@
     "decision": null,
     "description": "An osu!lazer addon that brings replay-to-video rendering to the game.",
     "deferred": {
-      "digest": "8295fbad236d63e8e707c3efd4bbae0be6feacc16716ce6f05c205c6b2c0f58a",
+      "digest": "dd8abe32010ff78cf5a5d919504e6075f272e30cc90aa592c7d4f2377518743f",
       "preparation_sha256": "64e4154e2a6b04c85b223af5ae41311a1ef50f0dd05d73bf439e0ab785490ea3",
-      "reason": "README contains only a documentation badge; inspect ruleset source/manifest and offline scope before any claim."
+      "reason": "Pinned ReplayEncoderRuleset.cs declares a custom Ruleset and an automation mod; tree includes Harmony patches, FFmpeg process and rendering classes. Need source review of score-submission isolation and rendering path before an offline-only claim. No recommendation or execution."
     }
   },
   "github:1077741853": {
@@ -16119,9 +16263,9 @@
     "decision": null,
     "description": "osu!lazer beatmap exporter utility. Allowing mass export of beatmaps from the new osu!lazer file storage back into .osz files.",
     "deferred": {
-      "digest": "25d5cd389ada593af17945060dee5342bb6ea6d601bc66140b27ab0eb90da8d7",
+      "digest": "143e391c076514de1b942ba23c3034b3791d0cff89f970d72eea521c770e611e",
       "preparation_sha256": "261abc72bcb12d188393b00537ce7346c5e9502ee4cd36611feb0f640733b5f8",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README describes BeatmapExporter with fork observation; inspect parent/source delta versus indexed kabiiQ exporter."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child b549c42d62f7baab090af91347a0ef8d376b72cb and parent 2ad1d72603e90882e12613280e6cb46deebe9d9f: 60 differing paths (4 child-only, 5 parent-only, 51 shared-path changes), including LazerLoader, LazerExporterCLI and LazerDB schema. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:1422620949": {
@@ -16526,15 +16670,19 @@
         "receipt": "discovery/receipts/search-5ca694cabcc68c1fe75f3af1.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. The author describes isolation of practice sessions and prohibition of score submissions; these protections and runtime behavior have not been audited. Index for local practice research, not competitive use.",
+    "decision": null,
     "description": "Unofficial osu!lazer replay and Autoplay takeover practice for osu!standard. In-memory training with no score submission or replay recording.",
-    "review": {
-      "digest": "e1114e37d1a5517ac7c595d8dcd4b02b69c436b708be24d935e1daa6633a1798",
-      "evidence_ids": [
-        "ev-af15d4072ebac2b4256feb3a"
-      ],
-      "preparation_sha256": "c454833b912530dce74a806af3bb2e813cd0ed6a5725e62879178724cfc34444"
-    }
+    "reviews": [
+      {
+        "digest": "e1114e37d1a5517ac7c595d8dcd4b02b69c436b708be24d935e1daa6633a1798",
+        "evidence_ids": [
+          "ev-af15d4072ebac2b4256feb3a"
+        ],
+        "preparation_sha256": "c454833b912530dce74a806af3bb2e813cd0ed6a5725e62879178724cfc34444",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. The author describes isolation of practice sessions and prohibition of score submissions; these protections and runtime behavior have not been audited. Index for local practice research, not competitive use.",
+        "resource_id": "gh-resource-1404122210"
+      }
+    ]
   },
   "github:1316983452": {
     "provider": "github",
@@ -16891,7 +17039,12 @@
       }
     ],
     "decision": null,
-    "description": "Rush! custom ruleset for osu!lazer"
+    "description": "Rush! custom ruleset for osu!lazer",
+    "deferred": {
+      "digest": "cd039f9b68400c636cc0f302ae4159904e64ca2bda5ff9bca9b059bf2867eca0",
+      "preparation_sha256": "7dafcf3fa319669ab7b803f5ca5ee13e8002af4bdbab413d528501d943408197",
+      "reason": "README refers to swoolcock/rush releases. Compare pinned source and existing Rush variants."
+    }
   },
   "github:291373608": {
     "provider": "github",
@@ -16977,7 +17130,12 @@
       }
     ],
     "decision": null,
-    "description": "Rush! custom ruleset for osu!lazer"
+    "description": "Rush! custom ruleset for osu!lazer",
+    "deferred": {
+      "digest": "e6ae152e6594b3af2ce60a56f1315c215846ae191cd66108c10a64a3bb56f3cb",
+      "preparation_sha256": "45765fc7b7675759161f154f16469d0023b6d074ba99dfc0ad566c214888c047",
+      "reason": "README refers to swoolcock/rush releases. Compare pinned source and existing Rush variants."
+    }
   },
   "github:1354086265": {
     "provider": "github",
@@ -17068,7 +17226,12 @@
       }
     ],
     "decision": null,
-    "description": "osu!stable version of osu!catch ruleset based on osu!lazer source code."
+    "description": "osu!stable version of osu!catch ruleset based on osu!lazer source code.",
+    "deferred": {
+      "digest": "7eb0f47dbe133a8cbbe029c1eebf2415f837cd91078f5866d0b4fab64843c367",
+      "preparation_sha256": "101b7aed08179c1f7776b601ec15310669dbb8f7e42fabf9896e077a77e05a7d",
+      "reason": "README identifies kionell/osu-catch-stable and npm package. Establish distinct fork functionality or published package identity."
+    }
   },
   "github:846253148": {
     "provider": "github",
@@ -17770,15 +17933,19 @@
         "receipt": "discovery/receipts/search-ab6d2d8974ef19203a43cf2e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Early preview; README says handoff does not establish completed import. Windows/Linux and stable/lazer are documented targets, not independently tested.",
+    "decision": null,
     "description": "An open source tools  recovery helps osu!lazer players rebuild a useful beatmap library after a reinstall, damaged database, failed storage move, or missing local records.",
-    "review": {
-      "digest": "544f7f433f267b9a131f510ad0be28d4698205b53c199662269ac38adde9d124",
-      "evidence_ids": [
-        "ev-3f64bbfea02039598991dc80"
-      ],
-      "preparation_sha256": "a76c3d165fdb28231ee4812e5b343c1eafaa1f609d556b074a06e8c2b256da15"
-    }
+    "reviews": [
+      {
+        "digest": "544f7f433f267b9a131f510ad0be28d4698205b53c199662269ac38adde9d124",
+        "evidence_ids": [
+          "ev-3f64bbfea02039598991dc80"
+        ],
+        "preparation_sha256": "a76c3d165fdb28231ee4812e5b343c1eafaa1f609d556b074a06e8c2b256da15",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Early preview; README says handoff does not establish completed import. Windows/Linux and stable/lazer are documented targets, not independently tested.",
+        "resource_id": "gh-resource-1378487037"
+      }
+    ]
   },
   "github:1446315826": {
     "provider": "github",
@@ -17843,7 +18010,12 @@
       }
     ],
     "decision": null,
-    "description": "osu!stable version of osu!catch ruleset based on osu!lazer source code."
+    "description": "osu!stable version of osu!catch ruleset based on osu!lazer source code.",
+    "deferred": {
+      "digest": "de3a26ea5ee354eb7cad32d22420404c916476949f4ad11001f030546912bb65",
+      "preparation_sha256": "101b7aed08179c1f7776b601ec15310669dbb8f7e42fabf9896e077a77e05a7d",
+      "reason": "README identifies kionell/osu-catch-stable and npm package. Establish distinct fork functionality or published package identity."
+    }
   },
   "github:699195580": {
     "provider": "github",
@@ -18705,9 +18877,9 @@
     "decision": null,
     "description": "Lazer powered osu! difficulty and performance calculation API",
     "deferred": {
-      "digest": "480bbfccdd2247ce856a278f2690a48e36a3459d20e707d412970953d6116cce",
+      "digest": "dd25b4984a6f61252484f7eb8eff007a5d075e743f427ceb4245935ea0d0793e",
       "preparation_sha256": "318b8326189c14ab8f08948cef24f478ca9b40040071266e9f3fd67313353ff2",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README identical to other difficalcy forks and references syriiin image; verify parent and code delta."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child 965910880d27726bef2242102228ee700662c34c and parent c086e388928f355786cb812aa28f60e886eb1d89: 120 differing paths (44 child-only, 30 parent-only, 46 shared-path changes), including Difficalcy.Catch controller, service, project and tests. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:1398876163": {
@@ -18812,9 +18984,9 @@
     "decision": null,
     "description": "Lazer powered osu! difficulty and performance calculation API",
     "deferred": {
-      "digest": "bc3b837cfd04e2dc7af8d4ff6fdc646c67cfe1e18a4a250a36a4b159bcca248d",
+      "digest": "ac4253568a68dbdc2351f8966a1c468cf04b9526e7c9dea6fc09cd44828da170",
       "preparation_sha256": "318b8326189c14ab8f08948cef24f478ca9b40040071266e9f3fd67313353ff2",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README identical to other difficalcy forks; verify upstream and source differences."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child c14a3a82e1779c2ade35da447032a9d4808f4041 and parent c086e388928f355786cb812aa28f60e886eb1d89: 137 differing paths (45 child-only, 44 parent-only, 48 shared-path changes), including Difficalcy.Catch controller, service, project and tests. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:1414931148": {
@@ -18838,7 +19010,7 @@
     "provider": "github",
     "provider_id": "1454963252",
     "name": "chhongzh-neko/lilt",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -18849,7 +19021,18 @@
       }
     ],
     "decision": null,
-    "description": "An osu!lazer like ui framework for tinygo."
+    "description": "An osu!lazer like ui framework for tinygo.",
+    "reviews": [
+      {
+        "digest": "e7b15b396b7130895ab5981f66bc765024f1294ed880f2d49fde0d2e508c783a",
+        "evidence_ids": [
+          "ev-31a29930a357fa470816f53b"
+        ],
+        "preparation_sha256": "ca23abef8a26240c78182e90cf89793019d98f27243bd483065d4d7ef3f58011",
+        "reason": "Visual inspiration alone is not an osu! technical integration.",
+        "resource_id": null
+      }
+    ]
   },
   "github:1479206276": {
     "provider": "github",
@@ -18885,9 +19068,9 @@
     "decision": null,
     "description": "osu!lazer beatmap exporter utility. Allowing mass export of beatmaps from the new osu!lazer file storage back into .osz files.",
     "deferred": {
-      "digest": "abefcef24bbd656e0b41b4ead8d38a73bc628cf7fac65af3720bccef92fccee7",
+      "digest": "0999e32c33ba7682f74b386223d629df91c065a50af2bb4a8f1d7cb492e3ffef",
       "preparation_sha256": "4777c552ebc0ceba710c08244331144cfbefd03558ddf7ae78a81de3fea4bbad",
-      "reason": "README describes kabiiQ exporter. Compare implementation/history at the captured revisions before distinct admission. Public parent and revision-scoped tree comparison are recorded in the preparation receipt."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child 4b16499b178d57ec233147b238ffa4e0e48a5358 and parent 2ad1d72603e90882e12613280e6cb46deebe9d9f: 130 differing paths (22 child-only, 106 parent-only, 2 shared-path changes), including legacy exporter project layout and LazerDB schema. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:1016699617": {
@@ -19019,9 +19202,9 @@
     "decision": null,
     "description": "Lazer powered osu! difficulty and performance calculation API",
     "deferred": {
-      "digest": "5367729dbc153fe68bdddde48d57a5bcd857ac9b6572aca41a156ea2cdc0bfef",
+      "digest": "46999492c63d55d160dd1fd4126d7251102895afeaba6406c3aaeb19aa1b2309",
       "preparation_sha256": "318b8326189c14ab8f08948cef24f478ca9b40040071266e9f3fd67313353ff2",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README identical to Lekuruu/Milkitic difficalcy; references syriiin image; verify actual upstream and fork source differences."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child 830c639c31ca95c89221881ef39d561aab5b4e4a and parent c086e388928f355786cb812aa28f60e886eb1d89: 140 differing paths (46 child-only, 45 parent-only, 49 shared-path changes), including Difficalcy.Catch controller, service, project and tests. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:605771604": {
@@ -19152,7 +19335,12 @@
       }
     ],
     "decision": null,
-    "description": "osu!lazer with a startpos modifier, similiar to beat sabers practice mode"
+    "description": "osu!lazer with a startpos modifier, similiar to beat sabers practice mode",
+    "deferred": {
+      "digest": "90dbac8e47fc3acb53db4a1ac52210a3341ba6f3d072159a7711578b6e442c6f",
+      "preparation_sha256": "fb95dc87d17380e49a50d26d06e648e5bbb861bbd64da662b19e07a6fce50847",
+      "reason": "README is upstream osu! documentation; inspect pinned changes for start-position functionality and offline scope."
+    }
   },
   "github:1326642199": {
     "provider": "github",
@@ -19204,15 +19392,19 @@
         "receipt": "discovery/receipts/search-b6cedcc2d2d79056167b2416.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README links upstream kabiiQ releases; documented CLI variant, not an independent product or tested storage compatibility.",
+    "decision": null,
     "description": "osu!lazer beatmap exporter utility. Allowing mass export of beatmaps from the new osu!lazer file storage back into .osz files.",
-    "review": {
-      "digest": "8c4d3243b529dea97172cd0f6c749def02cc862a452ed7795ebaa37baec568a7",
-      "evidence_ids": [
-        "ev-c8a711cc954f96c69cf7d33b"
-      ],
-      "preparation_sha256": "4777c552ebc0ceba710c08244331144cfbefd03558ddf7ae78a81de3fea4bbad"
-    }
+    "reviews": [
+      {
+        "digest": "8c4d3243b529dea97172cd0f6c749def02cc862a452ed7795ebaa37baec568a7",
+        "evidence_ids": [
+          "ev-c8a711cc954f96c69cf7d33b"
+        ],
+        "preparation_sha256": "4777c552ebc0ceba710c08244331144cfbefd03558ddf7ae78a81de3fea4bbad",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README links upstream kabiiQ releases; documented CLI variant, not an independent product or tested storage compatibility.",
+        "resource_id": "gh-resource-644005271"
+      }
+    ]
   },
   "github:837458095": {
     "provider": "github",
@@ -19231,9 +19423,9 @@
     "decision": null,
     "description": "osu!lazer beatmap exporter utility. Allowing mass export of beatmaps from the new osu!lazer file storage back into .osz files.",
     "deferred": {
-      "digest": "6846e920aa209f45f6b3257c3b2c2cab9838904af444ac653f9482d178fdef66",
+      "digest": "a1afe5c29eb4e36e657e15de3008a3c062dc77f9fcf80c40e21291a81fb60b50",
       "preparation_sha256": "261abc72bcb12d188393b00537ce7346c5e9502ee4cd36611feb0f640733b5f8",
-      "reason": "README describes the indexed exporter; inspect relevant source/history at captured revisions before distinct admission. Public parent and revision-scoped tree comparison are recorded in the preparation receipt."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child 17c0330b44bf38f412df7ddd30fd165caafe9091 and parent 2ad1d72603e90882e12613280e6cb46deebe9d9f: 56 differing paths (1 child-only, 5 parent-only, 50 shared-path changes), including LazerLoader, LazerExporterCLI and LazerDB schema. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:996633981": {
@@ -19279,8 +19471,10 @@
     "provider": "github",
     "provider_id": "1450326176",
     "name": "Begisso/Danmakusu",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-1450326176"
+    ],
     "observations": [
       {
         "query": "osu lazer stars:0 fork:true created:2008-01-01..2026-12-12",
@@ -19296,7 +19490,18 @@
       }
     ],
     "decision": null,
-    "description": "Fan-made osu!lazer ruleset: osu! maps played as a bullet hell. Touhou Project bosses: 150 of 156 with their own mechanic, and growing."
+    "description": "Fan-made osu!lazer ruleset: osu! maps played as a bullet hell. Touhou Project bosses: 150 of 156 with their own mechanic, and growing.",
+    "reviews": [
+      {
+        "digest": "a72a821e2236c85a265538ce8ca704d86e75ef9bf72f380a1753fbcf068c7ca2",
+        "evidence_ids": [
+          "ev-d9e63351993a0278689f45f7"
+        ],
+        "preparation_sha256": "64761abffc4a6e42bb1b14320d9515d794e38e8546c86582e524dab741507d57",
+        "reason": "Pinned documentation identifies an independently relevant technical artifact; claims restricted to documented behavior.",
+        "resource_id": "gh-resource-1450326176"
+      }
+    ]
   },
   "github:1335508859": {
     "provider": "github",
@@ -20969,15 +21174,19 @@
         "receipt": "discovery/receipts/search-881aca63b5329644957f1a62.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Author describes a local-only research preview and upstream tag 2026.726.0-lazer; no independent safety, execution or competitive suitability verification. Not for online use.",
+    "decision": null,
     "description": "Offline osu!lazer research fork that simulates human play at skill levels 0 to 100. Turns any osu!standard map into a deterministic, clearly labelled synthetic input trace (aim, timing, mistaps, fatigue) for benchmarking map difficulty and statistical analysis. Login and score submission are off. Not a cheat.",
-    "review": {
-      "digest": "bb4512d8f7964ab8625b35738cb3d06306862a4c165b40408082cf69dd5be3cf",
-      "evidence_ids": [
-        "ev-c78dade648e3f4fc4a81782e"
-      ],
-      "preparation_sha256": "850134610d775a8721903728c0b533e5a7bb3af3b2a6646ef2af16778510bf09"
-    }
+    "reviews": [
+      {
+        "digest": "bb4512d8f7964ab8625b35738cb3d06306862a4c165b40408082cf69dd5be3cf",
+        "evidence_ids": [
+          "ev-c78dade648e3f4fc4a81782e"
+        ],
+        "preparation_sha256": "850134610d775a8721903728c0b533e5a7bb3af3b2a6646ef2af16778510bf09",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Author describes a local-only research preview and upstream tag 2026.726.0-lazer; no independent safety, execution or competitive suitability verification. Not for online use.",
+        "resource_id": "gh-resource-1389729038"
+      }
+    ]
   },
   "github:1413597736": {
     "provider": "github",
@@ -20994,7 +21203,12 @@
       }
     ],
     "decision": null,
-    "description": "Lazer Uncapped: unofficial osu!lazer build with the 1000Hz frame/input cap removed. Not affiliated with ppy."
+    "description": "Lazer Uncapped: unofficial osu!lazer build with the 1000Hz frame/input cap removed. Not affiliated with ppy.",
+    "deferred": {
+      "digest": "a53f454492b83ef8a92f331cd2ba98a40259fc158e9e84b7d1b4d23d5e03c58c",
+      "preparation_sha256": "9a82806a6142ede13ebaf61d8af55bb0a3601317cb4c97ac57a54caa923b683c",
+      "reason": "README claims cap removal and offline-only use; provider metadata confirms a ppy/osu fork. Inspect exact changes and online-score boundary."
+    }
   },
   "github:232506329": {
     "provider": "github",
@@ -21228,7 +21442,12 @@
       }
     ],
     "decision": null,
-    "description": "An osu!lazer custom ruleset that integrates quick access to osu!Challengers playlists and stats directly into the game."
+    "description": "An osu!lazer custom ruleset that integrates quick access to osu!Challengers playlists and stats directly into the game.",
+    "deferred": {
+      "digest": "769a60d6935c3c3db1f4539fb42ad09df3e44b40b5ae8fe3cbe52ff49029e0bc",
+      "preparation_sha256": "63b58269390e82d731fbd9e1e7af683f313ead13138aa8afaa46454591df334f",
+      "reason": "README describes challenge stats/playlists; metadata identifies a fuyukiSmkw/osu-challengers-ruleset fork. Establish distinct code and policy boundary."
+    }
   },
   "github:1483124004": {
     "provider": "github",
@@ -21432,7 +21651,12 @@
       }
     ],
     "decision": null,
-    "description": "Backup, restore and share your osu! beatmaps and collections. Supports osu! stable and lazer, with fast parallel downloading."
+    "description": "Backup, restore and share your osu! beatmaps and collections. Supports osu! stable and lazer, with fast parallel downloading.",
+    "deferred": {
+      "digest": "2e977910f42c6330d8e1ba3e8dc89f1dcd4927a203b58d5e0bc8c7557a4fd0f3",
+      "preparation_sha256": "1ec00caad6a159b4bb298f63bbe2665309f661b3db5f0e6ed54824b6f2a40541",
+      "reason": "README describes beatmap-set ID backup and points to vndarkblue upstream. Establish distinct implementation."
+    }
   },
   "github:1459788923": {
     "provider": "github",
@@ -21557,7 +21781,7 @@
     "provider": "github",
     "provider_id": "1393378515",
     "name": "bunadimineatatheodor-collab/lame-osu-fork",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -21568,7 +21792,18 @@
       }
     ],
     "decision": null,
-    "description": "External cheetos for osu! stable & lazer: aim assist, relax, replay bot. UI, memory read via indirect syscalls. Educational / research use."
+    "description": "External cheetos for osu! stable & lazer: aim assist, relax, replay bot. UI, memory read via indirect syscalls. Educational / research use.",
+    "reviews": [
+      {
+        "digest": "a0c946969b81fbbf39712a38652b104fc71ff76703f11f70289b0bff11fb2083",
+        "evidence_ids": [
+          "ev-840e4c3b4031099bce6ff728"
+        ],
+        "preparation_sha256": "e63de71e62b0c438992c12885ee860f5445a5b75bca740b42029340eea50dd8d",
+        "reason": "Excluded live gameplay automation, not offline research or development.",
+        "resource_id": null
+      }
+    ]
   },
   "github:1443139992": {
     "provider": "github",
@@ -22299,9 +22534,9 @@
     "decision": null,
     "description": "Port of osu! lazer's difficulty and performance calculator in go",
     "deferred": {
-      "digest": "da1b5f64e76c70e5093fb7f3b4091927d54113d202db465f3f5afa53f810007f",
+      "digest": "1f01937579e61324127e109d0bc82b0de09b233dc8c653c47ab1089f13fe0ccd",
       "preparation_sha256": "fe48fa21c7747cabe9134fb196a6796b76b663f907fe3893d4101e82c6db1f75",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README bytes identical to osuAkatsuki gosu-pp; determine fork delta and parent versus indexed gosu-pp."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child a762cf687b2467d9da79298a1302d82360aed389 and parent ddbbe4c2c6262122766f026b9192fec55f39a72c: 30 differing paths (0 child-only, 0 parent-only, 30 shared-path changes), including beatmap object/parser and curve Go files. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:1211726898": {
@@ -22338,9 +22573,9 @@
     "decision": null,
     "description": "Port of osu! lazer's difficulty and performance calculator in go",
     "deferred": {
-      "digest": "c321692ebd0ac05b38304444272650323459a55ef38eab0aed7aca407bd851be",
+      "digest": "d357459e1df603ba64bbb771bc34165cbf41f0c0de3dc37449c4bd776e1bc5c0",
       "preparation_sha256": "fe48fa21c7747cabe9134fb196a6796b76b663f907fe3893d4101e82c6db1f75",
-      "reason": "README is the same gosu-pp documentation seen in other forks; inspect source/history at captured revisions rather than treating different tree as a distinct algorithm. Public parent and revision-scoped tree comparison are recorded in the preparation receipt."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child f8e4dfe0ea492275a3b2ee63e281fe683e49dc90 and parent ddbbe4c2c6262122766f026b9192fec55f39a72c: 31 differing paths (0 child-only, 0 parent-only, 31 shared-path changes), including beatmap object/parser and curve Go files. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:1433535072": {
@@ -22586,15 +22821,19 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README example demonstrates reading player information, not exhaustive frame or client-version support.",
+    "decision": null,
     "description": "A library to read osu! replay files",
-    "review": {
-      "digest": "d98ddc83fac754e52e05b91801ee29c917323d613e2f19838c773e8dfb48e81c",
-      "evidence_ids": [
-        "ev-9a2db78fdad92f8bffdf616d"
-      ],
-      "preparation_sha256": "b2ba552a5833fa1d72407f2d3a204dfae9fb6f9a9ab06e65d6cc417ea07a838a"
-    }
+    "reviews": [
+      {
+        "digest": "d98ddc83fac754e52e05b91801ee29c917323d613e2f19838c773e8dfb48e81c",
+        "evidence_ids": [
+          "ev-9a2db78fdad92f8bffdf616d"
+        ],
+        "preparation_sha256": "b2ba552a5833fa1d72407f2d3a204dfae9fb6f9a9ab06e65d6cc417ea07a838a",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README example demonstrates reading player information, not exhaustive frame or client-version support.",
+        "resource_id": "gh-resource-233339681"
+      }
+    ]
   },
   "github:1165659512": {
     "provider": "github",
@@ -22618,21 +22857,27 @@
         "receipt": "discovery/receipts/search-9a0e92b5be6274a8f2253d3e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README documents statistical visualization, not official judgment reconstruction or client parity.",
-    "review": {
-      "digest": "6421d0ed47df0f11326728fb8b24403591f0c49d8f78b7909a0a4edeb79640dc",
-      "evidence_ids": [
-        "ev-78b5801c6dacbc92e2f1ba6f"
-      ],
-      "preparation_sha256": "85a7fc075cfc913a80f0805bbdfacd895203148db69630b39fa77334f833e3f4"
-    }
+    "decision": null,
+    "reviews": [
+      {
+        "digest": "6421d0ed47df0f11326728fb8b24403591f0c49d8f78b7909a0a4edeb79640dc",
+        "evidence_ids": [
+          "ev-78b5801c6dacbc92e2f1ba6f"
+        ],
+        "preparation_sha256": "85a7fc075cfc913a80f0805bbdfacd895203148db69630b39fa77334f833e3f4",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README documents statistical visualization, not official judgment reconstruction or client parity.",
+        "resource_id": "gh-resource-1165659512"
+      }
+    ]
   },
   "github:234361737": {
     "provider": "github",
     "provider_id": "234361737",
     "name": "kifiles/osu-replay-parser",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-234361737"
+    ],
     "observations": [
       {
         "query": "osu replay parser fork:true created:2008-01-01..2026-12-12",
@@ -22643,11 +22888,18 @@
     ],
     "decision": null,
     "description": "Parses uploaded osu! replays and saves information.",
-    "deferred": {
-      "digest": "322e81734ce337f6e8eda32d0a864c2803b00fbd0755044bfe6a22d097c76cb1",
-      "preparation_sha256": "6b6820ab2a2e18bff988473d848f6647ef93bee92a954ee3af6373324cdc323d",
-      "reason": "README only says uploaded replay information is parsed/saved; inspect source for file scope and stored data."
-    }
+    "reviews": [
+      {
+        "digest": "c5d1ac82cf6fc0aba05847dfbe1fadeb65f5f21170937c96b14b416e7b55c300",
+        "evidence_ids": [
+          "ev-1fa5ed196ad1b52116f8b5e9",
+          "ev-5d19fa000371ca138175e417"
+        ],
+        "preparation_sha256": "6b6820ab2a2e18bff988473d848f6647ef93bee92a954ee3af6373324cdc323d",
+        "reason": "Pinned source establishes a bounded implementation beyond README evidence.",
+        "resource_id": "gh-resource-234361737"
+      }
+    ]
   },
   "github:56290158": {
     "provider": "github",
@@ -22699,15 +22951,19 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Java 25/Maven 3.9+ documented requirements; native binary behavior and calculator revision unverified.",
+    "decision": null,
     "description": "Parse osu replay and beatmap files, calculate hit results, and so on!",
-    "review": {
-      "digest": "6edfbf1fcea3d9cd7373e38aff628d1fb36c39e68539d722616ad52d2022815f",
-      "evidence_ids": [
-        "ev-7f4a1a7d3826e3029275eed8"
-      ],
-      "preparation_sha256": "ce17b9ae2c7d4b77ed1ae56eb6b61896fa2f1fff10f832e8109038fc2b344c9f"
-    }
+    "reviews": [
+      {
+        "digest": "6edfbf1fcea3d9cd7373e38aff628d1fb36c39e68539d722616ad52d2022815f",
+        "evidence_ids": [
+          "ev-7f4a1a7d3826e3029275eed8"
+        ],
+        "preparation_sha256": "ce17b9ae2c7d4b77ed1ae56eb6b61896fa2f1fff10f832e8109038fc2b344c9f",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Java 25/Maven 3.9+ documented requirements; native binary behavior and calculator revision unverified.",
+        "resource_id": "gh-resource-1243696598"
+      }
+    ]
   },
   "github:668878355": {
     "provider": "github",
@@ -22725,17 +22981,21 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. Verified exported functions delegate to internal parser methods; algorithm internals, all modes, target versions and runtime correctness were not tested.",
+    "decision": null,
     "description": "webassembly osu! beatmap and replay parser",
-    "review": {
-      "digest": "efbd3c14dbcdece00fb3918de5529e4632329b1dbb1f93dfcd029e1ea814204c",
-      "evidence_ids": [
-        "ev-8ba4abcb3b181a63e22417c3",
-        "ev-5101e92538a9a49c1087654e",
-        "ev-48bfdb863138385328f73154"
-      ],
-      "preparation_sha256": "50f6bde746b0221bdcfb57a3b0ee9255f24d20bc6ba33f71cf2f628c4d16ad57"
-    }
+    "reviews": [
+      {
+        "digest": "efbd3c14dbcdece00fb3918de5529e4632329b1dbb1f93dfcd029e1ea814204c",
+        "evidence_ids": [
+          "ev-8ba4abcb3b181a63e22417c3",
+          "ev-5101e92538a9a49c1087654e",
+          "ev-48bfdb863138385328f73154"
+        ],
+        "preparation_sha256": "50f6bde746b0221bdcfb57a3b0ee9255f24d20bc6ba33f71cf2f628c4d16ad57",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. Verified exported functions delegate to internal parser methods; algorithm internals, all modes, target versions and runtime correctness were not tested.",
+        "resource_id": "lead-corsace-corsace-parser"
+      }
+    ]
   },
   "github:431244319": {
     "provider": "github",
@@ -22753,15 +23013,19 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. README examples demonstrate parser API; exact format revisions, modes and fields unverified.",
+    "decision": null,
     "description": "An osu! replay parser for Golang",
-    "review": {
-      "digest": "62b865d001014b582553f8086c41ebbd667430f955f57328f77d918d65d1794b",
-      "evidence_ids": [
-        "ev-67c3546d93c72fa0d20f32f5"
-      ],
-      "preparation_sha256": "9dc801c2d6d7091abf66baf911948f637e436db4402b8d6dbf14e85ea053e4b7"
-    }
+    "reviews": [
+      {
+        "digest": "62b865d001014b582553f8086c41ebbd667430f955f57328f77d918d65d1794b",
+        "evidence_ids": [
+          "ev-67c3546d93c72fa0d20f32f5"
+        ],
+        "preparation_sha256": "9dc801c2d6d7091abf66baf911948f637e436db4402b8d6dbf14e85ea053e4b7",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. README examples demonstrate parser API; exact format revisions, modes and fields unverified.",
+        "resource_id": "gh-resource-431244319"
+      }
+    ]
   },
   "github:1285703703": {
     "provider": "github",
@@ -22779,15 +23043,19 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Game mode fields are documented, not complete per-mode or lazer/stable parity.",
+    "decision": null,
     "description": "An osu! replay parser written in Python 3.12",
-    "review": {
-      "digest": "cd3565f66c47d83de20432d9399b1827d0e33d99fa3c198bf2263117c4e11ab8",
-      "evidence_ids": [
-        "ev-094dd1980dd5a550b2c01ec6"
-      ],
-      "preparation_sha256": "b85a83eaa62e1887f6aff445e8cc9038cd0a8620ae294677586159c4e521fc4e"
-    }
+    "reviews": [
+      {
+        "digest": "cd3565f66c47d83de20432d9399b1827d0e33d99fa3c198bf2263117c4e11ab8",
+        "evidence_ids": [
+          "ev-094dd1980dd5a550b2c01ec6"
+        ],
+        "preparation_sha256": "b85a83eaa62e1887f6aff445e8cc9038cd0a8620ae294677586159c4e521fc4e",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Game mode fields are documented, not complete per-mode or lazer/stable parity.",
+        "resource_id": "gh-resource-1285703703"
+      }
+    ]
   },
   "github:522668421": {
     "provider": "github",
@@ -22881,9 +23149,9 @@
     "decision": null,
     "description": "Parser for osr (osu! replays) file format",
     "deferred": {
-      "digest": "3497c769d08c3dd526283a249b816ae2ae761950f63f67ad7f0cc6bb41924cbf",
+      "digest": "bd746ea0c2ca2a4a40a283a3647c734a78ba60036626f9e9b2969a38932c0881",
       "preparation_sha256": "fb7a1e0718f504e98fa240e12fb2b522f5d7fca4879c8487727cd42c20ab82b6",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README bytes match several osrparse forks; inspect actual fork changes."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child a1fbeab25ae84e3e6cdd988e37091a2d815a708a and parent 5b54404d29d5bd9a988b30ea090d572ff7e17bd5: 26 differing paths (3 child-only, 16 parent-only, 7 shared-path changes), including osrparse/replay.py, osrparse/enums.py and package/test layout. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:188121522": {
@@ -22903,9 +23171,9 @@
     "decision": null,
     "description": "Parser for osr (osu! replays) file format",
     "deferred": {
-      "digest": "36e6fee8ca49c7a79b9f837aca9d83ffeb7782927cf109632391a76cb26448cc",
+      "digest": "67fbc4cd426c81998f95a28ead64cc295d53ffd2156c86b242f272b0ec5ae2c7",
       "preparation_sha256": "d00688d6c6dcb4c68eb1b6952bd2e60aef5cf1fdc77b3a9f95e7344d4cb51750",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README matches jiangmf osrparse fork and upstream API; inspect fork parent and source delta versus indexed osrparse."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child ac6fadf9e8c9b689cebcc18a792745cb9a5ff4fc and parent 5b54404d29d5bd9a988b30ea090d572ff7e17bd5: 26 differing paths (3 child-only, 16 parent-only, 7 shared-path changes), including osrparse/replay.py, osrparse/enums.py and package/test layout. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:332042369": {
@@ -22925,9 +23193,9 @@
     "decision": null,
     "description": "Parser for osr (osu! replays) file format",
     "deferred": {
-      "digest": "d31b06ea71ba6d82ff44c33398a8872ba85155bf08965ede54c482a4c6092f6c",
+      "digest": "89d11621ac152655d1f014050c5a46511d4ea6e7422551cf1c3525f6b6672287",
       "preparation_sha256": "fb7a1e0718f504e98fa240e12fb2b522f5d7fca4879c8487727cd42c20ab82b6",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README bytes match several osrparse forks; inspect lineage and source delta versus indexed osrparse."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child b4cba5e597dbfb3bbb084d35ff90125a6fe0fac5 and parent 5b54404d29d5bd9a988b30ea090d572ff7e17bd5: 26 differing paths (3 child-only, 16 parent-only, 7 shared-path changes), including osrparse/replay.py, osrparse/enums.py and package/test layout. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:88500043": {
@@ -23084,15 +23352,19 @@
         "receipt": "discovery/receipts/search-8422e96c0c03fc0655ef9706.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Database names and LZMA frame extraction are documented; no Realm or current client-parity claim.",
+    "decision": null,
     "description": "A native Python GUI parser and viewer for osu! database files, standalone beatmaps, and LZMA replay telemetry.",
-    "review": {
-      "digest": "75100e9436ea4ab27c114dbb6e556a4a265491535bf4b8acdefa5b7724e8f9f2",
-      "evidence_ids": [
-        "ev-53da5f7a47e7e1d090858fe6"
-      ],
-      "preparation_sha256": "af6fba1fde0ce8d6a5356b73a2eac16bec60074e833dd2bd1c5d7b9ba8a56225"
-    }
+    "reviews": [
+      {
+        "digest": "75100e9436ea4ab27c114dbb6e556a4a265491535bf4b8acdefa5b7724e8f9f2",
+        "evidence_ids": [
+          "ev-53da5f7a47e7e1d090858fe6"
+        ],
+        "preparation_sha256": "af6fba1fde0ce8d6a5356b73a2eac16bec60074e833dd2bd1c5d7b9ba8a56225",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Database names and LZMA frame extraction are documented; no Realm or current client-parity claim.",
+        "resource_id": "gh-resource-1206031235"
+      }
+    ]
   },
   "github:941179146": {
     "provider": "github",
@@ -23152,15 +23424,19 @@
         "receipt": "discovery/receipts/search-d4e97f1b263004b46b6ef4ae.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README says upstream osrparse resumed maintenance and this fork should no longer be used; historical variant, not independent current recommendation.",
+    "decision": null,
     "description": "Parser for osr files and lzma replay streams for osu!",
-    "review": {
-      "digest": "43f6f3f6806a27ec7439a1aeb0f1b876e748354a9405ac47fece202ac61e3277",
-      "evidence_ids": [
-        "ev-b64beb9b97ff467a2d6c1578"
-      ],
-      "preparation_sha256": "e81dc687910845221ee487daabf3db6dc77cb37a15e39e75f8ef0503fd984e6f"
-    }
+    "reviews": [
+      {
+        "digest": "43f6f3f6806a27ec7439a1aeb0f1b876e748354a9405ac47fece202ac61e3277",
+        "evidence_ids": [
+          "ev-b64beb9b97ff467a2d6c1578"
+        ],
+        "preparation_sha256": "e81dc687910845221ee487daabf3db6dc77cb37a15e39e75f8ef0503fd984e6f",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README says upstream osrparse resumed maintenance and this fork should no longer be used; historical variant, not independent current recommendation.",
+        "resource_id": "gh-resource-165139974"
+      }
+    ]
   },
   "github:254222808": {
     "provider": "github",
@@ -23224,15 +23500,19 @@
         "receipt": "discovery/receipts/search-0550fd68881871a0dd53104e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. No gameplay; upstream-derived code does not establish lazer parity; code/resource rights not independently checked.",
+    "decision": null,
     "description": "osu! beatmap Editor for Android",
-    "review": {
-      "digest": "c51ede1c9bad61e38d3047c3646e5f9865f62132fd2f9d4437367287683e34b1",
-      "evidence_ids": [
-        "ev-76058b3af2b1c2fbd7abf9ea"
-      ],
-      "preparation_sha256": "668ef636173e5f8c83b8200885df1afb9afbb78ffea4ab4db926d8379e4951b6"
-    }
+    "reviews": [
+      {
+        "digest": "c51ede1c9bad61e38d3047c3646e5f9865f62132fd2f9d4437367287683e34b1",
+        "evidence_ids": [
+          "ev-76058b3af2b1c2fbd7abf9ea"
+        ],
+        "preparation_sha256": "668ef636173e5f8c83b8200885df1afb9afbb78ffea4ab4db926d8379e4951b6",
+        "reason": "Retrieved pinned README documents a relevant technical resource. No gameplay; upstream-derived code does not establish lazer parity; code/resource rights not independently checked.",
+        "resource_id": "gh-resource-230726221"
+      }
+    ]
   },
   "github:909317241": {
     "provider": "github",
@@ -23262,15 +23542,19 @@
         "receipt": "discovery/receipts/search-ccc6719939a909db8e2ba246.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Wine requires a legacy package according to README; no independent runtime or competitive-use validation.",
+    "decision": null,
     "description": "A realtime beatmap viewer for beatmap editing (osu!stable editor) in osu!catch.",
-    "review": {
-      "digest": "6a269c7de2254c8e50454f4af2c257e4f311ded03d638e365b5384082ac979d8",
-      "evidence_ids": [
-        "ev-8f88d53e8e62260af53848ed"
-      ],
-      "preparation_sha256": "f5001da10f98bce334b6b7721f1fccef2e8604bc17639c0fa66a74ff6efec124"
-    }
+    "reviews": [
+      {
+        "digest": "6a269c7de2254c8e50454f4af2c257e4f311ded03d638e365b5384082ac979d8",
+        "evidence_ids": [
+          "ev-8f88d53e8e62260af53848ed"
+        ],
+        "preparation_sha256": "f5001da10f98bce334b6b7721f1fccef2e8604bc17639c0fa66a74ff6efec124",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Wine requires a legacy package according to README; no independent runtime or competitive-use validation.",
+        "resource_id": "gh-resource-909317241"
+      }
+    ]
   },
   "github:265696953": {
     "provider": "github",
@@ -23305,15 +23589,19 @@
         "receipt": "discovery/receipts/search-f5b529af7ba6d93f7742265e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README describes LAME, SoundTouch and osu!BMAPI; exact audio fidelity and current client support unknown.",
+    "decision": null,
     "description": "An osu! beatmap and BPM editor.",
-    "review": {
-      "digest": "496c413105ab64f8f2bb38dfd844e31d090162921a371be5027902530532ff32",
-      "evidence_ids": [
-        "ev-55a0f3c7f71ab59309c80e52"
-      ],
-      "preparation_sha256": "cd7787aaec1e89bbf0e2bef644422f09f09366d2dd32937b539f0e60bba17408"
-    }
+    "reviews": [
+      {
+        "digest": "496c413105ab64f8f2bb38dfd844e31d090162921a371be5027902530532ff32",
+        "evidence_ids": [
+          "ev-55a0f3c7f71ab59309c80e52"
+        ],
+        "preparation_sha256": "cd7787aaec1e89bbf0e2bef644422f09f09366d2dd32937b539f0e60bba17408",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README describes LAME, SoundTouch and osu!BMAPI; exact audio fidelity and current client support unknown.",
+        "resource_id": "gh-resource-38467690"
+      }
+    ]
   },
   "github:1076309374": {
     "provider": "github",
@@ -23354,15 +23642,19 @@
         "receipt": "discovery/receipts/search-f5b529af7ba6d93f7742265e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README describes import of versions 7–14 and stable-compatible lazer v128; export preserves v7 or emits v14. This is file compatibility, not native runtime.",
+    "decision": null,
     "description": "An independent osu!catch beatmap editor for Windows and macOS.",
-    "review": {
-      "digest": "a800d88ad1abd883fbbbd10f3ebbcab4c81e2cdd5f8fc57caad3c114b2aec8d3",
-      "evidence_ids": [
-        "ev-a060c8968af46c8312324467"
-      ],
-      "preparation_sha256": "a3ac358d2a74b16d391bb3236f7c284e9fdc027f04d40d99da4194b76141b7d3"
-    }
+    "reviews": [
+      {
+        "digest": "a800d88ad1abd883fbbbd10f3ebbcab4c81e2cdd5f8fc57caad3c114b2aec8d3",
+        "evidence_ids": [
+          "ev-a060c8968af46c8312324467"
+        ],
+        "preparation_sha256": "a3ac358d2a74b16d391bb3236f7c284e9fdc027f04d40d99da4194b76141b7d3",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README describes import of versions 7–14 and stable-compatible lazer v128; export preserves v7 or emits v14. This is file compatibility, not native runtime.",
+        "resource_id": "gh-resource-1352586687"
+      }
+    ]
   },
   "github:949954628": {
     "provider": "github",
@@ -23397,15 +23689,19 @@
         "receipt": "discovery/receipts/search-f5b529af7ba6d93f7742265e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README explicitly states incomplete functionality; no current client or editing fidelity claim.",
+    "decision": null,
     "description": "osu!beatmap editor in the web",
-    "review": {
-      "digest": "a66c24b7f4d869ed0851dd8e52be1d946c84832627c18daaca907f64d9a7b115",
-      "evidence_ids": [
-        "ev-44c7fd33ecb3bc2dd40e7412"
-      ],
-      "preparation_sha256": "17584154b24c98a40d060387263f2b4be04dc98f2a31fc81d468b1f35c7a2686"
-    }
+    "reviews": [
+      {
+        "digest": "a66c24b7f4d869ed0851dd8e52be1d946c84832627c18daaca907f64d9a7b115",
+        "evidence_ids": [
+          "ev-44c7fd33ecb3bc2dd40e7412"
+        ],
+        "preparation_sha256": "17584154b24c98a40d060387263f2b4be04dc98f2a31fc81d468b1f35c7a2686",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README explicitly states incomplete functionality; no current client or editing fidelity claim.",
+        "resource_id": "gh-resource-78604021"
+      }
+    ]
   },
   "github:1238396505": {
     "provider": "github",
@@ -23423,15 +23719,19 @@
         "receipt": "discovery/receipts/search-f5b529af7ba6d93f7742265e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Standard hit-object rendering only; matching .osu required; local inspection only, online score validity not guaranteed.",
+    "decision": null,
     "description": "Browser osu! replay (.osr) editor with playfield preview and beatmap sync",
-    "review": {
-      "digest": "ff657239983ecc07ea66b4d9da6c66012026d5e38dec9d5af9d8a2afa60eccc6",
-      "evidence_ids": [
-        "ev-f3d409a3ad83c60dabfa18ee"
-      ],
-      "preparation_sha256": "73ca4d12346ce94f45f89c50993f910b459cf7313c560b47893f44f3e77138d4"
-    }
+    "reviews": [
+      {
+        "digest": "ff657239983ecc07ea66b4d9da6c66012026d5e38dec9d5af9d8a2afa60eccc6",
+        "evidence_ids": [
+          "ev-f3d409a3ad83c60dabfa18ee"
+        ],
+        "preparation_sha256": "73ca4d12346ce94f45f89c50993f910b459cf7313c560b47893f44f3e77138d4",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Standard hit-object rendering only; matching .osu required; local inspection only, online score validity not guaranteed.",
+        "resource_id": "gh-resource-1238396505"
+      }
+    ]
   },
   "github:512231170": {
     "provider": "github",
@@ -23465,15 +23765,19 @@
         "receipt": "discovery/receipts/search-f5b529af7ba6d93f7742265e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Upstream-derived code and reference behavior are documented; exact file compatibility, runtime parity and bundled asset rights not established.",
+    "decision": null,
     "description": "an osu! std mode beatmap editor, full generate by AI",
-    "review": {
-      "digest": "4c7d53fd75cc811b955dd7a03de8a5fec2df6680908c398c68bfed72da248655",
-      "evidence_ids": [
-        "ev-28b354d2532daf34777311ea"
-      ],
-      "preparation_sha256": "0fade5fa16cd9b3a478bd981a806e8b49ed5f99c7f14dfcbdfa9633dc99908b0"
-    }
+    "reviews": [
+      {
+        "digest": "4c7d53fd75cc811b955dd7a03de8a5fec2df6680908c398c68bfed72da248655",
+        "evidence_ids": [
+          "ev-28b354d2532daf34777311ea"
+        ],
+        "preparation_sha256": "0fade5fa16cd9b3a478bd981a806e8b49ed5f99c7f14dfcbdfa9633dc99908b0",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Upstream-derived code and reference behavior are documented; exact file compatibility, runtime parity and bundled asset rights not established.",
+        "resource_id": "gh-resource-1343772465"
+      }
+    ]
   },
   "github:707016149": {
     "provider": "github",
@@ -23556,15 +23860,19 @@
         "receipt": "discovery/receipts/search-f5b529af7ba6d93f7742265e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Vanilla JS/Canvas frontend; online saved projects and sharing depend on OAuth/Supabase; exact client equivalence unverified.",
+    "decision": null,
     "description": "this is beatmap viewer/editor/replay for osu! standdard mode ",
-    "review": {
-      "digest": "95e2c259fbb76b3cba01f1e5210166139a5725f051fe8496fb7229896709e08d",
-      "evidence_ids": [
-        "ev-252307c24e5ddba313e954dd"
-      ],
-      "preparation_sha256": "bbc62114a7d05aa8b48c5f9e0179f8659a5d85bb763892cfdae6fca06c93bbf4"
-    }
+    "reviews": [
+      {
+        "digest": "95e2c259fbb76b3cba01f1e5210166139a5725f051fe8496fb7229896709e08d",
+        "evidence_ids": [
+          "ev-252307c24e5ddba313e954dd"
+        ],
+        "preparation_sha256": "bbc62114a7d05aa8b48c5f9e0179f8659a5d85bb763892cfdae6fca06c93bbf4",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Vanilla JS/Canvas frontend; online saved projects and sharing depend on OAuth/Supabase; exact client equivalence unverified.",
+        "resource_id": "gh-resource-1405593978"
+      }
+    ]
   },
   "github:141632590": {
     "provider": "github",
@@ -23582,15 +23890,19 @@
         "receipt": "discovery/receipts/search-f5b529af7ba6d93f7742265e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README identifies purpose and Python 3.5+ dependency; actual editing coverage unknown.",
+    "decision": null,
     "description": "osu! storyboard and beatmap editor in the browser",
-    "review": {
-      "digest": "644ab8943622765769921abd1b6ab1ac918a94de388c12e44f1ada1ead1e9e27",
-      "evidence_ids": [
-        "ev-9f417fa615e860b380c056e0"
-      ],
-      "preparation_sha256": "7e31afd674fd58180ec938950418e04e08cb3ffae3141547e3c560ec82ba0d55"
-    }
+    "reviews": [
+      {
+        "digest": "644ab8943622765769921abd1b6ab1ac918a94de388c12e44f1ada1ead1e9e27",
+        "evidence_ids": [
+          "ev-9f417fa615e860b380c056e0"
+        ],
+        "preparation_sha256": "7e31afd674fd58180ec938950418e04e08cb3ffae3141547e3c560ec82ba0d55",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README identifies purpose and Python 3.5+ dependency; actual editing coverage unknown.",
+        "resource_id": "gh-resource-141632590"
+      }
+    ]
   },
   "github:324202308": {
     "provider": "github",
@@ -23625,15 +23937,19 @@
         "receipt": "discovery/receipts/search-f5b529af7ba6d93f7742265e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Requires editor clipboard handoff; exact alignment algorithms and client versions unverified.",
+    "decision": null,
     "description": "Tidy up the notes in the editor of an osu!taiko beatmap",
-    "review": {
-      "digest": "7f566b8d09445586cbb54b6fe8a62b7b1eb986072e2e75bf861194951f9713ed",
-      "evidence_ids": [
-        "ev-91af550bd9ad099eab2cc2ed"
-      ],
-      "preparation_sha256": "c9b7ddb646fc43852fd870295b68e258538da9b024fad32f12539fac996ac993"
-    }
+    "reviews": [
+      {
+        "digest": "7f566b8d09445586cbb54b6fe8a62b7b1eb986072e2e75bf861194951f9713ed",
+        "evidence_ids": [
+          "ev-91af550bd9ad099eab2cc2ed"
+        ],
+        "preparation_sha256": "c9b7ddb646fc43852fd870295b68e258538da9b024fad32f12539fac996ac993",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Requires editor clipboard handoff; exact alignment algorithms and client versions unverified.",
+        "resource_id": "gh-resource-942757871"
+      }
+    ]
   },
   "github:1421022443": {
     "provider": "github",
@@ -23685,15 +24001,19 @@
         "receipt": "discovery/receipts/search-f5b529af7ba6d93f7742265e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README identifies purpose and dependencies only; feature and format coverage unknown.",
+    "decision": null,
     "description": "A beatmap editor for osu!taiko and Taco",
-    "review": {
-      "digest": "7b1ac28d68f527438bc46a53fd87ff659efc3c11f83a205061052082d88965db",
-      "evidence_ids": [
-        "ev-2dd7b8e068e6ac267c116845"
-      ],
-      "preparation_sha256": "5913e9fa0b1e1049cfba107c06fe7d4bfbcfdd0f0c8dcd2c6608738158342671"
-    }
+    "reviews": [
+      {
+        "digest": "7b1ac28d68f527438bc46a53fd87ff659efc3c11f83a205061052082d88965db",
+        "evidence_ids": [
+          "ev-2dd7b8e068e6ac267c116845"
+        ],
+        "preparation_sha256": "5913e9fa0b1e1049cfba107c06fe7d4bfbcfdd0f0c8dcd2c6608738158342671",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README identifies purpose and dependencies only; feature and format coverage unknown.",
+        "resource_id": "gh-resource-933946525"
+      }
+    ]
   },
   "github:843609282": {
     "provider": "github",
@@ -23746,9 +24066,9 @@
     "decision": null,
     "description": "osu! beatmap Editor for Android",
     "deferred": {
-      "digest": "6908a9e4897736b5e29834b3f51838028f9ddf92037aa25853dc94378666d0ab",
+      "digest": "0488bd8df4770d8028f1762b595def3bdc242a32288d88d0a33e4ac479873d81",
       "preparation_sha256": "bf201e9c3197a2b242d74db429188416acb2aedcd91a6b2ea3dbab510fb1abcf",
-      "reason": "README credits original Android osuEdit authors; inspect the actual source/history difference before separate admission. Public parent and revision-scoped tree comparison are recorded in the preparation receipt."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child 3701769984d99ba6d481b7fd1f39ac64f0681dba and parent 7c8b0414b04608a995d5215a432cf3449cfd9b41: 1502 differing paths (154 child-only, 1345 parent-only, 3 shared-path changes), including large Android project-layout and generated/IDE-file differences. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:431399965": {
@@ -23768,9 +24088,9 @@
     "decision": null,
     "description": "osu! beatmap Editor for Android",
     "deferred": {
-      "digest": "a95ee18ce399249933c14290d8ed3e31383b1478bd0d07288752a64434adc1cd",
+      "digest": "7f409ca15cc6f726635d33ba58d8a2dbaf6c54c95b143c8beac30b9bb8f2c817",
       "preparation_sha256": "bf201e9c3197a2b242d74db429188416acb2aedcd91a6b2ea3dbab510fb1abcf",
-      "reason": "README credits original Android osuEdit authors; compare implementation/history at the captured revisions before treating it as a separate resource. Public parent and revision-scoped tree comparison are recorded in the preparation receipt."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child 3701769984d99ba6d481b7fd1f39ac64f0681dba and parent 7c8b0414b04608a995d5215a432cf3449cfd9b41: 1502 differing paths (154 child-only, 1345 parent-only, 3 shared-path changes), including large Android project-layout and generated/IDE-file differences. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:635496347": {
@@ -23790,9 +24110,9 @@
     "decision": null,
     "description": "osu! beatmap Editor for Android",
     "deferred": {
-      "digest": "6dc3e1bf517acab64bd2ee0bf2582cec5d7a206ec7e0b941c787945bf253d405",
+      "digest": "cb1da0902d07a631294b6ad829df79fa42eb5ebcea3ca54389d5af81e5cd8a20",
       "preparation_sha256": "bf201e9c3197a2b242d74db429188416acb2aedcd91a6b2ea3dbab510fb1abcf",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README identical to other Android osuEdit forks; verify parent and actual source changes."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child 3701769984d99ba6d481b7fd1f39ac64f0681dba and parent 7c8b0414b04608a995d5215a432cf3449cfd9b41: 1502 differing paths (154 child-only, 1345 parent-only, 3 shared-path changes), including large Android project-layout and generated/IDE-file differences. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:444849127": {
@@ -23812,9 +24132,9 @@
     "decision": null,
     "description": "osu! beatmap Editor for Android",
     "deferred": {
-      "digest": "5bd5439a69cf801472aae1ebfa6626d11c54aae835ac3492911c728b8d426a0c",
+      "digest": "074e275bfa10c4a6def566f70fabdfd431ec621b6f1d3899076e54e5f7d3a8a9",
       "preparation_sha256": "bf201e9c3197a2b242d74db429188416acb2aedcd91a6b2ea3dbab510fb1abcf",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README identical to other Android osuEdit forks and credits Luscent; establish parent and distinct revision behavior."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child 3701769984d99ba6d481b7fd1f39ac64f0681dba and parent 7c8b0414b04608a995d5215a432cf3449cfd9b41: 1502 differing paths (154 child-only, 1345 parent-only, 3 shared-path changes), including large Android project-layout and generated/IDE-file differences. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:1356173512": {
@@ -23834,9 +24154,9 @@
     "decision": null,
     "description": "osu! beatmap Editor for Android",
     "deferred": {
-      "digest": "6eacf4c94e8720042a9ad80c424d577dcb7e776747de0879b7b205cc86a0bda2",
+      "digest": "62c57f3246b690fe6f2063098b6deb3fbc48d30ccb8c2eed8b911d284b931db6",
       "preparation_sha256": "bf201e9c3197a2b242d74db429188416acb2aedcd91a6b2ea3dbab510fb1abcf",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README identical to other Android osuEdit forks; verify parent/source difference."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child 72fcb60489e23d159eeaf85fdac117bb9ff53b48 and parent 7c8b0414b04608a995d5215a432cf3449cfd9b41: 1503 differing paths (155 child-only, 1345 parent-only, 3 shared-path changes), including large Android project-layout differences including build workflow. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:416513574": {
@@ -23856,9 +24176,9 @@
     "decision": null,
     "description": "osu! beatmap Editor for Android",
     "deferred": {
-      "digest": "e11023c807a870db8afc8a26ee1411676d33840afd046fbf7aace1547c6245ce",
+      "digest": "f6f60bc70fd7720979b0461d78761f751efa314f6ae3ddfb6b5affa539c2234e",
       "preparation_sha256": "bf201e9c3197a2b242d74db429188416acb2aedcd91a6b2ea3dbab510fb1abcf",
-      "reason": "Public parent and exact revision-scoped tree comparison are recorded in preparation. Different root trees do not establish a meaningful capability delta; inspect relevant files and history before distinct admission. Previous blocker: README identical to other Android osuEdit forks; credits original authors; compare fork identity and source delta."
+      "reason": "Compared complete recursive Git trees (non-tree path, object SHA and mode) at preparation child 3701769984d99ba6d481b7fd1f39ac64f0681dba and parent 7c8b0414b04608a995d5215a432cf3449cfd9b41: 1502 differing paths (154 child-only, 1345 parent-only, 3 shared-path changes), including large Android project-layout and generated/IDE-file differences. These are snapshot differences, not proof of distinct functionality. Inspect merge-base ancestry and relevant implementation before assigning new capability."
     }
   },
   "github:1022971588": {
@@ -24031,15 +24351,19 @@
         "receipt": "discovery/receipts/search-f5b529af7ba6d93f7742265e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Learning project; exact export compatibility and audio behavior unverified.",
+    "decision": null,
     "description": "A desktop hitsound editor for osu!standard with a DAW-like workflow, built in C# and .NET.",
-    "review": {
-      "digest": "abafb65ba511971111266bd227dd274c8fa25b1021ff337bb1f1bbd236514c2a",
-      "evidence_ids": [
-        "ev-748e6e671007a5383cb1a0c1"
-      ],
-      "preparation_sha256": "e7ac72e2e6a9307a4ad7110fa3612d3e7616e4e5284ee3252e8248ff8c69c951"
-    }
+    "reviews": [
+      {
+        "digest": "abafb65ba511971111266bd227dd274c8fa25b1021ff337bb1f1bbd236514c2a",
+        "evidence_ids": [
+          "ev-748e6e671007a5383cb1a0c1"
+        ],
+        "preparation_sha256": "e7ac72e2e6a9307a4ad7110fa3612d3e7616e4e5284ee3252e8248ff8c69c951",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Learning project; exact export compatibility and audio behavior unverified.",
+        "resource_id": "gh-resource-1379184461"
+      }
+    ]
   },
   "github:133792459": {
     "provider": "github",
@@ -24140,15 +24464,19 @@
         "receipt": "discovery/receipts/search-f5b529af7ba6d93f7742265e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Conversion is for karaoke timing, not game-mode conversion or osu! runtime.",
+    "decision": null,
     "description": "Converter for osu! beatmaps to UltraStar file format. Allows you to time karaoke songs using the osu! editor.",
-    "review": {
-      "digest": "ef5d50ded253fcb4cad04a1e9278de815dcfc7fb53de9afe64409c8cce487e2c",
-      "evidence_ids": [
-        "ev-7d339b2b998a394f4b75a962"
-      ],
-      "preparation_sha256": "18dd4578c7f70fa6e135c122b95b3bfe3e12da1881c2c65bce9a90c00485791d"
-    }
+    "reviews": [
+      {
+        "digest": "ef5d50ded253fcb4cad04a1e9278de815dcfc7fb53de9afe64409c8cce487e2c",
+        "evidence_ids": [
+          "ev-7d339b2b998a394f4b75a962"
+        ],
+        "preparation_sha256": "18dd4578c7f70fa6e135c122b95b3bfe3e12da1881c2c65bce9a90c00485791d",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Conversion is for karaoke timing, not game-mode conversion or osu! runtime.",
+        "resource_id": "gh-resource-1127452469"
+      }
+    ]
   },
   "github:1347635442": {
     "provider": "github",
@@ -24666,8 +24994,10 @@
     "provider": "github",
     "provider_id": "328551666",
     "name": "bdjeffyp/theater-osu",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-328551666"
+    ],
     "observations": [
       {
         "query": "osu ruleset fork:true created:2008-01-01..2026-12-12",
@@ -24677,7 +25007,18 @@
       }
     ],
     "decision": null,
-    "description": "A ruleset for osu! that resembles the Theatrhythm games"
+    "description": "A ruleset for osu! that resembles the Theatrhythm games",
+    "reviews": [
+      {
+        "digest": "5856b5e7663605afa47dea8d3c093da24ed8854c6cbd44abcc6037557268aa00",
+        "evidence_ids": [
+          "ev-86183edd471369288f77ea7e"
+        ],
+        "preparation_sha256": "bab6419d8b04bde9a367220c26fcb71d09667fd734333264aa1f11af42186203",
+        "reason": "Pinned documentation identifies an independently relevant technical artifact; claims restricted to documented behavior.",
+        "resource_id": "gh-resource-328551666"
+      }
+    ]
   },
   "github:432142762": {
     "provider": "github",
@@ -25155,15 +25496,19 @@
         "receipt": "discovery/receipts/search-474edf322d12ab654b994171.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README states other functionality is not retained and estimates differ from the original; no native runtime or exact lazer release claim.",
+    "decision": null,
     "description": "osu-mania-map-analyser ruleset",
-    "review": {
-      "digest": "02bf8a4129ad987eeda6529bf3bba3c0bd358b2fd51f5d5061a0ed5d0aa215ef",
-      "evidence_ids": [
-        "ev-7c406296384160c60eb4ec6f"
-      ],
-      "preparation_sha256": "4d48d5ce9dc0c41151e0ab15c8b864c4584d60bfba34acb933cea30e86310a47"
-    }
+    "reviews": [
+      {
+        "digest": "02bf8a4129ad987eeda6529bf3bba3c0bd358b2fd51f5d5061a0ed5d0aa215ef",
+        "evidence_ids": [
+          "ev-7c406296384160c60eb4ec6f"
+        ],
+        "preparation_sha256": "4d48d5ce9dc0c41151e0ab15c8b864c4584d60bfba34acb933cea30e86310a47",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README states other functionality is not retained and estimates differ from the original; no native runtime or exact lazer release claim.",
+        "resource_id": "gh-resource-1227987092"
+      }
+    ]
   },
   "github:1351897447": {
     "provider": "github",
@@ -25451,15 +25796,19 @@
         "receipt": "discovery/receipts/search-474edf322d12ab654b994171.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README describes local practice and network isolation; safety mechanism has not been audited or executed. No online or competitive use recommendation.",
+    "decision": null,
     "description": "osu! lazer practice ruleset",
-    "review": {
-      "digest": "5758ea3d8a7bbcfb4e4fd431d8f73c286884dce8ecc4260517f138017dfc3c82",
-      "evidence_ids": [
-        "ev-4b3c1790c65e75a4fa80c1de"
-      ],
-      "preparation_sha256": "17ccf2eaf8fd41598727c9a3a80a14ab570c17c8e2bdfe34dc0ad35791953723"
-    }
+    "reviews": [
+      {
+        "digest": "5758ea3d8a7bbcfb4e4fd431d8f73c286884dce8ecc4260517f138017dfc3c82",
+        "evidence_ids": [
+          "ev-4b3c1790c65e75a4fa80c1de"
+        ],
+        "preparation_sha256": "17ccf2eaf8fd41598727c9a3a80a14ab570c17c8e2bdfe34dc0ad35791953723",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README describes local practice and network isolation; safety mechanism has not been audited or executed. No online or competitive use recommendation.",
+        "resource_id": "gh-resource-1418523278"
+      }
+    ]
   },
   "github:1217597773": {
     "provider": "github",
@@ -25482,8 +25831,10 @@
     "provider": "github",
     "provider_id": "1325099555",
     "name": "ariflan159/trace",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-1325099555"
+    ],
     "observations": [
       {
         "query": "osu ruleset fork:true created:2008-01-01..2026-12-12",
@@ -25493,7 +25844,18 @@
       }
     ],
     "decision": null,
-    "description": "A custom osu! ruleset surrounding a paddle and some notes."
+    "description": "A custom osu! ruleset surrounding a paddle and some notes.",
+    "reviews": [
+      {
+        "digest": "b1e18906e5c382f1f36b3b144e7dead6265c8871862c257574c9a5adcb8cb33a",
+        "evidence_ids": [
+          "ev-2ae8f32e06d033c4eb8ac261"
+        ],
+        "preparation_sha256": "450921c69037a049d6afbea1e83d53d1ca3d93aee501a751d67ff9d7889b03e1",
+        "reason": "Pinned documentation identifies an independently relevant technical artifact; claims restricted to documented behavior.",
+        "resource_id": "gh-resource-1325099555"
+      }
+    ]
   },
   "github:363391578": {
     "provider": "github",
@@ -26058,7 +26420,12 @@
       }
     ],
     "decision": null,
-    "description": "A custom osu! ruleset based on ADOFAI (repro https://hitokori.baharapp.net/ )"
+    "description": "A custom osu! ruleset based on ADOFAI (repro https://hitokori.baharapp.net/ )",
+    "deferred": {
+      "digest": "0ae4f3550f5bb423714d4c354eedc4781e9700a0db54cf17742b95ed8d247929",
+      "preparation_sha256": "76b20eb1f41aa439f44b260d6d18aa2d9e6923f649f0f6ebf8b20549469cb33b",
+      "reason": "README identifies upstream Flutterish/Hitokori. Compare code and lineage."
+    }
   },
   "github:432669567": {
     "provider": "github",
@@ -26160,7 +26527,12 @@
       }
     ],
     "decision": null,
-    "description": "A custom osu! ruleset based on a dance of fire and ice"
+    "description": "A custom osu! ruleset based on a dance of fire and ice",
+    "deferred": {
+      "digest": "aa1448def40223bc35e42f9ada03cbe598e9e69fa705965a377ad180d29740c9",
+      "preparation_sha256": "76b20eb1f41aa439f44b260d6d18aa2d9e6923f649f0f6ebf8b20549469cb33b",
+      "reason": "README identifies upstream Flutterish/Hitokori. Compare code and lineage."
+    }
   },
   "github:683613709": {
     "provider": "github",
@@ -26382,15 +26754,19 @@
         "receipt": "discovery/receipts/search-046b5afbbed9e9eb90ca554a.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. No online service, editor or other modes; conversion-dependent ratings unavailable; documented calculator reference 20241007 is not parity with current lazer.",
+    "decision": null,
     "description": "Nullscent is an in-development modular vertical scrolling rhythm game framework built with C# and MonoGame, inspired by osu! and McOsu. Focused on timing precision, customizable gameplay, beatmap support, and scalable ruleset architecture. Many systems are experimental and subject to change as development continues.",
-    "review": {
-      "digest": "d885036b2555c313c5e1bfa6ca76a5dd15c179a4bfdd225bd906bfccf5cb2a6e",
-      "evidence_ids": [
-        "ev-9c51dd4dd2f29f0bd964d49b"
-      ],
-      "preparation_sha256": "27e833b1a8d118ecf7157bc358bfd5cab49776c6abb97797b5617df77fba2dd4"
-    }
+    "reviews": [
+      {
+        "digest": "d885036b2555c313c5e1bfa6ca76a5dd15c179a4bfdd225bd906bfccf5cb2a6e",
+        "evidence_ids": [
+          "ev-9c51dd4dd2f29f0bd964d49b"
+        ],
+        "preparation_sha256": "27e833b1a8d118ecf7157bc358bfd5cab49776c6abb97797b5617df77fba2dd4",
+        "reason": "Retrieved pinned README documents a relevant technical resource. No online service, editor or other modes; conversion-dependent ratings unavailable; documented calculator reference 20241007 is not parity with current lazer.",
+        "resource_id": "gh-resource-1276407247"
+      }
+    ]
   },
   "github:1370585299": {
     "provider": "github",
@@ -27693,15 +28069,19 @@
         "receipt": "discovery/receipts/search-d6fea26afff937cb2ebdc0c9.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README states standard sliders are treated as circles and standard-to-other-mode conversion is not supported.",
+    "decision": null,
     "description": "Parser, difficulty and performance calculator for osu! beatmaps.",
-    "review": {
-      "digest": "15e039c5e1aa30cc6132107aa36c729f55b44d1fba19d07d771cad85f89fb573",
-      "evidence_ids": [
-        "ev-f8e91397b4d2024c7db22163"
-      ],
-      "preparation_sha256": "a2b0be789322a40b3d4488aaf3043fc71eefdea89220cd4037de203e73f2cfb0"
-    }
+    "reviews": [
+      {
+        "digest": "15e039c5e1aa30cc6132107aa36c729f55b44d1fba19d07d771cad85f89fb573",
+        "evidence_ids": [
+          "ev-f8e91397b4d2024c7db22163"
+        ],
+        "preparation_sha256": "a2b0be789322a40b3d4488aaf3043fc71eefdea89220cd4037de203e73f2cfb0",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README states standard sliders are treated as circles and standard-to-other-mode conversion is not supported.",
+        "resource_id": "gh-resource-66715990"
+      }
+    ]
   },
   "github:91115942": {
     "provider": "github",
@@ -28124,15 +28504,19 @@
         "receipt": "discovery/receipts/search-d6fea26afff937cb2ebdc0c9.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Translation relationship is documented; independent implementation, complete format coverage and versions not established.",
+    "decision": null,
     "description": "A Python-library to parse .osu-files",
-    "review": {
-      "digest": "dc66f00b1fb91463e0ea9fed5a8298f8222ee8b004031349cf599b3e8e7895c4",
-      "evidence_ids": [
-        "ev-ff3a51432ac28944b3fe3193"
-      ],
-      "preparation_sha256": "98a3fe4c6f30960b2075beb69d58ece992b9949e51602eee288d89145e0c90a6"
-    }
+    "reviews": [
+      {
+        "digest": "dc66f00b1fb91463e0ea9fed5a8298f8222ee8b004031349cf599b3e8e7895c4",
+        "evidence_ids": [
+          "ev-ff3a51432ac28944b3fe3193"
+        ],
+        "preparation_sha256": "98a3fe4c6f30960b2075beb69d58ece992b9949e51602eee288d89145e0c90a6",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Translation relationship is documented; independent implementation, complete format coverage and versions not established.",
+        "resource_id": "gh-resource-93313094"
+      }
+    ]
   },
   "github:37628823": {
     "provider": "github",
@@ -28675,15 +29059,19 @@
         "receipt": "discovery/receipts/search-d6fea26afff937cb2ebdc0c9.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README describes sample priority for chords; exact format version and conversion fidelity unverified.",
+    "decision": null,
     "description": "An osu!mania to Stepmania beatmap converter, as well as an osu!mania keysound copier.",
-    "review": {
-      "digest": "84e32115da6a10fbbec10a52dfd667026201a3b93dfbc865c9cf25eee628c5f2",
-      "evidence_ids": [
-        "ev-19f1a610f42b24d94886d5da"
-      ],
-      "preparation_sha256": "095f610a14f75c724161a2e7d0efbd2de91419d7a3a222f236edc232fd6173be"
-    }
+    "reviews": [
+      {
+        "digest": "84e32115da6a10fbbec10a52dfd667026201a3b93dfbc865c9cf25eee628c5f2",
+        "evidence_ids": [
+          "ev-19f1a610f42b24d94886d5da"
+        ],
+        "preparation_sha256": "095f610a14f75c724161a2e7d0efbd2de91419d7a3a222f236edc232fd6173be",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README describes sample priority for chords; exact format version and conversion fidelity unverified.",
+        "resource_id": "gh-resource-76991011"
+      }
+    ]
   },
   "github:29052746": {
     "provider": "github",
@@ -30901,8 +31289,10 @@
     "provider": "github",
     "provider_id": "56888339",
     "name": "Art1xFX/osu-api",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-56888339"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:true created:2008-01-01..2017-06-22",
@@ -30912,7 +31302,18 @@
       }
     ],
     "decision": null,
-    "description": "Cross-platform C# library for osu!api"
+    "description": "Cross-platform C# library for osu!api",
+    "reviews": [
+      {
+        "digest": "9d7dec1603f74cdf4f39e067eff60a3c6eb53e5432784358aac455f6d940d9d0",
+        "evidence_ids": [
+          "ev-a1bf2fcd9d10e9f5f8dfd375"
+        ],
+        "preparation_sha256": "43734eb3f90a293153ec714009e22e5a37194d048311344bf412b77b319dd3b1",
+        "reason": "Pinned documentation identifies an independently relevant technical artifact; claims restricted to documented behavior.",
+        "resource_id": "gh-resource-56888339"
+      }
+    ]
   },
   "github:79558747": {
     "provider": "github",
@@ -32453,7 +32854,7 @@
     "provider": "github",
     "provider_id": "11202022",
     "name": "hewenbin/node-osuflow",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -32465,11 +32866,18 @@
     ],
     "decision": null,
     "description": "Node-osuflow provides native bindings to the osuflow library as a node.js addon.",
-    "deferred": {
-      "digest": "f406a8669666ef53f554d43b7eaf7bd41d885c2821bf120f79797c157b133812",
-      "preparation_sha256": "9449e996d252c83cf91b4ae02ae6e48b04f29347a6e8610ca3de7086524a7407",
-      "reason": "README identifies Node bindings to osuflow but no osu-specific operations; verify underlying osuflow and exported functions."
-    }
+    "reviews": [
+      {
+        "digest": "c18092fc5a72162583854c9ed13b13cd82048d153fe1ceb2e4a85bdc71fd0a2f",
+        "evidence_ids": [
+          "ev-edf590e7928e898cc002de57",
+          "ev-8e852e84db46a1ef0817f78a"
+        ],
+        "preparation_sha256": "9449e996d252c83cf91b4ae02ae6e48b04f29347a6e8610ca3de7086524a7407",
+        "reason": "Source identifies OSUFlow vector-field streamline library, not an osu! game integration.",
+        "resource_id": null
+      }
+    ]
   },
   "github:57334765": {
     "provider": "github",
@@ -33029,7 +33437,12 @@
       }
     ],
     "decision": null,
-    "description": "A .net framework for osu! (osu.ppy.sh) applications"
+    "description": "A .net framework for osu! (osu.ppy.sh) applications",
+    "deferred": {
+      "digest": "52fd4ec45ae20ccbc30ab2ce8a2dc19a98ecb56cafe941318ecdf9a191c2e043",
+      "preparation_sha256": "677d981a9a4e242d840f86de3408f9fcb1322076eb41493af3f04db349f25ba5",
+      "reason": "Pinned Beatmap.cs, IO/BeatmapFileRepository.cs and SampleCode/DbExamples.cs contain .osu read/write and database examples. Public provider confirms fork of JasperDeSutter/osuElements. Need pinned parent and fork-specific delta before distinct resource admission; do not attribute inherited behavior as a new implementation."
+    }
   },
   "github:16300358": {
     "provider": "github",
@@ -37902,7 +38315,12 @@
       }
     ],
     "decision": null,
-    "description": "An objective-c library for making iPhone & iPad development easier and less redundant."
+    "description": "An objective-c library for making iPhone & iPad development easier and less redundant.",
+    "deferred": {
+      "digest": "45bc57c43acafd08f250eab0e163133a8f4aa913ca52852c13fe88d97d06c041",
+      "preparation_sha256": "da4b7184888c6a2eb2c34f4066d96b88cebe89436c0bd9e7e636200cc5eb7ee6",
+      "reason": "Establish concrete game-specific component from pinned code or documentation; repository name alone insufficient."
+    }
   },
   "github:374007": {
     "provider": "github",
@@ -38104,15 +38522,19 @@
         "receipt": "discovery/receipts/search-ea7c21401a9262f59e66cbca.json"
       }
     ],
-    "decision": "README describes generic ARC-based iOS utility static libraries and Xcode target configuration, not an osu! technical asset.",
+    "decision": null,
     "description": "A collection of static libraries with re-useable iOS awesomeness",
-    "review": {
-      "digest": "c604438b78644d2decf47001ca6bd0110a46c0a21fdba9894c63f76f47c9b7f5",
-      "evidence_ids": [
-        "ev-b91a4725f92cfd759e9d640f"
-      ],
-      "preparation_sha256": "dc528ad09d215e87d9650ab3c1efe38afd218f26c48a9bb7c937304fea9e0a21"
-    }
+    "reviews": [
+      {
+        "digest": "c604438b78644d2decf47001ca6bd0110a46c0a21fdba9894c63f76f47c9b7f5",
+        "evidence_ids": [
+          "ev-b91a4725f92cfd759e9d640f"
+        ],
+        "preparation_sha256": "dc528ad09d215e87d9650ab3c1efe38afd218f26c48a9bb7c937304fea9e0a21",
+        "reason": "README describes generic ARC-based iOS utility static libraries and Xcode target configuration, not an osu! technical asset.",
+        "resource_id": null
+      }
+    ]
   },
   "github:1978087": {
     "provider": "github",
@@ -40445,15 +40867,19 @@
         "receipt": "discovery/receipts/search-a1113772da99720dd94d6c20.json"
       }
     ],
-    "decision": "README describes generic iOS snippets, device resolution categories and utilities, not osu! rhythm-game tooling.",
+    "decision": null,
     "description": "Snippets and Scripts Collection",
-    "review": {
-      "digest": "3ba4731b603c5c22c83c2eea2310479ce7620fcada468c4cc5aca25a8f5b558a",
-      "evidence_ids": [
-        "ev-6d3e63b93d51587f11590c83"
-      ],
-      "preparation_sha256": "8e86f8a6b3e2bb28bfa5fb9a7ea464c6d460f7602b94c04b3d837dd13b067158"
-    }
+    "reviews": [
+      {
+        "digest": "3ba4731b603c5c22c83c2eea2310479ce7620fcada468c4cc5aca25a8f5b558a",
+        "evidence_ids": [
+          "ev-6d3e63b93d51587f11590c83"
+        ],
+        "preparation_sha256": "8e86f8a6b3e2bb28bfa5fb9a7ea464c6d460f7602b94c04b3d837dd13b067158",
+        "reason": "README describes generic iOS snippets, device resolution categories and utilities, not osu! rhythm-game tooling.",
+        "resource_id": null
+      }
+    ]
   },
   "github:5678292": {
     "provider": "github",
@@ -41588,15 +42014,19 @@
         "receipt": "discovery/receipts/search-0550fd68881871a0dd53104e.json"
       }
     ],
-    "decision": "PARAM README describes communication/compute microbenchmarks including OSU MPI benchmarks, not the osu! rhythm-game developer ecosystem.",
+    "decision": null,
     "description": "PArametrized Recommendation and Ai Model benchmark is a repository for development of numerous uBenchmarks as well as end to end nets for evaluation of training and inference platforms.",
-    "review": {
-      "digest": "c8214505166991b8ab6de1afefd739ffb14f920a62a41c54095b519b8843b8f7",
-      "evidence_ids": [
-        "ev-6c3a8a65df9802675244a24b"
-      ],
-      "preparation_sha256": "8cd444f61ebf17d007853dcaf5264d1bc49ec25a58ae26339b56f0eb66d6c020"
-    }
+    "reviews": [
+      {
+        "digest": "c8214505166991b8ab6de1afefd739ffb14f920a62a41c54095b519b8843b8f7",
+        "evidence_ids": [
+          "ev-6c3a8a65df9802675244a24b"
+        ],
+        "preparation_sha256": "8cd444f61ebf17d007853dcaf5264d1bc49ec25a58ae26339b56f0eb66d6c020",
+        "reason": "PARAM README describes communication/compute microbenchmarks including OSU MPI benchmarks, not the osu! rhythm-game developer ecosystem.",
+        "resource_id": null
+      }
+    ]
   },
   "github:156967200": {
     "provider": "github",
@@ -42543,15 +42973,19 @@
         "receipt": "discovery/receipts/search-ccc6719939a909db8e2ba246.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. Author documents dependency on upstream viewer, lazer graphics and FFmpeg; no current-version rendering parity or execution verification.",
+    "decision": null,
     "description": "Generate videos for your osu! replays ",
-    "review": {
-      "digest": "389a52713efa81b48419251924386bc72f54c62317133e5e942dbbdc16e7397b",
-      "evidence_ids": [
-        "ev-2c270c198fb09927dffecdb9"
-      ],
-      "preparation_sha256": "69dfff937b6628b955aae18a484f0bd529507ad503a914e122b20e22f59a78ab"
-    }
+    "reviews": [
+      {
+        "digest": "389a52713efa81b48419251924386bc72f54c62317133e5e942dbbdc16e7397b",
+        "evidence_ids": [
+          "ev-2c270c198fb09927dffecdb9"
+        ],
+        "preparation_sha256": "69dfff937b6628b955aae18a484f0bd529507ad503a914e122b20e22f59a78ab",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. Author documents dependency on upstream viewer, lazer graphics and FFmpeg; no current-version rendering parity or execution verification.",
+        "resource_id": "gh-resource-961921641"
+      }
+    ]
   },
   "github:1131549899": {
     "provider": "github",
@@ -42690,15 +43124,19 @@
         "receipt": "discovery/receipts/search-ccc6719939a909db8e2ba246.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README names stable/lazer and other games; calculations and overlay safety unverified. Index for offline research/mapping, not competitive-use recommendation.",
+    "decision": null,
     "description": "Real-time VSRG overlay with difficulty estimation, RC/LN pattern analysis, multi-version MSD calculation, difficulty distribution and more, for 4K, 6K and 7K maps.",
-    "review": {
-      "digest": "387039823a266741f56332ffb3c73a4bd54c29fa7ce40b27c6d73f62d9de12f6",
-      "evidence_ids": [
-        "ev-feaf65fb72c4f8dae57c8642"
-      ],
-      "preparation_sha256": "3d38f65049329927352f127d397ea6bdfc36d5527907a44781f92441d9d7a691"
-    }
+    "reviews": [
+      {
+        "digest": "387039823a266741f56332ffb3c73a4bd54c29fa7ce40b27c6d73f62d9de12f6",
+        "evidence_ids": [
+          "ev-feaf65fb72c4f8dae57c8642"
+        ],
+        "preparation_sha256": "3d38f65049329927352f127d397ea6bdfc36d5527907a44781f92441d9d7a691",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README names stable/lazer and other games; calculations and overlay safety unverified. Index for offline research/mapping, not competitive-use recommendation.",
+        "resource_id": "gh-resource-1198257912"
+      }
+    ]
   },
   "github:842193327": {
     "provider": "github",
@@ -44200,8 +44638,10 @@
     "provider": "github",
     "provider_id": "215135433",
     "name": "Axyss/bin",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-215135433"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:true created:2017-06-23..2022-03-18",
@@ -44211,7 +44651,18 @@
       }
     ],
     "decision": null,
-    "description": "External osu! tool which allows you to remove beatmap videos easily."
+    "description": "External osu! tool which allows you to remove beatmap videos easily.",
+    "reviews": [
+      {
+        "digest": "d267899fddb89fdf8a1a195dd041b3e1cb17d96058c1402b7c80cab097d94f54",
+        "evidence_ids": [
+          "ev-e1c22cc84282bb1aefbadc1c"
+        ],
+        "preparation_sha256": "a9ee3690be7cc1941cc0e16897ffc4232d1bfa375163205bf84a938ddf7f9e4b",
+        "reason": "Pinned documentation identifies an independently relevant technical artifact; claims restricted to documented behavior.",
+        "resource_id": "gh-resource-215135433"
+      }
+    ]
   },
   "github:178617167": {
     "provider": "github",
@@ -44554,8 +45005,10 @@
     "provider": "github",
     "provider_id": "103129963",
     "name": "Coosu/OSharp.Beatmap",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-103129963"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:true created:2017-06-23..2022-03-18",
@@ -44566,11 +45019,19 @@
     ],
     "decision": null,
     "description": ".osu file parser and data analyzer",
-    "deferred": {
-      "digest": "4ff16db63e8f28b16e72f3ca1753dc6ed5dc1ca3fdb066ee752dcd60f3446122",
-      "preparation_sha256": "a5d7b6a2ec35ac5d8f4ed1223a3a6a5c96a4fb31a9b7e2e7f90644e2020aa6b3",
-      "reason": "README only points to Coosu/Coosu; inspect successor/archived implementation and relationship before assigning capabilities."
-    }
+    "reviews": [
+      {
+        "digest": "2d86da81deb110be0186e138be642205ec2adfc961cca8ee764a1e6b52c89a13",
+        "evidence_ids": [
+          "ev-8e9e6c878fad948d975af4b4",
+          "ev-e0e66432cd20c58e69f4056f",
+          "ev-4c2db60816cbca0fd3852836"
+        ],
+        "preparation_sha256": "a5d7b6a2ec35ac5d8f4ed1223a3a6a5c96a4fb31a9b7e2e7f90644e2020aa6b3",
+        "reason": "Pinned primary source demonstrates implementation at the captured revision; no execution or broader compatibility claim.",
+        "resource_id": "gh-resource-103129963"
+      }
+    ]
   },
   "github:399644621": {
     "provider": "github",
@@ -44593,8 +45054,10 @@
     "provider": "github",
     "provider_id": "334853195",
     "name": "Avibah/Sound-Space-Multi-Tool",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-334853195"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:true created:2017-06-23..2022-03-18",
@@ -44604,7 +45067,18 @@
       }
     ],
     "decision": null,
-    "description": "A multi tool for Sound Space containing tools to assist in mapping and other miscellaneous tasks"
+    "description": "A multi tool for Sound Space containing tools to assist in mapping and other miscellaneous tasks",
+    "reviews": [
+      {
+        "digest": "18b737add49261321f2e16c87834abe9f2eff8285a2093c4e092bfafa03510db",
+        "evidence_ids": [
+          "ev-1e415a387c0dcaf0ae3e6f9f"
+        ],
+        "preparation_sha256": "426d215beed9a4c07022031a72fdf42b494f64a74aafc85dbb57b0a2ac2517cf",
+        "reason": "Pinned documentation identifies an independently relevant technical artifact; claims restricted to documented behavior.",
+        "resource_id": "gh-resource-334853195"
+      }
+    ]
   },
   "github:159074418": {
     "provider": "github",
@@ -46076,15 +46550,19 @@
         "receipt": "discovery/receipts/search-845f0f63a982d38bdbe0c2b6.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. The README warns against editing symlinked files; no source or execution verification of file safety or current schema support.",
+    "decision": null,
     "description": "Export your osu!lazer beatmap library back to osu!(stable)",
-    "review": {
-      "digest": "72d75b082720c551a7ca3c7f875d36845abaa5e79d6a87ff02a10d7447fc5f44",
-      "evidence_ids": [
-        "ev-e4b0397997c138a780646024"
-      ],
-      "preparation_sha256": "d67786e089d21a5b54371e01421a531b51040c009c387ffb18bd8d27534f38fe"
-    }
+    "reviews": [
+      {
+        "digest": "72d75b082720c551a7ca3c7f875d36845abaa5e79d6a87ff02a10d7447fc5f44",
+        "evidence_ids": [
+          "ev-e4b0397997c138a780646024"
+        ],
+        "preparation_sha256": "d67786e089d21a5b54371e01421a531b51040c009c387ffb18bd8d27534f38fe",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. The README warns against editing symlinked files; no source or execution verification of file safety or current schema support.",
+        "resource_id": "gh-resource-408207305"
+      }
+    ]
   },
   "github:240695453": {
     "provider": "github",
@@ -47368,15 +47846,19 @@
         "receipt": "discovery/receipts/search-845f0f63a982d38bdbe0c2b6.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. The README references the file-format specification; exact supported revisions, sections and correctness have not been checked.",
+    "decision": null,
     "description": "A small java library for parsing the osu beatmap file format",
-    "review": {
-      "digest": "fb5ff03a81058b4eb240e1c33144b34f46519e06a216145265d30b075fd84d72",
-      "evidence_ids": [
-        "ev-f8493e76a06c2134cef58002"
-      ],
-      "preparation_sha256": "9243cfb74dcf6e878e23959a9adf25cd134e24d552c673699c30b16dda486419"
-    }
+    "reviews": [
+      {
+        "digest": "fb5ff03a81058b4eb240e1c33144b34f46519e06a216145265d30b075fd84d72",
+        "evidence_ids": [
+          "ev-f8493e76a06c2134cef58002"
+        ],
+        "preparation_sha256": "9243cfb74dcf6e878e23959a9adf25cd134e24d552c673699c30b16dda486419",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. The README references the file-format specification; exact supported revisions, sections and correctness have not been checked.",
+        "resource_id": "gh-resource-133842340"
+      }
+    ]
   },
   "github:457139909": {
     "provider": "github",
@@ -48092,8 +48574,10 @@
     "provider": "github",
     "provider_id": "453726169",
     "name": "bloodnighttw/WhateverOsu",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-453726169"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:true created:2017-06-23..2022-03-18",
@@ -48103,7 +48587,18 @@
       }
     ],
     "decision": null,
-    "description": "A Library to help me to connect to osu related stuff , such like osu api v2 , ppaddict , etc."
+    "description": "A Library to help me to connect to osu related stuff , such like osu api v2 , ppaddict , etc.",
+    "reviews": [
+      {
+        "digest": "afcb83bc7255e554a383b0b467c6e539b54f7e273efbe7d297db9c97d5cf6428",
+        "evidence_ids": [
+          "ev-3d2be126406c251b7cb1d8ed"
+        ],
+        "preparation_sha256": "d7c58361b742ff89aae8b7963cb98cc038f40ccbd8b7c2b493f0cc0d102ea50f",
+        "reason": "Pinned documentation identifies an independently relevant technical artifact; claims restricted to documented behavior.",
+        "resource_id": "gh-resource-453726169"
+      }
+    ]
   },
   "github:127729062": {
     "provider": "github",
@@ -48211,8 +48706,10 @@
     "provider": "github",
     "provider_id": "434644049",
     "name": "Avimitin/osu-data-query",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-434644049"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:true created:2017-06-23..2022-03-18",
@@ -48222,7 +48719,19 @@
       }
     ],
     "decision": null,
-    "description": "A simple Rust library for osu data query."
+    "description": "A simple Rust library for osu data query.",
+    "reviews": [
+      {
+        "digest": "b237a64e8573e2ca5e8ec8287ade9ccf1566678452bdcd2945dec1a87f6cf00f",
+        "evidence_ids": [
+          "ev-55737d317d4406b88c31114a",
+          "ev-557791d70c3d857d71dad011"
+        ],
+        "preparation_sha256": "b8264433ef047f1a453688be3af537c3a1de3b27277400ea4a32baebe2bdd37a",
+        "reason": "Pinned source establishes a bounded implementation beyond README evidence.",
+        "resource_id": "gh-resource-434644049"
+      }
+    ]
   },
   "github:239289595": {
     "provider": "github",
@@ -49148,15 +49657,19 @@
         "receipt": "discovery/receipts/search-43994cdb3726136285a55237.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README says standard/taiko are also handled but less useful; no runtime verification.",
+    "decision": null,
     "description": "Generates a SV plot from a beatmap's timing points",
-    "review": {
-      "digest": "f618210de1b8039c6f8fec5ef420f800e74431f24e9a6a046daab423b2c215d2",
-      "evidence_ids": [
-        "ev-a62a6c8b272ea0edd112a5ed"
-      ],
-      "preparation_sha256": "e2afbbacad2b22ba0fde8615afdd27231e762398a36938c8bc738b968f68c857"
-    }
+    "reviews": [
+      {
+        "digest": "f618210de1b8039c6f8fec5ef420f800e74431f24e9a6a046daab423b2c215d2",
+        "evidence_ids": [
+          "ev-a62a6c8b272ea0edd112a5ed"
+        ],
+        "preparation_sha256": "e2afbbacad2b22ba0fde8615afdd27231e762398a36938c8bc738b968f68c857",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README says standard/taiko are also handled but less useful; no runtime verification.",
+        "resource_id": "gh-resource-231291277"
+      }
+    ]
   },
   "github:224038975": {
     "provider": "github",
@@ -49415,8 +49928,10 @@
     "provider": "github",
     "provider_id": "119212730",
     "name": "brichar01/OSUpatternDB",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-119212730"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:true created:2017-06-23..2022-03-18",
@@ -49426,7 +49941,18 @@
       }
     ],
     "decision": null,
-    "description": "Python program that parses osu!std .osz files, detects note sequences, tags and stores them for later visualisation. Mapping tool."
+    "description": "Python program that parses osu!std .osz files, detects note sequences, tags and stores them for later visualisation. Mapping tool.",
+    "reviews": [
+      {
+        "digest": "808a20fec0301c3d844fa73b2159737b0fff4a9c2d5ea80682e82b319f4d53b6",
+        "evidence_ids": [
+          "ev-c9f415749f69ee5a076ac684"
+        ],
+        "preparation_sha256": "b742f02fb4d13aebfe7cb8ed60fccf7cf37edb0df929906775af1e005127c1f7",
+        "reason": "Pinned documentation identifies an independently relevant technical artifact; claims restricted to documented behavior.",
+        "resource_id": "gh-resource-119212730"
+      }
+    ]
   },
   "github:349808021": {
     "provider": "github",
@@ -49808,9 +50334,9 @@
     "decision": null,
     "description": ".NET Standard Osu Library Collection",
     "deferred": {
-      "digest": "7d24b6d57409651f8bf745306e2907cd747711a8092f7acfc90fb0366d924f1d",
+      "digest": "4d302da1547442e2d23b4309a4d4261bc5662094eea9e245eb51d27116ca6791",
       "preparation_sha256": "9f934dfe8020f9f2a76a1200fd0fddd825094cdbe31d3b581d698ff8a05cb543",
-      "reason": "README only identifies .NET osu library collection; inspect projects and Coosu/OSharp lineage before capability claims."
+      "reason": "Captured recursive tree returned only README among code/manifest/document paths examined; README identifies a .NET osu! library collection. Determine authoritative Coosu/OSharp successor or historical implementation revision before capability assertions."
     }
   },
   "github:376228443": {
@@ -50188,8 +50714,10 @@
     "provider": "github",
     "provider_id": "264414879",
     "name": "Blade12629/OsuBeatmapPackInfos",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-264414879"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:true created:2017-06-23..2022-03-18",
@@ -50199,7 +50727,18 @@
       }
     ],
     "decision": null,
-    "description": "osu! Beatmap Pack Mirror (Json + raw format)"
+    "description": "osu! Beatmap Pack Mirror (Json + raw format)",
+    "reviews": [
+      {
+        "digest": "62e35950f5f795dbbfbc662369f6287010ad7dd4c820e3039688c15c4b9bc500",
+        "evidence_ids": [
+          "ev-ead41b71fdd1c718d5f3598d"
+        ],
+        "preparation_sha256": "5636c5da9036968a27765d04d62d4088a72f88815821b690643abaea6013a571",
+        "reason": "Pinned documentation identifies an independently relevant technical artifact; claims restricted to documented behavior.",
+        "resource_id": "gh-resource-264414879"
+      }
+    ]
   },
   "github:338913993": {
     "provider": "github",
@@ -50333,7 +50872,12 @@
       }
     ],
     "decision": null,
-    "description": "A library for interacting with the osu api."
+    "description": "A library for interacting with the osu api.",
+    "deferred": {
+      "digest": "729814bd3fc9af309355de6ca76358683d0da86e550b3b22df02d478d1b0dd86",
+      "preparation_sha256": "204ddb5c4d3c38d172fbe2ec031f4c46afd04c6f357e9f8c4f8a15a730c2b82b",
+      "reason": "README names upstream brussell98/node-osu and API v1. Compare source delta with indexed upstream."
+    }
   },
   "github:308414853": {
     "provider": "github",
@@ -51203,7 +51747,12 @@
       }
     ],
     "decision": null,
-    "description": "difficulty and pp calculator for osu!. better, smaller, faster rewrite of https://github.com/Francesco149/oppai "
+    "description": "difficulty and pp calculator for osu!. better, smaller, faster rewrite of https://github.com/Francesco149/oppai ",
+    "deferred": {
+      "digest": "cfbdb093c3b5243623ca36d119278accbad34136d08f319640171903c0ce0717",
+      "preparation_sha256": "53ba715fed5a14bcc225781bfc52fd8cccc937bf538976b4db1fe0c211ffbb5f",
+      "reason": "README identifies Francesco149/oppai-ng. Compare source and ancestry with indexed upstream."
+    }
   },
   "github:211119972": {
     "provider": "github",
@@ -55228,15 +55777,19 @@
         "receipt": "discovery/receipts/search-d4e97f1b263004b46b6ef4ae.json"
       }
     ],
-    "decision": "README describes a Caffe gait-recognition model and human-identification research, not osu! rhythm-game technology.",
+    "decision": null,
     "description": "Released caffe model of ICASSP2016 on siamese network based gait recognition",
-    "review": {
-      "digest": "5804bbad867b48b60afdc789ef8b049c1314d50dce07f4048edc73ca6b13fec4",
-      "evidence_ids": [
-        "ev-9002ce79cb7304fdbea7803f"
-      ],
-      "preparation_sha256": "1999822b1fb0491674c9941499d89bbb006a4944aca4da38d3d8c0122ac39d6b"
-    }
+    "reviews": [
+      {
+        "digest": "5804bbad867b48b60afdc789ef8b049c1314d50dce07f4048edc73ca6b13fec4",
+        "evidence_ids": [
+          "ev-9002ce79cb7304fdbea7803f"
+        ],
+        "preparation_sha256": "1999822b1fb0491674c9941499d89bbb006a4944aca4da38d3d8c0122ac39d6b",
+        "reason": "README describes a Caffe gait-recognition model and human-identification research, not osu! rhythm-game technology.",
+        "resource_id": null
+      }
+    ]
   },
   "github:300987281": {
     "provider": "github",
@@ -59384,15 +59937,19 @@
         "receipt": "discovery/receipts/search-9a0e92b5be6274a8f2253d3e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README marks non-standard replay reconstruction as preview; PP accuracy and runtime versions unverified.",
+    "decision": null,
     "description": "A bot-first osu! toolkit for Python with replay analysis, performance calculation, and advanced score insights.",
-    "review": {
-      "digest": "1864127611de3e6858f95c5993ea0c6f76d8ddb41931f3315bfc661fd0398873",
-      "evidence_ids": [
-        "ev-d4c711b84566130f6356e338"
-      ],
-      "preparation_sha256": "40ed28d1c12f4771bac5412612997dd59bfbecc75d09e6624f2490721810eb56"
-    }
+    "reviews": [
+      {
+        "digest": "1864127611de3e6858f95c5993ea0c6f76d8ddb41931f3315bfc661fd0398873",
+        "evidence_ids": [
+          "ev-d4c711b84566130f6356e338"
+        ],
+        "preparation_sha256": "40ed28d1c12f4771bac5412612997dd59bfbecc75d09e6624f2490721810eb56",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README marks non-standard replay reconstruction as preview; PP accuracy and runtime versions unverified.",
+        "resource_id": "gh-resource-1214633247"
+      }
+    ]
   },
   "github:737040880": {
     "provider": "github",
@@ -59561,15 +60118,19 @@
         "receipt": "discovery/receipts/search-9a0e92b5be6274a8f2253d3e.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. README lists slider path calculation and mania holds as TODO; hitsounds, events and colors are outside its stated priorities. Incomplete format support.",
+    "decision": null,
     "description": "Osu beatmap parser with regular expressions",
-    "review": {
-      "digest": "472d7a9596805a2e9b6027963c58c98168c1d1e8570370a3d696058400e74136",
-      "evidence_ids": [
-        "ev-8ae16494597837834c1b518e"
-      ],
-      "preparation_sha256": "9338aaf29389876b9a99d8d1a176c337ffef4b931f0f895d2a902a4423ab0105"
-    }
+    "reviews": [
+      {
+        "digest": "472d7a9596805a2e9b6027963c58c98168c1d1e8570370a3d696058400e74136",
+        "evidence_ids": [
+          "ev-8ae16494597837834c1b518e"
+        ],
+        "preparation_sha256": "9338aaf29389876b9a99d8d1a176c337ffef4b931f0f895d2a902a4423ab0105",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. README lists slider path calculation and mania holds as TODO; hitsounds, events and colors are outside its stated priorities. Incomplete format support.",
+        "resource_id": "gh-resource-488353249"
+      }
+    ]
   },
   "github:811195634": {
     "provider": "github",
@@ -59787,15 +60348,19 @@
         "receipt": "discovery/receipts/search-9a0e92b5be6274a8f2253d3e.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Delegates rendering to Danser; not an independent renderer. README names Danser 0.8.4 Windows package.",
+    "decision": null,
     "description": "Render your heated osu! difficulty spike moments",
-    "review": {
-      "digest": "5afc90eb1429c323944cc900bb0bde49578076fbcef4739893115be1dfe9df0c",
-      "evidence_ids": [
-        "ev-a6ea4230d412b08e5c948403"
-      ],
-      "preparation_sha256": "da20aeaad90683611649246c5d574ddaa1b6f99cc36eae0136ef482a357c9339"
-    }
+    "reviews": [
+      {
+        "digest": "5afc90eb1429c323944cc900bb0bde49578076fbcef4739893115be1dfe9df0c",
+        "evidence_ids": [
+          "ev-a6ea4230d412b08e5c948403"
+        ],
+        "preparation_sha256": "da20aeaad90683611649246c5d574ddaa1b6f99cc36eae0136ef482a357c9339",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Delegates rendering to Danser; not an independent renderer. README names Danser 0.8.4 Windows package.",
+        "resource_id": "gh-resource-638196727"
+      }
+    ]
   },
   "github:579428209": {
     "provider": "github",
@@ -60099,15 +60664,19 @@
         "receipt": "discovery/receipts/search-9a0e92b5be6274a8f2253d3e.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. README states that .osu parsing is not included and large note counts make SVG slow; superseded by zzzzv/mania-image.",
+    "decision": null,
     "description": "A TypeScript library for rendering osu!mania beatmaps to SVG format with vertical strip layout.",
-    "review": {
-      "digest": "70195191f1d1f21b7bf1b89c5313665b0faa975eceac8433f7c3d6ee94b315c6",
-      "evidence_ids": [
-        "ev-3906c15a9b9afe3179bd4f52"
-      ],
-      "preparation_sha256": "438b68b5205cc406da7e89a09fee59ab1c1d0a4a23b528ebe88460ed0c773853"
-    }
+    "reviews": [
+      {
+        "digest": "70195191f1d1f21b7bf1b89c5313665b0faa975eceac8433f7c3d6ee94b315c6",
+        "evidence_ids": [
+          "ev-3906c15a9b9afe3179bd4f52"
+        ],
+        "preparation_sha256": "438b68b5205cc406da7e89a09fee59ab1c1d0a4a23b528ebe88460ed0c773853",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. README states that .osu parsing is not included and large note counts make SVG slow; superseded by zzzzv/mania-image.",
+        "resource_id": "gh-resource-1099077938"
+      }
+    ]
   },
   "github:559311200": {
     "provider": "github",
@@ -60298,8 +60867,10 @@
     "provider": "github",
     "provider_id": "1129292230",
     "name": "ChaquonC/Osu-Beatmap-Discovery",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-1129292230"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:true created:2022-03-19..2026-12-12",
@@ -60309,7 +60880,20 @@
       }
     ],
     "decision": null,
-    "description": "AI Augmented beatmap discovery for the online game Osu!"
+    "description": "AI Augmented beatmap discovery for the online game Osu!",
+    "reviews": [
+      {
+        "digest": "709b1ee3c2070ba22edc54dd715d26d4049e119a7746161403397473a86e7660",
+        "evidence_ids": [
+          "ev-aee4ad3824b502bfa13480f1",
+          "ev-9f96acf84e970374e68d3681",
+          "ev-c6143b4be45c56df2d4f7a97"
+        ],
+        "preparation_sha256": "58be04140b3990fb4f3906dfb93bdd91b3b8f54318b0445354946f80487515a6",
+        "reason": "Pinned primary source demonstrates implementation at the captured revision; no execution or broader compatibility claim.",
+        "resource_id": "gh-resource-1129292230"
+      }
+    ]
   },
   "github:497294516": {
     "provider": "github",
@@ -60560,15 +61144,19 @@
         "receipt": "discovery/receipts/search-bd5a38331595566713dd2edb.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. README describes purpose and upstream basis; algorithm revisions, modes and accuracy not established.",
+    "decision": null,
     "description": "Calculator to maintain the storage of difficulty attributes for beatmaps",
-    "review": {
-      "digest": "02ef21cec4472971f2b9d6586b93861b3875ff5c349bc6c0a47805694ce3dbf6",
-      "evidence_ids": [
-        "ev-c220b285424f16a55d996a4d"
-      ],
-      "preparation_sha256": "8909519aeca851fc816fb5a910978b2611b93ae419442bca971e1a2c29804ca3"
-    }
+    "reviews": [
+      {
+        "digest": "02ef21cec4472971f2b9d6586b93861b3875ff5c349bc6c0a47805694ce3dbf6",
+        "evidence_ids": [
+          "ev-c220b285424f16a55d996a4d"
+        ],
+        "preparation_sha256": "8909519aeca851fc816fb5a910978b2611b93ae419442bca971e1a2c29804ca3",
+        "reason": "Retrieved pinned README documents a relevant technical resource. README describes purpose and upstream basis; algorithm revisions, modes and accuracy not established.",
+        "resource_id": "gh-resource-510096377"
+      }
+    ]
   },
   "github:915367852": {
     "provider": "github",
@@ -61528,15 +62116,19 @@
         "receipt": "discovery/receipts/search-bd5a38331595566713dd2edb.json"
       }
     ],
-    "decision": "Retrieved pinned README documents a relevant technical resource. Public API may change; package/runtime version compatibility not independently checked.",
+    "decision": null,
     "description": "MSDF text rendering for osu!framework",
-    "review": {
-      "digest": "392c5a1adfb35c77e973dec3f958ad5b29c89a42d27008880f14be0aca732522",
-      "evidence_ids": [
-        "ev-762e16ebd7cb194ee45c9628"
-      ],
-      "preparation_sha256": "66048ebb04fcfbdb46903f2404d97d9e28ec731c92a1ff1eba746ca27e83abc1"
-    }
+    "reviews": [
+      {
+        "digest": "392c5a1adfb35c77e973dec3f958ad5b29c89a42d27008880f14be0aca732522",
+        "evidence_ids": [
+          "ev-762e16ebd7cb194ee45c9628"
+        ],
+        "preparation_sha256": "66048ebb04fcfbdb46903f2404d97d9e28ec731c92a1ff1eba746ca27e83abc1",
+        "reason": "Retrieved pinned README documents a relevant technical resource. Public API may change; package/runtime version compatibility not independently checked.",
+        "resource_id": "gh-resource-1375271830"
+      }
+    ]
   },
   "github:958194628": {
     "provider": "github",
@@ -63412,7 +64004,12 @@
       }
     ],
     "decision": null,
-    "description": "osu! API library for Go"
+    "description": "osu! API library for Go",
+    "deferred": {
+      "digest": "9bc96eb635c8f30fb8f6b13d12f07221044ffe664586bbab234f76aee3c1cefb",
+      "preparation_sha256": "6f5219d62c45684a1c37d2b537bdc69fc6234f1a707fec5bb926c2316edde838",
+      "reason": "README points to thehowl/go-osuapi. Establish package/repository identity and implementation delta."
+    }
   },
   "github:568282184": {
     "provider": "github",
@@ -63787,8 +64384,10 @@
     "provider": "github",
     "provider_id": "521774172",
     "name": "486c/osu-topscores-parser",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-521774172"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:true created:2022-03-19..2026-12-12",
@@ -63799,11 +64398,18 @@
     ],
     "decision": null,
     "description": "Parse and then insert into google sheets all top scores between two dates",
-    "deferred": {
-      "digest": "aed71d900a8eafe63c143832b8d172e99f4cc418017f85736dc0089c1fd2166c",
-      "preparation_sha256": "39a173246e7a497e0c9be014b43f703dd3bffed9c517d1fe774fa711ab4b9eca",
-      "reason": "README says it parses top scores over a date range and lists Google Sheets dependencies, but does not identify the game data source or data contract. Inspect run.py before making a game-specific claim."
-    }
+    "reviews": [
+      {
+        "digest": "4cfffa2a6bd1ab7de3292fdd06702cc8973b32f13b9d08eb986e55805fb36e88",
+        "evidence_ids": [
+          "ev-befb2b984f783ca1b8620b4a",
+          "ev-bd99b391cb32880c95ea2302"
+        ],
+        "preparation_sha256": "39a173246e7a497e0c9be014b43f703dd3bffed9c517d1fe774fa711ab4b9eca",
+        "reason": "Pinned source establishes a bounded implementation beyond README evidence.",
+        "resource_id": "gh-resource-521774172"
+      }
+    ]
   },
   "github:565609566": {
     "provider": "github",
@@ -64875,15 +65481,19 @@
         "receipt": "discovery/receipts/search-3cc79fbd3d17f50c72f65331.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. Author describes an old rushed project and says visualizer does not support speed or BPM changes. No gameplay or conversion fidelity guarantee.",
+    "decision": null,
     "description": "osu!mania beatmap viewer and converter for Roblox ModuleScripts written in TypeScript.",
-    "review": {
-      "digest": "f156fe9fe75262c6de3c0a5439aa03eb4bd19ff8f1a4ec288ed3e5f6e4e4ea53",
-      "evidence_ids": [
-        "ev-e612635364c996baa6a371e1"
-      ],
-      "preparation_sha256": "4b47d8191afeb6504e79bf5e54cc6e339cce09602997b1384ca4f9385b1602c9"
-    }
+    "reviews": [
+      {
+        "digest": "f156fe9fe75262c6de3c0a5439aa03eb4bd19ff8f1a4ec288ed3e5f6e4e4ea53",
+        "evidence_ids": [
+          "ev-e612635364c996baa6a371e1"
+        ],
+        "preparation_sha256": "4b47d8191afeb6504e79bf5e54cc6e339cce09602997b1384ca4f9385b1602c9",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. Author describes an old rushed project and says visualizer does not support speed or BPM changes. No gameplay or conversion fidelity guarantee.",
+        "resource_id": "gh-resource-1334976367"
+      }
+    ]
   },
   "github:571238796": {
     "provider": "github",
@@ -65708,15 +66318,19 @@
         "receipt": "discovery/receipts/search-4ff2f1848da6c7f9a9289cc7.json"
       }
     ],
-    "decision": "README identifies Oregon State University HCI coursework and written design reports, not osu! tooling.",
+    "decision": null,
     "description": "Graduate coursework (OSU CS 565) — user research, journey mapping, heuristic evaluation, paper prototyping, and usability testing.",
-    "review": {
-      "digest": "9cfc3e207953e6187ec264ceac731a645004e4586be2240c9b397f334031953b",
-      "evidence_ids": [
-        "ev-e6e7fd9a44872e6959e5652c"
-      ],
-      "preparation_sha256": "2bc0c01037beab29c7f0c6bfcf2215cdb8a4c78541ec46c99845354a702c862e"
-    }
+    "reviews": [
+      {
+        "digest": "9cfc3e207953e6187ec264ceac731a645004e4586be2240c9b397f334031953b",
+        "evidence_ids": [
+          "ev-e6e7fd9a44872e6959e5652c"
+        ],
+        "preparation_sha256": "2bc0c01037beab29c7f0c6bfcf2215cdb8a4c78541ec46c99845354a702c862e",
+        "reason": "README identifies Oregon State University HCI coursework and written design reports, not osu! tooling.",
+        "resource_id": null
+      }
+    ]
   },
   "github:1054901165": {
     "provider": "github",
@@ -65850,15 +66464,19 @@
         "receipt": "discovery/receipts/search-4ff2f1848da6c7f9a9289cc7.json"
       }
     ],
-    "decision": "README identifies VLSI static timing analysis for IC design, not osu! rhythm-game timing.",
+    "decision": null,
     "description": "A High-performance Timing Analysis Tool for VLSI Systems",
-    "review": {
-      "digest": "c59379c94b76062b872d7ba89afb32dda381363e0a4879b267fc39a03b7f3671",
-      "evidence_ids": [
-        "ev-5a66954f437b25d9a17aca6e"
-      ],
-      "preparation_sha256": "53765675130dd4620cd3259c19c56cd0b7784d2397387bc22a5f37bfab6ba13a"
-    }
+    "reviews": [
+      {
+        "digest": "c59379c94b76062b872d7ba89afb32dda381363e0a4879b267fc39a03b7f3671",
+        "evidence_ids": [
+          "ev-5a66954f437b25d9a17aca6e"
+        ],
+        "preparation_sha256": "53765675130dd4620cd3259c19c56cd0b7784d2397387bc22a5f37bfab6ba13a",
+        "reason": "README identifies VLSI static timing analysis for IC design, not osu! rhythm-game timing.",
+        "resource_id": null
+      }
+    ]
   },
   "github:953819865": {
     "provider": "github",
@@ -66109,15 +66727,19 @@
         "receipt": "discovery/receipts/search-4ff2f1848da6c7f9a9289cc7.json"
       }
     ],
-    "decision": "README identifies Oregon State University database-management coursework; OSU refers to the university, not the rhythm game.",
+    "decision": null,
     "description": "Graduate coursework (OSU CS 540) — relational algebra, a C++ binary storage manager, hash indexing, query optimization, and concurrency control.",
-    "review": {
-      "digest": "35b0f6b223dec3d63f0c220bd1b5ac862cb048fc9b7ec6303b61a0444798e926",
-      "evidence_ids": [
-        "ev-1d1d689a24668893990c2f93"
-      ],
-      "preparation_sha256": "507aefd23c47bee3d7f17671944d1e9672541c9bbdbb8bddb01e22e902949cf2"
-    }
+    "reviews": [
+      {
+        "digest": "35b0f6b223dec3d63f0c220bd1b5ac862cb048fc9b7ec6303b61a0444798e926",
+        "evidence_ids": [
+          "ev-1d1d689a24668893990c2f93"
+        ],
+        "preparation_sha256": "507aefd23c47bee3d7f17671944d1e9672541c9bbdbb8bddb01e22e902949cf2",
+        "reason": "README identifies Oregon State University database-management coursework; OSU refers to the university, not the rhythm game.",
+        "resource_id": null
+      }
+    ]
   },
   "github:538206606": {
     "provider": "github",
@@ -66680,15 +67302,19 @@
         "receipt": "discovery/receipts/search-4ff2f1848da6c7f9a9289cc7.json"
       }
     ],
-    "decision": "README describes the general MMMU/MMMU-Pro multimodal benchmark, not a benchmark specific to osu! or rhythm-game tooling.",
+    "decision": null,
     "description": "Reference copy of MMMU-Benchmark/MMMU for multimodal model evaluation.",
-    "review": {
-      "digest": "5e05e5cb4954ac31ad3872c5030df0336f6c38906058b4ddbe7accbc4c5e65d8",
-      "evidence_ids": [
-        "ev-afa4a51e197ff16898d24690"
-      ],
-      "preparation_sha256": "b6a150dca654c7ee59c3c7968f38ea98254b0c30acb8ef30aaeb5bfdc2241f91"
-    }
+    "reviews": [
+      {
+        "digest": "5e05e5cb4954ac31ad3872c5030df0336f6c38906058b4ddbe7accbc4c5e65d8",
+        "evidence_ids": [
+          "ev-afa4a51e197ff16898d24690"
+        ],
+        "preparation_sha256": "b6a150dca654c7ee59c3c7968f38ea98254b0c30acb8ef30aaeb5bfdc2241f91",
+        "reason": "README describes the general MMMU/MMMU-Pro multimodal benchmark, not a benchmark specific to osu! or rhythm-game tooling.",
+        "resource_id": null
+      }
+    ]
   },
   "github:1195807138": {
     "provider": "github",
@@ -67497,15 +68123,19 @@
         "receipt": "discovery/receipts/search-058a0f30404dee00dd31dd58.json"
       }
     ],
-    "decision": "README describes a local Swift AI agent, tools, memory and identity platform on macOS; not the osu! rhythm-game developer ecosystem.",
+    "decision": null,
     "description": "Own your AI. The native macOS harness for AI agents -- any model, persistent memory, autonomous execution, cryptographic identity. Built in Swift. Fully offline. Open source.",
-    "review": {
-      "digest": "532ff73c51ea9f1e86bae1e4dfafe6b6c81b5bede68dff3bfcb543717c6c2e80",
-      "evidence_ids": [
-        "ev-31fc08c2287d5a8b530978d5"
-      ],
-      "preparation_sha256": "e9a137b4e2ddc7506222906aeb24e5cab30c645c1ab6ed43571efb6dc53df8af"
-    }
+    "reviews": [
+      {
+        "digest": "532ff73c51ea9f1e86bae1e4dfafe6b6c81b5bede68dff3bfcb543717c6c2e80",
+        "evidence_ids": [
+          "ev-31fc08c2287d5a8b530978d5"
+        ],
+        "preparation_sha256": "e9a137b4e2ddc7506222906aeb24e5cab30c645c1ab6ed43571efb6dc53df8af",
+        "reason": "README describes a local Swift AI agent, tools, memory and identity platform on macOS; not the osu! rhythm-game developer ecosystem.",
+        "resource_id": null
+      }
+    ]
   },
   "github:642079015": {
     "provider": "github",
@@ -70099,7 +70729,12 @@
       }
     ],
     "decision": null,
-    "description": "The user chooses the difficulty level using keyboard inputs (which are 1,2 and 3; it defaults to level 1 if the user presses the enter key). OSU game starts and circles with random colours and random locations appear on the screen. The game lasts for 10 seconds (timer displayed on the HEX-Display), after which the final score appears on the screen."
+    "description": "The user chooses the difficulty level using keyboard inputs (which are 1,2 and 3; it defaults to level 1 if the user presses the enter key). OSU game starts and circles with random colours and random locations appear on the screen. The game lasts for 10 seconds (timer displayed on the HEX-Display), after which the final score appears on the screen.",
+    "deferred": {
+      "digest": "9ad2be5255d00cd4f74b7fd0a084c54424445cc0b0b49ef0134ce5a2fab4681c",
+      "preparation_sha256": "bddf9e7dbd3b29c694e3149f8d174e9a7ea967de749d03fc7bcc5885d11cf854",
+      "reason": "README describes ECE243 hardware coursework with random circle display and HEX timer. Inspect whether it implements osu!-specific formats or reusable mechanics."
+    }
   },
   "github:709316932": {
     "provider": "github",
@@ -71265,15 +71900,19 @@
         "receipt": "discovery/receipts/search-53582fda45061d973cebd3cc.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. Minimal historical documentation does not establish algorithm revision, supported modes, or equivalence to current difficulty calculation.",
+    "decision": null,
     "description": "osu!tp's beatmap difficulty algorithm implemented with the osu! sdk.",
-    "review": {
-      "digest": "5e5789b4b6c1ee79e1316147df03cc09a0e154f80c4590d29fee2ad963bc4b49",
-      "evidence_ids": [
-        "ev-3efd833f4402b98240a7a10e"
-      ],
-      "preparation_sha256": "1a291eeb116180943c708a531e7e981a4c951c760f742e775e71d66245df471d"
-    }
+    "reviews": [
+      {
+        "digest": "5e5789b4b6c1ee79e1316147df03cc09a0e154f80c4590d29fee2ad963bc4b49",
+        "evidence_ids": [
+          "ev-3efd833f4402b98240a7a10e"
+        ],
+        "preparation_sha256": "1a291eeb116180943c708a531e7e981a4c951c760f742e775e71d66245df471d",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. Minimal historical documentation does not establish algorithm revision, supported modes, or equivalence to current difficulty calculation.",
+        "resource_id": "gh-resource-14171553"
+      }
+    ]
   },
   "github:18563333": {
     "provider": "github",
@@ -71569,7 +72208,12 @@
       }
     ],
     "decision": null,
-    "description": "Remove window-mode input delay in osu!"
+    "description": "Remove window-mode input delay in osu!",
+    "deferred": {
+      "digest": "45d9771bf67d14e8918138108ddc41d354d083deadee22e63fcaf9c0ece9c77e",
+      "preparation_sha256": "54db1bee95c2a46d183ecfe10a0b50e9953348fd374f7817edd9ca2fc2d17652",
+      "reason": "Pinned Form1.cs (blob 9b5476a4585eed0ef503cd822f96f88ce9a25eeb) operates on Windows machine-level application compatibility registry settings and requests elevation. No evidence of measured input latency reduction or robust rollback. Do not recommend execution; investigate historical behavior and exact safe scope before distinct admission."
+    }
   },
   "github:27483262": {
     "provider": "github",
@@ -71961,15 +72605,19 @@
         "receipt": "discovery/receipts/search-d6fea26afff937cb2ebdc0c9.json"
       }
     ],
-    "decision": "README identifies a QGIS/PyCUDA GIS elevation raster calculation project for slope, aspect and hillshade, not osu! tooling.",
+    "decision": null,
     "description": "Opensource GIS Tool leveraging NVIDIA CUDA and pyCuda for fast Raster Analysis",
-    "review": {
-      "digest": "a4c9a31b376797562e2b15c3004ee38c38268a3f6d1221feca996d0b48a26cdb",
-      "evidence_ids": [
-        "ev-5f3504a1017a91e89c15db3d"
-      ],
-      "preparation_sha256": "35822c617a4d93ba5cc452f37494e1ba3a8b74d37fe3dc4c142d0799d1e0cfe5"
-    }
+    "reviews": [
+      {
+        "digest": "a4c9a31b376797562e2b15c3004ee38c38268a3f6d1221feca996d0b48a26cdb",
+        "evidence_ids": [
+          "ev-5f3504a1017a91e89c15db3d"
+        ],
+        "preparation_sha256": "35822c617a4d93ba5cc452f37494e1ba3a8b74d37fe3dc4c142d0799d1e0cfe5",
+        "reason": "README identifies a QGIS/PyCUDA GIS elevation raster calculation project for slope, aspect and hillshade, not osu! tooling.",
+        "resource_id": null
+      }
+    ]
   },
   "github:41111151": {
     "provider": "github",
@@ -72484,8 +73132,10 @@
     "provider": "github",
     "provider_id": "168183800",
     "name": "kovaxis/osu-db",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "osu-db"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:false created:2017-06-23..2019-11-04",
@@ -72496,11 +73146,21 @@
     ],
     "decision": null,
     "description": "Reading and writing of osu! binary files: `osu!.db`, `collection.db`, `scores.db` and `.osr` replay files.",
-    "deferred": {
-      "digest": "e23898c12eb5a639bb53377c4ef55479dc5d6e704955a55c603aa0ef0405f918",
-      "preparation_sha256": "1fe0cd312d6e979ae6944963fa0cfdc0ac7ee8f40525ccab18811c6f81ddff28",
-      "reason": "README and pinned Cargo.toml identify the osu-db crate; the existing resource osu-db already indexes docs.rs. Manifest and crates.io package metadata name negamartin/osu-db. Verify repository identity/rename and bind the existing record rather than generating a duplicate product."
-    }
+    "reviews": [
+      {
+        "digest": "fab3cf0ca1ea147bb3805b74070b3a7dafccd070bc5f49470b16190470399e42",
+        "evidence_ids": [
+          "ev-cca507aabd3a69e86742b9b1",
+          "ev-c5b6a7c94db4669435bbd02f",
+          "ev-b9bcfb6519cca8242e8a330b",
+          "ev-7b097aacfd64d94f936513d4",
+          "ev-163227434ce487b321ce3351"
+        ],
+        "preparation_sha256": "1fe0cd312d6e979ae6944963fa0cfdc0ac7ee8f40525ccab18811c6f81ddff28",
+        "reason": "Published crate registry and pinned manifest declare negamartin/osu-db; that path and kovaxis/osu-db resolve to GitHub provider ID 168183800. Associate existing docs.rs resource, preserving canonical ID, URL and prior assertions.",
+        "resource_id": "osu-db"
+      }
+    ]
   },
   "github:142336303": {
     "provider": "github",
@@ -73197,15 +73857,19 @@
         "receipt": "discovery/receipts/search-76b249b37ccec5eda0584883.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. README explicitly deprecates the standalone library in favor of MapsetVerifier; historical resource, not a current recommendation.",
+    "decision": null,
     "description": "A .NET Core parser library for osu! beatmapsets.",
-    "review": {
-      "digest": "bd8b108ea0097ed84d7155b641a8f44425aaad7ed7cd85132180b880851efae5",
-      "evidence_ids": [
-        "ev-3abb469241b79ccd0d6e3415"
-      ],
-      "preparation_sha256": "687d48ad30b9599a018fef832deb313db9ced525b505f7ca08f18f4aa8c7e07d"
-    }
+    "reviews": [
+      {
+        "digest": "bd8b108ea0097ed84d7155b641a8f44425aaad7ed7cd85132180b880851efae5",
+        "evidence_ids": [
+          "ev-3abb469241b79ccd0d6e3415"
+        ],
+        "preparation_sha256": "687d48ad30b9599a018fef832deb313db9ced525b505f7ca08f18f4aa8c7e07d",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. README explicitly deprecates the standalone library in favor of MapsetVerifier; historical resource, not a current recommendation.",
+        "resource_id": "gh-resource-182160217"
+      }
+    ]
   },
   "github:208074059": {
     "provider": "github",
@@ -73592,15 +74256,19 @@
         "receipt": "discovery/receipts/search-0550fd68881871a0dd53104e.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. README names supported games; judgment accuracy and compatibility with particular client revisions are not established.",
+    "decision": null,
     "description": "Render your own MUG replay video marked with hit offset and judgement!",
-    "review": {
-      "digest": "75b1894919fe8fdd270c70f580e74563c9ca18d6c773117520d29b84e2a429ee",
-      "evidence_ids": [
-        "ev-3b00071df41eb453ab721023"
-      ],
-      "preparation_sha256": "d975cdb9f3d612e4f955b43b615dfb455ff7290f60a8c6caaa155483bc5a7ee7"
-    }
+    "reviews": [
+      {
+        "digest": "75b1894919fe8fdd270c70f580e74563c9ca18d6c773117520d29b84e2a429ee",
+        "evidence_ids": [
+          "ev-3b00071df41eb453ab721023"
+        ],
+        "preparation_sha256": "d975cdb9f3d612e4f955b43b615dfb455ff7290f60a8c6caaa155483bc5a7ee7",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. README names supported games; judgment accuracy and compatibility with particular client revisions are not established.",
+        "resource_id": "gh-resource-234856508"
+      }
+    ]
   },
   "github:349778851": {
     "provider": "github",
@@ -73947,7 +74615,21 @@
       }
     ],
     "decision": null,
-    "description": "Easy-to-use API wrapper for osu!api v2 written in Python."
+    "description": "Easy-to-use API wrapper for osu!api v2 written in Python.",
+    "reviews": [
+      {
+        "digest": "f067b78b189b76bb2b703a1167be6841b77c07e3f813d9a1a7805aab82567ffc",
+        "evidence_ids": [
+          "ev-c0392651e3df633004556f9d",
+          "ev-9ea48e00963e0c9f7feaf87f",
+          "ev-496c24dbe1d8b768eaf442e1",
+          "ev-9e299fc5fbab7a59073146d6"
+        ],
+        "preparation_sha256": "51cc4ec542a985439175d256412f49b8c26866c13199e399fad1db36a8dbe6ac",
+        "reason": "Published PyPI coordinate, pinned packaging manifest and public GitHub provider identity agree; preserve existing resource and historical claims. No release equivalence inferred.",
+        "resource_id": "osu-py-sheepposu"
+      }
+    ]
   },
   "github:314558308": {
     "provider": "github",
@@ -74653,8 +75335,10 @@
     "provider": "github",
     "provider_id": "532362517",
     "name": "NiceAesth/aiosu",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "aiosu"
+    ],
     "observations": [
       {
         "query": "osu in:name,description,readme fork:true archived:false created:2022-03-19..2024-07-30",
@@ -74664,7 +75348,21 @@
       }
     ],
     "decision": null,
-    "description": "Simple and fast asynchronous osu! API v1 and v2 library"
+    "description": "Simple and fast asynchronous osu! API v1 and v2 library",
+    "reviews": [
+      {
+        "digest": "259e043a07ab3e84c9e780ae0bef944d48fb426ca9be8660ed93edef70736864",
+        "evidence_ids": [
+          "ev-94719cfbb46d28111439cb45",
+          "ev-abd3355fbaa53d077dbca554",
+          "ev-5dfc4504a6ff592becd58110",
+          "ev-30673bebf53fc55e5ac9f2f3"
+        ],
+        "preparation_sha256": "8f25176f99ac0b1abdc5deab0b7bd4f0f450a09718fb1aae82f55a97472c918f",
+        "reason": "Published PyPI coordinate, pinned packaging manifest and public GitHub provider identity agree; preserve existing resource and historical claims. No release equivalence inferred.",
+        "resource_id": "aiosu"
+      }
+    ]
   },
   "github:824583567": {
     "provider": "github",
@@ -75276,7 +75974,7 @@
     "provider": "github",
     "provider_id": "1408287516",
     "name": "chhongzh/lilt",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -75287,7 +75985,18 @@
       }
     ],
     "decision": null,
-    "description": "An osu!lazer like ui framework for tinygo."
+    "description": "An osu!lazer like ui framework for tinygo.",
+    "reviews": [
+      {
+        "digest": "21cd312acbf89a8fc2effca8123cfe599b1d1c87b2e3522ff0e8a2f46bceb707",
+        "evidence_ids": [
+          "ev-a8cde23a50d0eb34ce8ec758"
+        ],
+        "preparation_sha256": "53c8a89832e7a456b4159f0c2a7a6caefaa9cee7b1e49c140c9a1832d6537c78",
+        "reason": "Visual inspiration alone is not an osu! technical integration.",
+        "resource_id": null
+      }
+    ]
   },
   "github:1220483992": {
     "provider": "github",
@@ -75321,15 +76030,19 @@
         "receipt": "discovery/receipts/search-ccc6719939a909db8e2ba246.json"
       }
     ],
-    "decision": "Retrieved pinned primary evidence supports relevant technical purpose. Documented beatmap mode coverage does not establish full replay support or judgment parity; no execution verification.",
+    "decision": null,
     "description": "Beatmap and replay previews for all four osu! game modes, with beatmap conversion, mods, MP4/PNG/GIF export, and a WASM-powered web viewer.",
-    "review": {
-      "digest": "9cbc990c5997c9e7ad9e13b2844a066a0b741d46904bd00fc34f3c451b1b452a",
-      "evidence_ids": [
-        "ev-45e55f6dfffdb2c0542a6d21"
-      ],
-      "preparation_sha256": "29af6f9a924cf5a004e7af963f23b72b1bdc81192ae32fe6adbd4fd6d1a2b9d9"
-    }
+    "reviews": [
+      {
+        "digest": "9cbc990c5997c9e7ad9e13b2844a066a0b741d46904bd00fc34f3c451b1b452a",
+        "evidence_ids": [
+          "ev-45e55f6dfffdb2c0542a6d21"
+        ],
+        "preparation_sha256": "29af6f9a924cf5a004e7af963f23b72b1bdc81192ae32fe6adbd4fd6d1a2b9d9",
+        "reason": "Retrieved pinned primary evidence supports relevant technical purpose. Documented beatmap mode coverage does not establish full replay support or judgment parity; no execution verification.",
+        "resource_id": "gh-resource-1214477705"
+      }
+    ]
   },
   "github:837299429": {
     "provider": "github",
@@ -76135,8 +76848,10 @@
     "provider": "github",
     "provider_id": "12124023",
     "name": "AsakuraFuuko/osuComponents",
-    "state": "unresolved",
-    "resource_ids": [],
+    "state": "accepted",
+    "resource_ids": [
+      "gh-resource-12124023"
+    ],
     "observations": [
       {
         "query": "osu in:name,description stars:0 fork:true created:2012-09-27..2015-02-08",
@@ -76152,7 +76867,19 @@
       }
     ],
     "decision": null,
-    "description": "Reusable stuff for osu! projects. Beatmap readers and other things."
+    "description": "Reusable stuff for osu! projects. Beatmap readers and other things.",
+    "reviews": [
+      {
+        "digest": "b631805a1d7cf272fa644e2e311c60ddc11704c9738f369f24848de040840727",
+        "evidence_ids": [
+          "ev-3a1fea1e145e4ee8317964f7",
+          "ev-ebb39684c0fff3639685b7f0"
+        ],
+        "preparation_sha256": "8bc616aed778b2210b721aa202793ee09b0ba0323aca389890445b64e9b53a01",
+        "reason": "Pinned source establishes a bounded implementation beyond README evidence.",
+        "resource_id": "gh-resource-12124023"
+      }
+    ]
   },
   "github:29245371": {
     "provider": "github",
@@ -80786,7 +81513,12 @@
       }
     ],
     "decision": null,
-    "description": "osu!tp's beatmap difficulty algorithm implemented with the osu! sdk. (osu!mania port)"
+    "description": "osu!tp's beatmap difficulty algorithm implemented with the osu! sdk. (osu!mania port)",
+    "deferred": {
+      "digest": "c66a36e3bc4eb18aad30032576292ef9cf907975878e72e061c72b529bcc34f5",
+      "preparation_sha256": "1a291eeb116180943c708a531e7e981a4c951c760f742e775e71d66245df471d",
+      "reason": "README describes osu!tp difficulty algorithm; indexed upstream Tom94/AiModtpDifficultyCalculator exists. Establish source delta."
+    }
   },
   "github:18169767": {
     "provider": "github",
@@ -82302,7 +83034,7 @@
     "provider": "github",
     "provider_id": "22227901",
     "name": "0x0mar/osueta",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -82313,7 +83045,18 @@
       }
     ],
     "decision": null,
-    "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack."
+    "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack.",
+    "reviews": [
+      {
+        "digest": "e7a460dbcb8b75864699271cb95f81879bdc7bb4571de3400e7e46ae3289ac21",
+        "evidence_ids": [
+          "ev-29bd85ae3fd5e28786a68fe2"
+        ],
+        "preparation_sha256": "d35a20dd40b1d39ec01d1ebcf936cd736c37e359e1dd352d7ac5872060f643bf",
+        "reason": "Unrelated search hit.",
+        "resource_id": null
+      }
+    ]
   },
   "github:20578553": {
     "provider": "github",
@@ -82791,7 +83534,7 @@
     "provider": "github",
     "provider_id": "28092729",
     "name": "atimorin/osueta",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -82802,13 +83545,24 @@
       }
     ],
     "decision": null,
-    "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack."
+    "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack.",
+    "reviews": [
+      {
+        "digest": "7a404e3a56df9cdbbe63fcc76473ae712ecb1f0a268ab4839f5e44d11ec7b9e0",
+        "evidence_ids": [
+          "ev-f619ce28c49651bfadba7cd9"
+        ],
+        "preparation_sha256": "d35a20dd40b1d39ec01d1ebcf936cd736c37e359e1dd352d7ac5872060f643bf",
+        "reason": "Unrelated search hit.",
+        "resource_id": null
+      }
+    ]
   },
   "github:29594227": {
     "provider": "github",
     "provider_id": "29594227",
     "name": "0xDezzy/osueta",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -82819,7 +83573,18 @@
       }
     ],
     "decision": null,
-    "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack."
+    "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack.",
+    "reviews": [
+      {
+        "digest": "052ec2b18f1c4ff8158d5a43e3faf6055c3d5833edf711ea2b5a236dd0131d4e",
+        "evidence_ids": [
+          "ev-18b22aba7044e38099c7e38e"
+        ],
+        "preparation_sha256": "d35a20dd40b1d39ec01d1ebcf936cd736c37e359e1dd352d7ac5872060f643bf",
+        "reason": "Unrelated search hit.",
+        "resource_id": null
+      }
+    ]
   },
   "github:21874664": {
     "provider": "github",
@@ -82876,7 +83641,7 @@
     "provider": "github",
     "provider_id": "21858131",
     "name": "b4ldr/osueta",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -82887,7 +83652,18 @@
       }
     ],
     "decision": null,
-    "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack."
+    "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack.",
+    "reviews": [
+      {
+        "digest": "a2fb765da26d22e5317415ab211df9f3f4fddf34e816778cc061666a27d67dde",
+        "evidence_ids": [
+          "ev-5228e5290d7fb9cfb70c6e1f"
+        ],
+        "preparation_sha256": "d35a20dd40b1d39ec01d1ebcf936cd736c37e359e1dd352d7ac5872060f643bf",
+        "reason": "Unrelated search hit.",
+        "resource_id": null
+      }
+    ]
   },
   "github:27623381": {
     "provider": "github",
@@ -83714,7 +84490,7 @@
     "provider": "github",
     "provider_id": "7685831",
     "name": "atwoodliu/iOSUtilities",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -83731,7 +84507,18 @@
       }
     ],
     "decision": null,
-    "description": "Snippets and Scripts Collection"
+    "description": "Snippets and Scripts Collection",
+    "reviews": [
+      {
+        "digest": "8a7d390d62caed5aabfd803f2720b5e98fa5d3f4dedc8055728aea9ff6a8774f",
+        "evidence_ids": [
+          "ev-bb3d02fc5a4e5967c241b457"
+        ],
+        "preparation_sha256": "8e86f8a6b3e2bb28bfa5fb9a7ea464c6d460f7602b94c04b3d837dd13b067158",
+        "reason": "Unrelated search hit.",
+        "resource_id": null
+      }
+    ]
   },
   "github:10049006": {
     "provider": "github",
@@ -84702,7 +85489,7 @@
     "provider": "github",
     "provider_id": "7479540",
     "name": "anuragsolanki/iOSUtilities",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -84713,7 +85500,18 @@
       }
     ],
     "decision": null,
-    "description": "Snippets and Scripts Collection"
+    "description": "Snippets and Scripts Collection",
+    "reviews": [
+      {
+        "digest": "5bc52b657396f43e32fee7c30e3fb792901aedcb53dfcefb48220aba9498e886",
+        "evidence_ids": [
+          "ev-9a0edf04fe9ae6277f13d70b"
+        ],
+        "preparation_sha256": "8e86f8a6b3e2bb28bfa5fb9a7ea464c6d460f7602b94c04b3d837dd13b067158",
+        "reason": "Unrelated search hit.",
+        "resource_id": null
+      }
+    ]
   },
   "github:20875910": {
     "provider": "github",
@@ -86980,7 +87778,7 @@
     "provider": "github",
     "provider_id": "24778300",
     "name": "BootyPlatooners/CollegeMoodMeter",
-    "state": "unresolved",
+    "state": "rejected",
     "resource_ids": [],
     "observations": [
       {
@@ -86991,7 +87789,18 @@
       }
     ],
     "decision": null,
-    "description": "A Twitter analysis program that identifies students from particular colleges (OSU vs. Michigan!) and determines the schools' overall moods."
+    "description": "A Twitter analysis program that identifies students from particular colleges (OSU vs. Michigan!) and determines the schools' overall moods.",
+    "reviews": [
+      {
+        "digest": "e5cd40e4bd47bc2897265d0fe7237a2e09eea0f6398b5453305c3144a4fd5b49",
+        "evidence_ids": [
+          "ev-93ac15c33af6c6c01f639335"
+        ],
+        "preparation_sha256": "54bcf215969e9fb7d40b3775719100cbc52cebcbd0df25c4af2e8ffbef119044",
+        "reason": "Unrelated search hit.",
+        "resource_id": null
+      }
+    ]
   },
   "github:27466058": {
     "provider": "github",
@@ -89119,7 +89928,12 @@
       }
     ],
     "decision": null,
-    "description": "REST binding to the Osu! API in Crystal"
+    "description": "REST binding to the Osu! API in Crystal",
+    "deferred": {
+      "digest": "a21c15c237a0bdbabb6ca8139a6cc4f1171cba0821968c8cadac798106404481",
+      "preparation_sha256": "6610e6c25ae9d2a1d30b07a15585984990f3afc1038d598d2bcae88961fa760e",
+      "reason": "README documents a Crystal REST API binding and names z64/osu in shard metadata. Establish distinct lineage or package identity."
+    }
   },
   "github:214296352": {
     "provider": "github",

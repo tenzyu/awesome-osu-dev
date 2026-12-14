@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-328551666",
+  "name": "theater-osu (bdjeffyp)",
+  "url": "https://github.com/bdjeffyp/theater-osu",
+  "category": "rulesets",
+  "kind": "project",
+  "description": "Work-in-progress custom ruleset prototype inspired by Theatrhythm.",
+  "tags": [],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README describes unfinished nonfunctional state; no playable implementation claim. Pinned documentation only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "lazer"
+  ],
+  "assertions": [],
+  "repository_id": "gh-bf5bdf05f436ebcc82fc",
+  "evidence_ids": [
+    "ev-86183edd471369288f77ea7e"
+  ],
+  "relevance": "accepted"
+}

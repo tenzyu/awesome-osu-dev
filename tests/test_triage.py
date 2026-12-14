@@ -150,6 +150,27 @@ class TriageTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'outside'):
                 T.hydrate(root,self.cs,root/'unsafe.json',1,fetch=fetch)
 
+    def test_hydration_shares_content_not_identity_and_selects_explicit_ids(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)/'repo';root.mkdir();out=Path(d)/'private.json'
+            T.prepare_public(root,self.cs,API(self.responses()),1,'2026-12-13')
+            ledger=T.load_public(root,self.cs)
+            first=ledger['items']['github:1']
+            second={**first,'source':{**first['source'],'url':first['source']['url'].replace('/x/parser/','/x/general/')}}
+            ledger['items']['github:2']=second
+            write(root/T.PUBLIC_LEDGER,ledger)
+            calls=[]
+            def fetch(src):calls.append(src);return self.raw
+            a=T.hydrate(root,self.cs,out,2,fetch=fetch)
+            self.assertEqual((a['selected'],a['prepared'],a['requests'],a['reused']),(2,2,1,1))
+            p=read(out)
+            self.assertNotEqual(p['items']['github:1'][-1]['source'],p['items']['github:2'][-1]['source'])
+            b=T.hydrate(root,self.cs,out,1,fetch=fetch,candidate_ids=['github:2'])
+            self.assertEqual((b['selected'],b['requests'],b['reused'],len(calls)),(1,0,1,1))
+            self.assertEqual(read(out)['selection'],['github:2'])
+            for ids in (['github:2','github:2'],['github:3'],['github:1','github:2']):
+                with self.assertRaises(ValueError):T.hydrate(root,self.cs,out,1,fetch=fetch,candidate_ids=ids)
+
     def test_hydration_hash_mismatch_is_unresolved(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d)/'repo';root.mkdir();out=Path(d)/'private.json'

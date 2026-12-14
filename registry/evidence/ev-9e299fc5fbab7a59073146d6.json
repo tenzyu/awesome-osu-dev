@@ -1,0 +1,17 @@
+{
+  "id": "ev-9e299fc5fbab7a59073146d6",
+  "url": "https://api.github.com/repos/Sheppsu/osu.py",
+  "claim": "Public GitHub repository resolution returns provider ID 360898373 and path Sheppsu/osu.py.",
+  "level": "documented",
+  "blob_sha": null,
+  "locator": "id, full_name, private, visibility",
+  "checked_at": "2026-12-14",
+  "source_type": "repository-metadata",
+  "access": "retrieved",
+  "identity": {
+    "kind": "github-repository",
+    "requested": "Sheppsu/osu.py",
+    "path": "Sheppsu/osu.py",
+    "provider_id": "360898373"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ev-b9bcfb6519cca8242e8a330b",
+  "url": "https://crates.io/api/v1/crates/osu-db",
+  "claim": "Crate registry identifies osu-db and declares https://github.com/negamartin/osu-db. Maximum published version 0.3.0 does not establish equivalence with the pinned manifest.",
+  "level": "documented",
+  "blob_sha": null,
+  "locator": "crate.id, crate.repository, crate.max_version",
+  "checked_at": "2026-12-14",
+  "source_type": "package-registry",
+  "access": "retrieved",
+  "identity": {
+    "kind": "cargo-registry",
+    "name": "osu-db",
+    "repository": "negamartin/osu-db"
+  }
+}
