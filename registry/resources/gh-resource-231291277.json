@@ -1,0 +1,41 @@
+{
+  "id": "gh-resource-231291277",
+  "name": "osuSvPlotter (IceDynamix)",
+  "url": "https://github.com/IceDynamix/osuSvPlotter",
+  "category": "mapping",
+  "kind": "project",
+  "description": "R-based slider-velocity plot generator from timing points, primarily for mania.",
+  "tags": [],
+  "rulesets": [
+    "mania",
+    "std",
+    "taiko"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README says standard/taiko are also handled but less useful; no runtime verification. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [],
+  "repository_id": "gh-921ca539f6b90160569c",
+  "evidence_ids": [
+    "ev-a62a6c8b272ea0edd112a5ed"
+  ],
+  "relevance": "accepted"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-93313094",
+  "name": "python-osu-parser (Awlexus)",
+  "url": "https://github.com/Awlexus/python-osu-parser",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Python .osu parser described as a translation of nojhamster/osu-parser.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Translation relationship is documented; independent implementation, complete format coverage and versions not established. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-93313094-assertion-1",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "6339032513d4a9c9b571d4badcd5740e845342c0",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-ff3a51432ac28944b3fe3193"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-06258d6c2a01a6ee2cb3",
+  "evidence_ids": [
+    "ev-ff3a51432ac28944b3fe3193"
+  ],
+  "relevance": "accepted"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "gh-resource-847188646",
+  "name": "OSU-replay-playback (OMetaVR)",
+  "url": "https://github.com/OMetaVR/OSU-replay-playback",
+  "category": "replay",
+  "kind": "research-code",
+  "description": "Experimental Python proof of concept documenting .osr replay playback with a matching beatmap and basic mods.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Rapid prototype; README says buggy and unoptimized, no parity or complete mod support. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-847188646-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "5b962e92727440e3f51d91e46d3b7d127b7d0d47",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-9246f3cb1c4e0056ec464491"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-847188646-assertion-2",
+      "capability": "replay.render",
+      "scope": {
+        "target": "format",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "5b962e92727440e3f51d91e46d3b7d127b7d0d47",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-9246f3cb1c4e0056ec464491"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-cc7abcfefeaff2118359",
+  "evidence_ids": [
+    "ev-9246f3cb1c4e0056ec464491"
+  ],
+  "relevance": "accepted"
+}

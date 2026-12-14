@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-1405593978",
+  "name": "kiki-beatmapviewer (Lacrymiraosu)",
+  "url": "https://github.com/Lacrymiraosu/kiki-beatmapviewer",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Browser beatmap preview and editing application documenting storyboard/hitsound preview, map checks and collaborative mapping.",
+  "tags": [],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Vanilla JS/Canvas frontend; online saved projects and sharing depend on OAuth/Supabase; exact client equivalence unverified. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1405593978-assertion-1",
+      "capability": "mapping.validate",
+      "scope": {
+        "target": "format",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "cf3f211d263520b9641a36d2c6d069f2e84b6036",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-252307c24e5ddba313e954dd"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-f71d112b88fa48ae36cd",
+  "evidence_ids": [
+    "ev-252307c24e5ddba313e954dd"
+  ],
+  "relevance": "accepted"
+}

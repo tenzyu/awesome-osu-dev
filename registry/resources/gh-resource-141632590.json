@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-141632590",
+  "name": "osu-webed (osufx)",
+  "url": "https://github.com/osufx/osu-webed",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Browser storyboard and beatmap editor with a Python server.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README identifies purpose and Python 3.5+ dependency; actual editing coverage unknown. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [],
+  "repository_id": "gh-286debd0fa7e30d14bab",
+  "evidence_ids": [
+    "ev-9f417fa615e860b380c056e0"
+  ],
+  "relevance": "accepted"
+}

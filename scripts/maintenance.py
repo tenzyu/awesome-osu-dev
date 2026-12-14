@@ -10,7 +10,6 @@ from urllib.parse import urlencode,urlsplit,urljoin,quote
 from registry import *
 BASE='https://api.github.com'
 REPO_FIELDS={'stars':'stargazers_count','forks':'forks_count','created_at':'created_at','pushed_at':'pushed_at','archived':'archived','language':'language','default_branch':'default_branch'}
-ENDPOINT_FIELDS={'repository':set(REPO_FIELDS)|{'detected_license'},'release':{'latest_release'},'commit':{'default_branch_head','default_branch_commit_at'}}
 class BudgetExhausted(Exception):pass
 class APIBlocked(Exception):pass
 class NoRedirect(HTTPRedirectHandler):
@@ -113,8 +112,6 @@ def import_initial(reg):
     write(root/'discovery/candidates.json',candidates)
     print(json.dumps({'repository_get_receipts':count,'conflicts':errors,'unique_connector_candidates':len(candidates)},ensure_ascii=False));return not errors
 
-def load_candidates(root):
-    p=root/'discovery/candidates.json';return read(p) if p.exists() else {}
 def capture_candidate(reg,candidates,name,pid,query,page,at,source,description=None):
     if not valid_path(name) or not str(pid).isdigit():raise ValueError('invalid candidate identity')
     k='github:'+str(pid);entry=candidates.setdefault(k,{'provider':'github','provider_id':str(pid),'name':name,'state':'unresolved','resource_ids':[],'observations':[],'decision':None})
@@ -125,9 +122,8 @@ def capture_candidate(reg,candidates,name,pid,query,page,at,source,description=N
         matches=reg.by_path(name)+reg.by_provider(pid);ids={r['id'] for r in matches}
         if ids:
             known=reg.by_provider(pid)
-            repo=reg.resolve_repo(known[0]['path'] if known else name,pid,requested=name);rids=sorted(r['id'] for r in reg.resources.values() if r['repository_id']==repo['id'])
-            entry['resource_ids']=rids
-            if rids and entry['state']!='rejected':entry['state']='accepted' if any(reg.resources[x]['relevance']=='accepted' for x in rids) else 'unresolved'
+            reg.resolve_repo(known[0]['path'] if known else name,pid,requested=name)
+            sync_candidate(reg,candidates,k)
     except ValueError as e:entry['state']='conflict';entry['decision']=str(e)
     return entry
 
@@ -169,14 +165,14 @@ def discover(reg,api,queries,start,end,checkpoint,at=None):
         write(checkpoint,log)
     write(checkpoint,log);return {'tasks':dict(Counter(t['state'] for t in log['tasks'])),'requests':getattr(api,'used',None),'candidate_count':len(candidates),'checkpoint':str(checkpoint.relative_to(root)) if checkpoint.is_relative_to(root) else checkpoint.name,'coverage':'Search partitions only; global coverage unknown'}
 
-def is_due(repo,endpoint,at,force=False):
+def is_due(repo,endpoint,at,policy,force=False):
     if force:return True
     ob=repo['attempts'].get(endpoint)
     if not ob:return True
     age=(timestamp(at)-timestamp(ob['at'])).total_seconds()/86400
-    if ob['state'] not in ('ok','not-modified','not-found-or-hidden','not-applicable'):return age>=1
-    if endpoint=='repository':return age>=7 or any(k not in repo['observations'] for k in ('stars','archived','pushed_at')) and age>=1
-    return age>=14 if endpoint=='release' else age>=7
+    retry=policy['retry_days'];rule=policy['endpoints'][endpoint]
+    if ob['state'] not in ('ok','not-modified','not-found-or-hidden','not-applicable'):return age>=retry
+    return age>=rule['days'] or (any(k not in repo['observations'] for k in rule['priority_missing']) and age>=retry)
 
 def refresh(reg,api,only=None,force=False,limit=None,at=None):
     used={r['repository_id'] for r in reg.resources.values() if r['repository_id']};names=[r for r in reg.repos.values() if r['id'] in used and (not only or r['path'].casefold() in {x.casefold() for x in only} or r['id'] in only)]
@@ -184,9 +180,9 @@ def refresh(reg,api,only=None,force=False,limit=None,at=None):
     names.sort(key=lambda r: (obs(r,'stars') is not None,r['attempts'].get('repository',{}).get('at',''),r['id']))
     counts=Counter();at=at or now()
     for r in names[:limit] if limit else names:
-        for endpoint in ('repository','release','commit'):
+        for endpoint in reg.policy['endpoints']:
             r=reg.repos[r['id']]
-            if not is_due(r,endpoint,at,force):continue
+            if not is_due(r,endpoint,at,reg.policy,force):continue
             path='/repos/'+r['path'];branch=obs(r,'default_branch')
             if endpoint=='release':path+='/releases/latest'
             elif endpoint=='commit':
@@ -194,10 +190,11 @@ def refresh(reg,api,only=None,force=False,limit=None,at=None):
                 path+='/commits/'+quote(branch,safe='')
             previous=r['attempts'].get(endpoint,{});etag=previous.get('etag') if previous.get('state') in ('ok','not-modified') and previous.get('source')==BASE+path else None
             try:status,data,headers,err=api.get(path,etag)
-            except (BudgetExhausted,APIBlocked):return dict(counts)
+            except (BudgetExhausted,APIBlocked):
+                sync_candidates(reg);return dict(counts)
             stamp=at;src=BASE+path;tag=headers.get('etag') or etag
             if status==304 and etag:
-                fields=set(previous.get('fields',[]))&ENDPOINT_FIELDS[endpoint]&r['observations'].keys();prior={k:r['observations'][k]['receipt'] for k in fields};ev=receipt(reg,src,'Conditional 304 confirmation of prior receipts: '+json.dumps(prior,sort_keys=True),stamp)
+                fields=set(previous.get('fields',[]))&set(reg.policy['endpoints'][endpoint]['fields'])&r['observations'].keys();prior={k:r['observations'][k]['receipt'] for k in fields};ev=receipt(reg,src,'Conditional 304 confirmation of prior receipts: '+json.dumps(prior,sort_keys=True),stamp)
                 for k in fields:r['observations'][k]['observed_at']=stamp;r['observations'][k]['receipt']=ev
                 attempt(r,endpoint,'not-modified',stamp,src,tag,fields=fields);counts['not-modified']+=1;reg.save('repositories',r);continue
             if status==200 and isinstance(data,dict):
@@ -213,45 +210,32 @@ def refresh(reg,api,only=None,force=False,limit=None,at=None):
                 except (KeyError,TypeError,ValueError) as e:status=0;err=str(e);state='conflict' if 'identity conflict' in err else 'transient-failure'
             else:state={404:'not-found-or-hidden',403:'access-denied',401:'access-denied',429:'rate-limited'}.get(status,'transient-failure')
             attempt(r,endpoint,state,stamp,src,detail=err);reg.save('repositories',r);counts[state]+=1
-            if status in (0,401,429) and getattr(api,'blocked',False):return dict(counts)
+            if status in (0,401,429) and getattr(api,'blocked',False):
+                sync_candidates(reg);return dict(counts)
             if endpoint=='repository':break
-    return dict(counts)
+    sync_candidates(reg);return dict(counts)
 
-def admit(reg,decisions):
-    """Accept/reject an explicit review receipt. No automatic claims from search titles."""
-    cs=load_candidates(reg.root)
-    for d in decisions:
-        c=cs[d['candidate_id']];decision=d['decision'];reason=d['reason']
-        if not isinstance(reason,str) or not reason.strip():raise ValueError('review requires reason')
-        if decision=='reject':
-            if c['resource_ids']:raise ValueError('cannot reject already indexed candidate automatically')
-            c['state']='rejected';c['decision']=reason;continue
-        if decision!='accept':raise ValueError('invalid review decision')
-        e=d['record']
-        if c['state']=='accepted' and e['id'] in c['resource_ids']:
-            continue  # Replaying an accepted review must not overwrite later edits.
-        if e['repository'].casefold()!=c['name'].casefold():raise ValueError('decision repository mismatch')
-        # Validate proposed entry and all existing graph references before canonical mutation.
-        import catalog
-        schema=read(reg.root/'schemas/legacy-projection.json');errs=catalog.validate(reg.taxonomy,schema,reg.view()+[e])
-        if errs:raise ValueError('; '.join(errs))
-        r=add_resource(reg,e,c['provider_id']);r['relevance']='accepted';reg.save('resources',r);c['state']='accepted';c['resource_ids']=[r['id']];c['decision']=reason
-    write(reg.root/'discovery/candidates.json',cs)
+def admit(reg, changeset):
+    from admission import apply
+    return apply(reg, changeset)
+
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True)
     s=sub.add_parser('discover');s.add_argument('--query',action='append');s.add_argument('--start',default='2008-01-01');s.add_argument('--end',default=str(dt.datetime.now(dt.timezone.utc).date()));s.add_argument('--checkpoint',default='discovery/checkpoints/initial.json');s.add_argument('--budget',type=int,default=20)
     s=sub.add_parser('refresh');s.add_argument('--budget',type=int,default=60);s.add_argument('--repo',action='append');s.add_argument('--limit',type=int);s.add_argument('--force',action='store_true')
     s=sub.add_parser('admit');s.add_argument('review',type=Path)
+    sub.add_parser('admission-base')
     s=sub.add_parser('add-resource');s.add_argument('record',type=Path)
     sub.add_parser('import-initial');a=p.parse_args();r=Registry()
     if a.command=='import-initial':return 0 if import_initial(r) else 1
-    if a.command=='admit':admit(r,read(a.review));print('review decisions recorded');return 0
+    if a.command=='admission-base':
+        from admission import base
+        print(base(r));return 0
+    if a.command=='admit':print(json.dumps(admit(r,read(a.review)),indent=2));return 0
     if a.command=='add-resource':
-        import catalog
-        entry=read(a.record);errors=catalog.validate(r.taxonomy,read(ROOT/'schemas/legacy-projection.json'),r.view()+[entry])
-        if errors:raise ValueError('; '.join(errors))
-        add_resource(r,entry);print('Resource added. Rebuild and check.');return 0
+        from admission import add_legacy
+        add_legacy(r,read(a.record));print('Resource added. Rebuild and check.');return 0
     if a.budget<1 or a.budget>5000:p.error('budget must be 1..5000')
     api=GitHub(a.budget)
     if a.command=='discover':

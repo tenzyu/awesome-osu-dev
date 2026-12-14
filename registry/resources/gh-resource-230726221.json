@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-230726221",
+  "name": "osuEdit (inix1257)",
+  "url": "https://github.com/inix1257/osuEdit",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Flutter Android/iOS beatmap editor, documenting editing-only scope and code ported from lazer/framework.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "No gameplay; upstream-derived code does not establish lazer parity; code/resource rights not independently checked. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [],
+  "repository_id": "gh-d1edb28927ce62950b60",
+  "evidence_ids": [
+    "ev-76058b3af2b1c2fbd7abf9ea"
+  ],
+  "relevance": "accepted"
+}

@@ -3,8 +3,8 @@
   "name": "osu-beatmap-parser",
   "url": "https://github.com/112batuhan/osu-beatmap-parser",
   "category": "parsing",
-  "kind": "project",
-  "description": "Repository surfaced by capability search; inspect primary source before use",
+  "kind": "library",
+  "description": "Early Rust library documenting reading, parsing and writing .osu beatmap data.",
   "tags": [],
   "rulesets": [
     "unknown"
@@ -15,25 +15,100 @@
     "data": "unknown",
     "resources": "unknown"
   },
-  "status": "unknown",
-  "verification": "discovered",
-  "last_verified": null,
-  "last_checked": "2026-12-13",
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
   "curated": false,
   "aliases": [],
   "parent": null,
   "relations": [],
-  "limitations": "Repository-name discovery only; functionality, legality, safety, license and maintenance are not established. Not a recommendation.",
+  "limitations": "README usage opens a beatmap and exposes approach rate and hit objects; exact client compatibility unverified. README-level evidence; no execution or license verification.",
   "origins": [
+    "review:prepared-2026-12-14",
     "round:v2"
   ],
-  "repository_id": "gh-6c19d1948cb4b225b0d9",
   "legacy_clients": [
     "unknown"
   ],
+  "assertions": [
+    {
+      "id": "lead-112batuhan-osu-beatmap-parser-assertion-1",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "979abdd63845cd78c4408820354cf12be1761a0d",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-1cf88e7ed2900db0f5093ccf"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    },
+    {
+      "id": "lead-112batuhan-osu-beatmap-parser-assertion-2",
+      "capability": "beatmap.encode",
+      "scope": {
+        "target": "format",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "exact",
+          "value": "979abdd63845cd78c4408820354cf12be1761a0d",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-1cf88e7ed2900db0f5093ccf"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-6c19d1948cb4b225b0d9",
   "evidence_ids": [
+    "ev-1cf88e7ed2900db0f5093ccf",
     "ev-7ff58e225b69634bf78e79d7"
   ],
-  "relevance": "unresolved",
-  "assertions": []
+  "relevance": "accepted"
 }

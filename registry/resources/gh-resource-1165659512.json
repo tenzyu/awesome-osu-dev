@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-1165659512",
+  "name": "osu-replay-parser (ParleStargazer)",
+  "url": "https://github.com/ParleStargazer/osu-replay-parser",
+  "category": "replay",
+  "kind": "project",
+  "description": "Python mania replay data analyzer documenting binary header and LZMA action-sequence parsing and keypress duration distributions.",
+  "tags": [],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README documents statistical visualization, not official judgment reconstruction or client parity. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1165659512-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "31c9ce9bec15fe99fdaa04c8f50f0a0994bd31dc",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "mania"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-78b5801c6dacbc92e2f1ba6f"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-343c1b22906aace52a51",
+  "evidence_ids": [
+    "ev-78b5801c6dacbc92e2f1ba6f"
+  ],
+  "relevance": "accepted"
+}

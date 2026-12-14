@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-1418523278",
+  "name": "Modosu (Azuuryy)",
+  "url": "https://github.com/Azuuryy/Modosu",
+  "category": "practice",
+  "kind": "project",
+  "description": "Documented Windows fork of Modosu for local lazer practice with a separate offline manager.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README describes local practice and network isolation; safety mechanism has not been audited or executed. No online or competitive use recommendation. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "lazer"
+  ],
+  "assertions": [],
+  "repository_id": "gh-8b03d4e0022c22c2b629",
+  "evidence_ids": [
+    "ev-4b3c1790c65e75a4fa80c1de"
+  ],
+  "relevance": "accepted"
+}

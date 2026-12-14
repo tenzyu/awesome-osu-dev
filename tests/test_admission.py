@@ -1,0 +1,192 @@
+import copy
+import hashlib
+import shutil
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT/'scripts'))
+import admission as A
+import catalog
+import registry as R
+import triage as T
+
+
+class AdmissionTest(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        for part in ('registry','discovery','schemas'):
+            shutil.copytree(ROOT/part,self.root/part)
+        self.reg = R.Registry(self.root)
+        self.cs = R.load_candidates(self.root)
+        # Exercise the contract independently of the live triage backlog.
+        provider_id = '999999999999999998'
+        self.cid = 'github:'+provider_id
+        name = 'fixture/admission-demo'
+        stamp = '2026-12-13T00:00:00Z'
+        receipt = 'discovery/receipts/search-fixture-admission.json'
+        self.assertNotIn(self.cid,self.cs)
+        R.write(self.root/receipt,{'query':'fixture','page':1,
+                                   'items':[{'id':provider_id,'name':name}]})
+        self.cs[self.cid] = {'provider':'github','provider_id':provider_id,
+                            'name':name,'state':'unresolved','resource_ids':[],
+                            'observations':[{'query':'fixture','page':1,
+                                             'observed_at':stamp,'receipt':receipt}],
+                            'decision':None}
+        R.write(self.root/'discovery/candidates.json',self.cs)
+        ledger = T.load_public(self.root,self.cs)
+        raw = b'Synthetic admission fixture README'
+        commit = '1'*40
+        ledger['items'][self.cid] = {
+            'observed_at':stamp,'state':'prepared','statuses':[200,200,200],
+            'source':{'url':f'https://github.com/{name}/blob/{commit}/README.md',
+                      'commit_sha':commit,'size':len(raw),
+                      'blob_sha':hashlib.sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest(),
+                      'sha256':hashlib.sha256(raw).hexdigest()}}
+        R.write(self.root/'discovery/triage-preparation.json',ledger)
+        self.ledger = T.load_public(self.root,self.cs)['items']
+
+    def fingerprint(self):
+        return R.digest({str(p.relative_to(self.root)):hashlib.sha256(p.read_bytes()).hexdigest()
+                         for part in ('registry','discovery')
+                         for p in (self.root/part).rglob('*.json')})
+
+    def evidence(self,cid):
+        prep = self.ledger[cid]
+        src = prep['source']
+        return {'url':src['url'],'claim':'Synthetic fixture only; not a real claim.',
+                'level':'documented','blob_sha':src['blob_sha'],'locator':'fixture',
+                'checked_at':prep['observed_at'][:10],
+                'source_type':'primary-document','access':'retrieved'}
+
+    def decision(self,cid=None):
+        cid = cid or self.cid
+        c = self.cs[cid]
+        e = self.evidence(cid)
+        r = copy.deepcopy(self.reg.resources['bobert'])
+        for k in ('repository_id','evidence_ids','relevance'):
+            del r[k]
+        r.update(id='fixture-'+c['provider_id'],name='Synthetic test fixture',
+                 url='https://github.com/'+c['name']+'/tree/main/fixture',
+                 aliases=[],relations=[],parent=None,curated=False,
+                 kind='library',last_checked=e['checked_at'],last_verified=e['checked_at'],
+                 verification='documented',origins=['review:synthetic-fixture'],
+                 assertions=[],legacy_clients=['unknown'],rulesets=['unknown'])
+        return {'candidate_id':cid,'decision':'accept','reason':'synthetic fixture',
+                'resource':r,'evidence':[e]}
+
+    def changeset(self,*decisions):
+        return {'base':A.base(self.reg),'decisions':list(decisions)}
+
+    def test_invalid_accepted_candidate_rejected(self):
+        c=self.cs[self.cid]; c['state']='accepted'
+        R.write(self.root/'discovery/candidates.json',self.cs)
+        with self.assertRaisesRegex(ValueError,'candidate'):
+            catalog.load(self.root)
+
+    def test_dangling_and_reverse_links_rejected(self):
+        c=self.cs[self.cid];c['resource_ids']=['not-a-real-id']
+        R.write(self.root/'discovery/candidates.json',self.cs)
+        self.assertIn('candidate/resource identity links disagree',' '.join(self.reg.validate()))
+
+    def test_observation_receipt_membership(self):
+        self.cs[self.cid]['observations'][0]['query']='synthetic wrong query'
+        R.write(self.root/'discovery/candidates.json',self.cs)
+        self.assertIn('candidate observation not in receipt',' '.join(self.reg.validate()))
+
+    def test_bad_second_decision_never_mutates_live_files(self):
+        b=self.changeset(self.decision(),{'candidate_id':'github:999999999999999999',
+                                          'decision':'reject','reason':'fixture','evidence':[]})
+        before=self.fingerprint()
+        with self.assertRaises(KeyError):A.apply(self.reg,b)
+        self.assertEqual(before,self.fingerprint())
+        self.assertNotIn(self.decision()['resource']['id'],self.reg.resources)
+
+    def test_canonical_assertion_and_replay(self):
+        d=self.decision()
+        ev='ev-'+R.digest(d['evidence'][0])[:24]
+        stamp=d['evidence'][0]['checked_at']
+        d['resource']['assertions']=[{'id':'fixture-assertion','capability':'replay.decode',
+            'scope':{'target':'format','facet':'file-read',
+                     'subject_version':{'kind':'exact','value':self.ledger[self.cid]['source']['commit_sha'],'scheme':'git-commit'},
+                     'target_version':{'kind':'unspecified','value':None,'scheme':None},
+                     'rulesets':['unknown'],'platforms':['unknown'],'constraints':[]},
+            'outcome':'supported','verification':'documented','evidence_ids':[ev],
+            'last_verified':stamp,'disposition':'current','limitations':['synthetic fixture']}]
+        b=self.changeset(d);self.assertEqual(A.apply(self.reg,b),{'applied':1,'replayed':0})
+        c=R.load_candidates(self.root)[self.cid]
+        self.assertEqual(c['state'],'accepted')
+        self.assertEqual(c['resource_ids'],[d['resource']['id']])
+        self.assertEqual(self.reg.resources[d['resource']['id']]['assertions'][0]['evidence_ids'],[ev])
+        self.assertEqual(c['review']['evidence_ids'],[ev])
+        self.assertEqual(self.reg.validate(),[])
+        before=self.fingerprint()
+        self.assertEqual(A.apply(self.reg,b),{'applied':0,'replayed':1})
+        self.assertEqual(before,self.fingerprint())
+
+    def test_rejection_binds_evidence_and_retains_observations(self):
+        d={'candidate_id':self.cid,'decision':'reject','reason':'synthetic negative fixture',
+           'evidence':[self.evidence(self.cid)]}
+        before=copy.deepcopy(self.cs[self.cid]['observations'])
+        A.apply(self.reg,self.changeset(d))
+        c=R.load_candidates(self.root)[self.cid]
+        self.assertEqual(c['state'],'rejected')
+        self.assertEqual(c['observations'],before)
+        self.assertTrue(c['review']['evidence_ids'])
+        self.assertFalse(self.reg.validate())
+
+    def test_stale_and_duplicate_changeset_refused(self):
+        d=self.decision();before=self.fingerprint()
+        with self.assertRaisesRegex(ValueError,'duplicate candidate'):
+            A.apply(self.reg,self.changeset(d,d))
+        b=self.changeset(d);b['base']='0'*64
+        with self.assertRaisesRegex(ValueError,'stale admission base'):
+            A.apply(self.reg,b)
+        self.assertEqual(before,self.fingerprint())
+
+    def test_identity_conflict_refused(self):
+        d=self.decision();d['resource']['id']='bobert';before=self.fingerprint()
+        with self.assertRaisesRegex(ValueError,'resource identity conflict'):
+            A.apply(self.reg,self.changeset(d))
+        self.assertEqual(before,self.fingerprint())
+
+    def test_preparation_mismatch_refused(self):
+        d=self.decision();d['evidence'][0]['blob_sha']='0'*40;before=self.fingerprint()
+        with self.assertRaisesRegex(ValueError,'does not bind'):
+            A.apply(self.reg,self.changeset(d))
+        self.assertEqual(before,self.fingerprint())
+
+    def test_deferred_review_remains_unresolved_and_can_be_revisited(self):
+        d={'candidate_id':self.cid,'decision':'defer','reason':'fixture source requires lineage check'}
+        b=self.changeset(d)
+        A.apply(self.reg,b)
+        c=R.load_candidates(self.root)[self.cid]
+        self.assertEqual(c['state'],'unresolved')
+        self.assertEqual(c['deferred']['reason'],d['reason'])
+        self.assertEqual(A.apply(self.reg,b),{'applied':0,'replayed':1})
+        self.assertFalse(self.reg.validate())
+        A.apply(self.reg,self.changeset(self.decision()))
+        self.assertNotIn('deferred',R.load_candidates(self.root)[self.cid])
+
+    def test_io_failure_after_replace_restores_exact_live_bytes(self):
+        d=self.decision();before=self.fingerprint();calls=0
+        def fault(dst,value):
+            nonlocal calls
+            R.write(dst,value)
+            if Path(dst).is_relative_to(self.root):
+                calls+=1
+                if calls==2:raise OSError('injected after replace')
+        with patch.object(A,'write',side_effect=fault):
+            with self.assertRaisesRegex(OSError,'injected'):
+                A.apply(self.reg,self.changeset(d))
+        self.assertEqual(calls,2)
+        self.assertEqual(before,self.fingerprint())
+
+
+if __name__ == '__main__':
+    unittest.main()

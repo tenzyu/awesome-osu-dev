@@ -59,8 +59,6 @@ class RegistryTests(unittest.TestCase):
         p=self.root/'discovery/checkpoints/test.json';q=['osu fork:true'];api=FakeAPI([page(101,[item(500000+i) for i in range(100)])],budget=1);a=M.discover(self.reg,api,q,'2026-01-01','2026-01-01',p,AT);self.assertEqual(a['tasks'],{'pending':1});api2=FakeAPI([page(101,[item(500100)])]);b=M.discover(self.reg,api2,q,'2026-01-01','2026-01-01',p,AT);self.assertEqual(b['tasks'],{'complete':1});self.assertIn('page=2',api2.calls[0][0]);self.assertIn('github:500100',M.load_candidates(self.root))
     def test_incomplete_single_day_censored(self):
         p=self.root/'discovery/checkpoints/test.json';a=M.discover(self.reg,FakeAPI([page(1,[item(99999)],True)]),['osu'],'2026-01-01','2026-01-01',p,AT);self.assertEqual(a['tasks'],{'censored':1})
-    def test_candidate_rejection_has_reason_and_keeps_receipt(self):
-        cs=M.load_candidates(self.root);cid=next(k for k,v in cs.items() if v['state']=='unresolved' and not v['resource_ids']);M.admit(self.reg,[{'candidate_id':cid,'decision':'reject','reason':'fixture policy test'}]);c=M.load_candidates(self.root)[cid];self.assertEqual(c['state'],'rejected');self.assertTrue(c['observations'])
     def test_no_api_arbitrary_destination(self):
         with self.assertRaisesRegex(ValueError,'non-allowlisted'):M.GitHub(budget=1,token='').get('https://example.com/')
 

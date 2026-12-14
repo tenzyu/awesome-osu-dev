@@ -23,7 +23,7 @@ Outstanding certification work:
   model runs, source judgments and hard-constraint/citation checks.
 - UI performance gates at the specified stress scale and reference environment.
 
-The acceptance contract is the [architecture RFC](architecture/registry-v3.md).
+The acceptance contract is the [architecture RFC](architecture/registry-v3.md); it is the dated design and proposed gates, not an implementation inventory. Current domain contracts and operations are [schemas](../schemas), [usage](usage.md) and [triage](triage.md).
 The [RC.1](research/release-validation.md) and
 [RC.2](research/release-validation-rc2.md) reports are dated historical evidence,
 not a live status dashboard. Do not rewrite their measurements when the

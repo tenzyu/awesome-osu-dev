@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-638196727",
+  "name": "osu-kiai-render (nzxl101)",
+  "url": "https://github.com/nzxl101/osu-kiai-render",
+  "category": "rendering",
+  "kind": "project",
+  "description": "Automation wrapper documenting rendering replay kiai sections through Danser.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Delegates rendering to Danser; not an independent renderer. README names Danser 0.8.4 Windows package. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-638196727-assertion-1",
+      "capability": "replay.render",
+      "scope": {
+        "target": "format",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "51b9d01651fae76f591bf4fd94a2e75448b99714",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-a6ea4230d412b08e5c948403"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Documented kiai-section rendering via external Danser.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-b61b3c5836f0cebd5054",
+  "evidence_ids": [
+    "ev-a6ea4230d412b08e5c948403"
+  ],
+  "relevance": "accepted"
+}

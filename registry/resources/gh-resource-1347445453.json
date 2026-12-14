@@ -1,0 +1,113 @@
+{
+  "id": "gh-resource-1347445453",
+  "name": "osu-replay-parser-kotlin (NotJansel)",
+  "url": "https://github.com/NotJansel/osu-replay-parser-kotlin",
+  "category": "replay",
+  "kind": "project",
+  "description": "Ktor application documenting metadata parsing from stable and lazer replay files.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Metadata only; no full replay frame decoding, exact release coverage or parity claim. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1347445453-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "stable",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "98ca8a33568cdd733c4d58836929b62895d016bc",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "partial",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d13255b6978a526c21dbd32c"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Documented metadata parsing only.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-1347445453-assertion-2",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "lazer",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "98ca8a33568cdd733c4d58836929b62895d016bc",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "partial",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d13255b6978a526c21dbd32c"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Documented metadata parsing only.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-74f336695942b91d6234",
+  "evidence_ids": [
+    "ev-d13255b6978a526c21dbd32c"
+  ],
+  "relevance": "accepted"
+}

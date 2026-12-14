@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-1343772465",
+  "name": "osuMapEditor (None1637)",
+  "url": "https://github.com/None1637/osuMapEditor",
+  "category": "mapping",
+  "kind": "project",
+  "description": "React/TypeScript browser and Windows Electron standard beatmap editor documenting object editing, timing, library and skin handling.",
+  "tags": [],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Upstream-derived code and reference behavior are documented; exact file compatibility, runtime parity and bundled asset rights not established. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "assertions": [],
+  "repository_id": "gh-bf9fa66f1e466e2e28f5",
+  "evidence_ids": [
+    "ev-28b354d2532daf34777311ea"
+  ],
+  "relevance": "accepted"
+}

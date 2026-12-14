@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-1379184461",
+  "name": "osu-hitsound-editor (FAJIFBEFJHA)",
+  "url": "https://github.com/FAJIFBEFJHA/osu-hitsound-editor",
+  "category": "audio",
+  "kind": "project",
+  "description": "C#/.NET desktop hitsound editor for standard beatmaps with a DAW-like placement workflow.",
+  "tags": [],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Learning project; exact export compatibility and audio behavior unverified. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1379184461-assertion-1",
+      "capability": "audio.hitsound",
+      "scope": {
+        "target": "format",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "f1078dc2c3ade589178050624f7618761028736f",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-748e6e671007a5383cb1a0c1"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-63ed328af016c51a8792",
+  "evidence_ids": [
+    "ev-748e6e671007a5383cb1a0c1"
+  ],
+  "relevance": "accepted"
+}

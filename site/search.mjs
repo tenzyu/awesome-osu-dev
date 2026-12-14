@@ -4,12 +4,12 @@ const cmp=(a,b)=>a<b?-1:a>b?1:0;
 export const norm=v=>String(v??'').normalize('NFKC').toLowerCase().trim();
 const words=s=>norm(s).match(/[\p{L}\p{N}]+/gu)?.filter(x=>!stop.has(x))??[];
 export const value=(r,k)=>r.repository_info?.observations?.[k]?.value??null;
-export function freshness(r,field,asOf=new Date().toISOString()){
+export function freshness(r,field,policy,asOf=new Date().toISOString()){
  const ob=r.repository_info?.observations?.[field];if(!r.repository_info)return {state:'not-applicable',value:null};
- const ep=field==='latest_release'?'release':field.startsWith('default_branch_')?'commit':'repository';const last=r.repository_info.attempts?.[ep]??null;
+ const ep=Object.keys(policy.endpoints).find(k=>policy.endpoints[k].fields.includes(field));if(!ep)throw Error('unknown metadata field '+field);const last=r.repository_info.attempts?.[ep]??null;
  if(!ob)return {state:'unknown',value:null,last_attempt:last};
  const age=(Date.parse(asOf)-Date.parse(ob.observed_at))/86400000;const unconfirmed=last&&['ok','not-modified'].includes(last.state)&&Date.parse(last.at)>=Date.parse(ob.observed_at)&&!last.fields?.includes(field);
- return {state:unconfirmed||age>(ep==='release'?14:7)?'stale':'fresh',value:ob.value,observed_at:ob.observed_at,last_attempt:last};
+ return {state:unconfirmed||age>policy.endpoints[ep].days?'stale':'fresh',value:ob.value,observed_at:ob.observed_at,last_attempt:last};
 }
 const level={'discovered':0,'documented':1,'source-verified':2,'execution-verified':3};
 const triAnd=xs=>xs.includes('no')?'no':xs.includes('unknown')?'unknown':'yes';
@@ -32,26 +32,56 @@ function matchCapability(r,cap,c,allowPartial){
  // A different observed facet/version is not proof that the requested one is unsupported.
  return {state:'unknown',matches:[],near,reasons:[`unverified ${cap??'compatibility'} scope`]};
 }
-const SORTS=['relevance','stars-desc','stars-asc','pushed-desc','pushed-asc','release-desc','name'];
-const FILTERS=['category','language','rulesets','license','repository_license','verification','archived','curated','relevance','stars_min','stars_max','pushed_after','compatibility'];
-function assertObject(x,label){if(!x||typeof x!=='object'||Array.isArray(x))throw Error(label+' must be object')}
-function checkKeys(x,allowed,label){for(const k of Object.keys(x))if(!allowed.includes(k))throw Error('unknown '+label+' key: '+k)}
+// Structural validation interprets the published query schema, not a second
+// manually synchronized field list. Unsupported schema keywords fail closed.
+const schemaKeywords=new Set(['$schema','$defs','$ref','type','properties','additionalProperties','items','uniqueItems','minItems','maxLength','minimum','maximum','enum','format','required']);
+function checkDialect(s,root,visited=new Set()){
+ if(!s||typeof s!=='object'||Array.isArray(s))throw Error('unsupported query schema');
+ if(visited.has(s))return;visited.add(s);
+ for(const k of Object.keys(s))if(!schemaKeywords.has(k))throw Error('unsupported query schema keyword '+k);
+ if(s.type&&!['object','array','string','integer','boolean'].includes(s.type))throw Error('unsupported query schema type');
+ if(s.format&&s.format!=='date')throw Error('unsupported query schema format');
+ if(s.additionalProperties!==undefined&&s.additionalProperties!==false)throw Error('unsupported additionalProperties');
+ if(s.$ref){if(!/^#\/\$defs\/[A-Za-z0-9_-]+$/.test(s.$ref)||!Object.hasOwn(root.$defs??{},s.$ref.split('/').at(-1)))throw Error('unsupported query schema reference');checkDialect(root.$defs[s.$ref.split('/').at(-1)],root,visited);}
+ for(const child of [...Object.values(s.properties??{}),...Object.values(s.$defs??{}),...(s.items?[s.items]:[])])checkDialect(child,root,visited);
+}
+function validDate(v){
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(v)||v.startsWith('0000-'))return false;
+ const d=new Date(v+'T00:00:00Z');return Number.isFinite(d.valueOf())&&d.toISOString().slice(0,10)===v;
+}
+function validateShape(v,s,root,path){
+ const fail=()=>{throw Error('invalid query at '+path)};
+ if(s.$ref)validateShape(v,root.$defs[s.$ref.split('/').at(-1)],root,path);
+ if(s.enum&&!s.enum.some(x=>Object.is(x,v)))fail();
+ if(s.type==='object'){
+  if(!v||typeof v!=='object'||Array.isArray(v))fail();
+  for(const k of s.required??[])if(!Object.hasOwn(v,k))fail();
+  for(const [k,x] of Object.entries(v)){
+   if(!Object.hasOwn(s.properties??{},k)){if(s.additionalProperties===false)fail();continue;}
+   validateShape(x,s.properties[k],root,path+'.'+k);
+  }
+ }
+ if(s.type==='array'){
+  if(!Array.isArray(v))fail();
+  if(s.minItems!==undefined&&v.length<s.minItems)fail();
+  if(s.uniqueItems&&new Set(v.map(canon)).size!==v.length)fail();
+  if(s.items)for(let i=0;i<v.length;i++)validateShape(v[i],s.items,root,path+'['+i+']');
+ }
+ if(s.type==='string'){
+  if(typeof v!=='string')fail();
+  if(s.maxLength!==undefined&&Array.from(v).length>s.maxLength)fail();
+  if(s.format==='date'&&!validDate(v))fail();
+ }
+ if(s.type==='integer'&&(!Number.isInteger(v)||s.minimum!==undefined&&v<s.minimum||s.maximum!==undefined&&v>s.maximum))fail();
+ if(s.type==='boolean'&&typeof v!=='boolean')fail();
+}
 export function validateQuery(plan,snap){
- assertObject(plan,'plan');checkKeys(plan,['text','capabilities','filters','unknown_policy','allow_partial','sort','limit','cursor','group_by'],'plan');
- if(plan.text!=null&&typeof plan.text!=='string')throw Error('text must be string');if(plan.text?.length>8192)throw Error('text too long');
- if(plan.capabilities!=null&&(!Array.isArray(plan.capabilities)||plan.capabilities.some(c=>!Object.hasOwn(snap.vocabulary,c))))throw Error('unknown capability');
- const f=plan.filters??{};assertObject(f,'filters');checkKeys(f,FILTERS,'filter');
- for(const k of ['category','language','rulesets','license','repository_license','verification','relevance'])if(f[k]!=null&&(!Array.isArray(f[k])||!f[k].length||f[k].some(x=>typeof x!=='string')))throw Error('invalid '+k);
- for(const k of ['archived','curated'])if(f[k]!=null&&typeof f[k]!=='boolean')throw Error('invalid '+k);
- for(const k of ['stars_min','stars_max'])if(f[k]!=null&&(!Number.isInteger(f[k])||f[k]<0))throw Error('invalid '+k);
+ const contract=snap.query_schema;checkDialect(contract,contract);validateShape(plan,contract,contract,'plan');
+ // Domain constraints that a structural schema cannot express.
+ if(plan.capabilities?.some(c=>!Object.hasOwn(snap.vocabulary,c)))throw Error('unknown capability');
+ const f=plan.filters??{};
  if(f.stars_min!=null&&f.stars_max!=null&&f.stars_min>f.stars_max)throw Error('inverted star range');
- if(f.pushed_after!=null&&!/^\d{4}-\d{2}-\d{2}$/.test(f.pushed_after))throw Error('invalid date');
- if(f.compatibility){assertObject(f.compatibility,'compatibility');checkKeys(f.compatibility,['target','facet','target_version','subject_version','rulesets','platforms'],'compatibility');for(const k of ['target','facet','target_version','subject_version'])if(f.compatibility[k]!=null&&typeof f.compatibility[k]!=='string')throw Error('invalid scope');for(const k of ['rulesets','platforms'])if(f.compatibility[k]!=null&&(!Array.isArray(f.compatibility[k])||f.compatibility[k].some(x=>typeof x!=='string')))throw Error('invalid scope list')}
- if(plan.unknown_policy!=null&&!['exclude','include','separate'].includes(plan.unknown_policy))throw Error('invalid unknown policy');
- if(plan.allow_partial!=null&&typeof plan.allow_partial!=='boolean')throw Error('invalid allow_partial');
- if(plan.sort!=null&&!SORTS.includes(plan.sort))throw Error('invalid sort');if(plan.group_by!=null&&!['resource','repository'].includes(plan.group_by))throw Error('invalid grouping');
- if(plan.limit!=null&&(!Number.isInteger(plan.limit)||plan.limit<1||plan.limit>500))throw Error('limit must be 1..500');
- return {...plan,text:plan.text??'',capabilities:[...new Set(plan.capabilities??[])].sort(),filters:f,unknown_policy:plan.unknown_policy??'separate',allow_partial:plan.allow_partial??true,sort:plan.sort??'relevance',limit:plan.limit??20,group_by:plan.group_by??'resource'};
+ return {...plan,text:plan.text??'',capabilities:[...(plan.capabilities??[])].sort(),filters:f,unknown_policy:plan.unknown_policy??'separate',allow_partial:plan.allow_partial??true,sort:plan.sort??'relevance',limit:plan.limit??20,group_by:plan.group_by??'resource'};
 }
 function filterRecord(r,p){const f=p.filters;const checks=[];const reasons=[];let assertions=[],near=[];
  const add=(state,key)=>{checks.push(state);if(state!=='yes')reasons.push(`${key}: ${state}`)};
@@ -89,7 +119,7 @@ export function createEngine(snapshot){
   const good=group(confirmed),unknown=group(possible);const all=p.unknown_policy==='exclude'?good:p.unknown_policy==='include'?[...good,...unknown].sort((a,b)=>compare(a,b,p.sort)):[...good,...unknown];
   const k=queryKey(p);let offset=0;if(p.cursor){const c=decodeCursor(p.cursor);if(c.snapshot!==snapshot.snapshot_id||c.query!==k||!Number.isInteger(c.offset)||c.offset<0||c.offset>all.length)throw Error('cursor mismatch');offset=c.offset}
   const page=all.slice(offset,offset+p.limit),next=offset+page.length;
-  const summary=x=>({resource_id:x.r.id,name:x.r.name,url:x.r.url,repository:x.r.repository,repository_id:x.r.repository_id,description:x.r.description,category:x.r.category,kind:x.r.kind,verification:x.r.verification,curated:x.r.curated,relevance:x.r.relevance,score:x.score,match_state:x.state,matched_terms:x.matched,matching_assertions:x.assertions,near_scope_assertions:x.near,missing_constraints:x.state==='unknown'?x.reasons:[],evidence:[...new Map([...x.r.evidence.filter(e=>[...x.assertions,...x.near].some(a=>a.evidence_ids.includes(e.id))),...x.r.evidence.filter(e=>e.access==='retrieved').slice(0,3)].map(e=>[e.id,e])).values()],limitations:x.r.limitations,stars:freshness(x.r,'stars'),last_push:freshness(x.r,'pushed_at'),group_members:x.group_members??[x.r.id]});
+  const summary=x=>({resource_id:x.r.id,name:x.r.name,url:x.r.url,repository:x.r.repository,repository_id:x.r.repository_id,description:x.r.description,category:x.r.category,kind:x.r.kind,verification:x.r.verification,curated:x.r.curated,relevance:x.r.relevance,score:x.score,match_state:x.state,matched_terms:x.matched,matching_assertions:x.assertions,near_scope_assertions:x.near,missing_constraints:x.state==='unknown'?x.reasons:[],evidence:[...new Map([...x.r.evidence.filter(e=>[...x.assertions,...x.near].some(a=>a.evidence_ids.includes(e.id))),...x.r.evidence.filter(e=>e.access==='retrieved').slice(0,3)].map(e=>[e.id,e])).values()],limitations:x.r.limitations,stars:freshness(x.r,'stars',snapshot.metadata_policy),last_push:freshness(x.r,'pushed_at',snapshot.metadata_policy),group_members:x.group_members??[x.r.id]});
   return {snapshot_id:snapshot.snapshot_id,status:good.length?'ok':unknown.length?'possible-only':'no-match-in-snapshot',notice:'No match in this snapshot is not proof that no implementation exists. Positive compatibility is scoped to assertions; legacy client labels are hints.',query:p,expanded_capabilities:terms.expanded,confirmed_count:good.length,possible_count:unknown.length,total:all.length,ordered_ids:page.map(x=>x.r.id),matches:page.filter(x=>x.state==='yes').map(summary),possible:page.filter(x=>x.state==='unknown').map(summary),next_cursor:next<all.length?encodeCursor({snapshot:snapshot.snapshot_id,query:k,offset:next}):null}
  }
  function explain(id,plan){let r=get(id);if(!r)return {status:'no-match-in-snapshot',resource_id:id};let p=validateQuery(plan,snapshot),f=filterRecord(r,p),d=docs.find(x=>x.r.id===id),s=score(d,lexicalTerms(p.text,snapshot.vocabulary));return {resource_id:id,state:f.state,reasons:f.reasons,matching_assertions:f.assertions,matched_terms:s.matched,score:s.score,lexical_match:!p.text||s.score>0,notice:'Explain is pre-pagination and does not prove absence.'}}

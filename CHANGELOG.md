@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Snapshot-bound canonical admission with candidate graph validation, primary
+  review receipts, deferred blockers, and rollback for ordinary write failures.
+- Runtime query validation consumes the published query schema; differential
+  tests exercise it against the Python validator. Shared metadata policy drives
+  refresh and freshness. Historical projections remain compatible.
+
 - Hosted catalog and maintenance review PRs exercised in PRs #7 and #8; current
   counts live in the generated coverage report.
 - Added bounded public evidence preparation to maintenance, with review

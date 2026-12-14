@@ -1,0 +1,38 @@
+{
+  "endpoints": {
+    "repository": {
+      "days": 7,
+      "fields": [
+        "stars",
+        "forks",
+        "created_at",
+        "pushed_at",
+        "archived",
+        "language",
+        "default_branch",
+        "detected_license"
+      ],
+      "priority_missing": [
+        "stars",
+        "archived",
+        "pushed_at"
+      ]
+    },
+    "release": {
+      "days": 14,
+      "fields": [
+        "latest_release"
+      ],
+      "priority_missing": []
+    },
+    "commit": {
+      "days": 7,
+      "fields": [
+        "default_branch_head",
+        "default_branch_commit_at"
+      ],
+      "priority_missing": []
+    }
+  },
+  "retry_days": 1
+}

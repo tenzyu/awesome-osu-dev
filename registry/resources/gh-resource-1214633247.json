@@ -1,0 +1,121 @@
+{
+  "id": "gh-resource-1214633247",
+  "name": "osukit (Error44s)",
+  "url": "https://github.com/Error44s/osukit",
+  "category": "replay",
+  "kind": "library",
+  "description": "Python bot-oriented toolkit documenting local difficulty/PP calculation, replay parsing and per-object reconstruction.",
+  "tags": [],
+  "rulesets": [
+    "std",
+    "taiko",
+    "catch",
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README marks non-standard replay reconstruction as preview; PP accuracy and runtime versions unverified. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1214633247-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "ab3fbc892b27d2fb21c3dcee5fed900adfc5ecc9",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std",
+          "taiko",
+          "catch",
+          "mania"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d4c711b84566130f6356e338"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-1214633247-assertion-2",
+      "capability": "difficulty.calculate",
+      "scope": {
+        "target": "format",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "ab3fbc892b27d2fb21c3dcee5fed900adfc5ecc9",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std",
+          "taiko",
+          "catch",
+          "mania"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-d4c711b84566130f6356e338"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-6d00919cbc7fd1bdd094",
+  "evidence_ids": [
+    "ev-d4c711b84566130f6356e338"
+  ],
+  "relevance": "accepted"
+}

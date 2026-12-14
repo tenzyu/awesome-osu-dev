@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-1375271830",
+  "name": "of-msdf-unused (KAJARLABORATORIES)",
+  "url": "https://github.com/KAJARLABORATORIES/of-msdf-unused",
+  "category": "rendering",
+  "kind": "library",
+  "description": "Pre-1.0 MSDF text rendering library for osu!framework documenting atlas registration and text drawing.",
+  "tags": [],
+  "rulesets": [
+    "agnostic"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Public API may change; package/runtime version compatibility not independently checked. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "assertions": [],
+  "repository_id": "gh-989cb5ec5e60f0af1c04",
+  "evidence_ids": [
+    "ev-762e16ebd7cb194ee45c9628"
+  ],
+  "relevance": "accepted"
+}

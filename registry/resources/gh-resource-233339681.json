@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-233339681",
+  "name": "node-osr-parser (minhducsun2002)",
+  "url": "https://github.com/minhducsun2002/node-osr-parser",
+  "category": "replay",
+  "kind": "library",
+  "description": "Node.js replay parser documenting asynchronous deserialization of an .osr buffer.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README example demonstrates reading player information, not exhaustive frame or client-version support. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-233339681-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "9827a5d25345e8726016cdce285d23d0922eefe8",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-9a2db78fdad92f8bffdf616d"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-f4c4a1f321a6a0aa8fed",
+  "evidence_ids": [
+    "ev-9a2db78fdad92f8bffdf616d"
+  ],
+  "relevance": "accepted"
+}

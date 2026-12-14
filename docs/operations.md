@@ -83,8 +83,13 @@ per ecosystem (GitHub Actions or pip); security updates are not suppressed by
 that limit. Review combined changes and validate on the actual hosted runner.
 After changing Actions, verify default-branch Pages deployment and dispatch
 maintenance; its artifact transfer and review-PR job cannot be certified by
-the PR's catalog tests alone. Python requirements and the Nix lock are separate
-dependency sources; validate both when upgrading their shared runtime.
+the PR's catalog tests alone. Python requirements and the Nix lock are separate, intentionally supported
+profiles. Hosted CI is the release integration authority; Nix is the locked
+local profile. Do not infer identical dependency versions or browser binaries.
+Use the shared regression gate in both; see [usage](usage.md) for commands.
+Metadata refresh and displayed freshness derive their endpoint/TTL rules from
+the [metadata policy](../schemas/metadata-policy.json), not separately maintained
+numeric values.
 The advisory `awesome-lint` step does not gate publication, and it is not
 an indication of inclusion in the upstream awesome list. Fork PR jobs have no
 write permission or secrets from this workflow. No discovered third-party code

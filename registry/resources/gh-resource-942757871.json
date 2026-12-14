@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-942757871",
+  "name": "OsuTaikoAlign (Apis035)",
+  "url": "https://github.com/Apis035/OsuTaikoAlign",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Windows-only Odin tool documenting clipboard-based alignment of taiko beatmap data.",
+  "tags": [],
+  "rulesets": [
+    "taiko"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Requires editor clipboard handoff; exact alignment algorithms and client versions unverified. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [],
+  "repository_id": "gh-d7aea0372814b261e771",
+  "evidence_ids": [
+    "ev-91af550bd9ad099eab2cc2ed"
+  ],
+  "relevance": "accepted"
+}
