@@ -24,10 +24,32 @@ class AdmissionTest(unittest.TestCase):
             shutil.copytree(ROOT/part,self.root/part)
         self.reg = R.Registry(self.root)
         self.cs = R.load_candidates(self.root)
+        # Exercise the contract independently of the live triage backlog.
+        provider_id = '999999999999999998'
+        self.cid = 'github:'+provider_id
+        name = 'fixture/admission-demo'
+        stamp = '2026-12-13T00:00:00Z'
+        receipt = 'discovery/receipts/search-fixture-admission.json'
+        self.assertNotIn(self.cid,self.cs)
+        R.write(self.root/receipt,{'query':'fixture','page':1,
+                                   'items':[{'id':provider_id,'name':name}]})
+        self.cs[self.cid] = {'provider':'github','provider_id':provider_id,
+                            'name':name,'state':'unresolved','resource_ids':[],
+                            'observations':[{'query':'fixture','page':1,
+                                             'observed_at':stamp,'receipt':receipt}],
+                            'decision':None}
+        R.write(self.root/'discovery/candidates.json',self.cs)
+        ledger = T.load_public(self.root,self.cs)
+        raw = b'Synthetic admission fixture README'
+        commit = '1'*40
+        ledger['items'][self.cid] = {
+            'observed_at':stamp,'state':'prepared','statuses':[200,200,200],
+            'source':{'url':f'https://github.com/{name}/blob/{commit}/README.md',
+                      'commit_sha':commit,'size':len(raw),
+                      'blob_sha':hashlib.sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest(),
+                      'sha256':hashlib.sha256(raw).hexdigest()}}
+        R.write(self.root/'discovery/triage-preparation.json',ledger)
         self.ledger = T.load_public(self.root,self.cs)['items']
-        self.cid = next(cid for cid,c in self.cs.items()
-                        if c['state']=='unresolved' and not c['resource_ids']
-                        and self.ledger.get(cid,{}).get('state')=='prepared')
 
     def fingerprint(self):
         return R.digest({str(p.relative_to(self.root)):hashlib.sha256(p.read_bytes()).hexdigest()
