@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 18,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-93c8373f0588cbbe5e03127f"
+    },
+    "forks": {
+      "value": 5,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-93c8373f0588cbbe5e03127f"
+    },
+    "created_at": {
+      "value": "2025-04-07T11:28:45Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-93c8373f0588cbbe5e03127f"
+    },
+    "pushed_at": {
+      "value": "2026-10-29T17:20:08Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-93c8373f0588cbbe5e03127f"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-93c8373f0588cbbe5e03127f"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-93c8373f0588cbbe5e03127f"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-93c8373f0588cbbe5e03127f"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-93c8373f0588cbbe5e03127f"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.11.4",
+        "published_at": "2026-10-29T17:23:51Z"
+      },
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-26dcf587e286c43309d6c916"
+    },
+    "default_branch_head": {
+      "value": "503f78ad142eead1a3a47f190cf967e469bf52c8",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-25a8c57879f44b64a737a368"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-29T17:19:33Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-25a8c57879f44b64a737a368"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/Airkek/osu-replay-viewer-continued",
+      "etag": "\"4b253e5d3b6fa90d8aae37f8f38bc76ad39a0a7a3612f9a9868e664f6751f04e\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/Airkek/osu-replay-viewer-continued/releases/latest",
+      "etag": "\"b7d5939319d649253c6c60a0929130ed9918c34cf8d2f7b580051af870c0e9bf\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/Airkek/osu-replay-viewer-continued/commits/master",
+      "etag": "\"b0257cf7df8842d40feab250ece7d6c4d3566b2f7fe24f86ea69e9ba524560ee\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

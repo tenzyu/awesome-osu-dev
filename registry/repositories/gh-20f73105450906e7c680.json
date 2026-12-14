@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 6,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e9ef23078158079dcc08764d"
+    },
+    "forks": {
+      "value": 3,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e9ef23078158079dcc08764d"
+    },
+    "created_at": {
+      "value": "2026-04-18T16:23:18Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e9ef23078158079dcc08764d"
+    },
+    "pushed_at": {
+      "value": "2026-12-05T05:45:04Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e9ef23078158079dcc08764d"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e9ef23078158079dcc08764d"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e9ef23078158079dcc08764d"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e9ef23078158079dcc08764d"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e9ef23078158079dcc08764d"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.6.2",
+        "published_at": "2026-12-05T05:09:48Z"
+      },
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-24f7b2de783b0e5315876883"
+    },
+    "default_branch_head": {
+      "value": "c3347b5a472ae2dbc3270c4e8a0778200d1c3e2f",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-2786fef587aa674657ecef7a"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-05T05:44:42Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-2786fef587aa674657ecef7a"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/2710165659/osu-beatmap-preview",
+      "etag": "\"04edec8f46c87429d8b0e5b3198295e1a1b7b60a2795386beef2c70f3f4dbe46\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/2710165659/osu-beatmap-preview/releases/latest",
+      "etag": "\"96c388c1844a1d65540865610718c63610d2930bf5e1ee0647517f05999f821f\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/2710165659/osu-beatmap-preview/commits/main",
+      "etag": "\"5b752466189a9a55786ec04048ca091ee99b12e209c47fba1484e4017b91a111\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

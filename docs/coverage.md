@@ -9,7 +9,7 @@ Research snapshot: **2026-12-14**. This is a bounded discovery pass, not a censu
 | Catalog only | 180 |
 | Distinct repository names (including leads) | 295 |
 | Component records | 13 |
-| Records with repository metadata | 293 |
+| Records with repository metadata | 308 |
 | Records with directory-origin evidence | 109 |
 | Records without an attached seed ID (not proof of global novelty) | 289 |
 | Original seed evidence records retained | 92 |
@@ -167,42 +167,42 @@ Full returned lists, baseline identities, retrieval failures and reconciled IDs:
 
 ## Registry operational coverage
 
-Snapshot ID: `3ba68f1405d278d5318be4203344c1aa33ca5e7b4d50bc7e19ac0a179d67073a`
+Snapshot ID: `f040918dd09d1904922ea92c156755b539d072d22f6e34dcbf4162c9a02ce32c`
 
-Resolved repository identities: 293/295. Confirmed zero-star repositories: 85. Scoped assertions: 165 across 114 resources.
+Resolved repository identities: 293/295. Confirmed zero-star repositories: 93. Scoped assertions: 165 across 114 resources.
 
 | Repository metadata field | Known | Denominator |
 | --- | ---: | ---: |
-| stars | 278 | 295 |
-| forks | 278 | 295 |
-| created_at | 277 | 295 |
-| pushed_at | 278 | 295 |
-| archived | 278 | 295 |
-| language | 266 | 295 |
-| default_branch | 278 | 295 |
-| detected_license | 186 | 295 |
-| latest_release | 134 | 295 |
-| default_branch_head | 278 | 295 |
-| default_branch_commit_at | 278 | 295 |
+| stars | 293 | 295 |
+| forks | 293 | 295 |
+| created_at | 292 | 295 |
+| pushed_at | 293 | 295 |
+| archived | 293 | 295 |
+| language | 281 | 295 |
+| default_branch | 293 | 295 |
+| detected_license | 196 | 295 |
+| latest_release | 138 | 295 |
+| default_branch_head | 293 | 295 |
+| default_branch_commit_at | 293 | 295 |
 
-Freshness evaluated at the stored snapshot cutoff `2026-12-14T04:39:15Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
+Freshness evaluated at the stored snapshot cutoff `2026-12-14T06:32:55Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
 
 | Field | Fresh | Stale | Unknown |
 | --- | ---: | ---: | ---: |
-| stars | 278 | 0 | 17 |
-| forks | 278 | 0 | 17 |
-| created_at | 277 | 0 | 18 |
-| pushed_at | 278 | 0 | 17 |
-| archived | 278 | 0 | 17 |
-| language | 266 | 0 | 29 |
-| default_branch | 278 | 0 | 17 |
-| detected_license | 186 | 0 | 109 |
-| latest_release | 134 | 0 | 161 |
-| default_branch_head | 278 | 0 | 17 |
-| default_branch_commit_at | 278 | 0 | 17 |
+| stars | 293 | 0 | 2 |
+| forks | 293 | 0 | 2 |
+| created_at | 292 | 0 | 3 |
+| pushed_at | 293 | 0 | 2 |
+| archived | 293 | 0 | 2 |
+| language | 281 | 0 | 14 |
+| default_branch | 293 | 0 | 2 |
+| detected_license | 196 | 0 | 99 |
+| latest_release | 138 | 0 | 157 |
+| default_branch_head | 293 | 0 | 2 |
+| default_branch_commit_at | 293 | 0 | 2 |
 
-Candidate decision states: `{"accepted": 191, "rejected": 16, "unresolved": 3686}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
+Candidate decision states: `{"accepted": 192, "rejected": 16, "unresolved": 4588}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
 
-Pending candidate evidence preparation: {"prepared": 75, "unattempted": 3595, "unresolved": 16}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
+Pending candidate evidence preparation: {"prepared": 121, "unattempted": 4447, "unresolved": 20}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
 Prepared candidates with recorded semantic review blockers: 75.
 Pending fork comparisons at captured child/parent revisions: {"different-tree": 22, "same-tree": 2}. Equal tracked trees are not a decision; different trees are not a functional difference claim.

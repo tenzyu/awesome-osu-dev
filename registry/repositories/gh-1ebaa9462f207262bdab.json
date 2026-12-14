@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+    },
+    "created_at": {
+      "value": "2021-11-23T20:29:54Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+    },
+    "pushed_at": {
+      "value": "2021-11-23T22:10:44Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+    },
+    "language": {
+      "value": "Go",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+    },
+    "default_branch_head": {
+      "value": "7939beb231d2f6a47f1ccd5662c92740beb60cdc",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-cb81023dfaaa767ce2a12c80"
+    },
+    "default_branch_commit_at": {
+      "value": "2021-11-23T22:10:33Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-cb81023dfaaa767ce2a12c80"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/robloxxa/go-osr",
+      "etag": "\"cd4d4529d7400b043b26a9b22744b6b9f9bb7d9388d1b6ef98ac7d189df8c21f\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/robloxxa/go-osr/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/robloxxa/go-osr/commits/master",
+      "etag": "\"bdafbc823c983399e5b87e7a11e1f999999f74b0f1ceda52f6176479781740bf\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

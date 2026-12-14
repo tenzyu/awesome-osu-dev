@@ -1,0 +1,307 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2012-09-27..2015-02-08",
+  "page": 8,
+  "observed_at": "2026-12-14T06:31:46Z",
+  "status": 200,
+  "total_count": 737,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "OSU-CS290-W15/PHP-Assignment-1",
+      "id": "30178193",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/kuali-hello-world-blog",
+      "id": "16220575",
+      "description": "Sample hello world blog post to play with eDocLite",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment3-3",
+      "id": "30340040",
+      "description": "[CS290] Assignment 3",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_settings_7.x",
+      "id": "14629535",
+      "description": "Drupal 7 module for configuring site-specific options",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Capstone-Team-Gentoomen/GoogleTV-App",
+      "id": "6270939",
+      "description": "GoogleTV app for CS 46*",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/kuali-rice-standalone-install",
+      "id": "16296596",
+      "description": "Fabric script to install standalone demo version of kuali rice. It can be used with vagrant. The proper approach would be to convert this to puppet/chef, but I don't have time.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ELM/cs290-assignment3-part-1",
+      "id": "30169231",
+      "description": "Contains only the files for the first part of assignment 3",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/andriod-http-example",
+      "id": "18816748",
+      "description": "An example of fetching json asynchronously through an http request.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/http-demo-ios",
+      "id": "18821064",
+      "description": "Added a simple http demo",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "indoorhill/College-Reaper",
+      "id": "21874829",
+      "description": "The SYN/ACK group's CSE 3901 final project at OSU, hopefully with future deployment into the wild.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gaurimishra/College-Reaper",
+      "id": "21873540",
+      "description": "The SYN/ACK group's CSE 3901 final project at OSU, hopefully with future deployment into the wild.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "eaholt06/College-Reaper",
+      "id": "21874410",
+      "description": "The SYN/ACK group's CSE 3901 final project at OSU, hopefully with future deployment into the wild.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-sig/puppetlabs-apache",
+      "id": "23161559",
+      "description": "Puppet Labs Apache module",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eng/jquery.easing",
+      "id": "15498003",
+      "description": "jQuery Easing Plugin",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eng/PHP_CodeSniffer",
+      "id": "15828231",
+      "description": "PHP_CodeSniffer tokenises PHP, JavaScript and CSS files and detects violations of a defined set of coding standards.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eng/Place-Pulse",
+      "id": "8412306",
+      "description": "Place Pulse code repository",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS496-W15/syllabus",
+      "id": "28788418",
+      "description": "Course Website/Syllabus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "protag/cas-theme",
+      "id": "20929658",
+      "description": "Oregon State University CAS Theme. This is the Jasig CAS project with the view files modified for OSU's CAS.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bmarick/BB-Hardware",
+      "id": "15827313",
+      "description": "This is developed as part of my Senior Design project for OSU. You can see more details about our project at https://sites.google.com/a/onid.oregonstate.edu/ece44x201342/",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cmrf-osu/cmrf.org.ohio-state.edu",
+      "id": "16149957",
+      "description": "Website of the Council for the Medieval and Renaissance Faire at The Ohio State University",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bmarick/BB-Software",
+      "id": "16095870",
+      "description": "This is developed as part of my Senior Design project for OSU. You can see more details about our project at https://sites.google.com/a/onid.oregonstate.edu/ece44x201342/",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/iOS-Google-Maps-Demo",
+      "id": "25285230",
+      "description": "Basic implementation of Google Maps in iOS",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "esaliya/MPINET-CSharp-OMB",
+      "id": "21698766",
+      "description": "MPI.NET implementation of MPI kernel operations in Ohio Micro Benchmark suite available at http://mvapich.cse.ohio-state.edu/download/mvapich/osu-micro-benchmarks-4.3.1.tar.gz",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-bio-python/AJ-s-Tkinter-Progs",
+      "id": "13989725",
+      "description": "One strictly humorous and one research related Tkinter prog AJ would like advice on.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-W15/Assignment2-HTML-CSS-Forms",
+      "id": "29042037",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment3-part1",
+      "id": "30339486",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment3",
+      "id": "30339217",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-cws/rubycas-client-rails",
+      "id": "12386573",
+      "description": "Rails plugin for the RubyCAS-Client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Vae-soli/xmlui-webapp",
+      "id": "18797063",
+      "description": "Ohio State University - Knowledge Bank - XMLUI. Includes a book-reader and an image gallery. Replaces JSPUI / http://kb.osu.edu by Jan 2011",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "trinhndth/xmlui-webapp",
+      "id": "13238968",
+      "description": "Ohio State University - Knowledge Bank - XMLUI. Includes a book-reader and an image gallery. Replaces JSPUI / http://kb.osu.edu by Jan 2011",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-W15/JavaScript-With-AJAX-and-HTML",
+      "id": "29843933",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/corvallis-bus-hackathon-Android-example",
+      "id": "18932483",
+      "description": "Android example for pulling down Corvallis Bus data in json, breaking it up, and displaying it.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cran/GrammR",
+      "id": "22829558",
+      "description": ":exclamation: This is a read-only mirror of the CRAN R package repository.  GrammR — Graphical Representation and Modeling of Metagenomic Reads. Homepage: https://www.r-project.org, http://www.stat.osu.edu/~statgen/SOFTWARE/GrammR/  ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/CS290-assignment3-4",
+      "id": "30340637",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment3-1",
+      "id": "30339339",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment3-2",
+      "id": "30339827",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment3---part-2",
+      "id": "30341581",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}

@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-5784d6dba358d0ce16fd0c27"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-5784d6dba358d0ce16fd0c27"
+    },
+    "created_at": {
+      "value": "2025-11-18T14:34:34Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-5784d6dba358d0ce16fd0c27"
+    },
+    "pushed_at": {
+      "value": "2026-07-29T14:20:03Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-5784d6dba358d0ce16fd0c27"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-5784d6dba358d0ce16fd0c27"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-5784d6dba358d0ce16fd0c27"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-5784d6dba358d0ce16fd0c27"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-5784d6dba358d0ce16fd0c27"
+    },
+    "default_branch_head": {
+      "value": "a58f2ffad2312dc23863066a883b9a8dd3195076",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-460a9d8dab8512a7b120378b"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-07-29T14:19:56Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-460a9d8dab8512a7b120378b"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/zzzzv/mania-svg",
+      "etag": "\"6bffb8e395b9d31deea4b40df67ae05acbdb80450af3d9c5c8d1ae11ae095be6\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/zzzzv/mania-svg/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/zzzzv/mania-svg/commits/main",
+      "etag": "\"ef8b95f67a0f3ce394880db21fa19577a6e896a787309ccef55620c6fede4260\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

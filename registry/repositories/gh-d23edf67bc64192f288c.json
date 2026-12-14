@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+    },
+    "created_at": {
+      "value": "2018-05-17T16:43:50Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+    },
+    "pushed_at": {
+      "value": "2018-05-17T17:36:32Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+    },
+    "language": {
+      "value": "Java",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+    },
+    "default_branch_head": {
+      "value": "1b2c2fec000b8a3081bdddb74e9a9a63909801e3",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-a6c6014e51096b474d38a015"
+    },
+    "default_branch_commit_at": {
+      "value": "2018-05-17T17:36:31Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-a6c6014e51096b474d38a015"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/zeroeightysix/osureader",
+      "etag": "\"280d6444c92bb7b802aedca5567342145420069842d5c3af9ea1f82b5f54f2db\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/zeroeightysix/osureader/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/zeroeightysix/osureader/commits/master",
+      "etag": "\"68281710847e3d2f2b27b00b1a9954b06dad0fdf08defa73d805b4758405095d\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

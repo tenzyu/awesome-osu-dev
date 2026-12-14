@@ -2947,7 +2947,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": true,
+        "pushed_at": "2026-07-29",
+        "language": "TypeScript",
+        "branch": "main",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-1127452469",
@@ -3214,7 +3221,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-12-05",
+        "language": "Rust",
+        "branch": "main",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-1214633247",
@@ -3588,7 +3602,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": true,
+        "pushed_at": "2026-08-17",
+        "language": "TypeScript",
+        "branch": "main",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-133842340",
@@ -3635,7 +3656,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": true,
+        "pushed_at": "2018-05-17",
+        "language": "Java",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-1343772465",
@@ -4062,7 +4090,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-10-05",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-1405593978",
@@ -4217,7 +4252,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "Unlicense",
+        "archived": false,
+        "pushed_at": "2013-11-06",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-1417314626",
@@ -4265,7 +4307,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2026-11-11",
+        "language": "C#",
+        "branch": "main",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-1418523278",
@@ -4430,7 +4479,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2024-10-28",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-1fa38a656c490390",
@@ -4699,7 +4755,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "Apache-2.0",
+        "archived": false,
+        "pushed_at": "2022-11-19",
+        "language": "Kotlin",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-2dfb7e0dce25497e",
@@ -4917,7 +4980,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": true,
+        "pushed_at": "2021-09-22",
+        "language": "TypeScript",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-416872882",
@@ -5018,7 +5088,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2021-11-23",
+        "language": "Go",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-4765a5a0710bf0a3",
@@ -5182,7 +5259,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": true,
+        "pushed_at": "2022-05-05",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-510096377",
@@ -5395,7 +5479,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2024-03-01",
+        "language": "C",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-638196727",
@@ -5636,7 +5727,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": false,
+        "pushed_at": "2023-07-25",
+        "language": "Python",
+        "branch": "main",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-710118806",
@@ -6349,7 +6447,14 @@
           "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": false,
+        "pushed_at": "2026-10-29",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "gh-resource-a23a56b01cea7249",

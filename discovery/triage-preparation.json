@@ -2816,6 +2816,782 @@
         "size": 2140,
         "sha256": "1999822b1fb0491674c9941499d89bbb006a4944aca4da38d3d8c0122ac39d6b"
       }
+    },
+    "github:14203711": {
+      "observed_at": "2026-12-14T06:33:11Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/xxbidiao/AiModtpDifficultyCalculator/blob/f8053266f8453a5daa82ededfa1e4855a7d7e6ee/README.md",
+        "commit_sha": "f8053266f8453a5daa82ededfa1e4855a7d7e6ee",
+        "blob_sha": "1f986d4122ce817b4c73daefdefd879cf935b2ea",
+        "size": 126,
+        "sha256": "1a291eeb116180943c708a531e7e981a4c951c760f742e775e71d66245df471d"
+      }
+    },
+    "github:22227901": {
+      "observed_at": "2026-12-14T06:33:12Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/0x0mar/osueta/blob/90323e2e190a0db143b88a8d25316c0e80c67201/README.md",
+        "commit_sha": "90323e2e190a0db143b88a8d25316c0e80c67201",
+        "blob_sha": "589dcd2ededb08600b3fdeae8074bd00c8ae35ec",
+        "size": 4138,
+        "sha256": "d35a20dd40b1d39ec01d1ebcf936cd736c37e359e1dd352d7ac5872060f643bf"
+      }
+    },
+    "github:29594227": {
+      "observed_at": "2026-12-14T06:33:13Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/0xDezzy/osueta/blob/90323e2e190a0db143b88a8d25316c0e80c67201/README.md",
+        "commit_sha": "90323e2e190a0db143b88a8d25316c0e80c67201",
+        "blob_sha": "589dcd2ededb08600b3fdeae8074bd00c8ae35ec",
+        "size": 4138,
+        "sha256": "d35a20dd40b1d39ec01d1ebcf936cd736c37e359e1dd352d7ac5872060f643bf"
+      }
+    },
+    "github:173591252": {
+      "observed_at": "2026-12-14T06:33:14Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/alexandregv/osu/blob/619b3048f743b90183690028c33efdd5fc923943/README.md",
+        "commit_sha": "619b3048f743b90183690028c33efdd5fc923943",
+        "blob_sha": "b0adce6a9d87f944f4cf7c792067dafe527306f8",
+        "size": 2009,
+        "sha256": "6610e6c25ae9d2a1d30b07a15585984990f3afc1038d598d2bcae88961fa760e"
+      }
+    },
+    "github:1413597736": {
+      "observed_at": "2026-12-14T06:33:15Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/AmarilloNL/lazer-uncapped/blob/796e1ccc091af381f176f12a4e30ff298cc5749b/README.md",
+        "commit_sha": "796e1ccc091af381f176f12a4e30ff298cc5749b",
+        "blob_sha": "8c0314dc8f1e46a86ed2d69e485c382bd1ad6c2c",
+        "size": 14463,
+        "sha256": "9a82806a6142ede13ebaf61d8af55bb0a3601317cb4c97ac57a54caa923b683c"
+      }
+    },
+    "github:28607786": {
+      "observed_at": "2026-12-14T06:33:16Z",
+      "state": "unresolved",
+      "statuses": [
+        200,
+        200,
+        404
+      ],
+      "reason": "source-unavailable"
+    },
+    "github:1305213596": {
+      "observed_at": "2026-12-14T06:33:17Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/AngelBePro/osu-startpos/blob/3fac9ace786be5ec3405d226553e0d07dec11cee/README.md",
+        "commit_sha": "3fac9ace786be5ec3405d226553e0d07dec11cee",
+        "blob_sha": "d5ee75a9a980255c19d3e12fbc57a3d129bcc903",
+        "size": 8790,
+        "sha256": "fb95dc87d17380e49a50d26d06e648e5bbb861bbd64da662b19e07a6fce50847"
+      }
+    },
+    "github:1008239411": {
+      "observed_at": "2026-12-14T06:33:19Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/anime-kun32/osu-catch-stable/blob/bb0cd9b62ebdbd2e4500ab81c7e7c4268090dda7/README.md",
+        "commit_sha": "bb0cd9b62ebdbd2e4500ab81c7e7c4268090dda7",
+        "blob_sha": "c50368378934b4f1e6e60371467fc4c13837a6fa",
+        "size": 12889,
+        "sha256": "101b7aed08179c1f7776b601ec15310669dbb8f7e42fabf9896e077a77e05a7d"
+      }
+    },
+    "github:1008239534": {
+      "observed_at": "2026-12-14T06:33:20Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/anime-kun32bot/osu-catch-stable/blob/bb0cd9b62ebdbd2e4500ab81c7e7c4268090dda7/README.md",
+        "commit_sha": "bb0cd9b62ebdbd2e4500ab81c7e7c4268090dda7",
+        "blob_sha": "c50368378934b4f1e6e60371467fc4c13837a6fa",
+        "size": 12889,
+        "sha256": "101b7aed08179c1f7776b601ec15310669dbb8f7e42fabf9896e077a77e05a7d"
+      }
+    },
+    "github:7479540": {
+      "observed_at": "2026-12-14T06:33:21Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/anuragsolanki/iOSUtilities/blob/d42252c4a286e7277e585a61318ebd03a64894b2/README.md",
+        "commit_sha": "d42252c4a286e7277e585a61318ebd03a64894b2",
+        "blob_sha": "4e687ed5b88a2aecfa60895b2c249d88c9b1f633",
+        "size": 1631,
+        "sha256": "8e86f8a6b3e2bb28bfa5fb9a7ea464c6d460f7602b94c04b3d837dd13b067158"
+      }
+    },
+    "github:1484947953": {
+      "observed_at": "2026-12-14T06:33:22Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/ApigeonAPE/osu-Ruleset-ProfileManage/blob/1888b7a6d7420d656585320a2953b6155e993c47/README.md",
+        "commit_sha": "1888b7a6d7420d656585320a2953b6155e993c47",
+        "blob_sha": "4e9c67398c60fc2689e9c2ac52b34f8fe3178bf8",
+        "size": 1223,
+        "sha256": "9a922f5af3248b3d78eafd6e2b78821ff7edb125d5581da54fadcbeb96ca117f"
+      }
+    },
+    "github:1325099555": {
+      "observed_at": "2026-12-14T06:33:23Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/ariflan159/trace/blob/f293cf6d24fa3160cf99b56a2cde612d107ba0e3/README.md",
+        "commit_sha": "f293cf6d24fa3160cf99b56a2cde612d107ba0e3",
+        "blob_sha": "d7af6755d6f77282212b332b4457687f32fa7f8b",
+        "size": 3576,
+        "sha256": "450921c69037a049d6afbea1e83d53d1ca3d93aee501a751d67ff9d7889b03e1"
+      }
+    },
+    "github:226392407": {
+      "observed_at": "2026-12-14T06:33:24Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/arily/node-osu/blob/bf3eb03bcc221b33281e5f6e86097510048e917f/README.md",
+        "commit_sha": "bf3eb03bcc221b33281e5f6e86097510048e917f",
+        "blob_sha": "4c7a8e73d572a36b5a6309d1f311373693b9ce75",
+        "size": 7896,
+        "sha256": "204ddb5c4d3c38d172fbe2ec031f4c46afd04c6f357e9f8c4f8a15a730c2b82b"
+      }
+    },
+    "github:56888339": {
+      "observed_at": "2026-12-14T06:33:26Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/Art1xFX/osu-api/blob/385e4e7b78fd32ad8cd86fb5adadda751717d94c/README.md",
+        "commit_sha": "385e4e7b78fd32ad8cd86fb5adadda751717d94c",
+        "blob_sha": "6fde682b0041c62ed0c2ce36b358253f18a2e9fd",
+        "size": 1553,
+        "sha256": "43734eb3f90a293153ec714009e22e5a37194d048311344bf412b77b319dd3b1"
+      }
+    },
+    "github:80226337": {
+      "observed_at": "2026-12-14T06:33:27Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/Art1xFX/osuElements/blob/1c098081351bd365f0821297dd32c5c0a76cd83f/README.md",
+        "commit_sha": "1c098081351bd365f0821297dd32c5c0a76cd83f",
+        "blob_sha": "a7151e6d1f9563874de00776f0ecd2ebb08be7c9",
+        "size": 1150,
+        "sha256": "677d981a9a4e242d840f86de3408f9fcb1322076eb41493af3f04db349f25ba5"
+      }
+    },
+    "github:12124023": {
+      "observed_at": "2026-12-14T06:33:28Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/AsakuraFuuko/osuComponents/blob/0cac21b757bc7ae3eb19865d1668bc9687a0c64e/README.md",
+        "commit_sha": "0cac21b757bc7ae3eb19865d1668bc9687a0c64e",
+        "blob_sha": "19076f74fef453e84611a6d12c5123671aec00a8",
+        "size": 97,
+        "sha256": "8bc616aed778b2210b721aa202793ee09b0ba0323aca389890445b64e9b53a01"
+      }
+    },
+    "github:1426926804": {
+      "observed_at": "2026-12-14T06:33:29Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/AstarCup/osu-lazer-tourney/blob/f42e55438d34e008207c6762f031baa9dad6e540/README.md",
+        "commit_sha": "f42e55438d34e008207c6762f031baa9dad6e540",
+        "blob_sha": "48c6c9eed1b429462f60588b0061a32c527193cf",
+        "size": 2410,
+        "sha256": "5697cb2d19720caf6311398bb2972a8529dbfb5e748899666fe766cfe1da60f4"
+      }
+    },
+    "github:1332242407": {
+      "observed_at": "2026-12-14T06:33:30Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/astral-0619/osu-beatmap-preview/blob/37245816828f154216678a15101ff3d374c0b315/README.md",
+        "commit_sha": "37245816828f154216678a15101ff3d374c0b315",
+        "blob_sha": "5c6f5aec19e3d0ed7c727852717c799afab00ac6",
+        "size": 9070,
+        "sha256": "abaf8831e553784d2fce5a7e0dab80242beb610bade1f81484293914dda1a2c3"
+      }
+    },
+    "github:28092729": {
+      "observed_at": "2026-12-14T06:33:31Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/atimorin/osueta/blob/90323e2e190a0db143b88a8d25316c0e80c67201/README.md",
+        "commit_sha": "90323e2e190a0db143b88a8d25316c0e80c67201",
+        "blob_sha": "589dcd2ededb08600b3fdeae8074bd00c8ae35ec",
+        "size": 4138,
+        "sha256": "d35a20dd40b1d39ec01d1ebcf936cd736c37e359e1dd352d7ac5872060f643bf"
+      }
+    },
+    "github:7685831": {
+      "observed_at": "2026-12-14T06:33:33Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/atwoodliu/iOSUtilities/blob/d42252c4a286e7277e585a61318ebd03a64894b2/README.md",
+        "commit_sha": "d42252c4a286e7277e585a61318ebd03a64894b2",
+        "blob_sha": "4e687ed5b88a2aecfa60895b2c249d88c9b1f633",
+        "size": 1631,
+        "sha256": "8e86f8a6b3e2bb28bfa5fb9a7ea464c6d460f7602b94c04b3d837dd13b067158"
+      }
+    },
+    "github:22210466": {
+      "observed_at": "2026-12-14T06:33:34Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/avail/osu-InputDelayRemover/blob/a9fb33dae1162469ae480fd9271b760fe3165159/README.md",
+        "commit_sha": "a9fb33dae1162469ae480fd9271b760fe3165159",
+        "blob_sha": "d70b2ee4dc5d74a1368c02a7b591f7d44862adb8",
+        "size": 83,
+        "sha256": "54db1bee95c2a46d183ecfe10a0b50e9953348fd374f7817edd9ca2fc2d17652"
+      }
+    },
+    "github:334853195": {
+      "observed_at": "2026-12-14T06:33:35Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/Avibah/Sound-Space-Multi-Tool/blob/e71f3c3432edc444dd4ed69fabfc97e7b92b9373/README.md",
+        "commit_sha": "e71f3c3432edc444dd4ed69fabfc97e7b92b9373",
+        "blob_sha": "e6500ee3d59512666833054a41144b4bd07a1f2b",
+        "size": 517,
+        "sha256": "426d215beed9a4c07022031a72fdf42b494f64a74aafc85dbb57b0a2ac2517cf"
+      }
+    },
+    "github:434644049": {
+      "observed_at": "2026-12-14T06:33:36Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/Avimitin/osu-data-query/blob/98737dc48412f06c8c26d392f1a1bfeaca613764/README.md",
+        "commit_sha": "98737dc48412f06c8c26d392f1a1bfeaca613764",
+        "blob_sha": "ab27f4b86984637da45520766bc3962b8d775f46",
+        "size": 246,
+        "sha256": "b8264433ef047f1a453688be3af537c3a1de3b27277400ea4a32baebe2bdd37a"
+      }
+    },
+    "github:215135433": {
+      "observed_at": "2026-12-14T06:33:37Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/Axyss/bin/blob/1a2e034546dc061aa6c9a0f6893a71b4d790e9a6/README.md",
+        "commit_sha": "1a2e034546dc061aa6c9a0f6893a71b4d790e9a6",
+        "blob_sha": "786520aea244b63a500d6f034adfb43eed1118cb",
+        "size": 1926,
+        "sha256": "a9ee3690be7cc1941cc0e16897ffc4232d1bfa375163205bf84a938ddf7f9e4b"
+      }
+    },
+    "github:21858131": {
+      "observed_at": "2026-12-14T06:33:38Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/b4ldr/osueta/blob/5b3a9e4cf2877bc2ae2d33f3563b47317b3605b4/README.md",
+        "commit_sha": "5b3a9e4cf2877bc2ae2d33f3563b47317b3605b4",
+        "blob_sha": "589dcd2ededb08600b3fdeae8074bd00c8ae35ec",
+        "size": 4138,
+        "sha256": "d35a20dd40b1d39ec01d1ebcf936cd736c37e359e1dd352d7ac5872060f643bf"
+      }
+    },
+    "github:488474239": {
+      "observed_at": "2026-12-14T06:33:39Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/baharsah/hitokori/blob/801d33a33b30885a271192710d0b21824fbd9cb1/README.md",
+        "commit_sha": "801d33a33b30885a271192710d0b21824fbd9cb1",
+        "blob_sha": "587d8e41a9f4d617346f9e46ff63a66b31db158a",
+        "size": 2163,
+        "sha256": "76b20eb1f41aa439f44b260d6d18aa2d9e6923f649f0f6ebf8b20549469cb33b"
+      }
+    },
+    "github:328551666": {
+      "observed_at": "2026-12-14T06:33:40Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/bdjeffyp/theater-osu/blob/c541aecdfccf7346e93e98894aaa0b54fa31c8fe/README.md",
+        "commit_sha": "c541aecdfccf7346e93e98894aaa0b54fa31c8fe",
+        "blob_sha": "b086802eb27c6e1f9494b55104ecb5bb675f4438",
+        "size": 3389,
+        "sha256": "bab6419d8b04bde9a367220c26fcb71d09667fd734333264aa1f11af42186203"
+      }
+    },
+    "github:1450326176": {
+      "observed_at": "2026-12-14T06:33:41Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/Begisso/Danmakusu/blob/6185ef37f64fdbb0c87e17d0f42698c11188a254/README.md",
+        "commit_sha": "6185ef37f64fdbb0c87e17d0f42698c11188a254",
+        "blob_sha": "d87be4b32db2d8d47b56a45502c8009526009d79",
+        "size": 5217,
+        "sha256": "64761abffc4a6e42bb1b14320d9515d794e38e8546c86582e524dab741507d57"
+      }
+    },
+    "github:629647027": {
+      "observed_at": "2026-12-14T06:33:43Z",
+      "state": "unresolved",
+      "statuses": [
+        200,
+        200,
+        404
+      ],
+      "reason": "source-unavailable"
+    },
+    "github:2302277": {
+      "observed_at": "2026-12-14T06:33:44Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/bendytree/iOS/blob/bf731ed80dba9b77051aa6c8542f7da7d4611baa/readme.md",
+        "commit_sha": "bf731ed80dba9b77051aa6c8542f7da7d4611baa",
+        "blob_sha": "1b7c627332a78c644a16f7eb1c1099431f76369d",
+        "size": 2681,
+        "sha256": "da4b7184888c6a2eb2c34f4066d96b88cebe89436c0bd9e7e636200cc5eb7ee6"
+      }
+    },
+    "github:1391321474": {
+      "observed_at": "2026-12-14T06:33:45Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/betaindo45/beatmap-backup/blob/ce336f7784dade890df438ae6312060c755d4142/README.md",
+        "commit_sha": "ce336f7784dade890df438ae6312060c755d4142",
+        "blob_sha": "ac27ea599f2f10a9974c56026c68729544f173b4",
+        "size": 9018,
+        "sha256": "1ec00caad6a159b4bb298f63bbe2665309f661b3db5f0e6ed54824b6f2a40541"
+      }
+    },
+    "github:188784648": {
+      "observed_at": "2026-12-14T06:33:46Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/Beyley/osu-lazer-custom-mods/blob/2302bdd071a9605209b814b27a4c9d3f2c77790a/README.md",
+        "commit_sha": "2302bdd071a9605209b814b27a4c9d3f2c77790a",
+        "blob_sha": "37675e0dade2552d04d08cea32d114a83ddc5af0",
+        "size": 76,
+        "sha256": "da7721c10bfb12171fceb2f2d11d04a2dd3eea7c07e809d670428922e76e8245"
+      }
+    },
+    "github:264414879": {
+      "observed_at": "2026-12-14T06:33:48Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/Blade12629/OsuBeatmapPackInfos/blob/4b6404f5528ca1ca159d00b4cb2393877f0c86b8/README.md",
+        "commit_sha": "4b6404f5528ca1ca159d00b4cb2393877f0c86b8",
+        "blob_sha": "afb43d101b7c0a66f884856c42dbb270bc4f11f2",
+        "size": 259,
+        "sha256": "5636c5da9036968a27765d04d62d4088a72f88815821b690643abaea6013a571"
+      }
+    },
+    "github:594517201": {
+      "observed_at": "2026-12-14T06:33:49Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/blobnom/go-rosuapi/blob/4f0a7a5eb68b5a3e38bf4c60c913e036f91db589/README.md",
+        "commit_sha": "4f0a7a5eb68b5a3e38bf4c60c913e036f91db589",
+        "blob_sha": "7081afa27c59e1c8168dbc1e1d33d167f2b9cf9d",
+        "size": 1952,
+        "sha256": "6f5219d62c45684a1c37d2b537bdc69fc6234f1a707fec5bb926c2316edde838"
+      }
+    },
+    "github:453726169": {
+      "observed_at": "2026-12-14T06:33:50Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/bloodnighttw/WhateverOsu/blob/419cf517154acd0242d607153211d23eb2beab95/README.md",
+        "commit_sha": "419cf517154acd0242d607153211d23eb2beab95",
+        "blob_sha": "69c1abe99bb0128aa1535f1288a82b3ac1e60464",
+        "size": 187,
+        "sha256": "d7c58361b742ff89aae8b7963cb98cc038f40ccbd8b7c2b493f0cc0d102ea50f"
+      }
+    },
+    "github:277718651": {
+      "observed_at": "2026-12-14T06:33:51Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/Boota124/rush/blob/e7e2da331420251d9555b2a7ea6b0d13abf4ae06/README.md",
+        "commit_sha": "e7e2da331420251d9555b2a7ea6b0d13abf4ae06",
+        "blob_sha": "e13772428137b2cd82c3c98a918a147cacb1b476",
+        "size": 2533,
+        "sha256": "7dafcf3fa319669ab7b803f5ca5ee13e8002af4bdbab413d528501d943408197"
+      }
+    },
+    "github:24778300": {
+      "observed_at": "2026-12-14T06:33:52Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/BootyPlatooners/CollegeMoodMeter/blob/5888a4d71f64fd8972b2361d969ca85612f83245/README.md",
+        "commit_sha": "5888a4d71f64fd8972b2361d969ca85612f83245",
+        "blob_sha": "26d8ab393dd63a7c59d61a5aaf4d4f0978d894b2",
+        "size": 3965,
+        "sha256": "54bcf215969e9fb7d40b3775719100cbc52cebcbd0df25c4af2e8ffbef119044"
+      }
+    },
+    "github:460480605": {
+      "observed_at": "2026-12-14T06:33:53Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/borealis17/Hitokori/blob/801d33a33b30885a271192710d0b21824fbd9cb1/README.md",
+        "commit_sha": "801d33a33b30885a271192710d0b21824fbd9cb1",
+        "blob_sha": "587d8e41a9f4d617346f9e46ff63a66b31db158a",
+        "size": 2163,
+        "sha256": "76b20eb1f41aa439f44b260d6d18aa2d9e6923f649f0f6ebf8b20549469cb33b"
+      }
+    },
+    "github:119212730": {
+      "observed_at": "2026-12-14T06:33:55Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/brichar01/OSUpatternDB/blob/77610f3c016518306a66e2822ae2598abbcb0dd9/README.md",
+        "commit_sha": "77610f3c016518306a66e2822ae2598abbcb0dd9",
+        "blob_sha": "5fbb9a9f8c3f510f0d48450682978c2165977e21",
+        "size": 146,
+        "sha256": "b742f02fb4d13aebfe7cb8ed60fccf7cf37edb0df929906775af1e005127c1f7"
+      }
+    },
+    "github:1393378515": {
+      "observed_at": "2026-12-14T06:33:56Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/bunadimineatatheodor-collab/lame-osu-fork/blob/f5d7c260dc453bfcad4cbd64dae8b0a855136873/README.md",
+        "commit_sha": "f5d7c260dc453bfcad4cbd64dae8b0a855136873",
+        "blob_sha": "979a8829a65f410a0860d2dbf4e98086f97f2826",
+        "size": 5974,
+        "sha256": "e63de71e62b0c438992c12885ee860f5445a5b75bca740b42029340eea50dd8d"
+      }
+    },
+    "github:2022148": {
+      "observed_at": "2026-12-14T06:33:57Z",
+      "state": "unresolved",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "reason": "readme-size-mismatch"
+    },
+    "github:1077873705": {
+      "observed_at": "2026-12-14T06:33:58Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/ccolem25/osu-fusion-ruleset/blob/1a4aec0585de6667668c117afc21a3a52f66a66a/README.md",
+        "commit_sha": "1a4aec0585de6667668c117afc21a3a52f66a66a",
+        "blob_sha": "36f1f336270d473165d3dae390889ea521018607",
+        "size": 4320,
+        "sha256": "2a6dc3ce9ad2bcb2b9f253762346f9f2bb0bed355113373b95be97bc1a3ac79c"
+      }
+    },
+    "github:1433423312": {
+      "observed_at": "2026-12-14T06:33:59Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/CCreative-Od1L/rush/blob/304c6c8f3688b8fe2776fd5804706aa911837c73/README.md",
+        "commit_sha": "304c6c8f3688b8fe2776fd5804706aa911837c73",
+        "blob_sha": "b1743de05ec6383cac5d4150bcf9f994dc5716e5",
+        "size": 2023,
+        "sha256": "45765fc7b7675759161f154f16469d0023b6d074ba99dfc0ad566c214888c047"
+      }
+    },
+    "github:481751843": {
+      "observed_at": "2026-12-14T06:34:00Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/ChahitUppal/OSU/blob/73927b898bce0a3ec25cf4bf176bcdafee906300/README.md",
+        "commit_sha": "73927b898bce0a3ec25cf4bf176bcdafee906300",
+        "blob_sha": "8a1a7c146660df1b65c7cf9ba15607fdedf66044",
+        "size": 405,
+        "sha256": "bddf9e7dbd3b29c694e3149f8d174e9a7ea967de749d03fc7bcc5885d11cf854"
+      }
+    },
+    "github:1129292230": {
+      "observed_at": "2026-12-14T06:34:02Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/ChaquonC/Osu-Beatmap-Discovery/blob/672adf999c193f182941ca2881c273d385f162ba/README.md",
+        "commit_sha": "672adf999c193f182941ca2881c273d385f162ba",
+        "blob_sha": "1dc5c50c215a2b3561bc5c08c8bd16bac4aa4da0",
+        "size": 80,
+        "sha256": "58be04140b3990fb4f3906dfb93bdd91b3b8f54318b0445354946f80487515a6"
+      }
+    },
+    "github:332443349": {
+      "observed_at": "2026-12-14T06:34:03Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/cheahjs/oppai-ng/blob/25d0e1287276f8cefaa89ba99b35009d2726f234/README.md",
+        "commit_sha": "25d0e1287276f8cefaa89ba99b35009d2726f234",
+        "blob_sha": "e5e05f1a7a4c92d7ddc987499ebb67b33f6d7cc9",
+        "size": 11116,
+        "sha256": "53ba715fed5a14bcc225781bfc52fd8cccc937bf538976b4db1fe0c211ffbb5f"
+      }
+    },
+    "github:1335628504": {
+      "observed_at": "2026-12-14T06:34:04Z",
+      "state": "unresolved",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "reason": "unsupported-readme-representation"
+    },
+    "github:1454963252": {
+      "observed_at": "2026-12-14T06:34:05Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/chhongzh-neko/lilt/blob/3dbdc3fa38260fbc0f96e63da114f181bd12f072/README.md",
+        "commit_sha": "3dbdc3fa38260fbc0f96e63da114f181bd12f072",
+        "blob_sha": "9e6b65b435d63970a1c437bbc7fac274059f933d",
+        "size": 14077,
+        "sha256": "ca23abef8a26240c78182e90cf89793019d98f27243bd483065d4d7ef3f58011"
+      }
+    },
+    "github:1408287516": {
+      "observed_at": "2026-12-14T06:34:07Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/chhongzh/lilt/blob/18201d7f7afc7e713a04abd423c9406fbe20911b/README.md",
+        "commit_sha": "18201d7f7afc7e713a04abd423c9406fbe20911b",
+        "blob_sha": "12c2b697abfd789692e6f0fd6e1ef3576163f214",
+        "size": 4935,
+        "sha256": "53c8a89832e7a456b4159f0c2a7a6caefaa9cee7b1e49c140c9a1832d6537c78"
+      }
+    },
+    "github:1115706888": {
+      "observed_at": "2026-12-14T06:34:08Z",
+      "state": "prepared",
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "source": {
+        "url": "https://github.com/chicco-carone/osu-challengers-ruleset/blob/74a6b65eb363f21d182b55e56e08f8ef999d5df8/README.md",
+        "commit_sha": "74a6b65eb363f21d182b55e56e08f8ef999d5df8",
+        "blob_sha": "493b8aca273b770920c3a1c562214222c41599ca",
+        "size": 859,
+        "sha256": "63b58269390e82d731fbd9e1e7af683f313ead13138aa8afaa46454591df334f"
+      }
     }
   }
 }
