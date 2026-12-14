@@ -22,7 +22,7 @@
   "status": "unknown",
   "verification": "documented",
   "last_verified": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "curated": true,
   "aliases": [
     "llllllllll/slider"
@@ -34,12 +34,16 @@
     "directory:circlepeople",
     "registry"
   ],
-  "repository_id": null,
+  "repository_id": "gh-529626317f19d4825ec4",
   "legacy_clients": [
     "unknown"
   ],
   "evidence_ids": [
-    "ev-bcf663e2a06d88aaa414263d"
+    "ev-2feb3efaf6b92ab838f8264f",
+    "ev-39114a5397950b9480bbd478",
+    "ev-76e942dbd244d2c02e9aea72",
+    "ev-bcf663e2a06d88aaa414263d",
+    "ev-be24445db27abcb214e8db59"
   ],
   "relevance": "accepted",
   "assertions": []

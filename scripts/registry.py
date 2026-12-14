@@ -112,15 +112,21 @@ def candidate_errors(reg):
                     errors.append('candidate observation not in receipt '+cid)
             except (OSError, ValueError, TypeError, KeyError, IndexError):
                 errors.append('invalid candidate observation receipt '+cid)
-        if 'review' in c:
-            rev = c['review']
+        reviews = c.get('reviews', [])
+        if len({r['digest'] for r in reviews}) != len(reviews):
+            errors.append('duplicate review digest '+cid)
+        for rev in reviews:
             evidence = [reg.evidence.get(e, {}) for e in rev['evidence_ids']]
             if (not all(review_evidence(e) for e in evidence) or
                     not any(e.get('source_type') != 'repository-metadata' for e in evidence)):
                 errors.append('review lacks retrieved primary evidence '+cid)
-            if c['state'] == 'accepted' and not set(rev['evidence_ids']) <= {
-                    e for r in c['resource_ids'] for e in reg.resources.get(r, {}).get('evidence_ids', [])}:
-                errors.append('accepted review evidence outside linked resources '+cid)
+            rid = rev['resource_id']
+            if c['state'] == 'accepted':
+                if rid not in c['resource_ids'] or reg.resources.get(rid, {}).get('relevance') != 'accepted' or not set(rev['evidence_ids']) <= set(
+                        reg.resources.get(rid, {}).get('evidence_ids', [])):
+                    errors.append('accepted review evidence outside target resource '+cid)
+            elif c['state'] == 'rejected' and (rid is not None or len(reviews) != 1):
+                errors.append('rejected candidate has resource or multiple reviews '+cid)
     # Preparation records are independently strict; bind new review provenance
     # to the captured bytes rather than asserting that a mutable URL is current.
     if not errors:
@@ -131,8 +137,9 @@ def candidate_errors(reg):
                 deferred = c.get('deferred')
                 if deferred and ledger.get(cid,{}).get('source',{}).get('sha256') != deferred['preparation_sha256']:
                     errors.append('deferred review preparation mismatch '+cid)
-                review = c.get('review')
-                if review and review['preparation_sha256'] is not None:
+                for review in c.get('reviews', []):
+                    if review['preparation_sha256'] is None:
+                        continue
                     src = ledger.get(cid, {}).get('source', {})
                     if (src.get('sha256') != review['preparation_sha256'] or
                         not any(reg.evidence[e]['url'] == src.get('url') and

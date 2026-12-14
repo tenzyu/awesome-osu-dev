@@ -1,0 +1,71 @@
+{
+  "id": "gh-8ab5f3a94e351c04ef82",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "1129292230",
+  "path": "ChaquonC/Osu-Beatmap-Discovery",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-3d32e00889ef42f93505453e"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-3d32e00889ef42f93505453e"
+    },
+    "created_at": {
+      "value": "2026-01-06T22:12:42Z",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-3d32e00889ef42f93505453e"
+    },
+    "pushed_at": {
+      "value": "2026-01-26T00:06:47Z",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-3d32e00889ef42f93505453e"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-3d32e00889ef42f93505453e"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-3d32e00889ef42f93505453e"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-3d32e00889ef42f93505453e"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-3d32e00889ef42f93505453e"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:51:48Z",
+      "source": "https://api.github.com/repos/ChaquonC/Osu-Beatmap-Discovery",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

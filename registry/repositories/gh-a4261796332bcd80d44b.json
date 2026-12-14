@@ -1,0 +1,71 @@
+{
+  "id": "gh-a4261796332bcd80d44b",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "103129963",
+  "path": "Coosu/OSharp.Beatmap",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 3,
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-d97493db77b89f1a4a439686"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-d97493db77b89f1a4a439686"
+    },
+    "created_at": {
+      "value": "2017-09-11T11:55:06Z",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-d97493db77b89f1a4a439686"
+    },
+    "pushed_at": {
+      "value": "2020-12-08T09:08:58Z",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-d97493db77b89f1a4a439686"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-d97493db77b89f1a4a439686"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-d97493db77b89f1a4a439686"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-d97493db77b89f1a4a439686"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-d97493db77b89f1a4a439686"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:51:48Z",
+      "source": "https://api.github.com/repos/Coosu/OSharp.Beatmap",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ev-adc5c4d002cf43e2a903484f",
+  "url": "https://api.github.com/repos/Liam-DeVoe/ossapi",
+  "claim": "Public GitHub repository resolution returns provider ID 169496125 and path Liam-DeVoe/ossapi.",
+  "level": "documented",
+  "blob_sha": null,
+  "locator": "id, full_name, private, visibility",
+  "checked_at": "2026-12-14",
+  "source_type": "repository-metadata",
+  "access": "retrieved",
+  "identity": {
+    "kind": "github-repository",
+    "requested": "Liam-DeVoe/ossapi",
+    "path": "Liam-DeVoe/ossapi",
+    "provider_id": "169496125"
+  }
+}

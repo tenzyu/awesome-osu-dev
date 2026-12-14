@@ -1,0 +1,65 @@
+{
+  "id": "gh-b7182055f68219fbd6d0",
+  "provider": "github",
+  "host": "github.com",
+  "provider_id": "839902879",
+  "path": "olamushroom/parse-osr",
+  "aliases": [],
+  "resolution": "resolved",
+  "fork_of": null,
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-1eb21543852a7deab2f89522"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-1eb21543852a7deab2f89522"
+    },
+    "created_at": {
+      "value": "2024-08-08T14:55:53Z",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-1eb21543852a7deab2f89522"
+    },
+    "pushed_at": {
+      "value": "2025-03-26T06:26:03Z",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-1eb21543852a7deab2f89522"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-1eb21543852a7deab2f89522"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-1eb21543852a7deab2f89522"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T09:51:48Z",
+      "receipt": "ev-1eb21543852a7deab2f89522"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T09:51:48Z",
+      "source": "https://api.github.com/repos/olamushroom/parse-osr",
+      "etag": null,
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ev-c6143b4be45c56df2d4f7a97",
+  "url": "https://github.com/ChaquonC/Osu-Beatmap-Discovery/blob/672adf999c193f182941ca2881c273d385f162ba/back/app/core/llm_logic.py",
+  "claim": "call_agent dispatches parsed model tool calls to registered functions.",
+  "level": "source-verified",
+  "blob_sha": "a9ffe2a9c33d48cbdfb5c87f5de2aa7738296c3b",
+  "locator": "call_agent",
+  "checked_at": "2026-12-14",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

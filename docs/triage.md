@@ -84,7 +84,7 @@ evidence using `ev-` plus the first 24 hex characters of the canonical
 JSON digest (see `registry.digest`). Existing lead identities and evidence
 are preserved. Do not use legacy hints as support for assertions.
 
-When a published Cargo package already has a resource, use the
+When a published Cargo, PyPI or npm package already has a resource, use the
 **associate** decision with its existing resource_id instead of submitting
 a replacement resource. The evidence array must include the prepared
 README and these typed identity observations:
@@ -110,7 +110,7 @@ of the same known package key, unproven package/repository links and
 conflicting observations. Different packages and components may share a
 repository; forks remain distinct provider identities.
 
-This is a Cargo-specific evidence adapter, not a universal entity
+This is a bounded Cargo/PyPI/npm evidence contract, not a universal entity
 resolution oracle. Unrecognized URLs and unproved semantic duplicates
 remain subject to review. Typed observations are reviewed source facts;
 schema validation does not independently authenticate external claims.
@@ -130,3 +130,26 @@ No preparation, structural validation or hash is a proof of source
 entailment. Compatibility claims must name their scope; distinguish
 documentation from source verification and execution. Keep uncertain claims
 unknown. Never execute discovered code or publish raw review packets.
+
+### Published Python/JavaScript packages and multiple resources
+
+For PyPI, use the version-specific public package JSON endpoint
+(`pypi-registry`: name, version, repository) and the pinned source
+manifest (`pypi-manifest`: name, repository, version or null if dynamic).
+Inspect literal metadata only; never execute a setup.py or import a discovered
+package. The Python coordinate uses PEP 503 normalization; dots, underscores
+and hyphens are equivalent runs, but Cargo and PyPI namespaces stay distinct.
+Neither identity association nor a manifest version proves release/build
+equivalence. For npm, use the version-specific registry.npmjs.org endpoint
+with npm-registry evidence and a pinned package.json with npm-manifest
+evidence (both name, version, repository). Scoped names retain their scope.
+GitHub provider observations use the same contract as Cargo.
+
+A candidate's accepted state means it has at least one accepted resource, not
+that the repository's resource set is closed. An additional accept requires
+a complete published-package binding or a component with an explicitly
+linked parent; an associate requires a complete binding and the existing
+resource ID. Every review receipt binds its exact target and previous review
+digests are retained, so earlier accepted changesets still replay without
+mutating canonical state. A candidate-level reject or defer after acceptance
+is not a resource-level revision. Conflicts require explicit reconciliation.

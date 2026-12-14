@@ -6,11 +6,16 @@ There is no independently maintained identity index.
 """
 from dataclasses import dataclass
 import re
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, unquote
 
 NAME = re.compile(r'[A-Za-z0-9_-]+')
 PATH = re.compile(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+')
 SHA = re.compile(r'[a-f0-9]{40}')
+PYPI_NAME = re.compile(r'[A-Za-z0-9](?:[A-Za-z0-9._-]*[A-Za-z0-9])?')
+REGISTRY_KIND = {'cargo-registry': 'cargo', 'pypi-registry': 'pypi', 'npm-registry': 'npm'}
+MANIFEST_KIND = {'cargo-manifest': 'cargo', 'pypi-manifest': 'pypi', 'npm-manifest': 'npm'}
+MANIFEST_FILES = {'cargo': {'Cargo.toml'}, 'pypi': {'pyproject.toml', 'setup.py', 'setup.cfg'}, 'npm': {'package.json'}}
+
 
 
 def valid_path(value):
@@ -30,6 +35,25 @@ def cargo_key(name):
     return ('cargo', name.casefold())
 
 
+def pypi_key(name):
+    if not isinstance(name, str) or not PYPI_NAME.fullmatch(name):
+        raise ValueError('invalid PyPI package coordinate')
+    return ('pypi', re.sub(r'[-_.]+', '-', name).lower())
+
+
+NPM_NAME = re.compile(r'(?:@[a-z0-9][a-z0-9._-]*/)?[a-z0-9][a-z0-9._-]*')
+
+
+def npm_key(name):
+    if not isinstance(name, str) or not NPM_NAME.fullmatch(name):
+        raise ValueError('invalid npm package coordinate')
+    return ('npm', name)
+
+
+def coordinate(ecosystem, name):
+    return {'cargo': cargo_key, 'pypi': pypi_key, 'npm': npm_key}[ecosystem](name)
+
+
 def url_parts(url):
     p = urlsplit(url)
     if p.scheme != 'https' or p.username or p.password or p.port not in (None, 443):
@@ -41,6 +65,17 @@ def package_url_key(url):
     """Recognize published package landing pages, not arbitrary component URLs."""
     host, parts = url_parts(url)
     if urlsplit(url).fragment:
+        return None
+    if host == 'pypi.org' and parts[0] == 'project' and (
+            len(parts) == 2 or len(parts) == 3 and re.match(r'[0-9]', parts[2])):
+        return pypi_key(parts[1]) if PYPI_NAME.fullmatch(parts[1]) else None
+    if host in ('www.npmjs.com', 'npmjs.com') and parts[0] == 'package':
+        # Exact landing pages and version pages, including scoped packages.
+        n = 2 if len(parts) > 1 and parts[1].startswith('@') else 1
+        name = '/'.join(parts[1:1+n])
+        tail = parts[1+n:]
+        if (not tail or len(tail) == 2 and tail[0] == 'v') and NPM_NAME.fullmatch(name):
+            return npm_key(name)
         return None
     name = None
     if host == 'crates.io' and len(parts) in (2, 3) and parts[0] == 'crates':
@@ -67,17 +102,29 @@ def observation(e):
         raise ValueError('identity observation must be retrieved and located')
     kind = f['kind']
     host, parts = url_parts(e['url'])
-    if kind == 'cargo-registry':
-        cargo_key(f['name']); repo_path(f['repository'])
-        if (e['source_type'] != 'package-registry' or host != 'crates.io' or
-                parts != ['api', 'v1', 'crates', f['name']]):
-            raise ValueError('Cargo registry observation URL does not identify its package')
-    elif kind == 'cargo-manifest':
-        cargo_key(f['name']); repo_path(f['repository'])
+    if kind in REGISTRY_KIND:
+        ecosystem = REGISTRY_KIND[kind]
+        key = coordinate(ecosystem, f['name'])
+        repo_path(f['repository'])
+        if ecosystem == 'cargo':
+            matches = host == 'crates.io' and parts == ['api', 'v1', 'crates', f['name']]
+        elif ecosystem == 'pypi':
+            matches = (host == 'pypi.org' and len(parts) == 4 and parts[0] == 'pypi'
+                       and parts[3] == 'json' and parts[2] == f['version']
+                       and coordinate(ecosystem, parts[1]) == key)
+        else:
+            matches = (host == 'registry.npmjs.org' and len(parts) >= 2
+                       and parts[-1] == f['version']
+                       and unquote('/'.join(parts[:-1])) == key[1])
+        if e['source_type'] != 'package-registry' or not matches:
+            raise ValueError('Package registry observation URL does not identify its package')
+    elif kind in MANIFEST_KIND:
+        ecosystem = MANIFEST_KIND[kind]
+        coordinate(ecosystem, f['name']); repo_path(f['repository'])
         if (e['source_type'] != 'primary-document' or host != 'github.com' or
                 len(parts) < 5 or parts[2] != 'blob' or not SHA.fullmatch(parts[3]) or
-                parts[-1] != 'Cargo.toml' or not SHA.fullmatch(e.get('blob_sha') or '')):
-            raise ValueError('Cargo manifest observation requires a pinned Git blob')
+                parts[-1] not in MANIFEST_FILES[ecosystem] or not SHA.fullmatch(e.get('blob_sha') or '')):
+            raise ValueError('Package manifest observation requires a pinned Git blob')
         repo_path('/'.join(parts[:2]))
     elif kind == 'github-repository':
         requested = repo_path(f['requested']); repo_path(f['path'])
@@ -110,12 +157,13 @@ def package_binding(evidence):
     facts = [(e, observation(e)) for e in evidence if 'identity' in e]
     if not facts:
         return None
-    registry = [f for _, f in facts if f['kind'] == 'cargo-registry']
-    manifests = [(e, f) for e, f in facts if f['kind'] == 'cargo-manifest']
+    registry = [f for _, f in facts if f['kind'] in REGISTRY_KIND]
+    manifests = [(e, f) for e, f in facts if f['kind'] in MANIFEST_KIND]
     resolutions = [f for _, f in facts if f['kind'] == 'github-repository']
     if not registry or not manifests or not resolutions:
         raise ValueError('incomplete package identity evidence')
-    keys = {cargo_key(f['name']) for f in registry + [f for _, f in manifests]}
+    keys = ({coordinate(REGISTRY_KIND[f['kind']], f['name']) for f in registry} |
+            {coordinate(MANIFEST_KIND[f['kind']], f['name']) for _, f in manifests})
     providers = {f['provider_id'] for f in resolutions}
     if len(keys) != 1 or len(providers) != 1:
         raise ValueError('conflicting package identity evidence')

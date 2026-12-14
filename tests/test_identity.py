@@ -49,6 +49,64 @@ class IdentityTest(unittest.TestCase):
                     'https://docs.rs/fixture-crate/latest/fixture_crate/#component'):
             self.assertIsNone(package_url_key(url))
 
+    def pypi_facts(self, name='Example_Pkg'):
+        facts = self.facts()
+        facts[0].update(url='https://pypi.org/pypi/example-pkg/1.0/json',
+                        identity={'kind':'pypi-registry','name':name,'version':'1.0',
+                                  'repository':'old/repo'})
+        facts[1].update(url=f'https://github.com/new/repo/blob/{self.revision}/pyproject.toml',
+                        identity={'kind':'pypi-manifest','name':'example.pkg','version':None,
+                                  'repository':'old/repo'})
+        return facts
+
+    def test_pypi_pep503_namespace_and_provenance(self):
+        self.assertEqual(package_url_key('https://pypi.org/project/Example_Pkg/'),
+                         ('pypi','example-pkg'))
+        self.assertEqual(package_url_key('https://pypi.org/project/example.pkg/1.0/'),
+                         ('pypi','example-pkg'))
+        self.assertNotEqual(package_url_key('https://crates.io/crates/example-pkg'),
+                            package_url_key('https://pypi.org/project/example-pkg/'))
+        self.assertIsNone(package_url_key('https://pypi.org/project/example-pkg/history/'))
+        facts = self.pypi_facts()
+        proof = candidate_binding(facts, {'provider_id':self.provider,'name':'new/repo'},
+                                  {'commit_sha':self.revision})
+        self.assertEqual(proof.key,('pypi','example-pkg'))
+        with self.assertRaisesRegex(ValueError,'does not bind'):
+            candidate_binding(facts, {'provider_id':'456','name':'fork/repo'},
+                              {'commit_sha':self.revision})
+        wrong = copy.deepcopy(facts)
+        wrong[0]['url'] = 'https://pypi.org/pypi/example-pkg/2.0/json'
+        with self.assertRaisesRegex(ValueError,'URL does not identify'):
+            package_binding(wrong)
+        with self.assertRaisesRegex(ValueError,'conflicting'):
+            package_binding([facts[0],self.facts('example-pkg')[1],facts[2]])
+
+    def test_pypi_duplicate_aliases_rejected_but_cargo_namespace_is_distinct(self):
+        a = self.resource('a','https://pypi.org/project/Example_Pkg/')
+        b = self.resource('b','https://pypi.org/project/example.pkg/')
+        self.assertIn('duplicate published package identity',' '.join(identity_errors(self.graph([a,b]))))
+        b['url'] = 'https://crates.io/crates/example-pkg'
+        self.assertEqual(identity_errors(self.graph([a,b])),[])
+
+    def test_npm_scoped_identity_and_versioned_registry_url(self):
+        key=('npm','@scope/example')
+        self.assertEqual(package_url_key('https://www.npmjs.com/package/@scope/example'),key)
+        self.assertEqual(package_url_key('https://www.npmjs.com/package/@scope/example/v/1.0.0'),key)
+        self.assertIsNone(package_url_key('https://www.npmjs.com/package/@scope/example/access'))
+        f=self.facts()
+        f[0].update(url='https://registry.npmjs.org/@scope%2Fexample/1.0.0',
+                    identity={'kind':'npm-registry','name':key[1],
+                              'version':'1.0.0','repository':'old/repo'})
+        f[1].update(url=f'https://github.com/new/repo/blob/{self.revision}/packages/example/package.json',
+                    identity={'kind':'npm-manifest','name':key[1],
+                              'version':'1.0.0','repository':'old/repo'})
+        self.assertEqual(package_binding(f).key,key)
+        with self.assertRaisesRegex(ValueError,'does not bind'):
+            candidate_binding(f,{'provider_id':'999','name':'fork/repo'},{'commit_sha':self.revision})
+        f[0]['url']='https://registry.npmjs.org/@other%2Fexample/1.0.0'
+        with self.assertRaisesRegex(ValueError,'URL does not identify'):
+            package_binding(f)
+
     def test_package_binding_requires_all_three_observations(self):
         evidence = self.facts()
         proof = candidate_binding(evidence, {'provider_id': self.provider, 'name': 'new/repo'},

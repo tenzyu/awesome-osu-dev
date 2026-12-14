@@ -1,0 +1,17 @@
+{
+  "id": "ev-b539d21f4272a9d848c92975",
+  "url": "https://github.com/olamushroom/parse-osr/blob/e13535e66ee4502a5513c4ae4a969a0a5743390d/package.json",
+  "claim": "Pinned package.json declares parse-osr 0.2.0, repository and parser dependencies.",
+  "level": "documented",
+  "blob_sha": "4d9cca49e12bbd4b934b4f39a1d1faf6bd571374",
+  "locator": "name, version, repository.url, dependencies",
+  "checked_at": "2026-12-14",
+  "source_type": "primary-document",
+  "access": "retrieved",
+  "identity": {
+    "kind": "npm-manifest",
+    "name": "parse-osr",
+    "version": "0.2.0",
+    "repository": "OlaMushroom/parse-osr"
+  }
+}

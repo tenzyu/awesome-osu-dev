@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "a9c6bf4bc05e838ce90b860e79004c25a324de52e736fc9596c1739c2efd565d",
+  "snapshot_id": "2437ddeb1b481e1ef982b543ebb7735afa197b30ebbbb34a3b30b240985ef31c",
   "schema_version": 3,
   "query_engine_sha256": "2c1bada8da9a40c946676b9abebd3b99037434f392ab12078ef7bf218e493fbf",
   "taxonomy": {
@@ -1156,7 +1156,7 @@
       "status": "unknown",
       "verification": "documented",
       "last_verified": "2026-12-13",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "curated": true,
       "aliases": [
         "niceaesth/aiosu"
@@ -1168,17 +1168,130 @@
         "directory:circlepeople",
         "registry"
       ],
-      "repository_id": null,
+      "repository_id": "gh-66d382c84215ae8790de",
       "legacy_clients": [
         "agnostic"
       ],
       "evidence_ids": [
-        "ev-1a61bd536565cba9795e1256"
+        "ev-1a61bd536565cba9795e1256",
+        "ev-30673bebf53fc55e5ac9f2f3",
+        "ev-5dfc4504a6ff592becd58110",
+        "ev-94719cfbb46d28111439cb45",
+        "ev-abd3355fbaa53d077dbca554"
       ],
       "relevance": "accepted",
       "assertions": [],
-      "repository": null,
-      "repository_info": null,
+      "repository": "NiceAesth/aiosu",
+      "repository_info": {
+        "id": "gh-66d382c84215ae8790de",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "532362517",
+        "path": "NiceAesth/aiosu",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {
+          "stars": {
+            "value": 25,
+            "observed_at": "2026-12-14T09:46:49Z",
+            "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+          },
+          "forks": {
+            "value": 2,
+            "observed_at": "2026-12-14T09:46:49Z",
+            "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+          },
+          "created_at": {
+            "value": "2022-09-03T20:04:31Z",
+            "observed_at": "2026-12-14T09:46:49Z",
+            "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+          },
+          "pushed_at": {
+            "value": "2026-12-07T20:56:08Z",
+            "observed_at": "2026-12-14T09:46:49Z",
+            "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T09:46:49Z",
+            "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+          },
+          "language": {
+            "value": "Python",
+            "observed_at": "2026-12-14T09:46:49Z",
+            "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T09:46:49Z",
+            "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+          },
+          "detected_license": {
+            "value": "AGPL-3.0",
+            "observed_at": "2026-12-14T09:46:49Z",
+            "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+          },
+          "latest_release": {
+            "value": {
+              "tag": "v3.0.1",
+              "published_at": "2026-11-09T22:24:09Z"
+            },
+            "observed_at": "2026-12-14T09:46:51Z",
+            "receipt": "ev-2517d7ee4ddd0facab3adcd6"
+          },
+          "default_branch_head": {
+            "value": "3457d523b972f18ce2e5a1fde9243ca70eff1fae",
+            "observed_at": "2026-12-14T09:46:51Z",
+            "receipt": "ev-9aeaa11fda70582759076459"
+          },
+          "default_branch_commit_at": {
+            "value": "2026-12-01T17:07:48Z",
+            "observed_at": "2026-12-14T09:46:51Z",
+            "receipt": "ev-9aeaa11fda70582759076459"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T09:46:49Z",
+            "source": "https://api.github.com/repos/NiceAesth/aiosu",
+            "etag": "W/\"b04ff6f7053f0c55adae63a37431207a4d3fbf4681ac214c13dcf6fc03d3b610\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "ok",
+            "at": "2026-12-14T09:46:51Z",
+            "source": "https://api.github.com/repos/NiceAesth/aiosu/releases/latest",
+            "etag": "W/\"8bbec6dbe67642ead6b6331b137c9695140c20d07c8938065306480c3268c53f\"",
+            "detail": null,
+            "fields": [
+              "latest_release"
+            ]
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T09:46:51Z",
+            "source": "https://api.github.com/repos/NiceAesth/aiosu/commits/master",
+            "etag": "W/\"7086a1ade7769a8d029adbfe0cc251a63127e6dcf915f7dc5e75c60d34a78250\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
+      },
       "evidence": [
         {
           "id": "ev-1a61bd536565cba9795e1256",
@@ -1190,9 +1303,105 @@
           "checked_at": "2026-12-13",
           "source_type": "package-registry",
           "access": "retrieved"
+        },
+        {
+          "id": "ev-30673bebf53fc55e5ac9f2f3",
+          "url": "https://api.github.com/repos/NiceAesth/aiosu",
+          "claim": "Public GitHub repository resolution returns provider ID 532362517 and path NiceAesth/aiosu.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "id, full_name, private, visibility",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved",
+          "identity": {
+            "kind": "github-repository",
+            "requested": "NiceAesth/aiosu",
+            "path": "NiceAesth/aiosu",
+            "provider_id": "532362517"
+          }
+        },
+        {
+          "id": "ev-5dfc4504a6ff592becd58110",
+          "url": "https://github.com/NiceAesth/aiosu/blob/3457d523b972f18ce2e5a1fde9243ca70eff1fae/pyproject.toml",
+          "claim": "Pinned packaging manifest declares aiosu and repository NiceAesth/aiosu; version 3.0.1.",
+          "level": "documented",
+          "blob_sha": "382988e92a4a1befaa9b52e003c96748b07c72c2",
+          "locator": "static packaging name and repository metadata",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved",
+          "identity": {
+            "kind": "pypi-manifest",
+            "name": "aiosu",
+            "version": "3.0.1",
+            "repository": "NiceAesth/aiosu"
+          }
+        },
+        {
+          "id": "ev-94719cfbb46d28111439cb45",
+          "url": "https://github.com/NiceAesth/aiosu/blob/3457d523b972f18ce2e5a1fde9243ca70eff1fae/README.rst",
+          "claim": "Pinned README for the published aiosu package; package identity reviewed separately.",
+          "level": "documented",
+          "blob_sha": "1c4cf4f6cab346613a32e971fb02b0ada4c2d696",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-abd3355fbaa53d077dbca554",
+          "url": "https://pypi.org/pypi/aiosu/3.0.1/json",
+          "claim": "PyPI published package metadata identifies aiosu 3.0.1 and repository NiceAesth/aiosu.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "info.name, info.version, info.project_urls / home_page",
+          "checked_at": "2026-12-14",
+          "source_type": "package-registry",
+          "access": "retrieved",
+          "identity": {
+            "kind": "pypi-registry",
+            "name": "aiosu",
+            "version": "3.0.1",
+            "repository": "NiceAesth/aiosu"
+          }
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-2517d7ee4ddd0facab3adcd6",
+          "url": "https://api.github.com/repos/NiceAesth/aiosu/releases/latest",
+          "claim": "release projection: {\"latest_release\": {\"published_at\": \"2026-11-09T22:24:09Z\", \"tag\": \"v3.0.1\"}}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-77526f52a0da9d7f4c2d9d1d",
+          "url": "https://api.github.com/repos/NiceAesth/aiosu",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2022-09-03T20:04:31Z\", \"default_branch\": \"master\", \"detected_license\": \"AGPL-3.0\", \"forks\": 2, \"full_name\": \"NiceAesth/aiosu\", \"language\": \"Python\", \"parent\": null, \"provider_id\": \"532362517\", \"pushed_at\": \"2026-12-07T20:56:08Z\", \"stars\": 25}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-9aeaa11fda70582759076459",
+          "url": "https://api.github.com/repos/NiceAesth/aiosu/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2026-12-01T17:07:48Z\", \"default_branch_head\": \"3457d523b972f18ce2e5a1fde9243ca70eff1fae\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "alchyr-taiko-editor",
@@ -9354,6 +9563,212 @@
       ]
     },
     {
+      "id": "gh-resource-103129963",
+      "name": "OSharp.Beatmap (historical)",
+      "url": "https://github.com/Coosu/OSharp.Beatmap",
+      "category": "parsing",
+      "kind": "library",
+      "description": "Historical C# beatmap file library with asynchronous .osu loading and directory-level file management.",
+      "tags": [
+        "csharp",
+        "beatmap",
+        "parser",
+        "historical"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "not-applicable",
+        "data": "not-applicable",
+        "resources": "unknown"
+      },
+      "status": "archived",
+      "verification": "source-verified",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Archived historical source; README points to Coosu/Coosu. Do not infer successor equivalence, current format coverage or buildability.",
+      "origins": [
+        "review:prepared-2026-12-14-resume"
+      ],
+      "legacy_clients": [
+        "unknown"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-103129963-assertion-1",
+          "capability": "beatmap.decode",
+          "scope": {
+            "target": "format",
+            "facet": "file-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "0e057373de67c340cab3ec42eec4aedbd7cb587b",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": [
+              ".osu file reading at captured historical revision"
+            ]
+          },
+          "outcome": "supported",
+          "verification": "source-verified",
+          "evidence_ids": [
+            "ev-e0e66432cd20c58e69f4056f",
+            "ev-4c2db60816cbca0fd3852836"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Archived historical source; README points to Coosu/Coosu. Do not infer successor equivalence, current format coverage or buildability.",
+            "No execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-a4261796332bcd80d44b",
+      "evidence_ids": [
+        "ev-8e9e6c878fad948d975af4b4",
+        "ev-e0e66432cd20c58e69f4056f",
+        "ev-4c2db60816cbca0fd3852836"
+      ],
+      "relevance": "accepted",
+      "repository": "Coosu/OSharp.Beatmap",
+      "repository_info": {
+        "id": "gh-a4261796332bcd80d44b",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "103129963",
+        "path": "Coosu/OSharp.Beatmap",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {
+          "stars": {
+            "value": 3,
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-d97493db77b89f1a4a439686"
+          },
+          "forks": {
+            "value": 2,
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-d97493db77b89f1a4a439686"
+          },
+          "created_at": {
+            "value": "2017-09-11T11:55:06Z",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-d97493db77b89f1a4a439686"
+          },
+          "pushed_at": {
+            "value": "2020-12-08T09:08:58Z",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-d97493db77b89f1a4a439686"
+          },
+          "archived": {
+            "value": true,
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-d97493db77b89f1a4a439686"
+          },
+          "language": {
+            "value": "C#",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-d97493db77b89f1a4a439686"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-d97493db77b89f1a4a439686"
+          },
+          "detected_license": {
+            "value": "MIT",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-d97493db77b89f1a4a439686"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T09:51:48Z",
+            "source": "https://api.github.com/repos/Coosu/OSharp.Beatmap",
+            "etag": null,
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "id": "ev-8e9e6c878fad948d975af4b4",
+          "url": "https://github.com/Coosu/OSharp.Beatmap/blob/0e057373de67c340cab3ec42eec4aedbd7cb587b/README.md",
+          "claim": "README points readers to Coosu/Coosu; the archived repository still contains an implementation.",
+          "level": "documented",
+          "blob_sha": "9f07335de6ca0d7a802ff2b103938c65b4412e47",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-e0e66432cd20c58e69f4056f",
+          "url": "https://github.com/Coosu/OSharp.Beatmap/blob/0e057373de67c340cab3ec42eec4aedbd7cb587b/OsuFile.cs",
+          "claim": "OsuFile.ReadFromFileAsync and internal line-oriented reading paths load osu map files and external storyboard files.",
+          "level": "source-verified",
+          "blob_sha": "87f16280bd3ad829d68d5228f3a5e9a4f6e99d68",
+          "locator": "ReadFromFileAsync and stream reading methods",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-4c2db60816cbca0fd3852836",
+          "url": "https://github.com/Coosu/OSharp.Beatmap/blob/0e057373de67c340cab3ec42eec4aedbd7cb587b/Management/OsuFileManager.cs",
+          "claim": "OsuFileManager loads .osu files from a directory or individual file using OsuFile.ReadFromFileAsync.",
+          "level": "source-verified",
+          "blob_sha": "5f7d6ead56ecd2e229273967a5612d466ee7cf87",
+          "locator": "LoadFromDirectoryAsync, LoadFromFileAsync",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": [
+        {
+          "id": "ev-d97493db77b89f1a4a439686",
+          "url": "https://api.github.com/repos/Coosu/OSharp.Beatmap",
+          "claim": "Repository metadata projection: {\"archived\": true, \"created_at\": \"2017-09-11T11:55:06Z\", \"default_branch\": \"master\", \"detected_license\": \"MIT\", \"forks\": 2, \"full_name\": \"Coosu/OSharp.Beatmap\", \"language\": \"C#\", \"parent\": null, \"provider_id\": \"103129963\", \"pushed_at\": \"2020-12-08T09:08:58Z\", \"stars\": 3}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "public repository API (connector)",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
+    },
+    {
       "id": "gh-resource-1077873705",
       "name": "osu-fusion-ruleset (ccolem25)",
       "url": "https://github.com/ccolem25/osu-fusion-ruleset",
@@ -9915,6 +10330,212 @@
           "level": "documented",
           "blob_sha": null,
           "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "gh-resource-1129292230",
+      "name": "Osu-Beatmap-Discovery",
+      "url": "https://github.com/ChaquonC/Osu-Beatmap-Discovery",
+      "category": "retrieval",
+      "kind": "project",
+      "description": "Prototype LLM tool-dispatch backend for querying osu! beatmapsets through aiosu.",
+      "tags": [
+        "python",
+        "llm",
+        "beatmap",
+        "search",
+        "api"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "not-applicable",
+        "data": "not-applicable",
+        "resources": "unknown"
+      },
+      "status": "archived",
+      "verification": "source-verified",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Archived prototype. Static call path only; API connectivity, model quality, credentials, retrieval relevance and deployed operation are unverified.",
+      "origins": [
+        "review:prepared-2026-12-14-resume"
+      ],
+      "legacy_clients": [
+        "unknown"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-1129292230-assertion-1",
+          "capability": "api.client",
+          "scope": {
+            "target": "api",
+            "facet": "other",
+            "subject_version": {
+              "kind": "exact",
+              "value": "672adf999c193f182941ca2881c273d385f162ba",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": [
+              "beatmapset search via aiosu"
+            ]
+          },
+          "outcome": "supported",
+          "verification": "source-verified",
+          "evidence_ids": [
+            "ev-9f96acf84e970374e68d3681"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Archived prototype. Static call path only; API connectivity, model quality, credentials, retrieval relevance and deployed operation are unverified.",
+            "No execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-8ab5f3a94e351c04ef82",
+      "evidence_ids": [
+        "ev-aee4ad3824b502bfa13480f1",
+        "ev-9f96acf84e970374e68d3681",
+        "ev-c6143b4be45c56df2d4f7a97"
+      ],
+      "relevance": "accepted",
+      "repository": "ChaquonC/Osu-Beatmap-Discovery",
+      "repository_info": {
+        "id": "gh-8ab5f3a94e351c04ef82",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "1129292230",
+        "path": "ChaquonC/Osu-Beatmap-Discovery",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {
+          "stars": {
+            "value": 0,
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-3d32e00889ef42f93505453e"
+          },
+          "forks": {
+            "value": 0,
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-3d32e00889ef42f93505453e"
+          },
+          "created_at": {
+            "value": "2026-01-06T22:12:42Z",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-3d32e00889ef42f93505453e"
+          },
+          "pushed_at": {
+            "value": "2026-01-26T00:06:47Z",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-3d32e00889ef42f93505453e"
+          },
+          "archived": {
+            "value": true,
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-3d32e00889ef42f93505453e"
+          },
+          "language": {
+            "value": "TypeScript",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-3d32e00889ef42f93505453e"
+          },
+          "default_branch": {
+            "value": "main",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-3d32e00889ef42f93505453e"
+          },
+          "detected_license": {
+            "value": "GPL-3.0",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-3d32e00889ef42f93505453e"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T09:51:48Z",
+            "source": "https://api.github.com/repos/ChaquonC/Osu-Beatmap-Discovery",
+            "etag": null,
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "id": "ev-aee4ad3824b502bfa13480f1",
+          "url": "https://github.com/ChaquonC/Osu-Beatmap-Discovery/blob/672adf999c193f182941ca2881c273d385f162ba/README.md",
+          "claim": "README describes AI-augmented beatmap discovery.",
+          "level": "documented",
+          "blob_sha": "1dc5c50c215a2b3561bc5c08c8bd16bac4aa4da0",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-9f96acf84e970374e68d3681",
+          "url": "https://github.com/ChaquonC/Osu-Beatmap-Discovery/blob/672adf999c193f182941ca2881c273d385f162ba/back/app/tools/beatmap_search.py",
+          "claim": "beatmap_search validates a query and calls osu_client.search_beatmapsets with normalized query fields.",
+          "level": "source-verified",
+          "blob_sha": "60c455f1fbd6f97c51117da30591e837efa7544e",
+          "locator": "beatmap_search, beatmap_search_tool",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-c6143b4be45c56df2d4f7a97",
+          "url": "https://github.com/ChaquonC/Osu-Beatmap-Discovery/blob/672adf999c193f182941ca2881c273d385f162ba/back/app/core/llm_logic.py",
+          "claim": "call_agent dispatches parsed model tool calls to registered functions.",
+          "level": "source-verified",
+          "blob_sha": "a9ffe2a9c33d48cbdfb5c87f5de2aa7738296c3b",
+          "locator": "call_agent",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": [
+        {
+          "id": "ev-3d32e00889ef42f93505453e",
+          "url": "https://api.github.com/repos/ChaquonC/Osu-Beatmap-Discovery",
+          "claim": "Repository metadata projection: {\"archived\": true, \"created_at\": \"2026-01-06T22:12:42Z\", \"default_branch\": \"main\", \"detected_license\": \"GPL-3.0\", \"forks\": 0, \"full_name\": \"ChaquonC/Osu-Beatmap-Discovery\", \"language\": \"TypeScript\", \"parent\": null, \"provider_id\": \"1129292230\", \"pushed_at\": \"2026-01-26T00:06:47Z\", \"stars\": 0}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "public repository API (connector)",
           "checked_at": "2026-12-14",
           "source_type": "repository-metadata",
           "access": "retrieved"
@@ -25194,6 +25815,261 @@
           "blob_sha": null,
           "locator": "discovery/receipts/initial-metadata.tsv",
           "checked_at": "2026-12-13",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "gh-resource-839902879",
+      "name": "parse-osr",
+      "url": "https://www.npmjs.com/package/parse-osr",
+      "category": "replay",
+      "kind": "package",
+      "description": "JavaScript .osr parser with optional LZMA replay payload decoding and structured replay fields.",
+      "tags": [
+        "javascript",
+        "npm",
+        "replay",
+        "parser",
+        "lzma"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "not-applicable",
+        "data": "not-applicable",
+        "resources": "unknown"
+      },
+      "status": "archived",
+      "verification": "source-verified",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Pinned source inspection only. Full compatibility, malformed-input handling, numeric precision and published artifact equivalence are unverified. Repository observed archived.",
+      "origins": [
+        "review:prepared-2026-12-14-resume"
+      ],
+      "legacy_clients": [
+        "stable"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-839902879-assertion-1",
+          "capability": "replay.decode",
+          "scope": {
+            "target": "format",
+            "facet": "file-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "e13535e66ee4502a5513c4ae4a969a0a5743390d",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": [
+              ".osr header and optional LZMA payload"
+            ]
+          },
+          "outcome": "supported",
+          "verification": "source-verified",
+          "evidence_ids": [
+            "ev-54bf933c959c345110db0e4b",
+            "ev-d12a43ee0921086463c7da05"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Pinned source inspection only. Full compatibility, malformed-input handling, numeric precision and published artifact equivalence are unverified. Repository observed archived.",
+            "No execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-b7182055f68219fbd6d0",
+      "evidence_ids": [
+        "ev-f1f297c662f217c28cf6395f",
+        "ev-45ccabe34fa38ba99a32f8f3",
+        "ev-b539d21f4272a9d848c92975",
+        "ev-369271af09609826c995af89",
+        "ev-54bf933c959c345110db0e4b",
+        "ev-d12a43ee0921086463c7da05"
+      ],
+      "relevance": "accepted",
+      "repository": "olamushroom/parse-osr",
+      "repository_info": {
+        "id": "gh-b7182055f68219fbd6d0",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "839902879",
+        "path": "olamushroom/parse-osr",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {
+          "stars": {
+            "value": 0,
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-1eb21543852a7deab2f89522"
+          },
+          "forks": {
+            "value": 0,
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-1eb21543852a7deab2f89522"
+          },
+          "created_at": {
+            "value": "2024-08-08T14:55:53Z",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-1eb21543852a7deab2f89522"
+          },
+          "pushed_at": {
+            "value": "2025-03-26T06:26:03Z",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-1eb21543852a7deab2f89522"
+          },
+          "archived": {
+            "value": true,
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-1eb21543852a7deab2f89522"
+          },
+          "language": {
+            "value": "JavaScript",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-1eb21543852a7deab2f89522"
+          },
+          "default_branch": {
+            "value": "main",
+            "observed_at": "2026-12-14T09:51:48Z",
+            "receipt": "ev-1eb21543852a7deab2f89522"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T09:51:48Z",
+            "source": "https://api.github.com/repos/olamushroom/parse-osr",
+            "etag": null,
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "id": "ev-f1f297c662f217c28cf6395f",
+          "url": "https://github.com/olamushroom/parse-osr/blob/e13535e66ee4502a5513c4ae4a969a0a5743390d/README.md",
+          "claim": "README points to the project wiki; source and npm metadata establish implementation and package identity.",
+          "level": "documented",
+          "blob_sha": "b173187b451281507da73246aa0e8de7db87ccfc",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-45ccabe34fa38ba99a32f8f3",
+          "url": "https://registry.npmjs.org/parse-osr/0.2.0",
+          "claim": "Published npm release 0.2.0 declares package parse-osr and repository OlaMushroom/parse-osr.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "name, version, repository.url",
+          "checked_at": "2026-12-14",
+          "source_type": "package-registry",
+          "access": "retrieved",
+          "identity": {
+            "kind": "npm-registry",
+            "name": "parse-osr",
+            "version": "0.2.0",
+            "repository": "OlaMushroom/parse-osr"
+          }
+        },
+        {
+          "id": "ev-b539d21f4272a9d848c92975",
+          "url": "https://github.com/olamushroom/parse-osr/blob/e13535e66ee4502a5513c4ae4a969a0a5743390d/package.json",
+          "claim": "Pinned package.json declares parse-osr 0.2.0, repository and parser dependencies.",
+          "level": "documented",
+          "blob_sha": "4d9cca49e12bbd4b934b4f39a1d1faf6bd571374",
+          "locator": "name, version, repository.url, dependencies",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved",
+          "identity": {
+            "kind": "npm-manifest",
+            "name": "parse-osr",
+            "version": "0.2.0",
+            "repository": "OlaMushroom/parse-osr"
+          }
+        },
+        {
+          "id": "ev-369271af09609826c995af89",
+          "url": "https://api.github.com/repos/olamushroom/parse-osr",
+          "claim": "Public GitHub repository resolution identifies provider ID 839902879 and path olamushroom/parse-osr.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "id, full_name, private, visibility",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved",
+          "identity": {
+            "kind": "github-repository",
+            "requested": "olamushroom/parse-osr",
+            "path": "olamushroom/parse-osr",
+            "provider_id": "839902879"
+          }
+        },
+        {
+          "id": "ev-54bf933c959c345110db0e4b",
+          "url": "https://github.com/olamushroom/parse-osr/blob/e13535e66ee4502a5513c4ae4a969a0a5743390d/src/parser.js",
+          "claim": "parse reads little-endian replay header fields and optionally decompresses the LZMA replay payload.",
+          "level": "source-verified",
+          "blob_sha": "df36b5ba45c092bfea0c0de831c0155e86e54aba",
+          "locator": "parse, parseLE, parseStr",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-d12a43ee0921086463c7da05",
+          "url": "https://github.com/olamushroom/parse-osr/blob/e13535e66ee4502a5513c4ae4a969a0a5743390d/src/decoder.js",
+          "claim": "decode optionally converts mod bits, life graph, timestamp and replay frame strings.",
+          "level": "source-verified",
+          "blob_sha": "7a670405da4619dd228af7151066208e303c1e49",
+          "locator": "decode, decodeStr, decodeTime",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": [
+        {
+          "id": "ev-1eb21543852a7deab2f89522",
+          "url": "https://api.github.com/repos/olamushroom/parse-osr",
+          "claim": "Repository metadata projection: {\"archived\": true, \"created_at\": \"2024-08-08T14:55:53Z\", \"default_branch\": \"main\", \"forks\": 0, \"full_name\": \"olamushroom/parse-osr\", \"language\": \"JavaScript\", \"parent\": null, \"provider_id\": \"839902879\", \"pushed_at\": \"2025-03-26T06:26:03Z\", \"stars\": 0}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "public repository API (connector)",
+          "checked_at": "2026-12-14",
           "source_type": "repository-metadata",
           "access": "retrieved"
         }
@@ -53968,7 +54844,7 @@
       "status": "unknown",
       "verification": "documented",
       "last_verified": "2026-12-13",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "curated": true,
       "aliases": [
         "circleguard/ossapi"
@@ -53980,17 +54856,99 @@
         "directory:circlepeople",
         "registry"
       ],
-      "repository_id": null,
+      "repository_id": "gh-2c9bdd06df14573f0ae1",
       "legacy_clients": [
         "agnostic"
       ],
       "evidence_ids": [
-        "ev-19d873b9474f77037366fbbc"
+        "ev-19d873b9474f77037366fbbc",
+        "ev-241e8b9bfef75a5096ee94d1",
+        "ev-65a993eb9d1db08a3dfa9d18",
+        "ev-adc5c4d002cf43e2a903484f",
+        "ev-cb526d5e75fe8407ba87cdcc"
       ],
       "relevance": "accepted",
       "assertions": [],
-      "repository": null,
-      "repository_info": null,
+      "repository": "Liam-DeVoe/ossapi",
+      "repository_info": {
+        "id": "gh-2c9bdd06df14573f0ae1",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "169496125",
+        "path": "Liam-DeVoe/ossapi",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {
+          "stars": {
+            "value": 120,
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-c43c699f68d70f31c586f513"
+          },
+          "forks": {
+            "value": 20,
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-c43c699f68d70f31c586f513"
+          },
+          "created_at": {
+            "value": "2019-02-07T00:04:40Z",
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-c43c699f68d70f31c586f513"
+          },
+          "pushed_at": {
+            "value": "2026-07-31T14:29:01Z",
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-c43c699f68d70f31c586f513"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-c43c699f68d70f31c586f513"
+          },
+          "language": {
+            "value": "Python",
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-c43c699f68d70f31c586f513"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-c43c699f68d70f31c586f513"
+          },
+          "detected_license": {
+            "value": "AGPL-3.0",
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-c43c699f68d70f31c586f513"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T09:46:50Z",
+            "source": "https://api.github.com/repos/Liam-DeVoe/ossapi",
+            "etag": "W/\"12aa42ac98c46b58aabe8e7a1c2ac8e92b665c99da0dd386f16648e45a4de610\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "rate-limited",
+            "at": "2026-12-14T09:46:51Z",
+            "source": "https://api.github.com/repos/Liam-DeVoe/ossapi/releases/latest",
+            "etag": null,
+            "detail": "rate limit; resume after reset",
+            "fields": []
+          }
+        }
+      },
       "evidence": [
         {
           "id": "ev-19d873b9474f77037366fbbc",
@@ -54002,9 +54960,83 @@
           "checked_at": "2026-12-13",
           "source_type": "package-registry",
           "access": "retrieved"
+        },
+        {
+          "id": "ev-241e8b9bfef75a5096ee94d1",
+          "url": "https://github.com/Liam-DeVoe/ossapi/blob/73ac46bdc003f285a54c1cd408fd7396e661bb2a/pyproject.toml",
+          "claim": "Pinned packaging manifest declares ossapi and repository liam-devoe/ossapi; version is dynamic (not executed).",
+          "level": "documented",
+          "blob_sha": "f1afe76ebe9ae39498cf8d0bd2612dbc66e280cb",
+          "locator": "static packaging name and repository metadata",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved",
+          "identity": {
+            "kind": "pypi-manifest",
+            "name": "ossapi",
+            "version": null,
+            "repository": "liam-devoe/ossapi"
+          }
+        },
+        {
+          "id": "ev-65a993eb9d1db08a3dfa9d18",
+          "url": "https://pypi.org/pypi/ossapi/5.3.6/json",
+          "claim": "PyPI published package metadata identifies ossapi 5.3.6 and repository liam-devoe/ossapi.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "info.name, info.version, info.project_urls / home_page",
+          "checked_at": "2026-12-14",
+          "source_type": "package-registry",
+          "access": "retrieved",
+          "identity": {
+            "kind": "pypi-registry",
+            "name": "ossapi",
+            "version": "5.3.6",
+            "repository": "liam-devoe/ossapi"
+          }
+        },
+        {
+          "id": "ev-adc5c4d002cf43e2a903484f",
+          "url": "https://api.github.com/repos/Liam-DeVoe/ossapi",
+          "claim": "Public GitHub repository resolution returns provider ID 169496125 and path Liam-DeVoe/ossapi.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "id, full_name, private, visibility",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved",
+          "identity": {
+            "kind": "github-repository",
+            "requested": "Liam-DeVoe/ossapi",
+            "path": "Liam-DeVoe/ossapi",
+            "provider_id": "169496125"
+          }
+        },
+        {
+          "id": "ev-cb526d5e75fe8407ba87cdcc",
+          "url": "https://github.com/Liam-DeVoe/ossapi/blob/73ac46bdc003f285a54c1cd408fd7396e661bb2a/README.md",
+          "claim": "Pinned README for the published ossapi package; package identity reviewed separately.",
+          "level": "documented",
+          "blob_sha": "675d94b46b23d7517ce89603a0ef18193ca4c897",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-c43c699f68d70f31c586f513",
+          "url": "https://api.github.com/repos/Liam-DeVoe/ossapi",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2019-02-07T00:04:40Z\", \"default_branch\": \"master\", \"detected_license\": \"AGPL-3.0\", \"forks\": 20, \"full_name\": \"Liam-DeVoe/ossapi\", \"language\": \"Python\", \"parent\": null, \"provider_id\": \"169496125\", \"pushed_at\": \"2026-07-31T14:29:01Z\", \"stars\": 120}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "osu",
@@ -57126,7 +58158,7 @@
       "status": "unknown",
       "verification": "documented",
       "last_verified": "2026-12-13",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "curated": true,
       "aliases": [],
       "parent": null,
@@ -57140,7 +58172,11 @@
         "agnostic"
       ],
       "evidence_ids": [
-        "ev-6baba2d8c8054a4a2c32239c"
+        "ev-496c24dbe1d8b768eaf442e1",
+        "ev-6baba2d8c8054a4a2c32239c",
+        "ev-9e299fc5fbab7a59073146d6",
+        "ev-9ea48e00963e0c9f7feaf87f",
+        "ev-c0392651e3df633004556f9d"
       ],
       "relevance": "accepted",
       "assertions": [],
@@ -57259,6 +58295,23 @@
       },
       "evidence": [
         {
+          "id": "ev-496c24dbe1d8b768eaf442e1",
+          "url": "https://github.com/Sheppsu/osu.py/blob/6589e998fd859bd16cca60d970430ea588ca6629/setup.py",
+          "claim": "Pinned packaging manifest declares osu.py and repository Sheppsu/osu.py; version is dynamic (not executed).",
+          "level": "documented",
+          "blob_sha": "f0e8ec998da1788d413971e63fe2fbd6892a443b",
+          "locator": "static packaging name and repository metadata",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved",
+          "identity": {
+            "kind": "pypi-manifest",
+            "name": "osu.py",
+            "version": null,
+            "repository": "Sheppsu/osu.py"
+          }
+        },
+        {
           "id": "ev-6baba2d8c8054a4a2c32239c",
           "url": "https://pypi.org/project/osu.py/",
           "claim": "Python osu! API v2 wrapper providing sync/async clients, token refresh and rate-limit handling",
@@ -57267,6 +58320,51 @@
           "locator": null,
           "checked_at": "2026-12-13",
           "source_type": "package-registry",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-9e299fc5fbab7a59073146d6",
+          "url": "https://api.github.com/repos/Sheppsu/osu.py",
+          "claim": "Public GitHub repository resolution returns provider ID 360898373 and path Sheppsu/osu.py.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "id, full_name, private, visibility",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved",
+          "identity": {
+            "kind": "github-repository",
+            "requested": "Sheppsu/osu.py",
+            "path": "Sheppsu/osu.py",
+            "provider_id": "360898373"
+          }
+        },
+        {
+          "id": "ev-9ea48e00963e0c9f7feaf87f",
+          "url": "https://pypi.org/pypi/osu.py/4.3.1/json",
+          "claim": "PyPI published package metadata identifies osu.py 4.3.1 and repository Sheppsu/osu.py.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "info.name, info.version, info.project_urls / home_page",
+          "checked_at": "2026-12-14",
+          "source_type": "package-registry",
+          "access": "retrieved",
+          "identity": {
+            "kind": "pypi-registry",
+            "name": "osu.py",
+            "version": "4.3.1",
+            "repository": "Sheppsu/osu.py"
+          }
+        },
+        {
+          "id": "ev-c0392651e3df633004556f9d",
+          "url": "https://github.com/Sheppsu/osu.py/blob/6589e998fd859bd16cca60d970430ea588ca6629/README.rst",
+          "claim": "Pinned README for the published osu.py package; package identity reviewed separately.",
+          "level": "documented",
+          "blob_sha": "b195ffc0a02671b0ca890d14ea6d4c6ca62cbe1a",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
           "access": "retrieved"
         }
       ],
@@ -68494,7 +69592,7 @@
       "status": "unknown",
       "verification": "documented",
       "last_verified": "2026-12-13",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "curated": true,
       "aliases": [
         "llllllllll/slider"
@@ -68506,18 +69604,137 @@
         "directory:circlepeople",
         "registry"
       ],
-      "repository_id": null,
+      "repository_id": "gh-529626317f19d4825ec4",
       "legacy_clients": [
         "unknown"
       ],
       "evidence_ids": [
-        "ev-bcf663e2a06d88aaa414263d"
+        "ev-2feb3efaf6b92ab838f8264f",
+        "ev-39114a5397950b9480bbd478",
+        "ev-76e942dbd244d2c02e9aea72",
+        "ev-bcf663e2a06d88aaa414263d",
+        "ev-be24445db27abcb214e8db59"
       ],
       "relevance": "accepted",
       "assertions": [],
-      "repository": null,
-      "repository_info": null,
+      "repository": "llllllllll/slider",
+      "repository_info": {
+        "id": "gh-529626317f19d4825ec4",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "88325531",
+        "path": "llllllllll/slider",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {
+          "stars": {
+            "value": 42,
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-d83d4ff4146844c11cfba7d4"
+          },
+          "forks": {
+            "value": 25,
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-d83d4ff4146844c11cfba7d4"
+          },
+          "created_at": {
+            "value": "2017-04-15T05:11:17Z",
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-d83d4ff4146844c11cfba7d4"
+          },
+          "pushed_at": {
+            "value": "2026-01-31T22:21:24Z",
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-d83d4ff4146844c11cfba7d4"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-d83d4ff4146844c11cfba7d4"
+          },
+          "language": {
+            "value": "Python",
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-d83d4ff4146844c11cfba7d4"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-d83d4ff4146844c11cfba7d4"
+          },
+          "detected_license": {
+            "value": "LGPL-3.0",
+            "observed_at": "2026-12-14T09:46:50Z",
+            "receipt": "ev-d83d4ff4146844c11cfba7d4"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T09:46:50Z",
+            "source": "https://api.github.com/repos/llllllllll/slider",
+            "etag": "W/\"88a74ec6ef253d72bbd3818bf319e3c798f74e71f4e5b75adf748043b14e10d9\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          }
+        }
+      },
       "evidence": [
+        {
+          "id": "ev-2feb3efaf6b92ab838f8264f",
+          "url": "https://github.com/llllllllll/slider/blob/c179ec7a7ba1180f8c2ccf32d0aeca94828a7199/setup.py",
+          "claim": "Pinned packaging manifest declares slider and repository llllllllll/slider; version 0.8.4.",
+          "level": "documented",
+          "blob_sha": "1bdf89135e41ff9e8204de9f90d00fcdd885905d",
+          "locator": "static packaging name and repository metadata",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved",
+          "identity": {
+            "kind": "pypi-manifest",
+            "name": "slider",
+            "version": "0.8.4",
+            "repository": "llllllllll/slider"
+          }
+        },
+        {
+          "id": "ev-39114a5397950b9480bbd478",
+          "url": "https://api.github.com/repos/llllllllll/slider",
+          "claim": "Public GitHub repository resolution returns provider ID 88325531 and path llllllllll/slider.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "id, full_name, private, visibility",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved",
+          "identity": {
+            "kind": "github-repository",
+            "requested": "llllllllll/slider",
+            "path": "llllllllll/slider",
+            "provider_id": "88325531"
+          }
+        },
+        {
+          "id": "ev-76e942dbd244d2c02e9aea72",
+          "url": "https://github.com/llllllllll/slider/blob/c179ec7a7ba1180f8c2ccf32d0aeca94828a7199/README.rst",
+          "claim": "Pinned README for the published slider package; package identity reviewed separately.",
+          "level": "documented",
+          "blob_sha": "8c4a5fd8b4d1667f61a1bca04123f227b7fc401a",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
         {
           "id": "ev-bcf663e2a06d88aaa414263d",
           "url": "https://pypi.org/project/slider/",
@@ -68528,9 +69745,38 @@
           "checked_at": "2026-12-13",
           "source_type": "package-registry",
           "access": "retrieved"
+        },
+        {
+          "id": "ev-be24445db27abcb214e8db59",
+          "url": "https://pypi.org/pypi/slider/0.8.4/json",
+          "claim": "PyPI published package metadata identifies slider 0.8.4 and repository llllllllll/slider.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "info.name, info.version, info.project_urls / home_page",
+          "checked_at": "2026-12-14",
+          "source_type": "package-registry",
+          "access": "retrieved",
+          "identity": {
+            "kind": "pypi-registry",
+            "name": "slider",
+            "version": "0.8.4",
+            "repository": "llllllllll/slider"
+          }
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-d83d4ff4146844c11cfba7d4",
+          "url": "https://api.github.com/repos/llllllllll/slider",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2017-04-15T05:11:17Z\", \"default_branch\": \"master\", \"detected_license\": \"LGPL-3.0\", \"forks\": 25, \"full_name\": \"llllllllll/slider\", \"language\": \"Python\", \"parent\": null, \"provider_id\": \"88325531\", \"pushed_at\": \"2026-01-31T22:21:24Z\", \"stars\": 42}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "sobe-editor",
@@ -78849,6 +80095,85 @@
       }
     },
     {
+      "id": "gh-2c9bdd06df14573f0ae1",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "169496125",
+      "path": "Liam-DeVoe/ossapi",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {
+        "stars": {
+          "value": 120,
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-c43c699f68d70f31c586f513"
+        },
+        "forks": {
+          "value": 20,
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-c43c699f68d70f31c586f513"
+        },
+        "created_at": {
+          "value": "2019-02-07T00:04:40Z",
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-c43c699f68d70f31c586f513"
+        },
+        "pushed_at": {
+          "value": "2026-07-31T14:29:01Z",
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-c43c699f68d70f31c586f513"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-c43c699f68d70f31c586f513"
+        },
+        "language": {
+          "value": "Python",
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-c43c699f68d70f31c586f513"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-c43c699f68d70f31c586f513"
+        },
+        "detected_license": {
+          "value": "AGPL-3.0",
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-c43c699f68d70f31c586f513"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T09:46:50Z",
+          "source": "https://api.github.com/repos/Liam-DeVoe/ossapi",
+          "etag": "W/\"12aa42ac98c46b58aabe8e7a1c2ac8e92b665c99da0dd386f16648e45a4de610\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "rate-limited",
+          "at": "2026-12-14T09:46:51Z",
+          "source": "https://api.github.com/repos/Liam-DeVoe/ossapi/releases/latest",
+          "etag": null,
+          "detail": "rate limit; resume after reset",
+          "fields": []
+        }
+      }
+    },
+    {
       "id": "gh-2d519a306185c6644cd5",
       "provider": "github",
       "host": "github.com",
@@ -83613,6 +84938,77 @@
       }
     },
     {
+      "id": "gh-529626317f19d4825ec4",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "88325531",
+      "path": "llllllllll/slider",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {
+        "stars": {
+          "value": 42,
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-d83d4ff4146844c11cfba7d4"
+        },
+        "forks": {
+          "value": 25,
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-d83d4ff4146844c11cfba7d4"
+        },
+        "created_at": {
+          "value": "2017-04-15T05:11:17Z",
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-d83d4ff4146844c11cfba7d4"
+        },
+        "pushed_at": {
+          "value": "2026-01-31T22:21:24Z",
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-d83d4ff4146844c11cfba7d4"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-d83d4ff4146844c11cfba7d4"
+        },
+        "language": {
+          "value": "Python",
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-d83d4ff4146844c11cfba7d4"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-d83d4ff4146844c11cfba7d4"
+        },
+        "detected_license": {
+          "value": "LGPL-3.0",
+          "observed_at": "2026-12-14T09:46:50Z",
+          "receipt": "ev-d83d4ff4146844c11cfba7d4"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T09:46:50Z",
+          "source": "https://api.github.com/repos/llllllllll/slider",
+          "etag": "W/\"88a74ec6ef253d72bbd3818bf319e3c798f74e71f4e5b75adf748043b14e10d9\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        }
+      }
+    },
+    {
       "id": "gh-54ceb83681bdc5470382",
       "provider": "github",
       "host": "github.com",
@@ -85592,6 +86988,116 @@
           "at": "2026-12-13T13:37:26Z",
           "source": "https://api.github.com/repos/eltrufas/osuparse/commits/master",
           "etag": "\"5fe8851d6841fcc195b439ad35021a628287257030acc0c9477cb6757b6cbd56\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gh-66d382c84215ae8790de",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "532362517",
+      "path": "NiceAesth/aiosu",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {
+        "stars": {
+          "value": 25,
+          "observed_at": "2026-12-14T09:46:49Z",
+          "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+        },
+        "forks": {
+          "value": 2,
+          "observed_at": "2026-12-14T09:46:49Z",
+          "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+        },
+        "created_at": {
+          "value": "2022-09-03T20:04:31Z",
+          "observed_at": "2026-12-14T09:46:49Z",
+          "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+        },
+        "pushed_at": {
+          "value": "2026-12-07T20:56:08Z",
+          "observed_at": "2026-12-14T09:46:49Z",
+          "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T09:46:49Z",
+          "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+        },
+        "language": {
+          "value": "Python",
+          "observed_at": "2026-12-14T09:46:49Z",
+          "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T09:46:49Z",
+          "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+        },
+        "detected_license": {
+          "value": "AGPL-3.0",
+          "observed_at": "2026-12-14T09:46:49Z",
+          "receipt": "ev-77526f52a0da9d7f4c2d9d1d"
+        },
+        "latest_release": {
+          "value": {
+            "tag": "v3.0.1",
+            "published_at": "2026-11-09T22:24:09Z"
+          },
+          "observed_at": "2026-12-14T09:46:51Z",
+          "receipt": "ev-2517d7ee4ddd0facab3adcd6"
+        },
+        "default_branch_head": {
+          "value": "3457d523b972f18ce2e5a1fde9243ca70eff1fae",
+          "observed_at": "2026-12-14T09:46:51Z",
+          "receipt": "ev-9aeaa11fda70582759076459"
+        },
+        "default_branch_commit_at": {
+          "value": "2026-12-01T17:07:48Z",
+          "observed_at": "2026-12-14T09:46:51Z",
+          "receipt": "ev-9aeaa11fda70582759076459"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T09:46:49Z",
+          "source": "https://api.github.com/repos/NiceAesth/aiosu",
+          "etag": "W/\"b04ff6f7053f0c55adae63a37431207a4d3fbf4681ac214c13dcf6fc03d3b610\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "ok",
+          "at": "2026-12-14T09:46:51Z",
+          "source": "https://api.github.com/repos/NiceAesth/aiosu/releases/latest",
+          "etag": "W/\"8bbec6dbe67642ead6b6331b137c9695140c20d07c8938065306480c3268c53f\"",
+          "detail": null,
+          "fields": [
+            "latest_release"
+          ]
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T09:46:51Z",
+          "source": "https://api.github.com/repos/NiceAesth/aiosu/commits/master",
+          "etag": "W/\"7086a1ade7769a8d029adbfe0cc251a63127e6dcf915f7dc5e75c60d34a78250\"",
           "detail": null,
           "fields": [
             "default_branch_commit_at",
@@ -88811,6 +90317,77 @@
           "fields": [
             "default_branch_commit_at",
             "default_branch_head"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gh-8ab5f3a94e351c04ef82",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "1129292230",
+      "path": "ChaquonC/Osu-Beatmap-Discovery",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {
+        "stars": {
+          "value": 0,
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-3d32e00889ef42f93505453e"
+        },
+        "forks": {
+          "value": 0,
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-3d32e00889ef42f93505453e"
+        },
+        "created_at": {
+          "value": "2026-01-06T22:12:42Z",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-3d32e00889ef42f93505453e"
+        },
+        "pushed_at": {
+          "value": "2026-01-26T00:06:47Z",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-3d32e00889ef42f93505453e"
+        },
+        "archived": {
+          "value": true,
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-3d32e00889ef42f93505453e"
+        },
+        "language": {
+          "value": "TypeScript",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-3d32e00889ef42f93505453e"
+        },
+        "default_branch": {
+          "value": "main",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-3d32e00889ef42f93505453e"
+        },
+        "detected_license": {
+          "value": "GPL-3.0",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-3d32e00889ef42f93505453e"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T09:51:48Z",
+          "source": "https://api.github.com/repos/ChaquonC/Osu-Beatmap-Discovery",
+          "etag": null,
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
           ]
         }
       }
@@ -92079,6 +93656,77 @@
       "attempts": {}
     },
     {
+      "id": "gh-a4261796332bcd80d44b",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "103129963",
+      "path": "Coosu/OSharp.Beatmap",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {
+        "stars": {
+          "value": 3,
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-d97493db77b89f1a4a439686"
+        },
+        "forks": {
+          "value": 2,
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-d97493db77b89f1a4a439686"
+        },
+        "created_at": {
+          "value": "2017-09-11T11:55:06Z",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-d97493db77b89f1a4a439686"
+        },
+        "pushed_at": {
+          "value": "2020-12-08T09:08:58Z",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-d97493db77b89f1a4a439686"
+        },
+        "archived": {
+          "value": true,
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-d97493db77b89f1a4a439686"
+        },
+        "language": {
+          "value": "C#",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-d97493db77b89f1a4a439686"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-d97493db77b89f1a4a439686"
+        },
+        "detected_license": {
+          "value": "MIT",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-d97493db77b89f1a4a439686"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T09:51:48Z",
+          "source": "https://api.github.com/repos/Coosu/OSharp.Beatmap",
+          "etag": null,
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        }
+      }
+    },
+    {
       "id": "gh-a6d0eb8dc0ce254f0bb8",
       "provider": "github",
       "host": "github.com",
@@ -94621,6 +96269,71 @@
           "fields": [
             "default_branch_commit_at",
             "default_branch_head"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gh-b7182055f68219fbd6d0",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "839902879",
+      "path": "olamushroom/parse-osr",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {
+        "stars": {
+          "value": 0,
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-1eb21543852a7deab2f89522"
+        },
+        "forks": {
+          "value": 0,
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-1eb21543852a7deab2f89522"
+        },
+        "created_at": {
+          "value": "2024-08-08T14:55:53Z",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-1eb21543852a7deab2f89522"
+        },
+        "pushed_at": {
+          "value": "2025-03-26T06:26:03Z",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-1eb21543852a7deab2f89522"
+        },
+        "archived": {
+          "value": true,
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-1eb21543852a7deab2f89522"
+        },
+        "language": {
+          "value": "JavaScript",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-1eb21543852a7deab2f89522"
+        },
+        "default_branch": {
+          "value": "main",
+          "observed_at": "2026-12-14T09:51:48Z",
+          "receipt": "ev-1eb21543852a7deab2f89522"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T09:51:48Z",
+          "source": "https://api.github.com/repos/olamushroom/parse-osr",
+          "etag": null,
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
           ]
         }
       }
@@ -105247,94 +106960,94 @@
     }
   ],
   "coverage": {
-    "resources": 375,
-    "repositories": 313,
+    "resources": 378,
+    "repositories": 319,
     "selected": 178,
     "verification": {
       "documented": 297,
-      "source-verified": 16,
+      "source-verified": 19,
       "discovered": 62
     },
     "metadata_known": {
-      "stars": 311,
-      "forks": 311,
-      "created_at": 310,
-      "pushed_at": 311,
-      "archived": 311,
-      "language": 297,
-      "default_branch": 311,
-      "detected_license": 208,
-      "latest_release": 143,
-      "default_branch_head": 307,
-      "default_branch_commit_at": 307
+      "stars": 317,
+      "forks": 317,
+      "created_at": 316,
+      "pushed_at": 317,
+      "archived": 317,
+      "language": 303,
+      "default_branch": 317,
+      "detected_license": 213,
+      "latest_release": 144,
+      "default_branch_head": 308,
+      "default_branch_commit_at": 308
     },
     "metadata_quality": {
-      "as_of": "2026-12-14T09:39:30Z",
+      "as_of": "2026-12-14T09:51:48Z",
       "fields": {
         "stars": {
-          "fresh": 311,
+          "fresh": 317,
           "stale": 0,
           "unknown": 2
         },
         "forks": {
-          "fresh": 311,
+          "fresh": 317,
           "stale": 0,
           "unknown": 2
         },
         "created_at": {
-          "fresh": 310,
+          "fresh": 316,
           "stale": 0,
           "unknown": 3
         },
         "pushed_at": {
-          "fresh": 311,
+          "fresh": 317,
           "stale": 0,
           "unknown": 2
         },
         "archived": {
-          "fresh": 311,
+          "fresh": 317,
           "stale": 0,
           "unknown": 2
         },
         "language": {
-          "fresh": 297,
+          "fresh": 303,
           "stale": 0,
           "unknown": 16
         },
         "default_branch": {
-          "fresh": 311,
+          "fresh": 317,
           "stale": 0,
           "unknown": 2
         },
         "detected_license": {
-          "fresh": 208,
+          "fresh": 213,
           "stale": 0,
-          "unknown": 105
+          "unknown": 106
         },
         "latest_release": {
-          "fresh": 143,
+          "fresh": 144,
           "stale": 0,
-          "unknown": 170
+          "unknown": 175
         },
         "default_branch_head": {
-          "fresh": 307,
+          "fresh": 308,
           "stale": 0,
-          "unknown": 6
+          "unknown": 11
         },
         "default_branch_commit_at": {
-          "fresh": 307,
+          "fresh": 308,
           "stale": 0,
-          "unknown": 6
+          "unknown": 11
         }
       }
     },
-    "zero_star_repositories": 106,
-    "resolved_repositories": 311,
-    "compatibility_asserted_resources": 124,
-    "assertions": 176,
+    "zero_star_repositories": 108,
+    "resolved_repositories": 317,
+    "compatibility_asserted_resources": 127,
+    "assertions": 179,
     "candidate_states": {
-      "accepted": 210,
-      "unresolved": 4559,
+      "accepted": 216,
+      "unresolved": 4553,
       "rejected": 27
     },
     "coverage_limit": "Bounded sources; unresolved and unseen resources may exist. No global absence or saturation claim."

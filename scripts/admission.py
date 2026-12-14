@@ -84,7 +84,8 @@ def canonical_decision(reg, cs, d, preparations):
     reason = d['reason']
     if not isinstance(reason,str) or not reason.strip():
         raise ValueError('review requires reason')
-    if c['state'] != 'unresolved':
+    if c['state'] not in ('unresolved', 'accepted') or (
+            c['state'] == 'accepted' and decision not in ('accept', 'associate')):
         raise ValueError('candidate is terminal or conflicting; explicit reconciliation required')
     prep = preparations.get(cid,{}).get('source')
     if not prep:
@@ -116,6 +117,13 @@ def canonical_decision(reg, cs, d, preparations):
         raise ValueError('package identity association requires a resource')
     if decision == 'associate' and not binding:
         raise ValueError('association requires package identity evidence')
+    if c['state'] == 'accepted' and decision == 'accept' and not binding:
+        # An accepted repository is not a closed set of components. Additional
+        # unbound projects cannot piggyback on repository acceptance.
+        r = d['resource']
+        if (r.get('kind') != 'component' or r.get('parent') not in c['resource_ids'] or
+                reg.resources.get(r.get('parent'), {}).get('relevance') != 'accepted'):
+            raise ValueError('additional resource requires published package proof or explicit component parent')
     ev_ids = [reg.add_evidence(e) for e in evidence]
     if len(set(ev_ids)) != len(ev_ids):
         raise ValueError('duplicate review evidence')
@@ -160,9 +168,10 @@ def canonical_decision(reg, cs, d, preparations):
         reg.save('resources',r)
         sync_candidate(reg,cs,cid)
     c.pop('deferred',None)
-    c['decision'] = reason
-    c['review'] = {'digest':digest(d),'evidence_ids':ev_ids,
-                   'preparation_sha256':prep['sha256'] if prep else None}
+    c['decision'] = None
+    c.setdefault('reviews', []).append({
+        'digest':digest(d), 'evidence_ids':ev_ids, 'preparation_sha256':prep['sha256'],
+        'reason':reason, 'resource_id':None if decision == 'reject' else r['id']})
 
 
 def apply(reg, changeset):
@@ -175,14 +184,19 @@ def apply(reg, changeset):
     if len(set(ids))!=len(ids):raise ValueError('duplicate candidate in batch')
     def mutate(proposal):
         cs=load_candidates(proposal.root)
-        if all((cs.get(d['candidate_id'],{}).get('review') or cs.get(d['candidate_id'],{}).get('deferred') or {}).get('digest')==digest(d) for d in decisions):
+        def replayed(d):
+            c = cs.get(d['candidate_id'], {})
+            return digest(d) in {r['digest'] for r in c.get('reviews', [])} or (
+                c.get('deferred', {}).get('digest') == digest(d))
+        if all(replayed(d) for d in decisions):
             return {'applied':0,'replayed':len(decisions)}
         if changeset['base']!=base(proposal):raise ValueError('stale admission base')
         preparations=load_public(proposal.root,cs)['items']
-        for d in decisions:
+        fresh = [d for d in decisions if not replayed(d)]
+        for d in fresh:
             canonical_decision(proposal,cs,d,preparations)
         write(proposal.root/'discovery/candidates.json',cs)
-        return {'applied':len(decisions),'replayed':0}
+        return {'applied':len(fresh),'replayed':len(decisions)-len(fresh)}
     return staged(reg,mutate)
 
 

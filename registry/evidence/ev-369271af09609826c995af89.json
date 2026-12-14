@@ -1,0 +1,17 @@
+{
+  "id": "ev-369271af09609826c995af89",
+  "url": "https://api.github.com/repos/olamushroom/parse-osr",
+  "claim": "Public GitHub repository resolution identifies provider ID 839902879 and path olamushroom/parse-osr.",
+  "level": "documented",
+  "blob_sha": null,
+  "locator": "id, full_name, private, visibility",
+  "checked_at": "2026-12-14",
+  "source_type": "repository-metadata",
+  "access": "retrieved",
+  "identity": {
+    "kind": "github-repository",
+    "requested": "olamushroom/parse-osr",
+    "path": "olamushroom/parse-osr",
+    "provider_id": "839902879"
+  }
+}

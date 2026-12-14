@@ -1,0 +1,86 @@
+{
+  "id": "gh-resource-103129963",
+  "name": "OSharp.Beatmap (historical)",
+  "url": "https://github.com/Coosu/OSharp.Beatmap",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Historical C# beatmap file library with asynchronous .osu loading and directory-level file management.",
+  "tags": [
+    "csharp",
+    "beatmap",
+    "parser",
+    "historical"
+  ],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "data": "not-applicable",
+    "resources": "unknown"
+  },
+  "status": "archived",
+  "verification": "source-verified",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Archived historical source; README points to Coosu/Coosu. Do not infer successor equivalence, current format coverage or buildability.",
+  "origins": [
+    "review:prepared-2026-12-14-resume"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-103129963-assertion-1",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "0e057373de67c340cab3ec42eec4aedbd7cb587b",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          ".osu file reading at captured historical revision"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-e0e66432cd20c58e69f4056f",
+        "ev-4c2db60816cbca0fd3852836"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Archived historical source; README points to Coosu/Coosu. Do not infer successor equivalence, current format coverage or buildability.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-a4261796332bcd80d44b",
+  "evidence_ids": [
+    "ev-8e9e6c878fad948d975af4b4",
+    "ev-e0e66432cd20c58e69f4056f",
+    "ev-4c2db60816cbca0fd3852836"
+  ],
+  "relevance": "accepted"
+}

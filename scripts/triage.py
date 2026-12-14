@@ -303,7 +303,7 @@ def ready(root, candidates, focus=(), limit=20):
 
 
 def select_ready(root,candidates,focus=(),candidate_ids=()):
-    rows=ready(root,candidates,focus,limit=5000)
+    rows=ready(root,candidates,focus,limit=None)
     if not candidate_ids:return rows
     wanted=set(candidate_ids)
     if len(wanted)!=len(candidate_ids) or not wanted<={r['candidate_id'] for r in rows}:

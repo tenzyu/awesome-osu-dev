@@ -74,37 +74,6 @@
         "null"
       ]
     },
-    "review": {
-      "type": "object",
-      "additionalProperties": false,
-      "properties": {
-        "digest": {
-          "type": "string",
-          "pattern": "^[0-9a-f]{64}$"
-        },
-        "evidence_ids": {
-          "type": "array",
-          "uniqueItems": true,
-          "items": {
-            "type": "string",
-            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
-          },
-          "minItems": 1
-        },
-        "preparation_sha256": {
-          "type": [
-            "string",
-            "null"
-          ],
-          "pattern": "^[0-9a-f]{64}$"
-        }
-      },
-      "required": [
-        "digest",
-        "evidence_ids",
-        "preparation_sha256"
-      ]
-    },
     "deferred": {
       "type": "object",
       "additionalProperties": false,
@@ -127,6 +96,55 @@
         "preparation_sha256",
         "reason"
       ]
+    },
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "digest": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "evidence_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "minItems": 1
+          },
+          "preparation_sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "resource_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        },
+        "required": [
+          "digest",
+          "evidence_ids",
+          "preparation_sha256",
+          "reason",
+          "resource_id"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
     }
   },
   "required": [
@@ -167,10 +185,6 @@
         "properties": {
           "resource_ids": {
             "maxItems": 0
-          },
-          "decision": {
-            "type": "string",
-            "minLength": 1
           }
         }
       }
@@ -195,7 +209,7 @@
     {
       "if": {
         "required": [
-          "review"
+          "reviews"
         ]
       },
       "then": {
@@ -207,8 +221,7 @@
             ]
           },
           "decision": {
-            "type": "string",
-            "minLength": 1
+            "type": "null"
           }
         }
       }
@@ -223,6 +236,28 @@
         "properties": {
           "state": {
             "const": "unresolved"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "rejected"
+          }
+        },
+        "not": {
+          "required": [
+            "reviews"
+          ]
+        }
+      },
+      "then": {
+        "properties": {
+          "decision": {
+            "type": "string",
+            "minLength": 1
           }
         }
       }

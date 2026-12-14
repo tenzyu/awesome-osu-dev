@@ -1,0 +1,17 @@
+{
+  "id": "ev-5dfc4504a6ff592becd58110",
+  "url": "https://github.com/NiceAesth/aiosu/blob/3457d523b972f18ce2e5a1fde9243ca70eff1fae/pyproject.toml",
+  "claim": "Pinned packaging manifest declares aiosu and repository NiceAesth/aiosu; version 3.0.1.",
+  "level": "documented",
+  "blob_sha": "382988e92a4a1befaa9b52e003c96748b07c72c2",
+  "locator": "static packaging name and repository metadata",
+  "checked_at": "2026-12-14",
+  "source_type": "primary-document",
+  "access": "retrieved",
+  "identity": {
+    "kind": "pypi-manifest",
+    "name": "aiosu",
+    "version": "3.0.1",
+    "repository": "NiceAesth/aiosu"
+  }
+}

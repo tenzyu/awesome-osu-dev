@@ -22,7 +22,7 @@
   "status": "unknown",
   "verification": "documented",
   "last_verified": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "curated": true,
   "aliases": [
     "niceaesth/aiosu"
@@ -34,12 +34,16 @@
     "directory:circlepeople",
     "registry"
   ],
-  "repository_id": null,
+  "repository_id": "gh-66d382c84215ae8790de",
   "legacy_clients": [
     "agnostic"
   ],
   "evidence_ids": [
-    "ev-1a61bd536565cba9795e1256"
+    "ev-1a61bd536565cba9795e1256",
+    "ev-30673bebf53fc55e5ac9f2f3",
+    "ev-5dfc4504a6ff592becd58110",
+    "ev-94719cfbb46d28111439cb45",
+    "ev-abd3355fbaa53d077dbca554"
   ],
   "relevance": "accepted",
   "assertions": []

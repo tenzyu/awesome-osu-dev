@@ -1,0 +1,11 @@
+{
+  "id": "ev-4c2db60816cbca0fd3852836",
+  "url": "https://github.com/Coosu/OSharp.Beatmap/blob/0e057373de67c340cab3ec42eec4aedbd7cb587b/Management/OsuFileManager.cs",
+  "claim": "OsuFileManager loads .osu files from a directory or individual file using OsuFile.ReadFromFileAsync.",
+  "level": "source-verified",
+  "blob_sha": "5f7d6ead56ecd2e229273967a5612d466ee7cf87",
+  "locator": "LoadFromDirectoryAsync, LoadFromFileAsync",
+  "checked_at": "2026-12-14",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

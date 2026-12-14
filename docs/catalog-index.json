@@ -250,7 +250,7 @@
       "status": "unknown",
       "verification": "documented",
       "last_verified": "2026-12-13",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "curated": true,
       "aliases": [
         "niceaesth/aiosu"
@@ -262,7 +262,7 @@
         "directory:circlepeople",
         "registry"
       ],
-      "repository": null,
+      "repository": "NiceAesth/aiosu",
       "clients": [
         "agnostic"
       ],
@@ -276,9 +276,56 @@
           "checked_at": "2026-12-13",
           "source_type": "package-registry",
           "access": "retrieved"
+        },
+        {
+          "url": "https://api.github.com/repos/NiceAesth/aiosu",
+          "claim": "Public GitHub repository resolution returns provider ID 532362517 and path NiceAesth/aiosu.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "id, full_name, private, visibility",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/NiceAesth/aiosu/blob/3457d523b972f18ce2e5a1fde9243ca70eff1fae/pyproject.toml",
+          "claim": "Pinned packaging manifest declares aiosu and repository NiceAesth/aiosu; version 3.0.1.",
+          "level": "documented",
+          "blob_sha": "382988e92a4a1befaa9b52e003c96748b07c72c2",
+          "locator": "static packaging name and repository metadata",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/NiceAesth/aiosu/blob/3457d523b972f18ce2e5a1fde9243ca70eff1fae/README.rst",
+          "claim": "Pinned README for the published aiosu package; package identity reviewed separately.",
+          "level": "documented",
+          "blob_sha": "1c4cf4f6cab346613a32e971fb02b0ada4c2d696",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://pypi.org/pypi/aiosu/3.0.1/json",
+          "claim": "PyPI published package metadata identifies aiosu 3.0.1 and repository NiceAesth/aiosu.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "info.name, info.version, info.project_urls / home_page",
+          "checked_at": "2026-12-14",
+          "source_type": "package-registry",
+          "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "AGPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-12-07",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "alchyr-taiko-editor",
@@ -2903,6 +2950,85 @@
       }
     },
     {
+      "id": "gh-resource-103129963",
+      "name": "OSharp.Beatmap (historical)",
+      "url": "https://github.com/Coosu/OSharp.Beatmap",
+      "category": "parsing",
+      "kind": "library",
+      "description": "Historical C# beatmap file library with asynchronous .osu loading and directory-level file management.",
+      "tags": [
+        "csharp",
+        "beatmap",
+        "parser",
+        "historical"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "not-applicable",
+        "data": "not-applicable",
+        "resources": "unknown"
+      },
+      "status": "archived",
+      "verification": "source-verified",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Archived historical source; README points to Coosu/Coosu. Do not infer successor equivalence, current format coverage or buildability.",
+      "origins": [
+        "review:prepared-2026-12-14-resume"
+      ],
+      "repository": "Coosu/OSharp.Beatmap",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/Coosu/OSharp.Beatmap/blob/0e057373de67c340cab3ec42eec4aedbd7cb587b/README.md",
+          "claim": "README points readers to Coosu/Coosu; the archived repository still contains an implementation.",
+          "level": "documented",
+          "blob_sha": "9f07335de6ca0d7a802ff2b103938c65b4412e47",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/Coosu/OSharp.Beatmap/blob/0e057373de67c340cab3ec42eec4aedbd7cb587b/OsuFile.cs",
+          "claim": "OsuFile.ReadFromFileAsync and internal line-oriented reading paths load osu map files and external storyboard files.",
+          "level": "source-verified",
+          "blob_sha": "87f16280bd3ad829d68d5228f3a5e9a4f6e99d68",
+          "locator": "ReadFromFileAsync and stream reading methods",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/Coosu/OSharp.Beatmap/blob/0e057373de67c340cab3ec42eec4aedbd7cb587b/Management/OsuFileManager.cs",
+          "claim": "OsuFileManager loads .osu files from a directory or individual file using OsuFile.ReadFromFileAsync.",
+          "level": "source-verified",
+          "blob_sha": "5f7d6ead56ecd2e229273967a5612d466ee7cf87",
+          "locator": "LoadFromDirectoryAsync, LoadFromFileAsync",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "MIT",
+        "archived": true,
+        "pushed_at": "2020-12-08",
+        "language": "C#",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
+    },
+    {
       "id": "gh-resource-1077873705",
       "name": "osu-fusion-ruleset (ccolem25)",
       "url": "https://github.com/ccolem25/osu-fusion-ruleset",
@@ -3061,6 +3187,86 @@
         "pushed_at": "2026-01-04",
         "language": "Python",
         "branch": "master",
+        "checked_at": "2026-12-14"
+      }
+    },
+    {
+      "id": "gh-resource-1129292230",
+      "name": "Osu-Beatmap-Discovery",
+      "url": "https://github.com/ChaquonC/Osu-Beatmap-Discovery",
+      "category": "retrieval",
+      "kind": "project",
+      "description": "Prototype LLM tool-dispatch backend for querying osu! beatmapsets through aiosu.",
+      "tags": [
+        "python",
+        "llm",
+        "beatmap",
+        "search",
+        "api"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "not-applicable",
+        "data": "not-applicable",
+        "resources": "unknown"
+      },
+      "status": "archived",
+      "verification": "source-verified",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Archived prototype. Static call path only; API connectivity, model quality, credentials, retrieval relevance and deployed operation are unverified.",
+      "origins": [
+        "review:prepared-2026-12-14-resume"
+      ],
+      "repository": "ChaquonC/Osu-Beatmap-Discovery",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/ChaquonC/Osu-Beatmap-Discovery/blob/672adf999c193f182941ca2881c273d385f162ba/README.md",
+          "claim": "README describes AI-augmented beatmap discovery.",
+          "level": "documented",
+          "blob_sha": "1dc5c50c215a2b3561bc5c08c8bd16bac4aa4da0",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/ChaquonC/Osu-Beatmap-Discovery/blob/672adf999c193f182941ca2881c273d385f162ba/back/app/tools/beatmap_search.py",
+          "claim": "beatmap_search validates a query and calls osu_client.search_beatmapsets with normalized query fields.",
+          "level": "source-verified",
+          "blob_sha": "60c455f1fbd6f97c51117da30591e837efa7544e",
+          "locator": "beatmap_search, beatmap_search_tool",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/ChaquonC/Osu-Beatmap-Discovery/blob/672adf999c193f182941ca2881c273d385f162ba/back/app/core/llm_logic.py",
+          "claim": "call_agent dispatches parsed model tool calls to registered functions.",
+          "level": "source-verified",
+          "blob_sha": "a9ffe2a9c33d48cbdfb5c87f5de2aa7738296c3b",
+          "locator": "call_agent",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "GPL-3.0",
+        "archived": true,
+        "pushed_at": "2026-01-26",
+        "language": "TypeScript",
+        "branch": "main",
         "checked_at": "2026-12-14"
       }
     },
@@ -6938,6 +7144,116 @@
         "language": "Rust",
         "branch": "main",
         "checked_at": "2026-12-13"
+      }
+    },
+    {
+      "id": "gh-resource-839902879",
+      "name": "parse-osr",
+      "url": "https://www.npmjs.com/package/parse-osr",
+      "category": "replay",
+      "kind": "package",
+      "description": "JavaScript .osr parser with optional LZMA replay payload decoding and structured replay fields.",
+      "tags": [
+        "javascript",
+        "npm",
+        "replay",
+        "parser",
+        "lzma"
+      ],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "not-applicable",
+        "data": "not-applicable",
+        "resources": "unknown"
+      },
+      "status": "archived",
+      "verification": "source-verified",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Pinned source inspection only. Full compatibility, malformed-input handling, numeric precision and published artifact equivalence are unverified. Repository observed archived.",
+      "origins": [
+        "review:prepared-2026-12-14-resume"
+      ],
+      "repository": "olamushroom/parse-osr",
+      "clients": [
+        "stable"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/olamushroom/parse-osr/blob/e13535e66ee4502a5513c4ae4a969a0a5743390d/README.md",
+          "claim": "README points to the project wiki; source and npm metadata establish implementation and package identity.",
+          "level": "documented",
+          "blob_sha": "b173187b451281507da73246aa0e8de7db87ccfc",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://registry.npmjs.org/parse-osr/0.2.0",
+          "claim": "Published npm release 0.2.0 declares package parse-osr and repository OlaMushroom/parse-osr.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "name, version, repository.url",
+          "checked_at": "2026-12-14",
+          "source_type": "package-registry",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/olamushroom/parse-osr/blob/e13535e66ee4502a5513c4ae4a969a0a5743390d/package.json",
+          "claim": "Pinned package.json declares parse-osr 0.2.0, repository and parser dependencies.",
+          "level": "documented",
+          "blob_sha": "4d9cca49e12bbd4b934b4f39a1d1faf6bd571374",
+          "locator": "name, version, repository.url, dependencies",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://api.github.com/repos/olamushroom/parse-osr",
+          "claim": "Public GitHub repository resolution identifies provider ID 839902879 and path olamushroom/parse-osr.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "id, full_name, private, visibility",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/olamushroom/parse-osr/blob/e13535e66ee4502a5513c4ae4a969a0a5743390d/src/parser.js",
+          "claim": "parse reads little-endian replay header fields and optionally decompresses the LZMA replay payload.",
+          "level": "source-verified",
+          "blob_sha": "df36b5ba45c092bfea0c0de831c0155e86e54aba",
+          "locator": "parse, parseLE, parseStr",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/olamushroom/parse-osr/blob/e13535e66ee4502a5513c4ae4a969a0a5743390d/src/decoder.js",
+          "claim": "decode optionally converts mod bits, life graph, timestamp and replay frame strings.",
+          "level": "source-verified",
+          "blob_sha": "7a670405da4619dd228af7151066208e303c1e49",
+          "locator": "decode, decodeStr, decodeTime",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": {
+        "license": "unknown",
+        "archived": true,
+        "pushed_at": "2025-03-26",
+        "language": "JavaScript",
+        "branch": "main",
+        "checked_at": "2026-12-14"
       }
     },
     {
@@ -16370,7 +16686,7 @@
       "status": "unknown",
       "verification": "documented",
       "last_verified": "2026-12-13",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "curated": true,
       "aliases": [
         "circleguard/ossapi"
@@ -16382,7 +16698,7 @@
         "directory:circlepeople",
         "registry"
       ],
-      "repository": null,
+      "repository": "Liam-DeVoe/ossapi",
       "clients": [
         "agnostic"
       ],
@@ -16396,9 +16712,56 @@
           "checked_at": "2026-12-13",
           "source_type": "package-registry",
           "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/Liam-DeVoe/ossapi/blob/73ac46bdc003f285a54c1cd408fd7396e661bb2a/pyproject.toml",
+          "claim": "Pinned packaging manifest declares ossapi and repository liam-devoe/ossapi; version is dynamic (not executed).",
+          "level": "documented",
+          "blob_sha": "f1afe76ebe9ae39498cf8d0bd2612dbc66e280cb",
+          "locator": "static packaging name and repository metadata",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://pypi.org/pypi/ossapi/5.3.6/json",
+          "claim": "PyPI published package metadata identifies ossapi 5.3.6 and repository liam-devoe/ossapi.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "info.name, info.version, info.project_urls / home_page",
+          "checked_at": "2026-12-14",
+          "source_type": "package-registry",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://api.github.com/repos/Liam-DeVoe/ossapi",
+          "claim": "Public GitHub repository resolution returns provider ID 169496125 and path Liam-DeVoe/ossapi.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "id, full_name, private, visibility",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/Liam-DeVoe/ossapi/blob/73ac46bdc003f285a54c1cd408fd7396e661bb2a/README.md",
+          "claim": "Pinned README for the published ossapi package; package identity reviewed separately.",
+          "level": "documented",
+          "blob_sha": "675d94b46b23d7517ce89603a0ef18193ca4c897",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "AGPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-07-31",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "osu",
@@ -17492,7 +17855,7 @@
       "status": "unknown",
       "verification": "documented",
       "last_verified": "2026-12-13",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "curated": true,
       "aliases": [],
       "parent": null,
@@ -17507,6 +17870,16 @@
       ],
       "evidence": [
         {
+          "url": "https://github.com/Sheppsu/osu.py/blob/6589e998fd859bd16cca60d970430ea588ca6629/setup.py",
+          "claim": "Pinned packaging manifest declares osu.py and repository Sheppsu/osu.py; version is dynamic (not executed).",
+          "level": "documented",
+          "blob_sha": "f0e8ec998da1788d413971e63fe2fbd6892a443b",
+          "locator": "static packaging name and repository metadata",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
           "url": "https://pypi.org/project/osu.py/",
           "claim": "Python osu! API v2 wrapper providing sync/async clients, token refresh and rate-limit handling",
           "level": "documented",
@@ -17514,6 +17887,36 @@
           "locator": null,
           "checked_at": "2026-12-13",
           "source_type": "package-registry",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://api.github.com/repos/Sheppsu/osu.py",
+          "claim": "Public GitHub repository resolution returns provider ID 360898373 and path Sheppsu/osu.py.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "id, full_name, private, visibility",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://pypi.org/pypi/osu.py/4.3.1/json",
+          "claim": "PyPI published package metadata identifies osu.py 4.3.1 and repository Sheppsu/osu.py.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "info.name, info.version, info.project_urls / home_page",
+          "checked_at": "2026-12-14",
+          "source_type": "package-registry",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/Sheppsu/osu.py/blob/6589e998fd859bd16cca60d970430ea588ca6629/README.rst",
+          "claim": "Pinned README for the published osu.py package; package identity reviewed separately.",
+          "level": "documented",
+          "blob_sha": "b195ffc0a02671b0ca890d14ea6d4c6ca62cbe1a",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
           "access": "retrieved"
         }
       ],
@@ -21438,7 +21841,7 @@
       "status": "unknown",
       "verification": "documented",
       "last_verified": "2026-12-13",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "curated": true,
       "aliases": [
         "llllllllll/slider"
@@ -21450,11 +21853,41 @@
         "directory:circlepeople",
         "registry"
       ],
-      "repository": null,
+      "repository": "llllllllll/slider",
       "clients": [
         "unknown"
       ],
       "evidence": [
+        {
+          "url": "https://github.com/llllllllll/slider/blob/c179ec7a7ba1180f8c2ccf32d0aeca94828a7199/setup.py",
+          "claim": "Pinned packaging manifest declares slider and repository llllllllll/slider; version 0.8.4.",
+          "level": "documented",
+          "blob_sha": "1bdf89135e41ff9e8204de9f90d00fcdd885905d",
+          "locator": "static packaging name and repository metadata",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://api.github.com/repos/llllllllll/slider",
+          "claim": "Public GitHub repository resolution returns provider ID 88325531 and path llllllllll/slider.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "id, full_name, private, visibility",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/llllllllll/slider/blob/c179ec7a7ba1180f8c2ccf32d0aeca94828a7199/README.rst",
+          "claim": "Pinned README for the published slider package; package identity reviewed separately.",
+          "level": "documented",
+          "blob_sha": "8c4a5fd8b4d1667f61a1bca04123f227b7fc401a",
+          "locator": "README",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
         {
           "url": "https://pypi.org/project/slider/",
           "claim": "Python utilities for manipulating osu! files and data",
@@ -21464,9 +21897,26 @@
           "checked_at": "2026-12-13",
           "source_type": "package-registry",
           "access": "retrieved"
+        },
+        {
+          "url": "https://pypi.org/pypi/slider/0.8.4/json",
+          "claim": "PyPI published package metadata identifies slider 0.8.4 and repository llllllllll/slider.",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": "info.name, info.version, info.project_urls / home_page",
+          "checked_at": "2026-12-14",
+          "source_type": "package-registry",
+          "access": "retrieved"
         }
       ],
-      "repository_metadata": null
+      "repository_metadata": {
+        "license": "LGPL-3.0",
+        "archived": false,
+        "pushed_at": "2026-01-31",
+        "language": "Python",
+        "branch": "master",
+        "checked_at": "2026-12-14"
+      }
     },
     {
       "id": "sobe-editor",
