@@ -205,3 +205,4 @@ Candidate decision states: `{"accepted": 175, "rejected": 7, "unresolved": 3711}
 
 Pending candidate evidence preparation: {"prepared": 100, "unattempted": 3595, "unresolved": 16}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
 Prepared candidates with recorded semantic review blockers: 51.
+Pending fork comparisons at captured child/parent revisions: {"different-tree": 0, "same-tree": 0}. Equal tracked trees are not a decision; different trees are not a functional difference claim.

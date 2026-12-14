@@ -207,7 +207,13 @@ def projections(t, entries, root=ROOT):
     from triage import load_public, public_counts
     reg=Registry(root);snap=reg.snapshot();cov=snap['coverage']
     candidates=load_candidates(root)
-    triage_counts=public_counts(candidates,load_public(root,candidates))
+    preparation=load_public(root,candidates)
+    triage_counts=public_counts(candidates,preparation)
+    from triage import tree_relation
+    lineage_counts={'same-tree':0,'different-tree':0}
+    for cid,item in preparation['items'].items():
+        if candidates[cid]['state']=='unresolved' and 'lineage' in item:
+            lineage_counts[tree_relation(item['lineage'])]+=1
     deferred_count=sum(c['state']=='unresolved' and 'deferred' in c for c in candidates.values())
     # One self-contained query snapshot; compatibility JSON is generated only, never edited.
     readme=markdown_readme(t,entries)
@@ -218,7 +224,7 @@ def projections(t, entries, root=ROOT):
     extra += ['',f"Freshness evaluated at the stored snapshot cutoff `{quality['as_of']}` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.",'','| Field | Fresh | Stale | Unknown |','| --- | ---: | ---: | ---: |']
     extra += [f"| {k} | {v['fresh']} | {v['stale']} | {v['unknown']} |" for k,v in quality['fields'].items()]
     extra += ['', 'Candidate decision states: `'+json.dumps(cov['candidate_states'],sort_keys=True)+'`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.','']
-    extra += ['Pending candidate evidence preparation: '+json.dumps(triage_counts,sort_keys=True)+'. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).',f'Prepared candidates with recorded semantic review blockers: {deferred_count}.','']
+    extra += ['Pending candidate evidence preparation: '+json.dumps(triage_counts,sort_keys=True)+'. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).',f'Prepared candidates with recorded semantic review blockers: {deferred_count}.','Pending fork comparisons at captured child/parent revisions: '+json.dumps(lineage_counts,sort_keys=True)+'. Equal tracked trees are not a decision; different trees are not a functional difference claim.','']
     out={'README.md':readme,'docs/catalog.md':md,'docs/catalog-index.json':json.dumps({'schema_version':1,'taxonomy':t,'records':sorted(entries,key=lambda x:x['id'])},ensure_ascii=False,indent=2)+'\n','docs/coverage.md':coverage(t,entries,root)+'\n'.join(extra),'site/data.json':dumps(snap),'site/catalog.html':offline_html(root,snap)}
     assets={str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((root/'site').glob('*')) if p.is_file() and p.name not in {'data.json','manifest.json','catalog.html'}}
     assets.update({k:hashlib.sha256(v.encode()).hexdigest() for k,v in out.items()})

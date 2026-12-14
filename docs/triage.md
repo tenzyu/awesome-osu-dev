@@ -21,6 +21,29 @@ focus terms are optional. The output includes the pinned source pointer and
 integrity receipt, not raw README bytes. Fetch and inspect that source before
 creating admission decisions.
 
+## Reopen prepared sources and resolve fork lineage
+
+Use the same pinned preparation receipt instead of looking up the current
+default branch again. `python scripts/triage.py hydrate --limit 100 --out ../review.json`
+reopens the exact public README bytes, verifies size, Git blob ID and SHA-256,
+and checkpoints a private review packet. Re-running reuses only matching
+verified bytes; corrupt cache entries are fetched again. No API token is
+sent to the raw-content host. Never publish this packet or execute its contents.
+
+For a fork whose parent or implementation identity is unclear, use
+`python scripts/triage.py lineage --candidate github:ID --limit 1 --budget 3`.
+This bounded command checks public repository identity, the API-reported public
+parent, the prepared child commit and the parent's observed default-branch
+commit. A successful receipt extends the existing preparation record with
+commit/tree hashes; later reviews reuse it without additional API calls.
+Compare the tree hashes, not README similarity. Equal Git trees identify
+equal tracked contents at those two revisions (including gitlink pointers,
+not resolved submodule or LFS contents). Different trees do not establish
+different functionality: inspect relevant files or history. The captured
+parent revision is historical, not a freshness guarantee. Neither result
+automatically admits, merges, or rejects an identity. If the parent is private
+or unavailable, leave the lineage unconfirmed.
+
 ## Local review fallback
 
 For example:

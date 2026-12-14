@@ -29,7 +29,7 @@ Canonical data: `registry/`, reviewed discoveries: `discovery/`. README, site JS
 manifest, HTML and `docs/catalog*.{md,json}` are generated. Follow CONTRIBUTING.
 Start with [current status](docs/status.md), [operations](docs/operations.md) and
 [triage](docs/triage.md). Use `python scripts/triage.py ready` to select scheduled preparation receipts, inspect pinned
-primary sources, and batch evidence-backed admission using the canonical changeset protocol in triage.md. Record concrete blockers as deferred decisions; do not turn uncertainty into rejection. Do not ask the maintainer
+primary sources via the resumable hydration and fork-lineage commands in the triage guide, and batch evidence-backed admission using the canonical changeset protocol in triage.md. Record concrete blockers as deferred decisions; do not turn uncertainty into rejection. Do not ask the maintainer
 to run routine collection when authorized tools can perform it. Keep raw review
 packets out of public commits and artifacts. Run `python scripts/verify.py`
 before proposing a change; update the generator rather than generated README.
