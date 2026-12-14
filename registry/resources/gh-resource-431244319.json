@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-431244319",
+  "name": "go-osr (robloxxa)",
+  "url": "https://github.com/robloxxa/go-osr",
+  "category": "replay",
+  "kind": "library",
+  "description": "Go replay parser inspired by node-osr, documenting replay file reading and unmarshalling from byte arrays.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README examples demonstrate parser API; exact format revisions, modes and fields unverified. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-431244319-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "7939beb231d2f6a47f1ccd5662c92740beb60cdc",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-67c3546d93c72fa0d20f32f5"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-1ebaa9462f207262bdab",
+  "evidence_ids": [
+    "ev-67c3546d93c72fa0d20f32f5"
+  ],
+  "relevance": "accepted"
+}

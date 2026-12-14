@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-1404122210",
+  "name": "osu-replay-practice (post7794)",
+  "url": "https://github.com/post7794/osu-replay-practice",
+  "category": "practice",
+  "kind": "research-code",
+  "description": "Experimental osu!lazer-derived standard practice branch documenting replay and autoplay takeover plus targeted segment practice.",
+  "tags": [],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "The author describes isolation of practice sessions and prohibition of score submissions; these protections and runtime behavior have not been audited. Index for local practice research, not competitive use. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "lazer"
+  ],
+  "assertions": [],
+  "repository_id": "gh-a1ccd08cfe1a7afb578f",
+  "evidence_ids": [
+    "ev-af15d4072ebac2b4256feb3a"
+  ],
+  "relevance": "accepted"
+}

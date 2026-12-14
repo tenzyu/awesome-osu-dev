@@ -3,8 +3,8 @@
   "name": "corsace-parser",
   "url": "https://github.com/Corsace/corsace-parser",
   "category": "parsing",
-  "kind": "project",
-  "description": "Repository surfaced by capability search; inspect primary source before use",
+  "kind": "library",
+  "description": "Rust/Wasm parser library whose inspected lib.rs exports JS-facing replay/beatmap parsing, difficulty attributes, and gradual strain functions. Cargo.toml identifies wasm-bindgen and rosu-pp dependencies.",
   "tags": [],
   "rulesets": [
     "unknown"
@@ -16,25 +16,138 @@
     "resources": "unknown"
   },
   "status": "unknown",
-  "verification": "discovered",
-  "last_verified": null,
-  "last_checked": "2026-12-13",
+  "verification": "source-verified",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
   "curated": false,
   "aliases": [],
   "parent": null,
   "relations": [],
-  "limitations": "Repository-name discovery only; functionality, legality, safety, license and maintenance are not established. Not a recommendation.",
+  "limitations": "Verified exported functions delegate to internal parser methods; algorithm internals, all modes, target versions and runtime correctness were not tested. No third-party execution or license verification.",
   "origins": [
+    "review:prepared-2026-12-14",
     "round:v2"
   ],
-  "repository_id": "gh-42bf272eedf63aa25083",
   "legacy_clients": [
     "unknown"
   ],
+  "assertions": [
+    {
+      "id": "lead-corsace-corsace-parser-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "9aa77428bf3492d8833f7c1a086f1050f07c0709",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-5101e92538a9a49c1087654e"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Source verifies parseReplay/parseReplayExtra entry points and delegation, not decoder correctness.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    },
+    {
+      "id": "lead-corsace-corsace-parser-assertion-2",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "9aa77428bf3492d8833f7c1a086f1050f07c0709",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-5101e92538a9a49c1087654e"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Source verifies parseBeatmap entry point and delegation.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    },
+    {
+      "id": "lead-corsace-corsace-parser-assertion-3",
+      "capability": "difficulty.calculate",
+      "scope": {
+        "target": "format",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "9aa77428bf3492d8833f7c1a086f1050f07c0709",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-5101e92538a9a49c1087654e"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Source verifies exported attributes/strains functions; exact rating parity not established.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-42bf272eedf63aa25083",
   "evidence_ids": [
+    "ev-48bfdb863138385328f73154",
     "ev-4a1d0a04f173773fe5f5058a",
+    "ev-5101e92538a9a49c1087654e",
+    "ev-8ba4abcb3b181a63e22417c3",
     "ev-c8f2fb6f0a9ed045607bb747"
   ],
-  "relevance": "unresolved",
-  "assertions": []
+  "relevance": "accepted"
 }

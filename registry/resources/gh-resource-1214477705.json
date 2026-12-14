@@ -1,0 +1,118 @@
+{
+  "id": "gh-resource-1214477705",
+  "name": "osu-beatmap-preview (2710165659)",
+  "url": "https://github.com/2710165659/osu-beatmap-preview",
+  "category": "rendering",
+  "kind": "project",
+  "description": "Independent beatmap and replay preview tool documenting four-mode beatmap visualization, local .osu/.osz and .osr inputs, CLI PNG/GIF/MP4 export and interactive browser playback.",
+  "tags": [],
+  "rulesets": [
+    "std",
+    "taiko",
+    "catch",
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Documented beatmap mode coverage does not establish full replay support or judgment parity; no execution verification. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1214477705-assertion-1",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "c3347b5a472ae2dbc3270c4e8a0778200d1c3e2f",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std",
+          "taiko",
+          "catch",
+          "mania"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-45e55f6dfffdb2c0542a6d21"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-1214477705-assertion-2",
+      "capability": "replay.render",
+      "scope": {
+        "target": "format",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "c3347b5a472ae2dbc3270c4e8a0778200d1c3e2f",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-45e55f6dfffdb2c0542a6d21"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "README documents replay preview/export; complete mode and mod coverage unverified.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-20f73105450906e7c680",
+  "evidence_ids": [
+    "ev-45e55f6dfffdb2c0542a6d21"
+  ],
+  "relevance": "accepted"
+}

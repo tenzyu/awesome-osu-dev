@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-488353249",
+  "name": "OsuBeatmapParser (yaggod)",
+  "url": "https://github.com/yaggod/OsuBeatmapParser",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Regular-expression-based osu! beatmap parser documenting key/value section and timing point parsing.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README lists slider path calculation and mania holds as TODO; hitsounds, events and colors are outside its stated priorities. Incomplete format support. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-488353249-assertion-1",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "4b1a469ce14aed448e302afffdf98b6788965e18",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "partial",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-8ae16494597837834c1b518e"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "README describes key/value sections and timing points; slider paths and mania holds listed as TODO.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-df45207b1ef4700b4208",
+  "evidence_ids": [
+    "ev-8ae16494597837834c1b518e"
+  ],
+  "relevance": "accepted"
+}

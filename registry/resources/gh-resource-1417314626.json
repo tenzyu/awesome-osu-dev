@@ -1,0 +1,149 @@
+{
+  "id": "gh-resource-1417314626",
+  "name": "OsuLazerToStable (RemiliaS3arlet)",
+  "url": "https://github.com/RemiliaS3arlet/OsuLazerToStable",
+  "category": "storage",
+  "kind": "project",
+  "description": "Windows GUI migration utility documenting read-only access to lazer client.realm and hashed files, reconstruction of stable Songs directories and migration of collections into collection.db.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Documented read-only source behavior and backup are author claims, not verified safety guarantees; collection writes require stable to be closed and exact Realm schema compatibility is unverified. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1417314626-assertion-1",
+      "capability": "storage.realm.read",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-2d088e7a88cef72587bf7fe1"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "README documents client.realm and hashed file access; schema revisions unverified.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-1417314626-assertion-2",
+      "capability": "storage.export",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-2d088e7a88cef72587bf7fe1"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Documented reconstruction of stable Songs folders; no tested storage compatibility.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-1417314626-assertion-3",
+      "capability": "storage.collection",
+      "scope": {
+        "target": "stable",
+        "facet": "storage-write",
+        "subject_version": {
+          "kind": "exact",
+          "value": "6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-2d088e7a88cef72587bf7fe1"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "README documents writing collections to collection.db with backup; actual preservation not tested.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-c4f28abb33fd4ead7dac",
+  "evidence_ids": [
+    "ev-2d088e7a88cef72587bf7fe1"
+  ],
+  "relevance": "accepted"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ev-2d088e7a88cef72587bf7fe1",
+  "url": "https://github.com/RemiliaS3arlet/OsuLazerToStable/blob/6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd/README.md",
+  "claim": "Windows GUI migration utility documenting read-only access to lazer client.realm and hashed files, reconstruction of stable Songs directories and migration of collections into collection.db. Documented read-only source behavior and backup are author claims, not verified safety guarantees; collection writes require stable to be closed and exact Realm schema compatibility is unverified.",
+  "level": "documented",
+  "blob_sha": "1804a2750dcdf1d07d17f401f0c41bbc964365ba",
+  "locator": "README lines 1-130",
+  "checked_at": "2026-12-14",
+  "source_type": "primary-document",
+  "access": "retrieved"
+}

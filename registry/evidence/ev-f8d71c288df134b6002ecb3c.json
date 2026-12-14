@@ -1,0 +1,11 @@
+{
+  "id": "ev-f8d71c288df134b6002ecb3c",
+  "url": "https://github.com/AfterCoffee69/osu-replay-parser/blob/9b9d417958669e1b180be453870b586efd0041ce/replay_parser.py",
+  "claim": "Inspected functions call Replay.from_path, calculate accuracy from hit counts, and write selected score statistics to text reports.",
+  "level": "source-verified",
+  "blob_sha": "5342d7481cbf8eea2fe023ac55cbbf3e1cc8755f",
+  "locator": "replay_parser.py lines 1-67",
+  "checked_at": "2026-12-14",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

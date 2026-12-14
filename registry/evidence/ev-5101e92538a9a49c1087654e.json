@@ -1,0 +1,11 @@
+{
+  "id": "ev-5101e92538a9a49c1087654e",
+  "url": "https://github.com/Corsace/corsace-parser/blob/9aa77428bf3492d8833f7c1a086f1050f07c0709/src/lib.rs",
+  "claim": "Inspected wasm-bindgen exports parseReplay, parseReplayExtra, parseBeatmap, parseBeatmapAttributes and parseBeatmapStrains and their delegation to internal parser methods.",
+  "level": "source-verified",
+  "blob_sha": "e717e31aecde2bff09e708c5214bc09e35fab3fc",
+  "locator": "src/lib.rs lines 1-144",
+  "checked_at": "2026-12-14",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

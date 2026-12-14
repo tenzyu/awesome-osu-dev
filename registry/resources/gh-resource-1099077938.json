@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-1099077938",
+  "name": "mania-svg (zzzzv)",
+  "url": "https://github.com/zzzzv/mania-svg",
+  "category": "rendering",
+  "kind": "library",
+  "description": "Archived TypeScript library documenting vertical-strip rendering of osu!mania beatmaps to SVG, using externally parsed beatmap data.",
+  "tags": [],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "archived",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README states that .osu parsing is not included and large note counts make SVG slow; superseded by zzzzv/mania-image. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "assertions": [],
+  "repository_id": "gh-8f082c6a051678ff27c8",
+  "evidence_ids": [
+    "ev-3906c15a9b9afe3179bd4f52"
+  ],
+  "relevance": "accepted"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "gh-resource-234856508",
+  "name": "Mania-Replay-Master (Mania-Visualization-Project)",
+  "url": "https://github.com/Mania-Visualization-Project/Mania-Replay-Master",
+  "category": "rendering",
+  "kind": "project",
+  "description": "Mania Replay Master documents replay visualization and video rendering with note judgments and hit positions for osu!mania, osu!taiko and Malody key mode.",
+  "tags": [],
+  "rulesets": [
+    "mania",
+    "taiko"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README names supported games; judgment accuracy and compatibility with particular client revisions are not established. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-234856508-assertion-1",
+      "capability": "replay.render",
+      "scope": {
+        "target": "format",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "99c0a672771c443739a01f27963f7a2a9ed74432",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "mania",
+          "taiko"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-3b00071df41eb453ab721023"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-fb14e271fc6ad92ef277",
+  "evidence_ids": [
+    "ev-3b00071df41eb453ab721023"
+  ],
+  "relevance": "accepted"
+}

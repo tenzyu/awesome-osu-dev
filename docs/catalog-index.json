@@ -2903,6 +2903,53 @@
       }
     },
     {
+      "id": "gh-resource-1099077938",
+      "name": "mania-svg (zzzzv)",
+      "url": "https://github.com/zzzzv/mania-svg",
+      "category": "rendering",
+      "kind": "library",
+      "description": "Archived TypeScript library documenting vertical-strip rendering of osu!mania beatmaps to SVG, using externally parsed beatmap data.",
+      "tags": [],
+      "rulesets": [
+        "mania"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "archived",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README states that .osu parsing is not included and large note counts make SVG slow; superseded by zzzzv/mania-image. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "zzzzv/mania-svg",
+      "clients": [
+        "agnostic"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/zzzzv/mania-svg/blob/a58f2ffad2312dc23863066a883b9a8dd3195076/README.md",
+          "claim": "Archived TypeScript library documenting vertical-strip rendering of osu!mania beatmaps to SVG, using externally parsed beatmap data. README states that .osu parsing is not included and large note counts make SVG slow; superseded by zzzzv/mania-image.",
+          "level": "documented",
+          "blob_sha": "674232c202d603fd0797ab2a426b3035409ace48",
+          "locator": "README lines 1-157",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
+    },
+    {
       "id": "gh-resource-1127452469",
       "name": "osu-to-UltraStar (OliBomby)",
       "url": "https://github.com/OliBomby/osu-to-UltraStar",
@@ -3118,6 +3165,56 @@
         "branch": "main",
         "checked_at": "2026-12-14"
       }
+    },
+    {
+      "id": "gh-resource-1214477705",
+      "name": "osu-beatmap-preview (2710165659)",
+      "url": "https://github.com/2710165659/osu-beatmap-preview",
+      "category": "rendering",
+      "kind": "project",
+      "description": "Independent beatmap and replay preview tool documenting four-mode beatmap visualization, local .osu/.osz and .osr inputs, CLI PNG/GIF/MP4 export and interactive browser playback.",
+      "tags": [],
+      "rulesets": [
+        "std",
+        "taiko",
+        "catch",
+        "mania"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Documented beatmap mode coverage does not establish full replay support or judgment parity; no execution verification. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "2710165659/osu-beatmap-preview",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/2710165659/osu-beatmap-preview/blob/c3347b5a472ae2dbc3270c4e8a0778200d1c3e2f/README.md",
+          "claim": "Independent beatmap and replay preview tool documenting four-mode beatmap visualization, local .osu/.osz and .osr inputs, CLI PNG/GIF/MP4 export and interactive browser playback. Documented beatmap mode coverage does not establish full replay support or judgment parity; no execution verification.",
+          "level": "documented",
+          "blob_sha": "9191d2854e75e36b3fe3490d815ffb65ab2c2193",
+          "locator": "README lines 1-103",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
     },
     {
       "id": "gh-resource-1214633247",
@@ -3445,6 +3542,100 @@
         "branch": "master",
         "checked_at": "2026-12-14"
       }
+    },
+    {
+      "id": "gh-resource-1334976367",
+      "name": "vsrg (autione)",
+      "url": "https://github.com/autione/vsrg",
+      "category": "mapping",
+      "kind": "project",
+      "description": "Tool documenting visualization and conversion of osu!mania beatmaps to Roblox-readable ModuleScripts.",
+      "tags": [],
+      "rulesets": [
+        "mania"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "experimental",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Author describes an old rushed project and says visualizer does not support speed or BPM changes. No gameplay or conversion fidelity guarantee. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "autione/vsrg",
+      "clients": [
+        "agnostic"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/autione/vsrg/blob/1bd0c107eb86d7e74531c4aaab544bda0b3837ad/README.md",
+          "claim": "Tool documenting visualization and conversion of osu!mania beatmaps to Roblox-readable ModuleScripts. Author describes an old rushed project and says visualizer does not support speed or BPM changes. No gameplay or conversion fidelity guarantee.",
+          "level": "documented",
+          "blob_sha": "07569c31d9f89166f395b18dcfa58f50ca4882b6",
+          "locator": "README lines 1-28",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
+    },
+    {
+      "id": "gh-resource-133842340",
+      "name": "osureader (zeroeightysix)",
+      "url": "https://github.com/zeroeightysix/osureader",
+      "category": "parsing",
+      "kind": "library",
+      "description": "Java library documenting parsing the osu! .osu beatmap file format and Gradle/Maven usage.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "The README references the file-format specification; exact supported revisions, sections and correctness have not been checked. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "zeroeightysix/osureader",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/zeroeightysix/osureader/blob/1b2c2fec000b8a3081bdddb74e9a9a63909801e3/README.md",
+          "claim": "Java library documenting parsing the osu! .osu beatmap file format and Gradle/Maven usage. The README references the file-format specification; exact supported revisions, sections and correctness have not been checked.",
+          "level": "documented",
+          "blob_sha": "86d1b58248ae75ae9ef72fc18f468d2d1be07193",
+          "locator": "README lines 1-55",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
     },
     {
       "id": "gh-resource-1343772465",
@@ -3827,6 +4018,53 @@
       }
     },
     {
+      "id": "gh-resource-1404122210",
+      "name": "osu-replay-practice (post7794)",
+      "url": "https://github.com/post7794/osu-replay-practice",
+      "category": "practice",
+      "kind": "research-code",
+      "description": "Experimental osu!lazer-derived standard practice branch documenting replay and autoplay takeover plus targeted segment practice.",
+      "tags": [],
+      "rulesets": [
+        "std"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "experimental",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "The author describes isolation of practice sessions and prohibition of score submissions; these protections and runtime behavior have not been audited. Index for local practice research, not competitive use. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "post7794/osu-replay-practice",
+      "clients": [
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/post7794/osu-replay-practice/blob/dbd81a4c0b006783de6eec61983ea3bf708d58c9/README.md",
+          "claim": "Experimental osu!lazer-derived standard practice branch documenting replay and autoplay takeover plus targeted segment practice. The author describes isolation of practice sessions and prohibition of score submissions; these protections and runtime behavior have not been audited. Index for local practice research, not competitive use.",
+          "level": "documented",
+          "blob_sha": "1abb6ed2110d3f82c44bc178cbd8e533d6ec32b6",
+          "locator": "README lines 1-125",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
+    },
+    {
       "id": "gh-resource-1405593978",
       "name": "kiki-beatmapviewer (Lacrymiraosu)",
       "url": "https://github.com/Lacrymiraosu/kiki-beatmapviewer",
@@ -3933,6 +4171,101 @@
         "branch": "master",
         "checked_at": "2026-12-14"
       }
+    },
+    {
+      "id": "gh-resource-14171553",
+      "name": "AiModtpDifficultyCalculator (Tom94)",
+      "url": "https://github.com/Tom94/AiModtpDifficultyCalculator",
+      "category": "difficulty",
+      "kind": "project",
+      "description": "README describes an implementation of osu!tp beatmap difficulty calculation using the osu! SDK.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Minimal historical documentation does not establish algorithm revision, supported modes, or equivalence to current difficulty calculation. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "Tom94/AiModtpDifficultyCalculator",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/Tom94/AiModtpDifficultyCalculator/blob/f8053266f8453a5daa82ededfa1e4855a7d7e6ee/README.md",
+          "claim": "README describes an implementation of osu!tp beatmap difficulty calculation using the osu! SDK. Minimal historical documentation does not establish algorithm revision, supported modes, or equivalence to current difficulty calculation.",
+          "level": "documented",
+          "blob_sha": "1f986d4122ce817b4c73daefdefd879cf935b2ea",
+          "locator": "README lines 1-4",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
+    },
+    {
+      "id": "gh-resource-1417314626",
+      "name": "OsuLazerToStable (RemiliaS3arlet)",
+      "url": "https://github.com/RemiliaS3arlet/OsuLazerToStable",
+      "category": "storage",
+      "kind": "project",
+      "description": "Windows GUI migration utility documenting read-only access to lazer client.realm and hashed files, reconstruction of stable Songs directories and migration of collections into collection.db.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Documented read-only source behavior and backup are author claims, not verified safety guarantees; collection writes require stable to be closed and exact Realm schema compatibility is unverified. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "RemiliaS3arlet/OsuLazerToStable",
+      "clients": [
+        "stable",
+        "lazer"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/RemiliaS3arlet/OsuLazerToStable/blob/6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd/README.md",
+          "claim": "Windows GUI migration utility documenting read-only access to lazer client.realm and hashed files, reconstruction of stable Songs directories and migration of collections into collection.db. Documented read-only source behavior and backup are author claims, not verified safety guarantees; collection writes require stable to be closed and exact Realm schema compatibility is unverified.",
+          "level": "documented",
+          "blob_sha": "1804a2750dcdf1d07d17f401f0c41bbc964365ba",
+          "locator": "README lines 1-130",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
     },
     {
       "id": "gh-resource-1418523278",
@@ -4046,6 +4379,58 @@
         "branch": "master",
         "checked_at": "2026-12-14"
       }
+    },
+    {
+      "id": "gh-resource-182160217",
+      "name": "MapsetParser (Naxesss)",
+      "url": "https://github.com/Naxesss/MapsetParser",
+      "category": "parsing",
+      "kind": "library",
+      "description": "Historical .NET Core osu! mapset parser library documenting .osu data access and song-folder file tracking, including storyboard and hitsound analysis.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "historical",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [
+        {
+          "type": "superseded-by",
+          "target": "mapset-verifier"
+        }
+      ],
+      "limitations": "README explicitly deprecates the standalone library in favor of MapsetVerifier; historical resource, not a current recommendation. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "Naxesss/MapsetParser",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/Naxesss/MapsetParser/blob/a56c2a02fa97a8cade883ec8e0f5ebda59e43e8a/README.md",
+          "claim": "Historical .NET Core osu! mapset parser library documenting .osu data access and song-folder file tracking, including storyboard and hitsound analysis. README explicitly deprecates the standalone library in favor of MapsetVerifier; historical resource, not a current recommendation.",
+          "level": "documented",
+          "blob_sha": "35abac21923968394bd739576db5d67d5d9b1f0f",
+          "locator": "README lines 1-88",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
     },
     {
       "id": "gh-resource-1fa38a656c490390",
@@ -4269,6 +4654,54 @@
       }
     },
     {
+      "id": "gh-resource-234856508",
+      "name": "Mania-Replay-Master (Mania-Visualization-Project)",
+      "url": "https://github.com/Mania-Visualization-Project/Mania-Replay-Master",
+      "category": "rendering",
+      "kind": "project",
+      "description": "Mania Replay Master documents replay visualization and video rendering with note judgments and hit positions for osu!mania, osu!taiko and Malody key mode.",
+      "tags": [],
+      "rulesets": [
+        "mania",
+        "taiko"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README names supported games; judgment accuracy and compatibility with particular client revisions are not established. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "Mania-Visualization-Project/Mania-Replay-Master",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/Mania-Visualization-Project/Mania-Replay-Master/blob/99c0a672771c443739a01f27963f7a2a9ed74432/README.md",
+          "claim": "Mania Replay Master documents replay visualization and video rendering with note judgments and hit positions for osu!mania, osu!taiko and Malody key mode. README names supported games; judgment accuracy and compatibility with particular client revisions are not established.",
+          "level": "documented",
+          "blob_sha": "8ae9897dfa1e2341ee2f549434a2b96679ed6164",
+          "locator": "README lines 1-68",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
+    },
+    {
       "id": "gh-resource-2dfb7e0dce25497e",
       "name": "osu_lazer_dedupe",
       "url": "https://github.com/Ohdmire/osu_lazer_dedupe",
@@ -4439,6 +4872,54 @@
       }
     },
     {
+      "id": "gh-resource-408207305",
+      "name": "unlazer (scraeling)",
+      "url": "https://github.com/scraeling/unlazer",
+      "category": "storage",
+      "kind": "project",
+      "description": "Windows-only tool documenting export of an osu!lazer beatmap library back to osu!stable, with an optional symlink approach.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "The README warns against editing symlinked files; no source or execution verification of file safety or current schema support. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "scraeling/unlazer",
+      "clients": [
+        "lazer",
+        "stable"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/scraeling/unlazer/blob/cdf32f7c51240abfdfffac8e88cbc16403826eaa/README.md",
+          "claim": "Windows-only tool documenting export of an osu!lazer beatmap library back to osu!stable, with an optional symlink approach. The README warns against editing symlinked files; no source or execution verification of file safety or current schema support.",
+          "level": "documented",
+          "blob_sha": "83a1d898d3a5e98ca818329c59757402d3627175",
+          "locator": "README lines 1-20",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
+    },
+    {
       "id": "gh-resource-416872882",
       "name": "osu-replay-parser (mertdogan12)",
       "url": "https://github.com/mertdogan12/osu-replay-parser",
@@ -4491,6 +4972,53 @@
         "branch": "master",
         "checked_at": "2026-12-14"
       }
+    },
+    {
+      "id": "gh-resource-431244319",
+      "name": "go-osr (robloxxa)",
+      "url": "https://github.com/robloxxa/go-osr",
+      "category": "replay",
+      "kind": "library",
+      "description": "Go replay parser inspired by node-osr, documenting replay file reading and unmarshalling from byte arrays.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README examples demonstrate parser API; exact format revisions, modes and fields unverified. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "robloxxa/go-osr",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/robloxxa/go-osr/blob/7939beb231d2f6a47f1ccd5662c92740beb60cdc/README.md",
+          "claim": "Go replay parser inspired by node-osr, documenting replay file reading and unmarshalling from byte arrays. README examples demonstrate parser API; exact format revisions, modes and fields unverified.",
+          "level": "documented",
+          "blob_sha": "18db1d5a7e1fcd86e565b74d567f1c676bc5ef56",
+          "locator": "README lines 1-97",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
     },
     {
       "id": "gh-resource-4765a5a0710bf0a3",
@@ -4608,6 +5136,53 @@
         "branch": "main",
         "checked_at": "2026-12-13"
       }
+    },
+    {
+      "id": "gh-resource-488353249",
+      "name": "OsuBeatmapParser (yaggod)",
+      "url": "https://github.com/yaggod/OsuBeatmapParser",
+      "category": "parsing",
+      "kind": "library",
+      "description": "Regular-expression-based osu! beatmap parser documenting key/value section and timing point parsing.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README lists slider path calculation and mania holds as TODO; hitsounds, events and colors are outside its stated priorities. Incomplete format support. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "yaggod/OsuBeatmapParser",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/yaggod/OsuBeatmapParser/blob/4b1a469ce14aed448e302afffdf98b6788965e18/README.md",
+          "claim": "Regular-expression-based osu! beatmap parser documenting key/value section and timing point parsing. README lists slider path calculation and mania holds as TODO; hitsounds, events and colors are outside its stated priorities. Incomplete format support.",
+          "level": "documented",
+          "blob_sha": "54e668df9fa64fdf44d6be4e2f59b884b37e41d1",
+          "locator": "README lines 1-20",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
     },
     {
       "id": "gh-resource-510096377",
@@ -4774,6 +5349,53 @@
         "branch": "main",
         "checked_at": "2026-12-14"
       }
+    },
+    {
+      "id": "gh-resource-632032597",
+      "name": "libcircles (r10nw7fd3)",
+      "url": "https://github.com/r10nw7fd3/libcircles",
+      "category": "replay",
+      "kind": "library",
+      "description": "C replay parser library documenting file input and callback-based in-memory parsing, using easylzma for replay decompression.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README exposes a parsing API; exact format revisions, mode coverage and completeness are not established. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "r10nw7fd3/libcircles",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/r10nw7fd3/libcircles/blob/5094155027dce2c4a1b61c5fc8c34d4116fdff74/README.md",
+          "claim": "C replay parser library documenting file input and callback-based in-memory parsing, using easylzma for replay decompression. README exposes a parsing API; exact format revisions, mode coverage and completeness are not established.",
+          "level": "documented",
+          "blob_sha": "e8695f0619b6e4682a596443135fbee2c887b015",
+          "locator": "README lines 1-56",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
     },
     {
       "id": "gh-resource-638196727",
@@ -4943,6 +5565,78 @@
         "branch": "master",
         "checked_at": "2026-12-14"
       }
+    },
+    {
+      "id": "gh-resource-669523675",
+      "name": "osu-replay-parser (AfterCoffee69)",
+      "url": "https://github.com/AfterCoffee69/osu-replay-parser",
+      "category": "replay",
+      "kind": "project",
+      "description": "Python GUI and batch-report utility whose inspected replay_parser.py delegates .osr loading to osrparse and writes score, combo, hit counts and calculated accuracy to local text reports.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "source-verified",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [
+        {
+          "type": "builds-on",
+          "target": "osrparse"
+        }
+      ],
+      "limitations": "The inspected formula uses 300/100/50/miss counts; applicability to other modes and zero-denominator handling are not established. No execution verification. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "AfterCoffee69/osu-replay-parser",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/AfterCoffee69/osu-replay-parser/blob/9b9d417958669e1b180be453870b586efd0041ce/README.md",
+          "claim": "README lists osrparse and customtkinter dependencies, GUI entry point and report output location.",
+          "level": "documented",
+          "blob_sha": "f941d4913952bf1bbb37e3377da67423d1d5ab74",
+          "locator": "README lines 1-8",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/AfterCoffee69/osu-replay-parser/blob/9b9d417958669e1b180be453870b586efd0041ce/gui.py",
+          "claim": "Inspected GUI callbacks select a single .osr or a folder and call parser_file/parser_folder.",
+          "level": "source-verified",
+          "blob_sha": "f10c81394638ab807ab0a153da4b80ec6a9908cc",
+          "locator": "gui.py lines 1-36",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/AfterCoffee69/osu-replay-parser/blob/9b9d417958669e1b180be453870b586efd0041ce/replay_parser.py",
+          "claim": "Inspected functions call Replay.from_path, calculate accuracy from hit counts, and write selected score statistics to text reports.",
+          "level": "source-verified",
+          "blob_sha": "5342d7481cbf8eea2fe023ac55cbbf3e1cc8755f",
+          "locator": "replay_parser.py lines 1-67",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
     },
     {
       "id": "gh-resource-710118806",
@@ -5609,6 +6303,53 @@
         "branch": "main",
         "checked_at": "2026-12-14"
       }
+    },
+    {
+      "id": "gh-resource-961921641",
+      "name": "osu-replay-viewer-continued (Airkek)",
+      "url": "https://github.com/Airkek/osu-replay-viewer-continued",
+      "category": "rendering",
+      "kind": "project",
+      "description": "Continuation of nahkd123/osu-replay-viewer using osu!lazer components and FFmpeg for replay viewing and video recording; README documents skin import and API v2 replay downloads.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Author documents dependency on upstream viewer, lazer graphics and FFmpeg; no current-version rendering parity or execution verification. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "repository": "Airkek/osu-replay-viewer-continued",
+      "clients": [
+        "unknown"
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/Airkek/osu-replay-viewer-continued/blob/503f78ad142eead1a3a47f190cf967e469bf52c8/readme.md",
+          "claim": "Continuation of nahkd123/osu-replay-viewer using osu!lazer components and FFmpeg for replay viewing and video recording; README documents skin import and API v2 replay downloads. Author documents dependency on upstream viewer, lazer graphics and FFmpeg; no current-version rendering parity or execution verification.",
+          "level": "documented",
+          "blob_sha": "35501ffcf96e6d0d3628fd8ebb2d2b4adc4543c1",
+          "locator": "README lines 1-147",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "repository_metadata": null
     },
     {
       "id": "gh-resource-a23a56b01cea7249",
@@ -7361,8 +8102,8 @@
       "name": "corsace-parser",
       "url": "https://github.com/Corsace/corsace-parser",
       "category": "parsing",
-      "kind": "project",
-      "description": "Repository surfaced by capability search; inspect primary source before use",
+      "kind": "library",
+      "description": "Rust/Wasm parser library whose inspected lib.rs exports JS-facing replay/beatmap parsing, difficulty attributes, and gradual strain functions. Cargo.toml identifies wasm-bindgen and rosu-pp dependencies.",
       "tags": [],
       "rulesets": [
         "unknown"
@@ -7374,15 +8115,16 @@
         "resources": "unknown"
       },
       "status": "unknown",
-      "verification": "discovered",
-      "last_verified": null,
-      "last_checked": "2026-12-13",
+      "verification": "source-verified",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
       "curated": false,
       "aliases": [],
       "parent": null,
       "relations": [],
-      "limitations": "Repository-name discovery only; functionality, legality, safety, license and maintenance are not established. Not a recommendation.",
+      "limitations": "Verified exported functions delegate to internal parser methods; algorithm internals, all modes, target versions and runtime correctness were not tested. No third-party execution or license verification.",
       "origins": [
+        "review:prepared-2026-12-14",
         "round:v2"
       ],
       "repository": "Corsace/corsace-parser",
@@ -7390,6 +8132,16 @@
         "unknown"
       ],
       "evidence": [
+        {
+          "url": "https://github.com/Corsace/corsace-parser/blob/9aa77428bf3492d8833f7c1a086f1050f07c0709/Cargo.toml",
+          "claim": "Manifest identifies corsace-parser version 0.2.3, crate types cdylib/rlib, wasm-bindgen, rosu-pp and libosu dependencies.",
+          "level": "source-verified",
+          "blob_sha": "565f51912e325ae44948110cf7a0a160a61d3c48",
+          "locator": "Cargo.toml lines 1-39",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        },
         {
           "url": "https://github.com/search?q=osu+replay+parser+language%3ARust&type=repositories",
           "claim": "Connector search returned Corsace/corsace-parser.",
@@ -7399,6 +8151,26 @@
           "checked_at": "2026-12-13",
           "source_type": "directory",
           "access": "retrieved-directory-only"
+        },
+        {
+          "url": "https://github.com/Corsace/corsace-parser/blob/9aa77428bf3492d8833f7c1a086f1050f07c0709/src/lib.rs",
+          "claim": "Inspected wasm-bindgen exports parseReplay, parseReplayExtra, parseBeatmap, parseBeatmapAttributes and parseBeatmapStrains and their delegation to internal parser methods.",
+          "level": "source-verified",
+          "blob_sha": "e717e31aecde2bff09e708c5214bc09e35fab3fc",
+          "locator": "src/lib.rs lines 1-144",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        },
+        {
+          "url": "https://github.com/Corsace/corsace-parser/blob/9aa77428bf3492d8833f7c1a086f1050f07c0709/README.md",
+          "claim": "README documents the Rust/Wasm build/test workflow. It is insufficient alone to establish format support.",
+          "level": "documented",
+          "blob_sha": "7f7f3f5256f69681b0f55e72e5ac3334d5ba49b6",
+          "locator": "README lines 1-21",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
         },
         {
           "url": "https://github.com/search?q=osu+beatmap+parser+language%3ARust&type=repositories",
