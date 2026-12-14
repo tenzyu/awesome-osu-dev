@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-172f47937c0608011a1e097b"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-172f47937c0608011a1e097b"
+    },
+    "created_at": {
+      "value": "2021-10-13T19:29:40Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-172f47937c0608011a1e097b"
+    },
+    "pushed_at": {
+      "value": "2025-08-28T19:41:00Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-172f47937c0608011a1e097b"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-172f47937c0608011a1e097b"
+    },
+    "language": {
+      "value": "Go",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-172f47937c0608011a1e097b"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-172f47937c0608011a1e097b"
+    },
+    "detected_license": {
+      "value": "Apache-2.0",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-172f47937c0608011a1e097b"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.0.2",
+        "published_at": "2022-06-07T15:43:42Z"
+      },
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-df8217b6305e878bbd1a10e1"
+    },
+    "default_branch_head": {
+      "value": "ba17d6d71ace4c59f62aeec60749f19fd8df3d48",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-527b8260bccdbac5c13d2a28"
+    },
+    "default_branch_commit_at": {
+      "value": "2022-06-07T15:41:27Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-527b8260bccdbac5c13d2a28"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/mertdogan12/osu-replay-parser",
+      "etag": "\"2f058669bfa175e565bbac041f6694e6ac3c35c300e31caac018a747cd2b58cd\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/mertdogan12/osu-replay-parser/releases/latest",
+      "etag": "\"88bad560de25a28aefbcdb054a98d7d12f904f533bf1ec046cbd5081aaf5efe4\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/mertdogan12/osu-replay-parser/commits/master",
+      "etag": "\"54db9f2de261c1ad84496254386d0b1c0cc27219580184972f454624f4e9f341\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

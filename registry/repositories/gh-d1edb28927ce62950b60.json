@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 42,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d7b022ecdbaf1869abd2d6b6"
+    },
+    "forks": {
+      "value": 9,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d7b022ecdbaf1869abd2d6b6"
+    },
+    "created_at": {
+      "value": "2019-12-29T08:56:18Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d7b022ecdbaf1869abd2d6b6"
+    },
+    "pushed_at": {
+      "value": "2026-10-23T18:00:09Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d7b022ecdbaf1869abd2d6b6"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d7b022ecdbaf1869abd2d6b6"
+    },
+    "language": {
+      "value": "C",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d7b022ecdbaf1869abd2d6b6"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d7b022ecdbaf1869abd2d6b6"
+    },
+    "detected_license": {
+      "value": "Apache-2.0",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d7b022ecdbaf1869abd2d6b6"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v0.1.3",
+        "published_at": "2026-10-19T10:15:29Z"
+      },
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-478d551f890bf7be457a41ae"
+    },
+    "default_branch_head": {
+      "value": "94a01aa925f78d0666f16c80e9b38bfab540ca00",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-470a432445227cb1f8c8358d"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-23T17:51:36Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-470a432445227cb1f8c8358d"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/inix1257/osuEdit",
+      "etag": "\"16261969c570bf772bb01f643b525026bd6f9e30b2ead67df37c74af98f692cb\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/inix1257/osuEdit/releases/latest",
+      "etag": "\"655dd4dacdf1b38a879a460282c4e17d00118294e41611df347c7dbfed065428\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/inix1257/osuEdit/commits/master",
+      "etag": "\"50c5262295e73118a20345a06fef6da578128ecd058227a958948578d4267220\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 174,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aec0ef79de1c801cd41cd184"
+    },
+    "forks": {
+      "value": 11,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aec0ef79de1c801cd41cd184"
+    },
+    "created_at": {
+      "value": "2026-04-01T08:57:29Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aec0ef79de1c801cd41cd184"
+    },
+    "pushed_at": {
+      "value": "2026-12-02T05:57:09Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aec0ef79de1c801cd41cd184"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aec0ef79de1c801cd41cd184"
+    },
+    "language": {
+      "value": "Rust",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aec0ef79de1c801cd41cd184"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aec0ef79de1c801cd41cd184"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-aec0ef79de1c801cd41cd184"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v3.0.3",
+        "published_at": "2026-11-22T04:17:29Z"
+      },
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-7499d4cef972350857e18c71"
+    },
+    "default_branch_head": {
+      "value": "67ac6a8ee64a79e854274365e323be8cd9291874",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-b7557ecd735609ebbf1060a9"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-28T13:18:15Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-b7557ecd735609ebbf1060a9"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/LeoBlackMT/osumania_map_analyser",
+      "etag": "\"7d1886665510f16fa80154431eeb992215d6ad8942560a0d8255f26a214a0008\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/LeoBlackMT/osumania_map_analyser/releases/latest",
+      "etag": "\"a56e58b905da1721c42664954b133376acc5ef23520ac8c21e49b195f2250d62\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/LeoBlackMT/osumania_map_analyser/commits/main",
+      "etag": "\"34ce56bb5406e95accce393fefd8ff613eed640c1192343232b841769bf3cc62\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

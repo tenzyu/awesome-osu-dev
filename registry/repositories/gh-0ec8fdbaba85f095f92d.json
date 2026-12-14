@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-c83645800829b42d9c15df5b"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-c83645800829b42d9c15df5b"
+    },
+    "created_at": {
+      "value": "2026-04-09T14:04:58Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-c83645800829b42d9c15df5b"
+    },
+    "pushed_at": {
+      "value": "2026-04-09T14:11:26Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-c83645800829b42d9c15df5b"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-c83645800829b42d9c15df5b"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-c83645800829b42d9c15df5b"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-c83645800829b42d9c15df5b"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-c83645800829b42d9c15df5b"
+    },
+    "default_branch_head": {
+      "value": "4e35c2b13aeb4b66be7404907fcf0835e71bca3f",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8a9a9a5877d2ab6b33c2db39"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-04-09T14:11:24Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8a9a9a5877d2ab6b33c2db39"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/ad1107/osu-py-reader",
+      "etag": "\"90ba2e221011afabb5282e3fdd26ccf79f4b77b6e5fd9cdbab3e9314fe482d42\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/ad1107/osu-py-reader/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/ad1107/osu-py-reader/commits/main",
+      "etag": "\"46a9b6ef3607117b4b2c13a10a55d8e02beaa6ae57915fb246765bbe4c52fd0c\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

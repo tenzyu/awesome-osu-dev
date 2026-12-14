@@ -1,0 +1,219 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2008-01-01..2012-09-26",
+  "page": 1,
+  "observed_at": "2026-12-14T04:38:21Z",
+  "status": 200,
+  "total_count": 26,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "wbroek/iOSUtilities",
+      "id": "5802208",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "btemperton/OSU",
+      "id": "3675475",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DanAlbert/osugdswww",
+      "id": "1737347",
+      "description": "Oregon State University Game Design Studios Web Site",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "strager/osu-public",
+      "id": "501142",
+      "description": "Open Source components of osu!.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "DanAlbert/whdsched",
+      "id": "2894230",
+      "description": "Scheduling and temp shift web application for OSU CoE Wireless Help Desk.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ZoomDomain/OSUGame1",
+      "id": "5643216",
+      "description": "OpenSourceUnityGamePart1",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "vrthra/gopinatr-public",
+      "id": "642726",
+      "description": "osu repo",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "davekilian/cs195n-osu",
+      "id": "1670554",
+      "description": "osu! For cs195-N!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "geckogates/osumacro",
+      "id": "1933049",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "strassek/torus",
+      "id": "3684654",
+      "description": "OSU Shaders Torus Poster Entry",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "PsrNate/iReport",
+      "id": "5375234",
+      "description": "Generating an osu! multiplayer match report.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "PsrNate/Fail",
+      "id": "5376794",
+      "description": "FAIL Team's osu! Section Gate.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "devlinjunker/design-junkie",
+      "id": "5305387",
+      "description": "Personal Website hosted on OSU Webspace",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "droundy/formula-sheet",
+      "id": "520956",
+      "description": "Formula sheet for OSU Physics comprehensive exam",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "IceRaptor/osu_cse670_sp2010",
+      "id": "622236",
+      "description": "Personal project for CSE 670 at Ohio State University for the Spring 2010 quarter",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "junosw/Custom-Map-Server",
+      "id": "5782291",
+      "description": "OSU collaboration on a custom map server implementation",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Android-PHP-Group/osu-android-php-group.github.com",
+      "id": "5798935",
+      "description": "Our stub page which contains information on all aspects of Android",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "casual-will/OSU_ECE151_WNTR2012_Assignment3",
+      "id": "3734182",
+      "description": "Assignment3",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "strogo/OSULUG-Website",
+      "id": "5470821",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "suhailpatel/iOSUtilities",
+      "id": "5892184",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ngokevin/OSULUG-Website",
+      "id": "3188385",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "aemgtz/iOSUtilities",
+      "id": "5887479",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "benlk/OSU-ResNet-Login",
+      "id": "5517518",
+      "description": "A simple Python script to let those students at OSU who are lucky enough to live in the dorms automate the process of logging in to ResNet.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osulibraries/ohio_state_person",
+      "id": "5678292",
+      "description": "ActiveRecord mixin specific to people at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eesc/jplayer_block",
+      "id": "5427959",
+      "description": "creates blocks for playing video and audio using the jPlayer plugin",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_fusion",
+      "id": "1768793",
+      "description": "Drupal 6 theme for PNW handbooks",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

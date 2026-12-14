@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9a5c5e85f2ebd12b79a56e3b"
+    },
+    "forks": {
+      "value": 2,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9a5c5e85f2ebd12b79a56e3b"
+    },
+    "created_at": {
+      "value": "2015-07-03T02:31:16Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9a5c5e85f2ebd12b79a56e3b"
+    },
+    "pushed_at": {
+      "value": "2015-09-24T16:22:58Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9a5c5e85f2ebd12b79a56e3b"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9a5c5e85f2ebd12b79a56e3b"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9a5c5e85f2ebd12b79a56e3b"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9a5c5e85f2ebd12b79a56e3b"
+    },
+    "default_branch_head": {
+      "value": "d16bec32bae4d02e98351f257bdb4d75e313b4be",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-bebc86a2c4515bd58891d8ec"
+    },
+    "default_branch_commit_at": {
+      "value": "2015-09-24T16:22:57Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-bebc86a2c4515bd58891d8ec"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/LeeGameDev/osu_Beatmap_Editor",
+      "etag": "\"dd1978f3286f7fb4e17194bffe0a5ff1e33a172508eade34b67f272751b0de1f\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/LeeGameDev/osu_Beatmap_Editor/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/LeeGameDev/osu_Beatmap_Editor/commits/master",
+      "etag": "\"64513b98ec6edb04aac03d79286dda7611d7e9371adf1e2dd15ef2b8f8413545\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

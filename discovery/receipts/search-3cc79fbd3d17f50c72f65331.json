@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:true created:2022-03-19..2026-12-12",
+  "page": 5,
+  "observed_at": "2026-12-14T04:38:21Z",
+  "status": 200,
+  "total_count": 674,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "Hiviexd/axer-url",
+      "id": "606863875",
+      "description": "Redirect some urls to osu:// format",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "whrvt/McOsu-ng",
+      "id": "916449392",
+      "description": "Custom unofficial osu! practice client running on McEngine.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "noesya/osuny-support-archive",
+      "id": "500830252",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "MayaChen350/lazy-kotlin-tui",
+      "id": "1133262877",
+      "description": "[THIRD-PARTY ARCHIVE] A terminal UI library for Kotlin",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "nanoyaki/nanopkgs",
+      "id": "1011165514",
+      "description": "A bunch of packages that I use - updated nightly",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "486c/osu-topscores-parser",
+      "id": "521774172",
+      "description": "Parse and then insert into google sheets all top scores between two dates",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "kaylabri95/TechAssessmentOSUMC",
+      "id": "565609566",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "itshappyli/tuw-osue-forksort",
+      "id": "574512819",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jack3898/osu-mega-launcher",
+      "id": "726190810",
+      "description": "Launch Osu, Rewind, Danser and maybe more with one easy to use executable.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "mihaprajs/famnit24-osupr",
+      "id": "866980242",
+      "description": "Class repository",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-igvc/osu-igvc-docs",
+      "id": "572801486",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ONE-CI-CD-Training/OSU-WU-2",
+      "id": "700995568",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ilsubyeega-graveyard/osu-tachyon-nix",
+      "id": "1079055044",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "itshappyli/tuw-osue-myexpand",
+      "id": "569900151",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "rrailgun/osu-tournament-frontend",
+      "id": "864652505",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "blTraktor/bancho.py-ex",
+      "id": "989771637",
+      "description": "An osu! server for the generic public, optimized for the use with modern frontends",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "047pegasus/dots-hyprland-illogical",
+      "id": "736905986",
+      "description": "Modern, accessible and flexible desktop configuration. ",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "christianbryant/CS450-Intro-to-Comp-Graphics",
+      "id": "707469039",
+      "description": "Projects done for CS450 at OSU",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Kaireega/ESPN-WebScraping",
+      "id": "702693435",
+      "description": "ESPN college football web scraper + Jupyter analytics — Selenium pipeline and Pandas visualizations",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Mic92/nix-gaming",
+      "id": "797953513",
+      "description": "Gaming on Nix",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-tournament-rating/otr-docs",
+      "id": "827613449",
+      "description": "A replacement of the o!TR wiki, a beautiful knowledgebase for the o!TR tool suite.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Archie-osu/r6s-stutter-fix",
+      "id": "671848239",
+      "description": "Solves the issue of Ubisoft not managing threads properly leading to extreme stuttering.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "mihaprajs/famnit24-osupr-project",
+      "id": "938907678",
+      "description": "class project repository",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "xlfish233/sayobot_api_wrap",
+      "id": "830799667",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "yugecin/windowsfever",
+      "id": "827519637",
+      "description": "newschool demo entry released at Black Valley 2024 demoparty 🇳🇴",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "blueset/project-sekai-ctf-eana",
+      "id": "473787067",
+      "description": "Random stuff Eana worked on for Project SEKAI CTF, etc.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "krepowo/osu--chat-to-discord",
+      "id": "581529720",
+      "description": "Please use https://github.com/krepowo/osu2discord instead",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "itshappyli/tuw-osue-demotest-1",
+      "id": "571757669",
+      "description": "First Demo Test of OSUE",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "respektive/osu-oauth-token-refresh",
+      "id": "638641673",
+      "description": "obsolete garbage",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "itshappyli/tuw-osue-3-coloring",
+      "id": "569898604",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "respektive/osualt-score-fetcher-react",
+      "id": "526324126",
+      "description": "Frontend for o!alt scorefetcher",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "prodigy-pathshala/OSUAI-Winter-of-Code",
+      "id": "725847531",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "project-sekai-ctf/2025.osugaming.sekai.team",
+      "id": "1102550678",
+      "description": "An archived version of 2025.osugaming.sekai.team",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osbjs/create-tiny-sb",
+      "id": "520043034",
+      "description": "Bootstrap your osu storyboard with tiny-osbjs and some prebuilt components.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "AshutoshRudraksh/Ashutosh-Rudraksh.github.io",
+      "id": "888532286",
+      "description": "Simple portfolio website ",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuAkatsuki/PPCalculator",
+      "id": "507386379",
+      "description": "C# PP Calculator wrapper around osu!lazer",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ftLemonPie/Cursus-Fysica",
+      "id": "1281259755",
+      "description": "eerste poging voor Ximera cursus fysica",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "AJ-Protzel/Fall-2024-ACTG-520-IT-Auditing",
+      "id": "913506225",
+      "description": "Archived — IT auditing coursework (OSU ACTG 520).",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osuph/quickafireee",
+      "id": "618811977",
+      "description": "Tournament Registration System for Quickfire",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osbjs/hitobjects-tiny-osbjs",
+      "id": "508456275",
+      "description": "Hit objects parser for tiny-osbjs.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "viraj325/TransverterArcGISPlugin",
+      "id": "485159789",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ayutaz/Mug-Diffusion",
+      "id": "941564860",
+      "description": "High-quality and controllable charting AI for rhythm games, modifed from stable diffusion",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "ajuelosemmanuel/FST_bot",
+      "id": "489716526",
+      "description": "IRC bot made for the French Sightread Tournament",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ChervyachokMigo/osu_db_farming_maps_calculator",
+      "id": "576307286",
+      "description": " Расчет фармовых карт с лазерра и создание коллекций с ними",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "gled-lima/LandingPageAvalia-oSubstutiva",
+      "id": "1109544533",
+      "description": "Avaliação substutiva da disciplina de ",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "prodigy-pathshala/OSUAI-School-Of-DataScience",
+      "id": "714346519",
+      "description": "Welcome to the \"School of Data Science\" repository of the Open Source University of AI (OSUAI). This repository is a hub for all resources related to data science, machine learning, and artificial intelligence education.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "BrettZolstick/pompyboard",
+      "id": "1071835197",
+      "description": "an absolute position pointing device with 8000Hz polling rate.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "realMiloTilo/peppypedia-old",
+      "id": "659957974",
+      "description": "wikipedia but for osu!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Imageomics/2024-02-12-osu-online",
+      "id": "725282504",
+      "description": "OSU's Love Data week opening event: Software Carpentry Workshop on Version Control with Git",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Imageomics/2024-08-16-osu-online",
+      "id": "830532804",
+      "description": "Software Carpentry Workshop on Version Control with Git and R for Scientific Reproducibility",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "rezemoe/isOsuMinimizedYet-ws",
+      "id": "513727434",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Imageomics/2026-02-09-osu-online",
+      "id": "1096676744",
+      "description": "Software Carpentry Workshop on Version Control with Git and R for Scientific Reproducibility",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Imageomics/2025-08-15-osu-online",
+      "id": "1000211915",
+      "description": "Software Carpentry Workshop on Version Control with Git and R for Scientific Reproducibility",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "wang2989/geolocation-poly-intersection",
+      "id": "542883960",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Imageomics/2025-02-11-osu-online",
+      "id": "897387205",
+      "description": "Software Carpentry Workshop on Version Control with Git and R for Scientific Reproducibility ",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "philectron/cs-applied-plan-portal",
+      "id": "485676476",
+      "description": "A portal that streamlines the planning process for OSU CS Applied students and advisors",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "AshutoshRudraksh/RudraAshu",
+      "id": "770759139",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Mamestagram/Mamestagram-Archive",
+      "id": "608143904",
+      "description": "旧Mamestagramのコードです",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "TonyWorep/osunt-2022",
+      "id": "497652160",
+      "description": "osu! Norge Turnering 2022. Pretty much just spreadsheet scripts.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Faelayis/StreamCompanion-Overlays",
+      "id": "740032824",
+      "description": "Osu!stable Overlays modify looks better. (for me)",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "dongdongben/MIEDataTool.js",
+      "id": "1201321059",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osuAkatsuki/gosu-pp",
+      "id": "510396396",
+      "description": "Port of osu! lazer's difficulty and performance calculator in go, modified for Akatsuki",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "OSCUA/ppcalc",
+      "id": "1095304234",
+      "description": "A calculator made in Python that calculates the PP (performance points) of a play, both on osu!stable and osu!lazer.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jamaalkw/OSU-CSE3901-Final-Project-Archive",
+      "id": "856628120",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Cookiaria/cookinotes",
+      "id": "903665669",
+      "description": " \"notepad\" for my job because i dont have access to notepad in windows for some strange reason.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "sudo-nekko/XMLMouseProfile",
+      "id": "1027960462",
+      "description": "Machenike L7 Mix Pro Profile",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "AJ-Protzel/Fall-2024-CS581-Programming-Languages",
+      "id": "913502920",
+      "description": "Archived — programming languages coursework in Java (OSU CS 581).",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "M4rti21/nix",
+      "id": "985416464",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "DuckDuckStudio/osukps",
+      "id": "795041779",
+      "description": "适用于osu! (或任意其他节奏游戏）的按键显示，对直播和制作视频很有用",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "IstarVin/dots-hyprland-archive",
+      "id": "815417360",
+      "description": "Modern, feature-rich and accessible desktop configuration. ",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "f8ith/gaen",
+      "id": "476297532",
+      "description": "A curse that forces you to download osu beatmaps",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "zamonary1/zamonarypad",
+      "id": "807641161",
+      "description": "Low-latency capacitive touch osu keyboard, esp32-s2 based",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "autione/vsrg",
+      "id": "1334976367",
+      "description": "osu!mania beatmap viewer and converter for Roblox ModuleScripts written in TypeScript.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "olamushroom/parse-osr",
+      "id": "839902879",
+      "description": "A simple parser for osu! replay (.osr) file format.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "kayrapamukcu/guweb",
+      "id": "571238796",
+      "description": "The frontend appearance for the osu! server protocol, gulag! 🧶",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Glubus/rOtterna-lib",
+      "id": "1102017563",
+      "description": "A library for converting Etterna/StepMania charts to Osu maps",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "itshappyli/tuw-osue-test-preparation-t2-http-server",
+      "id": "593203866",
+      "description": null,
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "thatyellowkid/The-SkyDecay-Project",
+      "id": "1222183243",
+      "description": "Your universe was destroyed by an Exo-Dimensional-oblivion called \"The Kwell\". Get ready to go on your biggest deep diving story ever told. A Manifestation of Exo-Dimensional Cataclysm of an outright corruption of reality’s structural integrity. Do you have what it takes to get back home with your friends?",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Omar-Supersocial/OSU_Praser",
+      "id": "685137282",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "ralucaand03/osutorg-theme",
+      "id": "618133433",
+      "description": "Beautiful and clean Ghost theme that is easy and comfortable to use. To get the latest version please head over the releases page 👉🏼",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "vintagedon/planegraph-aviation-tracker",
+      "id": "1184854720",
+      "description": "A self-hosted aviation data platform that receives, decodes, segments, and serves ADS-B aircraft surveillance data through a web UI with live map visualization and data science capabilities — all on a single edge box.",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "fyrkantis/M2KB",
+      "id": "882771563",
+      "description": "Midi to keyboard mapper for Windows",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Rumi727/RuniEngine",
+      "id": "671183477",
+      "description": "Unity-only universal kernel system that everyone will use",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "georgebisbas/pypto-docker",
+      "id": "1330707519",
+      "description": "MOVED to huawei-csl/pypto-docker (archived)",
+      "stars": 2,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "announcerf/project-loved-web",
+      "id": "585632235",
+      "description": "Website for osu!'s \"Project Loved\"",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "qing762/qingbot",
+      "id": "549561675",
+      "description": "A bot for servers that I love.",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "blTraktor/Shiina-Web",
+      "id": "989772668",
+      "description": "The new version of shiina (frontend) for bancho.py",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Shardion/flake",
+      "id": "608388991",
+      "description": "My configurations for just about everything",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "adulbrich/TrekTrak",
+      "id": "707024319",
+      "description": "Streamline your fitness events with TrekTrak from event creation and management to participant information and analytics our applications will make event facilitation simple and hassle free.",
+      "stars": 3,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "GanYiZhong/Z-DON-old",
+      "id": "1455907851",
+      "description": "AI-developed fork of YataiDON (TJA player / Taiko simulator), GPL-3.0",
+      "stars": 1,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Synaelle/osu-difficulty-icons",
+      "id": "713066405",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "skadic/TStats",
+      "id": "515374693",
+      "description": "A webapp for displaying osu tournament stats like pools and player performances",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "SCRT-Capstone-2025-26/BEAVS5-2025-2026",
+      "id": "1071863906",
+      "description": "BEAVS implementation for OSU SCRT 2024-2025",
+      "stars": 1,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "bonsai/arctic",
+      "id": "1050964340",
+      "description": "OAuth 2.0 clients for popular providers",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "hikuohiku/dots-hyprland",
+      "id": "775736414",
+      "description": "personal custom of https://github.com/end-4/dots-hyprland",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "nicholasgriffintn/arctic",
+      "id": "1121528472",
+      "description": "OAuth 2.0 clients for popular providers",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "ICV-24-25/primera-tarea-J-osu",
+      "id": "872825052",
+      "description": "icv-24-25-daw-lmsgi-primera-tarea-github-starter-course created by GitHub Classroom",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "tdene/OSU_ECEN5313_S2022_template",
+      "id": "483356340",
+      "description": "Fork of ECEN5313 template to be used by Ross and Teo",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "AJ-Protzel/Fall-2025-CS550-Intro-to-Computer-Graphics",
+      "id": "1074428506",
+      "description": "Graduate coursework (OSU CS 550) — introduction to computer graphics in C++ and OpenGL.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osbjs/txtgen-tiny-osbjs",
+      "id": "506689684",
+      "description": "A text-to-image generator wrapper for tiny-osbjs.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    }
+  ],
+  "error": null
+}

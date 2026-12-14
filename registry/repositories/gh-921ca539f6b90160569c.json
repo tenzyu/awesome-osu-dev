@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9fcd82e2830244f54149c62a"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9fcd82e2830244f54149c62a"
+    },
+    "created_at": {
+      "value": "2020-01-02T02:14:20Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9fcd82e2830244f54149c62a"
+    },
+    "pushed_at": {
+      "value": "2020-01-10T01:09:14Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9fcd82e2830244f54149c62a"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9fcd82e2830244f54149c62a"
+    },
+    "language": {
+      "value": "R",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9fcd82e2830244f54149c62a"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9fcd82e2830244f54149c62a"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9fcd82e2830244f54149c62a"
+    },
+    "default_branch_head": {
+      "value": "fc95adea4704ab1934b95710d71132732e38cf32",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-74e8b6ba737c20b60e4dc8bc"
+    },
+    "default_branch_commit_at": {
+      "value": "2020-01-10T01:09:13Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-74e8b6ba737c20b60e4dc8bc"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/IceDynamix/osuSvPlotter",
+      "etag": "\"d011fded2d69ffd061012916baaeee47e1d36dbf02dba32a6c50e0d22b65a335\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/IceDynamix/osuSvPlotter/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/IceDynamix/osuSvPlotter/commits/master",
+      "etag": "\"4dc45af16f75573febd8883860291762d559b881e3381106cd22261c105f59b4\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

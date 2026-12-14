@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-85579c3a28c454ca65c6fc9a"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-85579c3a28c454ca65c6fc9a"
+    },
+    "created_at": {
+      "value": "2026-05-19T15:20:48Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-85579c3a28c454ca65c6fc9a"
+    },
+    "pushed_at": {
+      "value": "2026-12-07T01:22:34Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-85579c3a28c454ca65c6fc9a"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-85579c3a28c454ca65c6fc9a"
+    },
+    "language": {
+      "value": "Java",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-85579c3a28c454ca65c6fc9a"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-85579c3a28c454ca65c6fc9a"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-85579c3a28c454ca65c6fc9a"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v1.8.2",
+        "published_at": "2026-12-07T01:22:34Z"
+      },
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-e7a4536e8074d098cbbb8013"
+    },
+    "default_branch_head": {
+      "value": "68f51ff6e31c1a8b0b356d591025c312a10d247e",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8ce70fd0faef88172424be90"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-12-07T01:21:16Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8ce70fd0faef88172424be90"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/BotSeira/osuParser",
+      "etag": "\"730ccfd339c4b9ea7946d4b5dac50c71bb978b7d12600351b195f6918a0c72f5\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/BotSeira/osuParser/releases/latest",
+      "etag": "\"ffcea7afd01f85bd04308e3319dc79562850477dc592e75bc2cb0e06d8471398\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/BotSeira/osuParser/commits/master",
+      "etag": "\"915e8bb9861afc2c3360b5a554afc17efc53e261ce5e44921110c5d7ba681277\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

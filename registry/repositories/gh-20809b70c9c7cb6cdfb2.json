@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 2,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-f301c8a5b5c06760f176b3b1"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-f301c8a5b5c06760f176b3b1"
+    },
+    "created_at": {
+      "value": "2017-01-11T04:54:44Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-f301c8a5b5c06760f176b3b1"
+    },
+    "pushed_at": {
+      "value": "2017-02-13T22:14:11Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-f301c8a5b5c06760f176b3b1"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-f301c8a5b5c06760f176b3b1"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-f301c8a5b5c06760f176b3b1"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-f301c8a5b5c06760f176b3b1"
+    },
+    "default_branch_head": {
+      "value": "c31be71518e474d8af525aeb3e6a9674a9537509",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-a0097cddbfac16d62cd8a262"
+    },
+    "default_branch_commit_at": {
+      "value": "2017-02-13T22:11:54Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-a0097cddbfac16d62cd8a262"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/derekxwu/osu-web-editor",
+      "etag": "\"0ad59d52897ca1bc7605a37990979dbe6f05596e75370a5578a01284f2ff4d7b\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/derekxwu/osu-web-editor/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/derekxwu/osu-web-editor/commits/master",
+      "etag": "\"8d74aee4fcfaedf6ff3c005ee9f3d60156c25cf5299195cfbb4b83dd37cf8364\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

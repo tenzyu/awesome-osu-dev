@@ -9,7 +9,7 @@ Research snapshot: **2026-12-14**. This is a bounded discovery pass, not a censu
 | Catalog only | 165 |
 | Distinct repository names (including leads) | 280 |
 | Component records | 13 |
-| Records with repository metadata | 253 |
+| Records with repository metadata | 293 |
 | Records with directory-origin evidence | 109 |
 | Records without an attached seed ID (not proof of global novelty) | 274 |
 | Original seed evidence records retained | 92 |
@@ -167,41 +167,41 @@ Full returned lists, baseline identities, retrieval failures and reconciled IDs:
 
 ## Registry operational coverage
 
-Snapshot ID: `4cd368d9323715202a87ea358a90550aedb70396e1b67be10cf30ebc0768259d`
+Snapshot ID: `6910c4910ac8a88b7c9f31d56a910fd22b839a655d9994c9245fbb406cdf84cf`
 
-Resolved repository identities: 278/280. Confirmed zero-star repositories: 66. Scoped assertions: 146 across 100 resources.
+Resolved repository identities: 278/280. Confirmed zero-star repositories: 85. Scoped assertions: 146 across 100 resources.
 
 | Repository metadata field | Known | Denominator |
 | --- | ---: | ---: |
-| stars | 238 | 280 |
-| forks | 238 | 280 |
-| created_at | 237 | 280 |
-| pushed_at | 238 | 280 |
-| archived | 238 | 280 |
-| language | 228 | 280 |
-| default_branch | 238 | 280 |
-| detected_license | 158 | 280 |
-| latest_release | 119 | 280 |
-| default_branch_head | 238 | 280 |
-| default_branch_commit_at | 238 | 280 |
+| stars | 278 | 280 |
+| forks | 278 | 280 |
+| created_at | 277 | 280 |
+| pushed_at | 278 | 280 |
+| archived | 278 | 280 |
+| language | 266 | 280 |
+| default_branch | 278 | 280 |
+| detected_license | 186 | 280 |
+| latest_release | 134 | 280 |
+| default_branch_head | 278 | 280 |
+| default_branch_commit_at | 278 | 280 |
 
-Freshness evaluated at the stored snapshot cutoff `2026-12-13T17:00:30Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
+Freshness evaluated at the stored snapshot cutoff `2026-12-14T04:39:15Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
 
 | Field | Fresh | Stale | Unknown |
 | --- | ---: | ---: | ---: |
-| stars | 238 | 0 | 42 |
-| forks | 238 | 0 | 42 |
-| created_at | 237 | 0 | 43 |
-| pushed_at | 238 | 0 | 42 |
-| archived | 238 | 0 | 42 |
-| language | 228 | 0 | 52 |
-| default_branch | 238 | 0 | 42 |
-| detected_license | 158 | 0 | 122 |
-| latest_release | 119 | 0 | 161 |
-| default_branch_head | 238 | 0 | 42 |
-| default_branch_commit_at | 238 | 0 | 42 |
+| stars | 278 | 0 | 2 |
+| forks | 278 | 0 | 2 |
+| created_at | 277 | 0 | 3 |
+| pushed_at | 278 | 0 | 2 |
+| archived | 278 | 0 | 2 |
+| language | 266 | 0 | 14 |
+| default_branch | 278 | 0 | 2 |
+| detected_license | 186 | 0 | 94 |
+| latest_release | 134 | 0 | 146 |
+| default_branch_head | 278 | 0 | 2 |
+| default_branch_commit_at | 278 | 0 | 2 |
 
-Candidate decision states: `{"accepted": 161, "rejected": 7, "unresolved": 2889}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
+Candidate decision states: `{"accepted": 175, "rejected": 7, "unresolved": 3711}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
 
-Pending candidate evidence preparation: {"prepared": 51, "unattempted": 2823, "unresolved": 15}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
+Pending candidate evidence preparation: {"prepared": 100, "unattempted": 3595, "unresolved": 16}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
 Prepared candidates with recorded semantic review blockers: 51.

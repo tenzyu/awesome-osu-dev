@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2cb86dd513125a3e919ba9c9"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2cb86dd513125a3e919ba9c9"
+    },
+    "created_at": {
+      "value": "2023-05-09T09:31:28Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2cb86dd513125a3e919ba9c9"
+    },
+    "pushed_at": {
+      "value": "2023-05-23T10:42:54Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2cb86dd513125a3e919ba9c9"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2cb86dd513125a3e919ba9c9"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2cb86dd513125a3e919ba9c9"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2cb86dd513125a3e919ba9c9"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2cb86dd513125a3e919ba9c9"
+    },
+    "default_branch_head": {
+      "value": "51b9d01651fae76f591bf4fd94a2e75448b99714",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-12482923fd5c3bfaf11864c1"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-05-23T10:42:38Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-12482923fd5c3bfaf11864c1"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/nzxl101/osu-kiai-render",
+      "etag": "\"f7ab43640ca1d300aaac03758d667bd0c4c0cb489c07defb886efb7bc40b2810\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/nzxl101/osu-kiai-render/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/nzxl101/osu-kiai-render/commits/main",
+      "etag": "\"cf091aa960dc3f7a30d13c958a2a8f7900d49d5bcfbd94ac66f35ccb69c0fcaa\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

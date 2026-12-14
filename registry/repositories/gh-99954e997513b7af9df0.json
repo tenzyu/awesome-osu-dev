@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 11,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d22df571b258ca5fa84a4cd0"
+    },
+    "forks": {
+      "value": 5,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d22df571b258ca5fa84a4cd0"
+    },
+    "created_at": {
+      "value": "2016-12-20T20:55:52Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d22df571b258ca5fa84a4cd0"
+    },
+    "pushed_at": {
+      "value": "2018-09-28T16:07:29Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d22df571b258ca5fa84a4cd0"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d22df571b258ca5fa84a4cd0"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d22df571b258ca5fa84a4cd0"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-d22df571b258ca5fa84a4cd0"
+    },
+    "default_branch_head": {
+      "value": "7f55f532d7666cd8b3af75dca90345961973b665",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-6b28e949a8031b4f85d0eb45"
+    },
+    "default_branch_commit_at": {
+      "value": "2018-09-28T16:07:28Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-6b28e949a8031b4f85d0eb45"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/BilliumMoto/OMiSM",
+      "etag": "\"fe56ebc94ebba20c77613824a425b8d33c4d8e6e27f5ba552ab7dd15564f7384\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/BilliumMoto/OMiSM/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/BilliumMoto/OMiSM/commits/master",
+      "etag": "\"d91704f46a4f8929912dc311dbd25acb6d4b0c4815992d9e4837e27685f21ded\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-6b17f8e37ab9be03615fb246"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-6b17f8e37ab9be03615fb246"
+    },
+    "created_at": {
+      "value": "2025-02-17T02:35:57Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-6b17f8e37ab9be03615fb246"
+    },
+    "pushed_at": {
+      "value": "2025-05-25T18:56:32Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-6b17f8e37ab9be03615fb246"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-6b17f8e37ab9be03615fb246"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-6b17f8e37ab9be03615fb246"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-6b17f8e37ab9be03615fb246"
+    },
+    "default_branch_head": {
+      "value": "55fd1ae88f171b3920622b9b5e0194a79de0ab38",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-93a014b4e97b6e0af42517f8"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-05-25T18:25:59Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-93a014b4e97b6e0af42517f8"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Jeropeesee-Bashan/tacoeditor",
+      "etag": "\"ae275e6ccf0b3c8d6dfea5d01fe65b25c8e53f06952120a1fa5ff1f27e424317\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Jeropeesee-Bashan/tacoeditor/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Jeropeesee-Bashan/tacoeditor/commits/main",
+      "etag": "\"7cce21dcd1bbd2adf66d393d0ce473bb6f681ca0fc2be8e94a13caef5855e5f4\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

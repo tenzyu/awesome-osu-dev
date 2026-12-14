@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8bc1e4c43019d7372ff99a3f"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8bc1e4c43019d7372ff99a3f"
+    },
+    "created_at": {
+      "value": "2026-01-03T23:06:11Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8bc1e4c43019d7372ff99a3f"
+    },
+    "pushed_at": {
+      "value": "2026-01-04T00:08:02Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8bc1e4c43019d7372ff99a3f"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8bc1e4c43019d7372ff99a3f"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8bc1e4c43019d7372ff99a3f"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8bc1e4c43019d7372ff99a3f"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-8bc1e4c43019d7372ff99a3f"
+    },
+    "default_branch_head": {
+      "value": "8b55ad79d4cdfad6957a524c81ac6866aaa6e1ff",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-4da82f767227b0ec68991f0b"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-01-04T00:07:56Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-4da82f767227b0ec68991f0b"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/OliBomby/osu-to-UltraStar",
+      "etag": "\"1d9cc14803b042c2ba3cbe734a26e6fa70955c1ee8ce326dd6fe7c570a4ce261\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/OliBomby/osu-to-UltraStar/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/OliBomby/osu-to-UltraStar/commits/master",
+      "etag": "\"5aac4ba544faa29d20c7847f0969c2824c6775d0044fad6f1cf54f10880182df\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

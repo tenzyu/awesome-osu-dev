@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 18,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0a7d06939af515be96a97855"
+    },
+    "forks": {
+      "value": 7,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0a7d06939af515be96a97855"
+    },
+    "created_at": {
+      "value": "2016-08-27T13:32:27Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0a7d06939af515be96a97855"
+    },
+    "pushed_at": {
+      "value": "2017-11-11T16:20:37Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0a7d06939af515be96a97855"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0a7d06939af515be96a97855"
+    },
+    "language": {
+      "value": "Java",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0a7d06939af515be96a97855"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0a7d06939af515be96a97855"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-0a7d06939af515be96a97855"
+    },
+    "default_branch_head": {
+      "value": "8198c2369207956410b0db8a2a60b7b95c745630",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-f252fe9563fb2f285d9dc0bf"
+    },
+    "default_branch_commit_at": {
+      "value": "2016-10-18T21:47:54Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-f252fe9563fb2f285d9dc0bf"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/ekgame/beatmap-analyzer",
+      "etag": "\"c592819164df29aac3b0d83696416497400d64356b4f3be47ee59866d2786b37\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/ekgame/beatmap-analyzer/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/ekgame/beatmap-analyzer/commits/master",
+      "etag": "\"aeeb43123ff1f1616d4a479a9acd206470c4a68921b0945320ffbc8138a8c49c\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

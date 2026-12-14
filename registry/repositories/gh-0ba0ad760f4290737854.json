@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-83ad3713a975272dcaaac83a"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-83ad3713a975272dcaaac83a"
+    },
+    "created_at": {
+      "value": "2026-07-01T04:24:24Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-83ad3713a975272dcaaac83a"
+    },
+    "pushed_at": {
+      "value": "2026-07-30T06:09:43Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-83ad3713a975272dcaaac83a"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-83ad3713a975272dcaaac83a"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-83ad3713a975272dcaaac83a"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-83ad3713a975272dcaaac83a"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-83ad3713a975272dcaaac83a"
+    },
+    "default_branch_head": {
+      "value": "0a3a75ed373ab4dd9b47a57dda25c43e46f17e33",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9f02be1725a059442bd8ed12"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-07-30T06:02:27Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-9f02be1725a059442bd8ed12"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/anfogy/osu-parser",
+      "etag": "\"98e712bbbf0d2ad177bf4fa2dbda415522ce3ec4cd30465f0bb059ff3cda11ec\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/anfogy/osu-parser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/anfogy/osu-parser/commits/master",
+      "etag": "\"d3f1450942256b20517c2c04fe62628695200d6d5a2f48781451fec65202340a\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

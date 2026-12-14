@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-54e285c6c1719f564efbebba"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-54e285c6c1719f564efbebba"
+    },
+    "created_at": {
+      "value": "2022-07-03T17:52:21Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-54e285c6c1719f564efbebba"
+    },
+    "pushed_at": {
+      "value": "2022-07-04T20:51:17Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-54e285c6c1719f564efbebba"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-54e285c6c1719f564efbebba"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-54e285c6c1719f564efbebba"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-54e285c6c1719f564efbebba"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-54e285c6c1719f564efbebba"
+    },
+    "default_branch_head": {
+      "value": "5614b5759b7859ba29648b6c3144c612019b422b",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-e82d0942630bdaa062632a15"
+    },
+    "default_branch_commit_at": {
+      "value": "2022-07-04T20:51:12Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-e82d0942630bdaa062632a15"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/osuAkatsuki/difficulty-calculator",
+      "etag": "\"7df03ae290ebcb6a572ad80822500faa8c1947fb91c884940e40e3b3f2d5fd76\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/osuAkatsuki/difficulty-calculator/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/osuAkatsuki/difficulty-calculator/commits/main",
+      "etag": "\"d942c97e5976d4780b32261980b8ac61f20624c56ba2aca493132f9a5d1e010f\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

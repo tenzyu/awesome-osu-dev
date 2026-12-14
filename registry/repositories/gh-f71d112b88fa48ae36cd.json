@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3a0722eb9408ae3a442d74a2"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3a0722eb9408ae3a442d74a2"
+    },
+    "created_at": {
+      "value": "2026-10-05T10:53:16Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3a0722eb9408ae3a442d74a2"
+    },
+    "pushed_at": {
+      "value": "2026-10-31T13:37:05Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3a0722eb9408ae3a442d74a2"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3a0722eb9408ae3a442d74a2"
+    },
+    "language": {
+      "value": "JavaScript",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3a0722eb9408ae3a442d74a2"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3a0722eb9408ae3a442d74a2"
+    },
+    "detected_license": {
+      "value": "GPL-3.0",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3a0722eb9408ae3a442d74a2"
+    },
+    "default_branch_head": {
+      "value": "cf3f211d263520b9641a36d2c6d069f2e84b6036",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-530ac3bac7034eeaf9784146"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-10-31T13:37:05Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-530ac3bac7034eeaf9784146"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Lacrymiraosu/kiki-beatmapviewer",
+      "etag": "\"a0ed8813a2e231783c0e13018a41142abf3525d0ca518d882c5a9f2794bb8599\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Lacrymiraosu/kiki-beatmapviewer/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Lacrymiraosu/kiki-beatmapviewer/commits/main",
+      "etag": "\"212ea0695038f659f48e023be270a68eec1540c664693083b9d769e894c56a47\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dbaebe969eb9873e41cbe2f0"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dbaebe969eb9873e41cbe2f0"
+    },
+    "created_at": {
+      "value": "2024-08-25T05:26:25Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dbaebe969eb9873e41cbe2f0"
+    },
+    "pushed_at": {
+      "value": "2025-04-11T20:29:17Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dbaebe969eb9873e41cbe2f0"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dbaebe969eb9873e41cbe2f0"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dbaebe969eb9873e41cbe2f0"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dbaebe969eb9873e41cbe2f0"
+    },
+    "detected_license": {
+      "value": "Unlicense",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-dbaebe969eb9873e41cbe2f0"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "release",
+        "published_at": "2024-08-25T05:32:53Z"
+      },
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-c961e249f59e260554cce851"
+    },
+    "default_branch_head": {
+      "value": "5b962e92727440e3f51d91e46d3b7d127b7d0d47",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-ccea26b0d640367036ef1414"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-04-11T20:29:16Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-ccea26b0d640367036ef1414"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/OMetaVR/OSU-replay-playback",
+      "etag": "\"5cdb89dad765e35f64d3a6dc0f90dd3b256f288de76f596846a1a8b8033166c8\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/OMetaVR/OSU-replay-playback/releases/latest",
+      "etag": "\"f16e10a50fc041c5f2570a32a84bee9a5a72dac848f421bf0e24371010bd610f\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/OMetaVR/OSU-replay-playback/commits/main",
+      "etag": "\"de7016fc8be88b25427e7d43f071b5a4b404acd9a8451380e7825a4f508f4368\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

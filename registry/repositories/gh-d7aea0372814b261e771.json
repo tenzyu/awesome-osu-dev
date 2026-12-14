@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3289d842fcb6474922738fe3"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3289d842fcb6474922738fe3"
+    },
+    "created_at": {
+      "value": "2025-03-04T16:17:31Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3289d842fcb6474922738fe3"
+    },
+    "pushed_at": {
+      "value": "2025-03-15T06:50:31Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3289d842fcb6474922738fe3"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3289d842fcb6474922738fe3"
+    },
+    "language": {
+      "value": "Odin",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3289d842fcb6474922738fe3"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3289d842fcb6474922738fe3"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-3289d842fcb6474922738fe3"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "r2",
+        "published_at": "2025-03-15T06:50:31Z"
+      },
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-5ef701ff5df6393dced9ab6f"
+    },
+    "default_branch_head": {
+      "value": "f8dd0c0709bc49bde3fe26ccb1cbe3f9861f1119",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-26683ebf687c2b59cf8eafbc"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-03-15T06:42:50Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-26683ebf687c2b59cf8eafbc"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Apis035/OsuTaikoAlign",
+      "etag": "\"0f53ab1b31e54e12b867b082915a44d3b1e7c58c8ced04c00a5d2ee7c11f6cf4\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Apis035/OsuTaikoAlign/releases/latest",
+      "etag": "\"2bb83fb12754b147eb7c425b3ade7f29f990b17bf80acb187602f74d43f6692a\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/Apis035/OsuTaikoAlign/commits/main",
+      "etag": "\"8f0d8d2a76f8d62cffd4d6b8b73ea7ca1ca68264a06a7569d56e12b6a8915beb\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

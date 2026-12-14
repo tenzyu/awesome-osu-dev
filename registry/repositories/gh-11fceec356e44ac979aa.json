@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2f55212544f9b7e4e627c033"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2f55212544f9b7e4e627c033"
+    },
+    "created_at": {
+      "value": "2023-10-26T03:58:04Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2f55212544f9b7e4e627c033"
+    },
+    "pushed_at": {
+      "value": "2023-10-26T03:59:34Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2f55212544f9b7e4e627c033"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2f55212544f9b7e4e627c033"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2f55212544f9b7e4e627c033"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2f55212544f9b7e4e627c033"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-2f55212544f9b7e4e627c033"
+    },
+    "default_branch_head": {
+      "value": "7c1657f2c3d8eee714481e77eff709d51a766647",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-b406eb72e4262ae081acc43b"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-10-26T03:59:34Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-b406eb72e4262ae081acc43b"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/MuTong233/osu-replay-parser-cli",
+      "etag": "\"10f34a40b1eec1320214bb8d8b76073412814fe6d5ff9316681115f447ef913f\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/MuTong233/osu-replay-parser-cli/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/MuTong233/osu-replay-parser-cli/commits/main",
+      "etag": "\"9264ad2811869aeca40ec28f3e78dec1b89c67772bab0321c69fee38b2a06921\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

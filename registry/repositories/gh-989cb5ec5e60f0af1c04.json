@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 1,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-ce0a915ed5a807456e3712d5"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-ce0a915ed5a807456e3712d5"
+    },
+    "created_at": {
+      "value": "2026-09-18T02:24:47Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-ce0a915ed5a807456e3712d5"
+    },
+    "pushed_at": {
+      "value": "2026-09-22T13:11:21Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-ce0a915ed5a807456e3712d5"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-ce0a915ed5a807456e3712d5"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-ce0a915ed5a807456e3712d5"
+    },
+    "default_branch": {
+      "value": "develop",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-ce0a915ed5a807456e3712d5"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-ce0a915ed5a807456e3712d5"
+    },
+    "default_branch_head": {
+      "value": "37a06c8d21fab2ed722689f53c12f2a716c85237",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-c81db4c811563e648dcafd89"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-09-21T20:46:35Z",
+      "observed_at": "2026-12-14T04:39:15Z",
+      "receipt": "ev-c81db4c811563e648dcafd89"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/KAJARLABORATORIES/of-msdf-unused",
+      "etag": "\"29aada18565e6df0856b608515d6a34d406e03544608646fb80096ed46042d98\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/KAJARLABORATORIES/of-msdf-unused/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T04:39:15Z",
+      "source": "https://api.github.com/repos/KAJARLABORATORIES/of-msdf-unused/commits/develop",
+      "etag": "\"beaa4f1ada4514aebc0d502625f7461638df832f03c167625cb9f0f731cc9d2e\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }
