@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2015-02-09..2016-04-16",
+  "page": 9,
+  "observed_at": "2026-12-14T19:42:12Z",
+  "status": 200,
+  "total_count": 942,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "antenuccit/News_Scraper",
+      "id": "42953736",
+      "description": "Scrapes recent news from OSU News page and outputs to local html document",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "LossFirst/KaiBancho",
+      "id": "53241925",
+      "description": "KaiBancho!web is a PHP server side framework for the popular game osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Planktos/OSTRICH_rvws",
+      "id": "45570012",
+      "description": "R scripts to process underway data collected by the RV Walton Smith during the 2014 and 2015 OSTRICH cruises (OSU HMSC)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ahiknsr/igor-rest-api",
+      "id": "32814148",
+      "description": "A REST API providing endpoints and functions for IPMI control of OSU-OSL machines.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "travislee89/igor-rest-api",
+      "id": "49701640",
+      "description": "A REST API providing endpoints and functions for IPMI control of OSU-OSL machines.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-sig/networker_failure_notifications",
+      "id": "34542514",
+      "description": "A script that sends out failure notifications to customers",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-common-yum",
+      "id": "51036005",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-ELM/PHP-Assignment-2",
+      "id": "30727469",
+      "description": "PHP-Assignment-2",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JoshJ-OSU/PHP-Assignment-1",
+      "id": "34957467",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-common-proxy",
+      "id": "53527364",
+      "description": "Configures proxy on CentOS and Debian machines",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/videogame-sample-api",
+      "id": "46523600",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-ceti/ceti-sb-rails",
+      "id": "54056789",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-LRAM/GSP-Connection-Toolboxes",
+      "id": "46577788",
+      "description": "Add-ons for the GSP to create connections for specific systems.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/web-api-documentation",
+      "id": "46814074",
+      "description": "Documentation for Web APIs",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-conf-ntp",
+      "id": "51036250",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-disable-selinux",
+      "id": "52986791",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-liangt/cs290-assignment3-part2",
+      "id": "35079310",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-epel-repository",
+      "id": "52987319",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-conf-dns",
+      "id": "52986281",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-common-apt",
+      "id": "52986073",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/jenkins-continuous-delivery",
+      "id": "38012026",
+      "description": "Jenkins configuration for continuous delivery",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-HPCC/New-User-Tutorial",
+      "id": "37935906",
+      "description": "Introduction to Cowboy",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-common-yum",
+      "id": "52986218",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/eesc_caption_filter",
+      "id": "37734641",
+      "description": "7.x-1.2+10-dev version that works with insert module",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-common-apt",
+      "id": "51035618",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-ELM/CS-290-Final",
+      "id": "31938954",
+      "description": "Eric Miller",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "guillaug-osu/Final-Project-S15",
+      "id": "36335267",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ST599-S15-T6/BigData3",
+      "id": "36207470",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-conf-dns",
+      "id": "51036105",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-postfix-client",
+      "id": "52987671",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/PHP_Assignment2",
+      "id": "31170496",
+      "description": "Assignmnet5-PHP2",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-ceti/ceti-sb-android",
+      "id": "54057751",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/Prashant-Kumar",
+      "id": "43324484",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-disable-selinux",
+      "id": "51036417",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-conf-ntp",
+      "id": "52986454",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290assignment4-pt2",
+      "id": "31169159",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part1-",
+      "id": "31159285",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/oap_content_settings",
+      "id": "30879200",
+      "description": "Context settings for OAP site",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "guillaug-osu/cs290-assignment3-part2",
+      "id": "34260086",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-TEAM/SharePlan",
+      "id": "38442781",
+      "description": "first",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-sig/ansible-postfix-client",
+      "id": "51032033",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-epel-repository",
+      "id": "51036450",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CMS/tkLayout",
+      "id": "41165175",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-YZY/GPmat",
+      "id": "31997839",
+      "description": "Matlab implementations of Gaussian processes and other machine learning tools.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "antenuccit/Static_Website_Design",
+      "id": "42953687",
+      "description": "Redesign of an OSU faculty member’s personal webpage as an exercise in HTML/CSS",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "markdinsmore/reports_registration",
+      "id": "54678097",
+      "description": "Extends Write 365 to include Oregon State University classes and OSU students enrolled in those classes.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tuananhvga/SIFTrain",
+      "id": "43660643",
+      "description": "An android rhythm game based on Love Live School Idol Festival in combination with elements from osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "maxwellyu1024/SIFTrain",
+      "id": "46798334",
+      "description": "An android rhythm game based on Love Live School Idol Festival in combination with elements from osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Akaricchi/SIFTrain",
+      "id": "38610324",
+      "description": "An android rhythm game based on Love Live School Idol Festival in combination with elements from osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "weijiang8410/SIFTrain",
+      "id": "51895890",
+      "description": "An android rhythm game based on Love Live School Idol Festival in combination with elements from osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "caretcaret/SIFTrain",
+      "id": "38352949",
+      "description": "An android rhythm game based on Love Live School Idol Festival in combination with elements from osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "clemmyn23/SIFTrain",
+      "id": "56298653",
+      "description": "An android rhythm game based on Love Live School Idol Festival in combination with elements from osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Deevad/SIFTrain",
+      "id": "41841778",
+      "description": "An android rhythm game based on Love Live School Idol Festival in combination with elements from osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment4-part1",
+      "id": "31158090",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part2-2",
+      "id": "31169789",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part1-5",
+      "id": "31159366",
+      "description": "CS290 Assignment 4, Part 1",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part2-3",
+      "id": "31169930",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part1-4",
+      "id": "31159157",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment4-part2",
+      "id": "31160075",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Poncho-osu/python-guide",
+      "id": "52988408",
+      "description": "Python best practices guidebook, written for Humans. ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "GDG-OSU-Stillwater/boomerang",
+      "id": "53230753",
+      "description": "GDG boilerplate, feeds from GDG-X Hub and Google+ using AngularJS and Angular-Material.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4pt2",
+      "id": "31170007",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment5",
+      "id": "31169550",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/CS290W14",
+      "id": "31169631",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JoshJ-OSU/CS325-Project2",
+      "id": "45004900",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kriegersaurusrex/osc-weekly-rundown",
+      "id": "52457336",
+      "description": "Quick presentation deck that can be used for the weekly run down for the Open Source Club at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bsilvereagle/osc-weekly-rundown",
+      "id": "54677127",
+      "description": "Quick presentation deck that can be used for the weekly run down for the Open Source Club at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment4-part2-5",
+      "id": "31170888",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/CS290-Assignment4-Part1-1",
+      "id": "31158241",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-grader-web-application/grader-web-app",
+      "id": "51564775",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JRR-OSU/1.8_Blocks_And_Items",
+      "id": "36264780",
+      "description": "Collaboration with TerabyteTim",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ansible-playbook-splunk",
+      "id": "51791755",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part2",
+      "id": "31168885",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part1",
+      "id": "31158553",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mspw-osu/Cascade-Plots-Basic",
+      "id": "53714755",
+      "description": "Cascade plots for WW2100",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment5",
+      "id": "31168961",
+      "description": "PHP-MySQL Assignment",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Planktos/PlanktonSet-1.0",
+      "id": "35066244",
+      "description": "Data sets and 'R' scripts used to create competition data for the 2015 National Data Science Bowl, sponsored by Kaggle and Booz Allen Hamilton with data provided by OSU's Hatfield Marine Science Center.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Web-App-Dev-Course-Team-2/FinalProject",
+      "id": "52693015",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chuxau/shibboleth_metagen",
+      "id": "33725031",
+      "description": "Some code to help generate a shibboleth metadata file from multiple Aegir instances using hosting_flags (http://source.engineering.osu.edu/project/hosting_flags)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part1-6",
+      "id": "31159748",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/PHP-MYSQL-Assignment",
+      "id": "31169053",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part1-2",
+      "id": "31158836",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part2-4",
+      "id": "31170759",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/PHP_MySQL_Assignment",
+      "id": "31169284",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part1-1",
+      "id": "31158765",
+      "description": "Assignment4",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part1-3",
+      "id": "31159010",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-mist/Liferay-Luminis-Bootstrap-Layouts",
+      "id": "33273021",
+      "description": "Liferay/Luminis Bootstrap 3.0 Layouts",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/assignment4-part2-1",
+      "id": "31169372",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kwood824/Advising-Filter",
+      "id": "39403356",
+      "description": "Group project to create an e-mail filter that catches e-mails tied to the OSU advising system and stores the scheduled dates and times of meetings to allow advisors and students to easily keep track off and modify advising appointments.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-PHP-MySQL-Assignment",
+      "id": "31169442",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/CS290-assignment4-part1-2",
+      "id": "31159698",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment4-part2-2",
+      "id": "31170066",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/CS290-assignment4-part2-4",
+      "id": "31170682",
+      "description": "CS290 Assignment 4 Part 2",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment4-part2-3",
+      "id": "31170144",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment4-part2-1",
+      "id": "31169493",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "prophet60091/cs290-Final",
+      "id": "37038590",
+      "description": "This was a final project for web development class at OSU. It is a simplistic clone of a site much like dubtrack, or plug.dj with chat functionality via the ratchet php library and integration with google's youtube api for sharing a video experience",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Trible-ccb/hosts",
+      "id": "47522185",
+      "description": " 持续更新Google、Gmail、谷歌学术、Google Play、Facebook、Twitter、Youtube、Android、亚马逊、雅虎、维基百科、Mozilla、Github、、Archive、Battle.NET、Box.com、BundleStars、DeviantART、DuckDuckGo、HumbleBundle、imgur、Indiegala、inoreader、Instagram、Ixquick、Logmein、MEGA、OneDrive、osu、RockStar、SoundCloud、Speedtest、Startpage、Steam、WordPress、XDA、Appannie、Travis CI fastly CDN等hosts。",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "lavalman/hosts",
+      "id": "48674763",
+      "description": " 持续更新Google、Gmail、谷歌学术、Google Play、Facebook、Twitter、Youtube、Android、亚马逊、雅虎、维基百科、Mozilla、Github、、Archive、Battle.NET、Box.com、BundleStars、DeviantART、DuckDuckGo、HumbleBundle、imgur、Indiegala、inoreader、Instagram、Ixquick、Logmein、MEGA、OneDrive、osu、RockStar、SoundCloud、Speedtest、Startpage、Steam、WordPress、XDA、Appannie、Travis CI fastly CDN等hosts。",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "litanid/hosts-1",
+      "id": "48570206",
+      "description": " 持续更新Google、Gmail、谷歌学术、Google Play、Facebook、Twitter、Youtube、Android、亚马逊、雅虎、维基百科、Mozilla、Github、、Archive、Battle.NET、Box.com、BundleStars、DeviantART、DuckDuckGo、HumbleBundle、imgur、Indiegala、inoreader、Instagram、Ixquick、Logmein、MEGA、OneDrive、osu、RockStar、SoundCloud、Speedtest、Startpage、Steam、WordPress、XDA、Appannie、Travis CI fastly CDN等hosts。",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "luolvming/hosts-1",
+      "id": "48727118",
+      "description": " 持续更新Google、Gmail、谷歌学术、Google Play、Facebook、Twitter、Youtube、Android、亚马逊、雅虎、维基百科、Mozilla、Github、、Archive、Battle.NET、Box.com、BundleStars、DeviantART、DuckDuckGo、HumbleBundle、imgur、Indiegala、inoreader、Instagram、Ixquick、Logmein、MEGA、OneDrive、osu、RockStar、SoundCloud、Speedtest、Startpage、Steam、WordPress、XDA、Appannie、Travis CI fastly CDN等hosts。",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}

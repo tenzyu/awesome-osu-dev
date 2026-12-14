@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2017-06-23..2018-08-29",
+  "page": 1,
+  "observed_at": "2026-12-14T19:42:12Z",
+  "status": 200,
+  "total_count": 2040,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "oulib-swc/osu-github-collaboration-2017-12-18",
+      "id": "114684413",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jacobzipper/osuhack",
+      "id": "104603410",
+      "description": "Osu! hack that auto SS's your beatmaps",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zainkai/CS381",
+      "id": "95493718",
+      "description": "Haskell programming CS381 SUMMER 2017 OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "BenJilks/WebOsu",
+      "id": "127260736",
+      "description": "HTML5 Osu web client",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "4773n0x/osu-Tool",
+      "id": "96684059",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hoppingsg/osu",
+      "id": "98255460",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tctruong94/OSU",
+      "id": "145401662",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "CongOSU/OSU",
+      "id": "121702798",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kagamikuro/osu",
+      "id": "120805510",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "remicartier/osu",
+      "id": "107145732",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SharkyV21/osu",
+      "id": "137360554",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "KraftingStudio/osu",
+      "id": "133009309",
+      "description": "A simple osu! remake.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cyntzie/osu",
+      "id": "102235521",
+      "description": "osua",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "grantmcdermott/osu",
+      "id": "107650143",
+      "description": "Presentation at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Layounou/osu",
+      "id": "131852794",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "GameKawaii/osu",
+      "id": "132484833",
+      "description": "...",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MrTom6677/OSU",
+      "id": "138280317",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zhengy2/osu",
+      "id": "107494678",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SuzuneIzuchi/OSU",
+      "id": "140022351",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mister-f/OSU",
+      "id": "128615982",
+      "description": "Programming Assignments for OSU CS",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kolekelley2/osu",
+      "id": "115852207",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "folkmancer/OSU",
+      "id": "135296504",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "P4nth3rr/osu",
+      "id": "119964068",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "artliou/osu",
+      "id": "114303834",
+      "description": "Oregon State University Projects from Classes | C++",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "thuynh1/OSU",
+      "id": "116508259",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "yelmatisowjanya/OSU",
+      "id": "104201761",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Berhoa/osu",
+      "id": "129385820",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "datingpanda/Osu",
+      "id": "144344473",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jilhu/Osu",
+      "id": "99718728",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gsweetwood/OSU",
+      "id": "120720117",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "seyoum14/OSU",
+      "id": "122937086",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ChrisRoach1/OSU",
+      "id": "98201284",
+      "description": "Comprehensive Cancer Center ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Marmowka/osu",
+      "id": "118498973",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "qianyu964076/Osu",
+      "id": "111380864",
+      "description": "Osu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "diazalb/OSU",
+      "id": "117595681",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SansPlaysYT/osu",
+      "id": "135087891",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ne1aditya/OSU",
+      "id": "144780893",
+      "description": "Lidar Sensor",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "agamer569/OSU",
+      "id": "113381532",
+      "description": "w",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DisplacedHiggs/OSUDisplacedHiggs",
+      "id": "95587828",
+      "description": "Repository for CMSSW code specific to the Displaced Higgs analysis",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bobataylor/OSUDiningPlanner",
+      "id": "107794552",
+      "description": "A web-app that helps decide what meals to eat at the dining halls on OSU's campus. Uses nutrition info scrapped from their dining services API. Created at Hack OH/IO 2017",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "b11p/Bleatingsheep.Osu.ApiV2",
+      "id": "138909208",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ctsstc/OSU-CS-290",
+      "id": "105619987",
+      "description": "OSU CS 290 Online",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "prank855/pl0x",
+      "id": "127452339",
+      "description": "pl0x - An osu!mania arrow skin (4k/5k) with osu!Standard assets.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ku3nsting/OSU_Capstone",
+      "id": "104655246",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tgi74/osu",
+      "id": "96454282",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Epikem/osu",
+      "id": "109495583",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gtensha/osu",
+      "id": "112764915",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "arexbb/osu",
+      "id": "114356490",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pujitm/osu",
+      "id": "146136239",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Amryu/osu",
+      "id": "135047730",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "DeathDude181/osu",
+      "id": "125647998",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tom-arrow/osu",
+      "id": "102474338",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Xenocidel/osu",
+      "id": "101254346",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gocs/osu",
+      "id": "111886704",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "DINKIN/osu",
+      "id": "114794744",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "SolarAquarion/osu",
+      "id": "107680724",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Aergwyn/osu",
+      "id": "111436283",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sectri/osu",
+      "id": "112623657",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Krogxone/osu",
+      "id": "115673008",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "felixchong98/osu",
+      "id": "145989027",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "morguldir/osu",
+      "id": "140738828",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "akrolsmir/osu",
+      "id": "97079334",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ikzune/osu",
+      "id": "103138360",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "HoutarouOreki/osu",
+      "id": "134494058",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ljmf00/osu",
+      "id": "111419759",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "korvmos4/osu",
+      "id": "103744410",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ElonGame/Osu",
+      "id": "103746587",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JohannesHakansson/osu",
+      "id": "103741320",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "de-odex/osu",
+      "id": "126588614",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "frexcuadillera/osu",
+      "id": "142341203",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "TheZahninator/osu",
+      "id": "141190022",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "FortEXE/osu",
+      "id": "132897204",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "iamerroralpha/osu",
+      "id": "118679509",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Uoipka/osu",
+      "id": "118830176",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-Indonesia-Contributors/osu",
+      "id": "134543208",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "xWTyrone/osu",
+      "id": "134082333",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tomplaystheworld/osu",
+      "id": "99489567",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nissanwarrior69/osu",
+      "id": "122889518",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "UselessToucan/osu",
+      "id": "109478883",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MattiaPette/osu",
+      "id": "110973223",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tempaccount140/osu",
+      "id": "112663945",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "StefanYohansson/osu",
+      "id": "116704079",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "johnneijzen/osu",
+      "id": "127785210",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "xoascf/osu",
+      "id": "100752175",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "IamEld3st/osu",
+      "id": "103620066",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "yeyuguo/osu",
+      "id": "126705623",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Awlexus/osu",
+      "id": "113574782",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "km6wsy/osu",
+      "id": "121262675",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ProfessorLaw/osu",
+      "id": "121729728",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "F1ame12/osu",
+      "id": "136741309",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "alejosempu/osu",
+      "id": "137004923",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Lemon113/osu",
+      "id": "144818810",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "realTobby/osu",
+      "id": "146649800",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "iyueshang/osu",
+      "id": "110812459",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "wiitabix/osu",
+      "id": "115449562",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MetalTek/osu",
+      "id": "134185497",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "EnjoyTheNoise/osu",
+      "id": "136917604",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Wilsonlulu/osu",
+      "id": "140257890",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Magnus-Cosmos/osu",
+      "id": "133914298",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "br-Zhang/osu",
+      "id": "125776241",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}
