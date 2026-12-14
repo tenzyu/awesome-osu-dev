@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-78604021",
+  "name": "osu-web-editor (derekxwu)",
+  "url": "https://github.com/derekxwu/osu-web-editor",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Early React web beatmap editor using osu-parser-web and slider implementation inspired by opsu!.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README explicitly states incomplete functionality; no current client or editing fidelity claim. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [],
+  "repository_id": "gh-20809b70c9c7cb6cdfb2",
+  "evidence_ids": [
+    "ev-44c7fd33ecb3bc2dd40e7412"
+  ],
+  "relevance": "accepted"
+}

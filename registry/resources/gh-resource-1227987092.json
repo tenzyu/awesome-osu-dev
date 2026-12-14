@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-1227987092",
+  "name": "osu-mania-map-analyser-ruleset (2710165659)",
+  "url": "https://github.com/2710165659/osu-mania-map-analyser-ruleset",
+  "category": "difficulty",
+  "kind": "project",
+  "description": "Ruleset adaptation of osumania_map_analyser documenting RF/LN rank estimates and a DLL-based ruleset build.",
+  "tags": [],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README states other functionality is not retained and estimates differ from the original; no native runtime or exact lazer release claim. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1227987092-assertion-1",
+      "capability": "difficulty.calculate",
+      "scope": {
+        "target": "other",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "d66095aa99549a6e2f8734160b8771f2e3915638",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "mania"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "partial",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-7c406296384160c60eb4ec6f"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Only documented RF/LN rank estimates; not a general difficulty calculator.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-a2c1d9c62236bf343f8c",
+  "evidence_ids": [
+    "ev-7c406296384160c60eb4ec6f"
+  ],
+  "relevance": "accepted"
+}

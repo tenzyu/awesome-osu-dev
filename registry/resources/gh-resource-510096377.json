@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-510096377",
+  "name": "difficulty-calculator (osuAkatsuki)",
+  "url": "https://github.com/osuAkatsuki/difficulty-calculator",
+  "category": "difficulty",
+  "kind": "project",
+  "description": "Difficulty-attribute storage calculator documenting derivation from ppy difficulty calculator and lookup cache.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README describes purpose and upstream basis; algorithm revisions, modes and accuracy not established. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-510096377-assertion-1",
+      "capability": "difficulty.calculate",
+      "scope": {
+        "target": "other",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "5614b5759b7859ba29648b6c3144c612019b422b",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-c220b285424f16a55d996a4d"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Documented difficulty-attribute calculation/storage purpose; no rating parity.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-8f3ede235ec35c281481",
+  "evidence_ids": [
+    "ev-c220b285424f16a55d996a4d"
+  ],
+  "relevance": "accepted"
+}

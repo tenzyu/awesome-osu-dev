@@ -1,0 +1,148 @@
+{
+  "id": "gh-resource-1238396505",
+  "name": "osu-replay-editor (violense)",
+  "url": "https://github.com/violense/osu-replay-editor",
+  "category": "replay",
+  "kind": "project",
+  "description": "Browser .osr editor and visualizer documenting replay decoding/encoding, cursor/key display and basic metadata editing.",
+  "tags": [],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Standard hit-object rendering only; matching .osu required; local inspection only, online score validity not guaranteed. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1238396505-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "9864380381cd23f2d66fe3202bb29161ac521c21",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-f3d409a3ad83c60dabfa18ee"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-1238396505-assertion-2",
+      "capability": "replay.encode",
+      "scope": {
+        "target": "format",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "exact",
+          "value": "9864380381cd23f2d66fe3202bb29161ac521c21",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-f3d409a3ad83c60dabfa18ee"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-1238396505-assertion-3",
+      "capability": "replay.render",
+      "scope": {
+        "target": "format",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "9864380381cd23f2d66fe3202bb29161ac521c21",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-f3d409a3ad83c60dabfa18ee"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-180a6588a994d668a4ee",
+  "evidence_ids": [
+    "ev-f3d409a3ad83c60dabfa18ee"
+  ],
+  "relevance": "accepted"
+}

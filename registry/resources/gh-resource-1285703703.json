@@ -1,0 +1,112 @@
+{
+  "id": "gh-resource-1285703703",
+  "name": "osu-parser (anfogy)",
+  "url": "https://github.com/anfogy/osu-parser",
+  "category": "replay",
+  "kind": "library",
+  "description": "Python library documenting reading, inspecting, modifying and writing osu! .osr files.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Game mode fields are documented, not complete per-mode or lazer/stable parity. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1285703703-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "0a3a75ed373ab4dd9b47a57dda25c43e46f17e33",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-094dd1980dd5a550b2c01ec6"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-1285703703-assertion-2",
+      "capability": "replay.encode",
+      "scope": {
+        "target": "format",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "exact",
+          "value": "0a3a75ed373ab4dd9b47a57dda25c43e46f17e33",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-094dd1980dd5a550b2c01ec6"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-0ba0ad760f4290737854",
+  "evidence_ids": [
+    "ev-094dd1980dd5a550b2c01ec6"
+  ],
+  "relevance": "accepted"
+}

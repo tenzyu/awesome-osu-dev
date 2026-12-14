@@ -1,0 +1,112 @@
+{
+  "id": "gh-resource-1276407247",
+  "name": "Nullscent (ASC3NT)",
+  "url": "https://github.com/ASC3NT/Nullscent",
+  "category": "engines",
+  "kind": "project",
+  "description": "MonoGame/C# offline mania client with local beatmap import, judgment, scoring and a documented lazer-derived difficulty calculator.",
+  "tags": [],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "No online service, editor or other modes; conversion-dependent ratings unavailable; documented calculator reference 20241007 is not parity with current lazer. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "alternative"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1276407247-assertion-1",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "d9bc884dfd784d50d00753208bda743c9b5dad92",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "mania"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-9c51dd4dd2f29f0bd964d49b"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-1276407247-assertion-2",
+      "capability": "difficulty.calculate",
+      "scope": {
+        "target": "lazer",
+        "facet": "semantic-reference",
+        "subject_version": {
+          "kind": "exact",
+          "value": "d9bc884dfd784d50d00753208bda743c9b5dad92",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "mania"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-9c51dd4dd2f29f0bd964d49b"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "README identifies calculator version 20241007; native tap/LN maps only; no current parity claim.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-a79bb13b503a4c8ac65a",
+  "evidence_ids": [
+    "ev-9c51dd4dd2f29f0bd964d49b"
+  ],
+  "relevance": "accepted"
+}

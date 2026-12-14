@@ -1,0 +1,77 @@
+{
+  "id": "gh-resource-1198257912",
+  "name": "osumania_map_analyser (LeoBlackMT)",
+  "url": "https://github.com/LeoBlackMT/osumania_map_analyser",
+  "category": "difficulty",
+  "kind": "project",
+  "description": "VSRG map-analysis overlay documenting mania difficulty estimates, RC/LN patterns, MSD and interval analysis.",
+  "tags": [],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README names stable/lazer and other games; calculations and overlay safety unverified. Index for offline research/mapping, not competitive-use recommendation. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1198257912-assertion-1",
+      "capability": "difficulty.calculate",
+      "scope": {
+        "target": "other",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "67ac6a8ee64a79e854274365e323be8cd9291874",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "mania"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-feaf65fb72c4f8dae57c8642"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Documented estimates only; no equivalence to official rating.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-28814fea92fe09168356",
+  "evidence_ids": [
+    "ev-feaf65fb72c4f8dae57c8642"
+  ],
+  "relevance": "accepted"
+}

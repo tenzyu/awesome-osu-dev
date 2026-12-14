@@ -1,0 +1,44 @@
+{
+  "id": "gh-resource-710118806",
+  "name": "osu-replay-parser-cli (MuTong233)",
+  "url": "https://github.com/MuTong233/osu-replay-parser-cli",
+  "category": "replay",
+  "kind": "project",
+  "description": "Replay file parser CLI explicitly based on kszlim replay parser.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "builds-on",
+      "target": "osrparse"
+    }
+  ],
+  "limitations": "README identifies dependency and CLI purpose only; no additional implementation or full decode claim. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [],
+  "repository_id": "gh-11fceec356e44ac979aa",
+  "evidence_ids": [
+    "ev-5efaa46b5e3d5998745a1b69"
+  ],
+  "relevance": "accepted"
+}

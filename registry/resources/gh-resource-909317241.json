@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-909317241",
+  "name": "osucatch-editor-realtimeviewer (Exsper)",
+  "url": "https://github.com/Exsper/osucatch-editor-realtimeviewer",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Realtime osu!catch beatmap viewer for the stable editor, with documented Windows and Wine configurations.",
+  "tags": [],
+  "rulesets": [
+    "catch"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Wine requires a legacy package according to README; no independent runtime or competitive-use validation. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "stable"
+  ],
+  "assertions": [],
+  "repository_id": "gh-832fa104488fcdf6b5a7",
+  "evidence_ids": [
+    "ev-8f88d53e8e62260af53848ed"
+  ],
+  "relevance": "accepted"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "gh-resource-644005271",
+  "name": "BeatmapExporter (mangofnt)",
+  "url": "https://github.com/mangofnt/BeatmapExporter",
+  "category": "storage",
+  "kind": "project",
+  "description": "Command-line BeatmapExporter variant documenting mass export from lazer storage to .osz, filtered ZIP and audio export.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "related-to",
+      "target": "beatmap-exporter-lazer"
+    }
+  ],
+  "limitations": "README links upstream kabiiQ releases; documented CLI variant, not an independent product or tested storage compatibility. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "lazer"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-644005271-assertion-1",
+      "capability": "storage.export",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "4d625f04de0661b6c405934e0fa324fd16d56aee",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-c8a711cc954f96c69cf7d33b"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Documented archive export from lazer storage; Realm/schema revision unspecified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-50222b793487feeecfc9",
+  "evidence_ids": [
+    "ev-c8a711cc954f96c69cf7d33b"
+  ],
+  "relevance": "accepted"
+}

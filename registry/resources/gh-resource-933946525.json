@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-933946525",
+  "name": "tacoeditor (Jeropeesee-Bashan)",
+  "url": "https://github.com/Jeropeesee-Bashan/tacoeditor",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Python/GTK4 beatmap editor described for osu!taiko and Taco.",
+  "tags": [],
+  "rulesets": [
+    "taiko"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README identifies purpose and dependencies only; feature and format coverage unknown. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [],
+  "repository_id": "gh-9d37ca5c511d6acd6454",
+  "evidence_ids": [
+    "ev-2dd7b8e068e6ac267c116845"
+  ],
+  "relevance": "accepted"
+}

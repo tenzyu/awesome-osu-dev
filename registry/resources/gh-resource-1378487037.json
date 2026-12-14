@@ -1,0 +1,113 @@
+{
+  "id": "gh-resource-1378487037",
+  "name": "osu-library-recovery (TakanashiHaryth)",
+  "url": "https://github.com/TakanashiHaryth/osu-library-recovery",
+  "category": "retrieval",
+  "kind": "project",
+  "description": "C#/Avalonia library-recovery preview documenting play-history discovery, deduplication, archive validation and package handoff.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Early preview; README says handoff does not establish completed import. Windows/Linux and stable/lazer are documented targets, not independently tested. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "stable",
+    "lazer"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1378487037-assertion-1",
+      "capability": "storage.deduplicate",
+      "scope": {
+        "target": "other",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "cb921b1451105b38b9a7220748bcbcb15d40ce56",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-3f64bbfea02039598991dc80"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-1378487037-assertion-2",
+      "capability": "storage.export",
+      "scope": {
+        "target": "other",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "cb921b1451105b38b9a7220748bcbcb15d40ce56",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-3f64bbfea02039598991dc80"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-aaf906c93217caef5cff",
+  "evidence_ids": [
+    "ev-3f64bbfea02039598991dc80"
+  ],
+  "relevance": "accepted"
+}

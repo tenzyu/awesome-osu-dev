@@ -1,0 +1,114 @@
+{
+  "id": "gh-resource-1352586687",
+  "name": "FruitsAtelier (frankhjwx)",
+  "url": "https://github.com/frankhjwx/FruitsAtelier",
+  "category": "mapping",
+  "kind": "project",
+  "description": "FruitsAtelier catch editor documenting Windows/macOS workflows and .osu/.osz import and export.",
+  "tags": [],
+  "rulesets": [
+    "catch"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README describes import of versions 7–14 and stable-compatible lazer v128; export preserves v7 or emits v14. This is file compatibility, not native runtime. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "stable"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1352586687-assertion-1",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "fa343a2a269933cd3f7482963317fefaf0758191",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "catch"
+        ],
+        "platforms": [
+          "windows",
+          "macos"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-a060c8968af46c8312324467"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Documented catch .osu v7–14 and stable-compatible v128 import.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-1352586687-assertion-2",
+      "capability": "beatmap.encode",
+      "scope": {
+        "target": "format",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "exact",
+          "value": "fa343a2a269933cd3f7482963317fefaf0758191",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "catch"
+        ],
+        "platforms": [
+          "windows",
+          "macos"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-a060c8968af46c8312324467"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Documented catch export v7 or v14; .osz packaging.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-4417cc42005e127797ea",
+  "evidence_ids": [
+    "ev-a060c8968af46c8312324467"
+  ],
+  "relevance": "accepted"
+}

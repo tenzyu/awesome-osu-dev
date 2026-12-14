@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-613157510",
+  "name": "replay-parser-testing (clarks03)",
+  "url": "https://github.com/clarks03/replay-parser-testing",
+  "category": "replay",
+  "kind": "project",
+  "description": "Work-in-progress .osr parser documenting score metadata, cursor positions, keypresses and cursor visualization.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "WIP documentation only; completeness and format versions unverified. README-level evidence; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-613157510-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "2dd3486c3cf00e482ce10460ea06daced2f74bfa",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-e46073015edbb208c4646027"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Documentation claim only; no source or execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-dc979a0ce8af5023cbf5",
+  "evidence_ids": [
+    "ev-e46073015edbb208c4646027"
+  ],
+  "relevance": "accepted"
+}
