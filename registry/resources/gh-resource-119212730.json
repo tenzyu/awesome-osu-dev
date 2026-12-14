@@ -1,0 +1,78 @@
+{
+  "id": "gh-resource-119212730",
+  "name": "OSUpatternDB (brichar01)",
+  "url": "https://github.com/brichar01/OSUpatternDB",
+  "category": "retrieval",
+  "kind": "project",
+  "description": "Python project documenting parsing of osu!standard .osz archives and detection, tagging, storage and visualization of note sequences.",
+  "tags": [],
+  "rulesets": [
+    "std"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Partial beatmap extraction, not a full format parser or evaluated retrieval system. Pinned documentation only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-119212730-assertion-1",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "77610f3c016518306a66e2822ae2598abbcb0dd9",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "std"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          ".osz archive note-sequence extraction"
+        ]
+      },
+      "outcome": "partial",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-c9f415749f69ee5a076ac684"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Partial beatmap extraction, not a full format parser or evaluated retrieval system.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-a0ff822cd93446d0cf91",
+  "evidence_ids": [
+    "ev-c9f415749f69ee5a076ac684"
+  ],
+  "relevance": "accepted"
+}

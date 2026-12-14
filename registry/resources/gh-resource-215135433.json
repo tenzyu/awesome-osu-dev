@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-215135433",
+  "name": "!bin (Axyss)",
+  "url": "https://github.com/Axyss/bin",
+  "category": "storage",
+  "kind": "project",
+  "description": "GUI utility documenting detection and removal of beatmap video files; lazer use is described only through a custom songs folder.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Destructive file operation; not a native lazer Realm or managed filestore integration. No safety claim. Pinned documentation only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [],
+  "repository_id": "gh-61f5b9aa21dc71d3ab12",
+  "evidence_ids": [
+    "ev-e1c22cc84282bb1aefbadc1c"
+  ],
+  "relevance": "accepted"
+}

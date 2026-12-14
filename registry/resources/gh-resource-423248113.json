@@ -1,0 +1,117 @@
+{
+  "id": "gh-resource-423248113",
+  "name": "replay (memsdm05)",
+  "url": "https://github.com/memsdm05/replay",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Go .osr library implementing New and Marshal, life graph, score fields and LZMA action parsing/encoding.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "source-verified",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Static reader and writer implementation; exact format-version and round-trip compatibility unverified. Static source inspection only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "stable"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-423248113-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "64b87444b0c68dd8db2660638408973ac8037e1f",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          ".osr binary format and LZMA actions"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-40063ad04181bc1be4085795"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Static reader and writer implementation; exact format-version and round-trip compatibility unverified.",
+        "No execution verification."
+      ]
+    },
+    {
+      "id": "gh-resource-423248113-assertion-2",
+      "capability": "replay.encode",
+      "scope": {
+        "target": "format",
+        "facet": "file-write",
+        "subject_version": {
+          "kind": "exact",
+          "value": "64b87444b0c68dd8db2660638408973ac8037e1f",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          ".osr binary format and LZMA actions"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-40063ad04181bc1be4085795"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Static reader and writer implementation; exact format-version and round-trip compatibility unverified.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-02f07a0d1ba684277ffd",
+  "evidence_ids": [
+    "ev-2e9333088f20a5e8bc9b127e",
+    "ev-40063ad04181bc1be4085795"
+  ],
+  "relevance": "accepted"
+}

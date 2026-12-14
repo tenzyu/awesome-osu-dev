@@ -1,0 +1,11 @@
+{
+  "id": "ev-bd99b391cb32880c95ea2302",
+  "url": "https://github.com/486c/osu-topscores-parser/blob/f00e82a911d100f6e4074788a943ab6ccdea2c41/run.py",
+  "claim": "Python utility querying legacy osu! rankings, get_user_best, get_user and get_beatmaps, filtering score dates and inserting rows into Google Sheets.",
+  "level": "source-verified",
+  "blob_sha": "c71d5b188cb7ae68e770880ce3e15b2d5efbe043",
+  "locator": "get_users, get_best_scores, get_user, get_beatmap, task, insertion (lines 74-185)",
+  "checked_at": "2026-12-14",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

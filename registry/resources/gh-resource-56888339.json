@@ -1,0 +1,78 @@
+{
+  "id": "gh-resource-56888339",
+  "name": "osu-api (Art1xFX)",
+  "url": "https://github.com/Art1xFX/osu-api",
+  "category": "sdk",
+  "kind": "library",
+  "description": "C# library documenting legacy osu! API beatmap, user and score requests.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Legacy endpoints; v2 and current availability unverified. Pinned documentation only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-56888339-assertion-1",
+      "capability": "api.client",
+      "scope": {
+        "target": "api",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "385e4e7b78fd32ad8cd86fb5adadda751717d94c",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "legacy osu! API endpoints"
+        ]
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-a1bf2fcd9d10e9f5f8dfd375"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Legacy endpoints; v2 and current availability unverified.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-16f0e05fb8cc15a17fe7",
+  "evidence_ids": [
+    "ev-a1bf2fcd9d10e9f5f8dfd375"
+  ],
+  "relevance": "accepted"
+}

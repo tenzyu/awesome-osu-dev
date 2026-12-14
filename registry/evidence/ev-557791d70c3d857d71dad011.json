@@ -1,0 +1,11 @@
+{
+  "id": "ev-557791d70c3d857d71dad011",
+  "url": "https://github.com/Avimitin/osu-data-query/blob/98737dc48412f06c8c26d392f1a1bfeaca613764/osu_query/src/beatmaps.rs",
+  "claim": "Rust BeatmapQuery builder constructing legacy get_beatmaps requests by set ID, beatmap ID or mode and parsing osu! beatmapset links.",
+  "level": "source-verified",
+  "blob_sha": "add4be9caad40e0c05fd8212f7cce3ce7ba2c9db",
+  "locator": "BeatmapQuery::new, set, mode, beatmap, from, query (lines 46-133)",
+  "checked_at": "2026-12-14",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

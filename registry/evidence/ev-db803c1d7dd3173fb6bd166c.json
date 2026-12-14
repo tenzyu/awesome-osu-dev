@@ -1,0 +1,11 @@
+{
+  "id": "ev-db803c1d7dd3173fb6bd166c",
+  "url": "https://github.com/blamebutton/ORPA/blob/e8fbdbee0d15eaf51587e5434507dc454fd0a5d4/parser/parser.go",
+  "claim": "Go replay parser reading binary replay fields and LZMA payload; exported ReplayData initializes actions as an empty slice.",
+  "level": "source-verified",
+  "blob_sha": "5fb685b74c00930e5892a97daab3cbecbcb8c4cb",
+  "locator": "GetFileReplay, parseReplay, parseRawReplay (lines 9-150)",
+  "checked_at": "2026-12-14",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

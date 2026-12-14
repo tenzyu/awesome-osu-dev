@@ -1,0 +1,78 @@
+{
+  "id": "gh-resource-334853195",
+  "name": "Sound-Space-Multi-Tool (Avibah)",
+  "url": "https://github.com/Avibah/Sound-Space-Multi-Tool",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Tool documenting conversion of Clone Hero timing points to osu! timing points.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Timing-point conversion only; full chart conversion unverified. Pinned documentation only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-334853195-assertion-1",
+      "capability": "mapping.convert",
+      "scope": {
+        "target": "format",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "e71f3c3432edc444dd4ed69fabfc97e7b92b9373",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          "Clone Hero timing points to osu! timing points"
+        ]
+      },
+      "outcome": "partial",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-1e415a387c0dcaf0ae3e6f9f"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Timing-point conversion only; full chart conversion unverified.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-f56feb9f63e92d3c14d4",
+  "evidence_ids": [
+    "ev-1e415a387c0dcaf0ae3e6f9f"
+  ],
+  "relevance": "accepted"
+}

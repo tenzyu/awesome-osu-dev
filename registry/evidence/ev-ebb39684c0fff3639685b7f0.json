@@ -1,0 +1,11 @@
+{
+  "id": "ev-ebb39684c0fff3639685b7f0",
+  "url": "https://github.com/AsakuraFuuko/osuComponents/blob/0cac21b757bc7ae3eb19865d1668bc9687a0c64e/java/osuComponents/src/mario182/osucomponents/OsuFileFormatReader.java",
+  "claim": "Java .osu reader extracting file format, general/editor/metadata/difficulty key-value fields and background/video entries.",
+  "level": "source-verified",
+  "blob_sha": "b8b951b5cd2f28481141f5a18914c37cf7c6aa0b",
+  "locator": "OsuFileFormatReader.read (lines 38-109)",
+  "checked_at": "2026-12-14",
+  "source_type": "source-code",
+  "access": "retrieved"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "gh-resource-1450326176",
+  "name": "Danmakusu (Begisso)",
+  "url": "https://github.com/Begisso/Danmakusu",
+  "category": "rulesets",
+  "kind": "project",
+  "description": "Custom osu!lazer bullet-hell ruleset documenting beatmap objects, conversion from other modes and its own star rating.",
+  "tags": [],
+  "rulesets": [
+    "custom"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Custom gameplay and rating are not official difficulty parity. Pinned documentation only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "lazer"
+  ],
+  "assertions": [],
+  "repository_id": "gh-3c35fa0c70935cc8b857",
+  "evidence_ids": [
+    "ev-d9e63351993a0278689f45f7"
+  ],
+  "relevance": "accepted"
+}

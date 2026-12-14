@@ -24,7 +24,7 @@
   "status": "unknown",
   "verification": "documented",
   "last_verified": "2026-12-13",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "curated": true,
   "aliases": [],
   "parent": null,
@@ -33,12 +33,17 @@
   "origins": [
     "registry"
   ],
-  "repository_id": null,
+  "repository_id": "gh-ae36be5e44037542cda1",
   "legacy_clients": [
     "stable"
   ],
   "evidence_ids": [
-    "ev-5985d8e6df18397978eed0f3"
+    "ev-163227434ce487b321ce3351",
+    "ev-5985d8e6df18397978eed0f3",
+    "ev-7b097aacfd64d94f936513d4",
+    "ev-b9bcfb6519cca8242e8a330b",
+    "ev-c5b6a7c94db4669435bbd02f",
+    "ev-cca507aabd3a69e86742b9b1"
   ],
   "relevance": "accepted",
   "assertions": []

@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "snapshot_id": "f040918dd09d1904922ea92c156755b539d072d22f6e34dcbf4162c9a02ce32c",
+  "snapshot_id": "9b4990610f8f18abc9f0d23bdf3b87ab65bad5c4597a16bdb693c468f6dee8a1",
   "metadata_observation_cutoff": "2026-12-14T06:32:55Z",
   "vocabulary_sha256": "3abcd159e2e685f2bb76677ffd9d3ee0627b052fc37f4a3070eab50759dc7f0d",
   "query_engine_sha256": "2c1bada8da9a40c946676b9abebd3b99037434f392ab12078ef7bf218e493fbf",
@@ -10,10 +10,10 @@
     "site/search.mjs": "2c1bada8da9a40c946676b9abebd3b99037434f392ab12078ef7bf218e493fbf",
     "site/style.css": "6c6400c1344b015a58a86dd303b2acfa362c62dfacfa78e8f3a2556e86d1ce95",
     "README.md": "42ca4f33e8d1feddb52ca90ec8cd65207acb9ca4d3e988bcfe7441671419cb28",
-    "docs/catalog.md": "4e7ca916144aa1ab98cbb9c87bd2223a1c6a1605a8927cfbf0463f49763d00b9",
-    "docs/catalog-index.json": "8706f25814e3325e06f863c576d56ea3594b220b48512bfb54cd0c73a8d69319",
-    "docs/coverage.md": "5b0b06b847d2d7c0aef1f8630c39e6dba87123050871ed046b65a979173e2328",
-    "site/data.json": "de76a977202f1c3ca37da818e49b2f9f9a9e0a3399ffe99b44935e1cc5d50fd2",
-    "site/catalog.html": "1432c0f9359c6d6513f6100a6881ccb30877b6b12c2220d336c13f43a8dec118"
+    "docs/catalog.md": "94128def2e8bda27ab8681812acb172d0ecf4e40fed50df9a08a04ca863931ef",
+    "docs/catalog-index.json": "529d5034085fab852b866bbad9b6a3009902db571fcf9a2bf28b51914edaf2d8",
+    "docs/coverage.md": "bbce110d8ad44c36c58d775e46e2d5160371c24c184155b305cfa7faa403f1b1",
+    "site/data.json": "146392ac4493c6166f860e18cbde674ff08d557b15655458bb17b97b8d5b75dd",
+    "site/catalog.html": "83f08d5f2b8feb5883562ee58779a30c844163ba764c45cc512f5a40635a16e0"
   }
 }

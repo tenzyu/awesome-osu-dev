@@ -1,0 +1,79 @@
+{
+  "id": "gh-resource-12124023",
+  "name": "osuComponents (AsakuraFuuko)",
+  "url": "https://github.com/AsakuraFuuko/osuComponents",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Java .osu reader extracting file format, general/editor/metadata/difficulty key-value fields and background/video entries.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "source-verified",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Timing points, hit objects and storyboard parsing not implemented in inspected method; comment mentions v10, not validated compatibility. Static source inspection only; no execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14-round3"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-12124023-assertion-1",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "0cac21b757bc7ae3eb19865d1668bc9687a0c64e",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": [
+          ".osu metadata and selected events only"
+        ]
+      },
+      "outcome": "partial",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-ebb39684c0fff3639685b7f0"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Timing points, hit objects and storyboard parsing not implemented in inspected method; comment mentions v10, not validated compatibility.",
+        "No execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-8f90c78571214162fa09",
+  "evidence_ids": [
+    "ev-3a1fea1e145e4ee8317964f7",
+    "ev-ebb39684c0fff3639685b7f0"
+  ],
+  "relevance": "accepted"
+}
