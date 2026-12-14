@@ -192,3 +192,8 @@ def review_evidence(e):
 def pinned_primary(e):
     return (review_evidence(e) and e.get('source_type') != 'repository-metadata' and
             e.get('url') and e.get('blob_sha') and e.get('locator'))
+
+
+def admission_evidence(e):
+    return (review_evidence(e) and e.get('url') and e.get('locator') and
+            (e.get('blob_sha') or (e.get('identity') and observation(e))))

@@ -196,10 +196,11 @@ class AdmissionTest(unittest.TestCase):
         declared = 'fixture/old-admission-demo'
         old = copy.deepcopy(d['resource'])
         old.update(id='fixture-package-resource', url='https://docs.rs/'+name+'/latest/',
-                   repository_id=None, relevance='accepted',
-                   evidence_ids=[self.reg.add_evidence(dict(self.evidence(self.cid),
+                   repository_id=None, relevance='accepted', last_checked='2026-12-12',
+                   last_verified='2026-12-12', evidence_ids=[self.reg.add_evidence(dict(self.evidence(self.cid),
                        url='https://docs.rs/'+name+'/latest/',blob_sha=None,
-                       source_type='package-registry',locator='synthetic package record'))])
+                       source_type='package-registry',locator='synthetic package record',
+                       checked_at='2026-12-12'))])
         self.reg.save('resources',old)
         ev = self.evidence(self.cid)
         identity = [
@@ -228,9 +229,11 @@ class AdmissionTest(unittest.TestCase):
         batch = self.changeset(d)
         self.assertEqual(A.apply(self.reg,batch),{'applied':1,'replayed':0})
         new = self.reg.resources[old['id']]
-        self.assertEqual({k:v for k,v in old.items() if k not in ('repository_id','evidence_ids')},
-                         {k:v for k,v in new.items() if k not in ('repository_id','evidence_ids')})
+        self.assertEqual({k:v for k,v in old.items() if k not in ('repository_id','evidence_ids','last_checked')},
+                         {k:v for k,v in new.items() if k not in ('repository_id','evidence_ids','last_checked')})
         self.assertTrue(set(old['evidence_ids']) < set(new['evidence_ids']))
+        self.assertEqual(new['last_checked'],max(e['checked_at'] for e in d['evidence']))
+        self.assertGreater(new['last_checked'],old['last_checked'])
         c = R.load_candidates(self.root)[self.cid]
         self.assertEqual(c['resource_ids'],[old['id']])
         self.assertEqual(c['state'],'accepted')

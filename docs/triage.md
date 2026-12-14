@@ -27,7 +27,10 @@ Use the same pinned preparation receipt instead of looking up the current
 default branch again. `python scripts/triage.py hydrate --limit 100 --out ../review.json`
 reopens the exact public README bytes, verifies size, Git blob ID and SHA-256,
 and checkpoints a private review packet. Re-running reuses only matching
-verified bytes; corrupt cache entries are fetched again. No API token is
+verified bytes. Explicit `--candidate github:ID` selections allow bounded
+non-overlapping batches; equal size, Git blob ID and SHA-256 share verified
+bytes across candidate pointers without sharing identity or decisions. Corrupt
+cache entries are repaired from verified bytes or fetched again. No API token is
 sent to the raw-content host. Never publish this packet or execute its contents.
 
 For a fork whose parent or implementation identity is unclear, use
@@ -98,8 +101,9 @@ corresponding kind. Registry and provider observations are checked-at
 observations of mutable APIs, not Git blobs; the manifest and prepared
 README are pinned. If declared repository paths differ, each must be
 resolved to the same provider ID. Association preserves the existing
-resource ID, URL, assertions and prior evidence. It does not make a
-new compatibility claim. A package coordinate is derived from a
+resource ID, URL, assertions, verification date and prior evidence. The
+checked date advances to cover the new evidence, without making a new
+compatibility claim. A package coordinate is derived from a
 recognized published-package URL or a complete binding, not a separately
 maintained alias table. The canonical validator rejects competing owners
 of the same known package key, unproven package/repository links and

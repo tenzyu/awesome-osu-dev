@@ -10,7 +10,7 @@ import shutil
 import tempfile
 
 from registry import Registry, add_resource, digest, load_candidates, read, write, sync_candidate
-from identity import candidate_binding, pinned_primary, resource_key, review_evidence
+from identity import admission_evidence, candidate_binding, pinned_primary, resource_key
 
 
 def base(reg):
@@ -106,9 +106,7 @@ def canonical_decision(reg, cs, d, preparations):
     if not isinstance(d['evidence'],list) or not d['evidence']:
         raise ValueError('review requires primary evidence')
     evidence = d['evidence']
-    if not all(review_evidence(e) and e.get('url') and e.get('locator') and
-               (e.get('blob_sha') or e.get('identity',{}).get('kind') in
-                ('cargo-registry','github-repository')) for e in evidence):
+    if not all(admission_evidence(e) for e in evidence):
         raise ValueError('new GitHub reviews require retrieved, revision-pinned primary evidence')
     if not any(pinned_primary(e) and e['url']==prep['url'] and
                e['blob_sha']==prep['blob_sha'] for e in evidence):
@@ -143,6 +141,7 @@ def canonical_decision(reg, cs, d, preparations):
             r = copy.deepcopy(old)
             r['repository_id'] = repo['id']
             r['evidence_ids'] = sorted(set(old['evidence_ids'])|set(ev_ids))
+            r['last_checked'] = max([old['last_checked'], *(e['checked_at'] for e in evidence)])
         else:
             r = copy.deepcopy(d['resource'])
             if 'repository_id' in r or 'evidence_ids' in r or 'relevance' in r:

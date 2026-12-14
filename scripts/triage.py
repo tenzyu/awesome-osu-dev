@@ -302,6 +302,15 @@ def ready(root, candidates, focus=(), limit=20):
     return rows[:limit]
 
 
+def select_ready(root,candidates,focus=(),candidate_ids=()):
+    rows=ready(root,candidates,focus,limit=5000)
+    if not candidate_ids:return rows
+    wanted=set(candidate_ids)
+    if len(wanted)!=len(candidate_ids) or not wanted<={r['candidate_id'] for r in rows}:
+        raise ValueError('selection requires distinct unresolved prepared candidate IDs')
+    return [r for r in rows if r['candidate_id'] in wanted]
+
+
 def fetch_pinned_readme(source):
     """Only a validated public GitHub commit/blob path; never send API credentials."""
     parts = urlsplit(source['url']).path.split('/',5)
@@ -313,7 +322,7 @@ def fetch_pinned_readme(source):
         return res.read(MAX_README+1)
 
 
-def hydrate(root, candidates, out, limit, focus=(), fetch=fetch_pinned_readme):
+def hydrate(root, candidates, out, limit, focus=(), fetch=fetch_pinned_readme, candidate_ids=()):
     """Reopen prepared bytes in a private, resumable review packet.
 
     Cache only verified exact source pointers and bytes. Identical README
@@ -330,42 +339,82 @@ def hydrate(root, candidates, out, limit, focus=(), fetch=fetch_pinned_readme):
             packet.get('purpose') != 'local-untrusted-review-input' or
             not isinstance(packet.get('items'),dict)):
         raise ValueError('not a triage packet')
-    rows = ready(root,candidates,focus,limit)
+    rows = select_ready(root,candidates,focus,candidate_ids)
+    if candidate_ids and len(rows) > limit:
+        raise ValueError('explicit hydration selection exceeds limit')
+    rows = rows[:limit]
     packet['candidate_snapshot'] = digest(candidates)
     packet['selection'] = [r['candidate_id'] for r in rows]
-    pending = []
-    reused = 0
-    for r in rows:
-        attempts = packet['items'].get(r['candidate_id'],[])
-        src = r['preparation']['source']
-        last = attempts[-1] if attempts else {}
-        if last.get('state') == 'prepared' and last.get('source') == src:
-            try:
-                verify_readme(last['untrusted_readme'].encode('utf-8'),src)
-                reused += 1
-                continue
-            except (KeyError,ValueError,UnicodeError,AttributeError):
-                pass
-        pending.append(r)
-    def one(r):
-        src = r['preparation']['source']
-        item = {'candidate_id':r['candidate_id'],'name':r['name'],
-                'observed_at':now(),'source':src,'state':'unresolved'}
+
+    def key(source):
+        return (source['sha256'],source['blob_sha'],source['size'])
+
+    def cached(item):
+        if item.get('state') != 'prepared':
+            return None
         try:
-            item['untrusted_readme'] = verify_readme(fetch(src),src)
-            item['state'] = 'prepared'
-        except (HTTPError,URLError,TimeoutError,OSError,ValueError,UnicodeError) as exc:
-            item['reason'] = ('http-'+str(exc.code) if isinstance(exc,HTTPError)
-                              else type(exc).__name__)
-        return item
+            return verify_readme(item['untrusted_readme'].encode('utf-8'),item['source'])
+        except (KeyError,ValueError,TypeError,UnicodeError,AttributeError):
+            return None
+
+    def item(row, text=None, reason=None):
+        entry={'candidate_id':row['candidate_id'],'name':row['name'],
+               'observed_at':now(),'source':row['preparation']['source'],
+               'state':'prepared' if text is not None else 'unresolved'}
+        if text is not None:entry['untrusted_readme']=text
+        else:entry['reason']=reason
+        return entry
+
+    def append(entry):
+        packet['items'].setdefault(entry['candidate_id'],[]).append(entry)
+
+    # The prepared source pointer owns identity; the byte cache owns content.
+    # Reuse across candidate IDs only for the same verified size and both hashes.
+    wanted={key(row['preparation']['source']) for row in rows}
+    content={}
+    for attempts in packet['items'].values():
+        for previous in reversed(attempts):
+            try:k=key(previous['source'])
+            except (KeyError,TypeError):continue
+            if k in wanted and k not in content:
+                text=cached(previous)
+                if text is not None:content[k]=text
+    pending={};reused=0;requests=0
+    for row in rows:
+        src=row['preparation']['source'];k=key(src)
+        attempts=packet['items'].get(row['candidate_id'],[])
+        last=attempts[-1] if attempts else {}
+        if last.get('source')==src and cached(last) is not None:
+            reused+=1
+        elif k in content:
+            append(item(row,content[k]));reused+=1
+        else:
+            pending.setdefault(k,[]).append(row)
+
+    def one(group):
+        # If a source URL fails, another prepared pointer to the exact same
+        # bytes can supply the content; every row retains its own provenance.
+        failures=[];count=0
+        for row in group:
+            count+=1
+            try:
+                src=row['preparation']['source']
+                text=verify_readme(fetch(src),src)
+                return [item(r,text) for r in group],count,len(group)-1
+            except (HTTPError,URLError,TimeoutError,OSError,ValueError,UnicodeError) as exc:
+                reason='http-'+str(exc.code) if isinstance(exc,HTTPError) else type(exc).__name__
+                failures.append(item(row,reason=reason))
+        return failures,count,0
+
     with ThreadPoolExecutor(max_workers=4) as pool:
-        for result in pool.map(one,pending):
-            packet['items'].setdefault(result['candidate_id'],[]).append(result)
+        for entries,count,shared in pool.map(one,pending.values()):
+            for entry in entries:append(entry)
+            requests+=count;reused+=shared
             write(out,packet)
     write(out,packet)
-    prepared = sum(packet['items'][cid][-1]['state']=='prepared' for cid in packet['selection'])
+    prepared=sum(packet['items'][cid][-1]['state']=='prepared' for cid in packet['selection'])
     return {'selected':len(rows),'prepared':prepared,'reused':reused,
-            'requests':len(pending),'unresolved':len(rows)-prepared,
+            'requests':requests,'unresolved':len(rows)-prepared,
             'warning':'Raw README is untrusted data. No candidate has been admitted.'}
 
 
@@ -408,12 +457,7 @@ def inspect_lineage(api,row,parents,at=None):
 def collect_lineage(root,candidates,api,limit,focus=(),candidate_ids=(),at=None):
     if not 1<=limit<=50:
         raise ValueError('lineage requires limit 1..50')
-    rows=ready(root,candidates,focus,5000)
-    if candidate_ids:
-        wanted=set(candidate_ids)
-        if len(wanted)!=len(candidate_ids) or not wanted<={r['candidate_id'] for r in rows}:
-            raise ValueError('lineage requires distinct unresolved prepared candidate IDs')
-        rows=[r for r in rows if r['candidate_id'] in wanted]
+    rows=select_ready(root,candidates,focus,candidate_ids)
     ledger=load_public(root,candidates);items=ledger['items'];parents={}
     outcomes={};reused=0;attempted=0
     for row in rows:
@@ -447,7 +491,7 @@ def main():
             s.add_argument('--out', type=Path, required=True)
         if command in ('prepare','lineage'):
             s.add_argument('--budget', type=int, default=60)
-        if command == 'lineage':
+        if command in ('hydrate','lineage'):
             s.add_argument('--candidate', action='append', default=[])
         if command == 'prepare':
             s.add_argument('--retry-failed', action='store_true')
@@ -467,7 +511,7 @@ def main():
     elif a.command == 'hydrate':
         if a.limit > 100:
             p.error('hydrate requires limit <= 100')
-        print(json.dumps(hydrate(ROOT,cs,a.out,a.limit,a.focus),indent=2))
+        print(json.dumps(hydrate(ROOT,cs,a.out,a.limit,a.focus,candidate_ids=a.candidate),indent=2))
     elif a.command == 'queue':
         rows = queue(cs, a.focus)
         print(json.dumps({'candidate_snapshot': digest(cs), 'unresolved': len(rows), 'rows': rows[:a.limit]}, ensure_ascii=False, indent=2))
