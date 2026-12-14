@@ -1,0 +1,331 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2012-09-27..2013-12-03",
+  "page": 5,
+  "observed_at": "2026-12-14T10:15:31Z",
+  "status": 200,
+  "total_count": 440,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "chiefdome/hackabot",
+      "id": "7762094",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "phrawzty/hackabot",
+      "id": "8701292",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ChrisCrewdson/hackabot",
+      "id": "10364737",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ganeshgitrepo/akka-kata-java",
+      "id": "7172938",
+      "description": "The Akka kata implemented in Java",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "patriknw/akka-kata-java",
+      "id": "8950308",
+      "description": "The Akka kata implemented in Java",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-sig/netscaler-web-logging",
+      "id": "8573112",
+      "description": "init scripts for the NetScaler web logging agent",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_print_friendly",
+      "id": "7512037",
+      "description": "D7 version of print-friendly module",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Android-PHP-Group/baresip",
+      "id": "9019695",
+      "description": "portable and modular SIP User-Agent",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_user_email",
+      "id": "9986019",
+      "description": "Sets a custom new user notification email for website.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/eesc_publishing_proposal",
+      "id": "11460986",
+      "description": "Proposal form and related goodies",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_related_content",
+      "id": "7512350",
+      "description": "PNW related content content types",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ZenPacks.community.HPProCurve",
+      "id": "9036866",
+      "description": "Zenoss ZenPack for HP ProCurve switches",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cws/scrum2b",
+      "id": "12415601",
+      "description": "Scrum Tool plugin for Redmine",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eng/fitzgerald",
+      "id": "8584065",
+      "description": "Data collection on the sunny side of the streetview.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-iftekhar/jline2",
+      "id": "6073685",
+      "description": "The new Jline",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eng/streetscore",
+      "id": "8584256",
+      "description": "Pairwise surveys to evaluate places.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "caoilte/akka-meetup-sthlm",
+      "id": "6750602",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "alexromanyuk/akka-kata-java",
+      "id": "9628898",
+      "description": "The Akka kata implemented in Java",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tPeltola/akka-meetup-sthlm",
+      "id": "9674451",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "octonato/akka-meetup-sthlm",
+      "id": "6989605",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "patriknw/akka-meetup-sthlm",
+      "id": "8949362",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mparaz/akka-meetup-sthlm",
+      "id": "8531958",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "leneghan/akka-meetup-sthlm",
+      "id": "6749929",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "krakow-scala/akka-meetup-sthlm",
+      "id": "7830198",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "noelmarkham/akka-meetup-sthlm",
+      "id": "6755535",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mparaz/akka-kata-java",
+      "id": "9255002",
+      "description": "The Akka kata implemented in Java",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "aaronmalone/lapis",
+      "id": "13400204",
+      "description": "LAPIS framework for computational steering",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Android-PHP-Group/sipdroid-experiment",
+      "id": "8038993",
+      "description": "We are currently trying to solve the issue of video conferencing on the tablet we are working on",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Capstone-Team-Gentoomen/GoogleTV-App",
+      "id": "6270939",
+      "description": "GoogleTV app for CS 46*",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-capstone-nvidia-project-2013/test",
+      "id": "6094608",
+      "description": "a test repository for git learing & experimentation",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/Place-Pulse",
+      "id": "8412306",
+      "description": "Place Pulse code repository",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ryanzbone/suggestotron",
+      "id": "8240444",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mmccarty/alacarte",
+      "id": "14371539",
+      "description": "Library a la Carte, Phoenix Edition",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "grmwld/pmap",
+      "id": "11291369",
+      "description": "bowtie mpi",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-bio-python/AJ-s-Tkinter-Progs",
+      "id": "13989725",
+      "description": "One strictly humorous and one research related Tkinter prog AJ would like advice on.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/zenoss-autodeploy-4.2.3",
+      "id": "8615025",
+      "description": "Zenoss 4.2.3 autodeploy script modified to work with squid",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cws/rubycas-client-rails",
+      "id": "12386573",
+      "description": "Rails plugin for the RubyCAS-Client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "trinhndth/xmlui-webapp",
+      "id": "13238968",
+      "description": "Ohio State University - Knowledge Bank - XMLUI. Includes a book-reader and an image gallery. Replaces JSPUI / http://kb.osu.edu by Jan 2011",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "uqamTI/Library-a-la-Carte",
+      "id": "9552356",
+      "description": "Official Source for Library a la Carte Publishing System. Library a la Carte is a CMS built specifically for Libraries by Librarians. ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "creezi/mvapich2-cce",
+      "id": "10661226",
+      "description": "Common Computing Environment branch of MVAPICH2",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}

@@ -167,7 +167,7 @@ Full returned lists, baseline identities, retrieval failures and reconciled IDs:
 
 ## Registry operational coverage
 
-Snapshot ID: `2437ddeb1b481e1ef982b543ebb7735afa197b30ebbbb34a3b30b240985ef31c`
+Snapshot ID: `e921b350726265cc6245bbd775f01371a9c62214945c6004c12859475ccf0d31`
 
 Resolved repository identities: 317/319. Confirmed zero-star repositories: 108. Scoped assertions: 179 across 127 resources.
 
@@ -181,11 +181,11 @@ Resolved repository identities: 317/319. Confirmed zero-star repositories: 108. 
 | language | 303 | 319 |
 | default_branch | 317 | 319 |
 | detected_license | 213 | 319 |
-| latest_release | 144 | 319 |
-| default_branch_head | 308 | 319 |
-| default_branch_commit_at | 308 | 319 |
+| latest_release | 145 | 319 |
+| default_branch_head | 317 | 319 |
+| default_branch_commit_at | 317 | 319 |
 
-Freshness evaluated at the stored snapshot cutoff `2026-12-14T09:51:48Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
+Freshness evaluated at the stored snapshot cutoff `2026-12-14T10:16:32Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
 
 | Field | Fresh | Stale | Unknown |
 | --- | ---: | ---: | ---: |
@@ -197,12 +197,12 @@ Freshness evaluated at the stored snapshot cutoff `2026-12-14T09:51:48Z` (not a 
 | language | 303 | 0 | 16 |
 | default_branch | 317 | 0 | 2 |
 | detected_license | 213 | 0 | 106 |
-| latest_release | 144 | 0 | 175 |
-| default_branch_head | 308 | 0 | 11 |
-| default_branch_commit_at | 308 | 0 | 11 |
+| latest_release | 145 | 0 | 174 |
+| default_branch_head | 317 | 0 | 2 |
+| default_branch_commit_at | 317 | 0 | 2 |
 
-Candidate decision states: `{"accepted": 216, "rejected": 27, "unresolved": 4553}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
+Candidate decision states: `{"accepted": 224, "rejected": 27, "unresolved": 5289}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
 
-Pending candidate evidence preparation: {"prepared": 89, "unattempted": 4444, "unresolved": 20}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
+Pending candidate evidence preparation: {"prepared": 138, "unattempted": 5130, "unresolved": 21}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
 Prepared candidates with recorded semantic review blockers: 89.
 Pending fork comparisons at captured child/parent revisions: {"different-tree": 22, "same-tree": 2}. Equal tracked trees are not a decision; different trees are not a functional difference claim.

@@ -47,6 +47,16 @@
       "value": "AGPL-3.0",
       "observed_at": "2026-12-14T09:46:50Z",
       "receipt": "ev-c43c699f68d70f31c586f513"
+    },
+    "default_branch_head": {
+      "value": "73ac46bdc003f285a54c1cd408fd7396e661bb2a",
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-3f1b82296e424ea5a5c690e7"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-07-31T14:27:54Z",
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-3f1b82296e424ea5a5c690e7"
     }
   },
   "attempts": {
@@ -74,6 +84,17 @@
       "etag": null,
       "detail": "rate limit; resume after reset",
       "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T10:16:32Z",
+      "source": "https://api.github.com/repos/Liam-DeVoe/ossapi/commits/master",
+      "etag": "\"e858213809c4384b17b4d974b80bc9eb3f0aa62a4fac52844cd19f2aae61bf49\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
     }
   }
 }

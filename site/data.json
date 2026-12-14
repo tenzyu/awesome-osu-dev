@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "2437ddeb1b481e1ef982b543ebb7735afa197b30ebbbb34a3b30b240985ef31c",
+  "snapshot_id": "e921b350726265cc6245bbd775f01371a9c62214945c6004c12859475ccf0d31",
   "schema_version": 3,
   "query_engine_sha256": "2c1bada8da9a40c946676b9abebd3b99037434f392ab12078ef7bf218e493fbf",
   "taxonomy": {
@@ -9697,6 +9697,16 @@
             "value": "MIT",
             "observed_at": "2026-12-14T09:51:48Z",
             "receipt": "ev-d97493db77b89f1a4a439686"
+          },
+          "default_branch_head": {
+            "value": "0e057373de67c340cab3ec42eec4aedbd7cb587b",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-a7d9a3e9b6ee7548abd61c14"
+          },
+          "default_branch_commit_at": {
+            "value": "2020-12-08T09:08:57Z",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-a7d9a3e9b6ee7548abd61c14"
           }
         },
         "attempts": {
@@ -9715,6 +9725,25 @@
               "language",
               "pushed_at",
               "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/Coosu/OSharp.Beatmap/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/Coosu/OSharp.Beatmap/commits/master",
+            "etag": "\"7e240e6d143aca2a94199d26e70b664876270fcce21284714b2723353768ce35\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
             ]
           }
         }
@@ -9755,6 +9784,17 @@
         }
       ],
       "metadata_evidence": [
+        {
+          "id": "ev-a7d9a3e9b6ee7548abd61c14",
+          "url": "https://api.github.com/repos/Coosu/OSharp.Beatmap/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2020-12-08T09:08:57Z\", \"default_branch_head\": \"0e057373de67c340cab3ec42eec4aedbd7cb587b\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
         {
           "id": "ev-d97493db77b89f1a4a439686",
           "url": "https://api.github.com/repos/Coosu/OSharp.Beatmap",
@@ -10471,6 +10511,16 @@
             "value": "GPL-3.0",
             "observed_at": "2026-12-14T09:51:48Z",
             "receipt": "ev-3d32e00889ef42f93505453e"
+          },
+          "default_branch_head": {
+            "value": "672adf999c193f182941ca2881c273d385f162ba",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-54c9069a568ec422b35b0aa0"
+          },
+          "default_branch_commit_at": {
+            "value": "2026-01-26T00:06:41Z",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-54c9069a568ec422b35b0aa0"
           }
         },
         "attempts": {
@@ -10489,6 +10539,25 @@
               "language",
               "pushed_at",
               "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/ChaquonC/Osu-Beatmap-Discovery/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/ChaquonC/Osu-Beatmap-Discovery/commits/main",
+            "etag": "\"66cadea6e048c45e6e4b0750cfa218173fc7cc5341fbe11e7089d2fb1093df86\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
             ]
           }
         }
@@ -10536,6 +10605,17 @@
           "level": "documented",
           "blob_sha": null,
           "locator": "public repository API (connector)",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-54c9069a568ec422b35b0aa0",
+          "url": "https://api.github.com/repos/ChaquonC/Osu-Beatmap-Discovery/commits/main",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2026-01-26T00:06:41Z\", \"default_branch_head\": \"672adf999c193f182941ca2881c273d385f162ba\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
           "checked_at": "2026-12-14",
           "source_type": "repository-metadata",
           "access": "retrieved"
@@ -10898,6 +10978,16 @@
             "value": "MIT",
             "observed_at": "2026-12-14T09:39:27Z",
             "receipt": "ev-9a6fb600068334a0d7062a31"
+          },
+          "default_branch_head": {
+            "value": "77610f3c016518306a66e2822ae2598abbcb0dd9",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-fbdab37e44ed8b7aafa60ca8"
+          },
+          "default_branch_commit_at": {
+            "value": "2018-01-27T23:56:17Z",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-fbdab37e44ed8b7aafa60ca8"
           }
         },
         "attempts": {
@@ -10916,6 +11006,25 @@
               "language",
               "pushed_at",
               "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/brichar01/OSUpatternDB/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/brichar01/OSUpatternDB/commits/master",
+            "etag": "\"f666b545e31235ff5a36876ba629820c8507259b3271704b5205d8262b5925e2\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
             ]
           }
         }
@@ -10938,6 +11047,17 @@
           "id": "ev-9a6fb600068334a0d7062a31",
           "url": "https://api.github.com/repos/brichar01/OSUpatternDB",
           "claim": "Repository metadata projection: {\"archived\": true, \"created_at\": \"2018-01-27T23:53:38Z\", \"default_branch\": \"master\", \"detected_license\": \"MIT\", \"forks\": 0, \"full_name\": \"brichar01/OSUpatternDB\", \"language\": \"Python\", \"parent\": null, \"provider_id\": \"119212730\", \"pushed_at\": \"2018-01-27T23:57:19Z\", \"stars\": 0}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-fbdab37e44ed8b7aafa60ca8",
+          "url": "https://api.github.com/repos/brichar01/OSUpatternDB/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2018-01-27T23:56:17Z\", \"default_branch_head\": \"77610f3c016518306a66e2822ae2598abbcb0dd9\"}",
           "level": "documented",
           "blob_sha": null,
           "locator": null,
@@ -19136,6 +19256,16 @@
             "value": "GPL-3.0",
             "observed_at": "2026-12-14T09:39:28Z",
             "receipt": "ev-0b8b1bd0f959b6e5c7cb2bcb"
+          },
+          "default_branch_head": {
+            "value": "248ccc070c1f50d48b16b0689305557b75d5e20e",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-18a82064688a689afcb41afe"
+          },
+          "default_branch_commit_at": {
+            "value": "2020-01-18T16:31:37Z",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-18a82064688a689afcb41afe"
           }
         },
         "attempts": {
@@ -19154,6 +19284,25 @@
               "language",
               "pushed_at",
               "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/kifiles/osu-replay-parser/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/kifiles/osu-replay-parser/commits/master",
+            "etag": "\"996e278eedc9f5257331738637a952c6d324b53114a20072ea9b41d34b72297a\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
             ]
           }
         }
@@ -19187,6 +19336,17 @@
           "id": "ev-0b8b1bd0f959b6e5c7cb2bcb",
           "url": "https://api.github.com/repos/kifiles/osu-replay-parser",
           "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2020-01-16T16:24:53Z\", \"default_branch\": \"master\", \"detected_license\": \"GPL-3.0\", \"forks\": 0, \"full_name\": \"kifiles/osu-replay-parser\", \"language\": \"Python\", \"parent\": null, \"provider_id\": \"234361737\", \"pushed_at\": \"2020-01-18T16:31:44Z\", \"stars\": 1}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-18a82064688a689afcb41afe",
+          "url": "https://api.github.com/repos/kifiles/osu-replay-parser/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2020-01-18T16:31:37Z\", \"default_branch_head\": \"248ccc070c1f50d48b16b0689305557b75d5e20e\"}",
           "level": "documented",
           "blob_sha": null,
           "locator": null,
@@ -21303,6 +21463,16 @@
             "value": "MIT",
             "observed_at": "2026-12-14T09:39:29Z",
             "receipt": "ev-561c1054214c2411e11e5251"
+          },
+          "default_branch_head": {
+            "value": "64b87444b0c68dd8db2660638408973ac8037e1f",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-decb86e1e1105bedca1eb23d"
+          },
+          "default_branch_commit_at": {
+            "value": "2021-11-05T01:04:48Z",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-decb86e1e1105bedca1eb23d"
           }
         },
         "attempts": {
@@ -21321,6 +21491,25 @@
               "language",
               "pushed_at",
               "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/memsdm05/replay/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/memsdm05/replay/commits/master",
+            "etag": "\"5d78145e0d67c3b84bd6b6222e532b69a5f760897734349f39ae125f7abbe2a6\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
             ]
           }
         }
@@ -21354,6 +21543,17 @@
           "id": "ev-561c1054214c2411e11e5251",
           "url": "https://api.github.com/repos/memsdm05/replay",
           "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2021-10-31T20:00:42Z\", \"default_branch\": \"master\", \"detected_license\": \"MIT\", \"forks\": 0, \"full_name\": \"memsdm05/replay\", \"language\": \"Go\", \"parent\": null, \"provider_id\": \"423248113\", \"pushed_at\": \"2021-11-05T01:04:52Z\", \"stars\": 0}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-decb86e1e1105bedca1eb23d",
+          "url": "https://api.github.com/repos/memsdm05/replay/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2021-11-05T01:04:48Z\", \"default_branch_head\": \"64b87444b0c68dd8db2660638408973ac8037e1f\"}",
           "level": "documented",
           "blob_sha": null,
           "locator": null,
@@ -25954,6 +26154,16 @@
             "value": "main",
             "observed_at": "2026-12-14T09:51:48Z",
             "receipt": "ev-1eb21543852a7deab2f89522"
+          },
+          "default_branch_head": {
+            "value": "e13535e66ee4502a5513c4ae4a969a0a5743390d",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-f3aa994bc810a91ea9757a5f"
+          },
+          "default_branch_commit_at": {
+            "value": "2025-01-19T13:36:49Z",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-f3aa994bc810a91ea9757a5f"
           }
         },
         "attempts": {
@@ -25971,6 +26181,25 @@
               "language",
               "pushed_at",
               "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/olamushroom/parse-osr/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/olamushroom/parse-osr/commits/main",
+            "etag": "\"8bc5e3a49c0f9d00ebe13b1ceb8d1009ea1d1d8393e45391ae2d6ee02d4d1a2a\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
             ]
           }
         }
@@ -26069,6 +26298,17 @@
           "level": "documented",
           "blob_sha": null,
           "locator": "public repository API (connector)",
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-f3aa994bc810a91ea9757a5f",
+          "url": "https://api.github.com/repos/olamushroom/parse-osr/commits/main",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2025-01-19T13:36:49Z\", \"default_branch_head\": \"e13535e66ee4502a5513c4ae4a969a0a5743390d\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
           "checked_at": "2026-12-14",
           "source_type": "repository-metadata",
           "access": "retrieved"
@@ -54919,6 +55159,16 @@
             "value": "AGPL-3.0",
             "observed_at": "2026-12-14T09:46:50Z",
             "receipt": "ev-c43c699f68d70f31c586f513"
+          },
+          "default_branch_head": {
+            "value": "73ac46bdc003f285a54c1cd408fd7396e661bb2a",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-3f1b82296e424ea5a5c690e7"
+          },
+          "default_branch_commit_at": {
+            "value": "2026-07-31T14:27:54Z",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-3f1b82296e424ea5a5c690e7"
           }
         },
         "attempts": {
@@ -54946,6 +55196,17 @@
             "etag": null,
             "detail": "rate limit; resume after reset",
             "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/Liam-DeVoe/ossapi/commits/master",
+            "etag": "\"e858213809c4384b17b4d974b80bc9eb3f0aa62a4fac52844cd19f2aae61bf49\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
           }
         }
       },
@@ -55025,6 +55286,17 @@
         }
       ],
       "metadata_evidence": [
+        {
+          "id": "ev-3f1b82296e424ea5a5c690e7",
+          "url": "https://api.github.com/repos/Liam-DeVoe/ossapi/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2026-07-31T14:27:54Z\", \"default_branch_head\": \"73ac46bdc003f285a54c1cd408fd7396e661bb2a\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
         {
           "id": "ev-c43c699f68d70f31c586f513",
           "url": "https://api.github.com/repos/Liam-DeVoe/ossapi",
@@ -56371,6 +56643,16 @@
             "value": "Unlicense",
             "observed_at": "2026-12-14T09:39:28Z",
             "receipt": "ev-b26ae6dc3beb96f908730633"
+          },
+          "default_branch_head": {
+            "value": "4cc3b836e1ee0e29eeadc7acad6e38824dd67243",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-202ceae01724409e3470696d"
+          },
+          "default_branch_commit_at": {
+            "value": "2025-04-24T16:37:15Z",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-202ceae01724409e3470696d"
           }
         },
         "attempts": {
@@ -56389,6 +56671,25 @@
               "language",
               "pushed_at",
               "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/kovaxis/osu-db/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/kovaxis/osu-db/commits/master",
+            "etag": "\"cb21a3e936beb77271537f2cb5c8d6b227a8510cb6386997898069f3a6342447\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
             ]
           }
         }
@@ -56485,6 +56786,17 @@
         }
       ],
       "metadata_evidence": [
+        {
+          "id": "ev-202ceae01724409e3470696d",
+          "url": "https://api.github.com/repos/kovaxis/osu-db/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2025-04-24T16:37:15Z\", \"default_branch_head\": \"4cc3b836e1ee0e29eeadc7acad6e38824dd67243\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
         {
           "id": "ev-b26ae6dc3beb96f908730633",
           "url": "https://api.github.com/repos/kovaxis/osu-db",
@@ -67106,43 +67418,43 @@
         "observations": {
           "detected_license": {
             "value": "MIT",
-            "observed_at": "2026-12-13",
-            "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-2ed1cf79283c487d9558d06d"
           },
           "archived": {
             "value": false,
-            "observed_at": "2026-12-13",
-            "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-2ed1cf79283c487d9558d06d"
           },
           "pushed_at": {
             "value": "2025-04-07T11:46:06Z",
-            "observed_at": "2026-12-13",
-            "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-2ed1cf79283c487d9558d06d"
           },
           "language": {
             "value": "Rust",
-            "observed_at": "2026-12-13",
-            "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-2ed1cf79283c487d9558d06d"
           },
           "default_branch": {
             "value": "main",
-            "observed_at": "2026-12-13",
-            "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-2ed1cf79283c487d9558d06d"
           },
           "stars": {
             "value": 12,
-            "observed_at": "2026-12-13",
-            "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-2ed1cf79283c487d9558d06d"
           },
           "forks": {
             "value": 5,
-            "observed_at": "2026-12-13",
-            "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-2ed1cf79283c487d9558d06d"
           },
           "created_at": {
             "value": "2023-12-08T16:44:33Z",
-            "observed_at": "2026-12-13",
-            "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-2ed1cf79283c487d9558d06d"
           },
           "default_branch_head": {
             "value": "5a9af8abd7808a4045858653ac7225bd3ac506d2",
@@ -67157,12 +67469,21 @@
         },
         "attempts": {
           "repository": {
-            "state": "transient-failure",
-            "at": "2026-12-13T09:57:19Z",
+            "state": "ok",
+            "at": "2026-12-14T10:16:32Z",
             "source": "https://api.github.com/repos/MaxOhn/rosu-map",
-            "etag": null,
-            "detail": "transport failure: URLError",
-            "fields": []
+            "etag": "\"6b930904822d13fd513891455a0879e6187648c0595adaa4c9a33ddc1b7a455d\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
           },
           "release": {
             "state": "not-found-or-hidden",
@@ -67222,13 +67543,13 @@
       ],
       "metadata_evidence": [
         {
-          "id": "ev-229c6d232d6bbd9cccaf3b74",
+          "id": "ev-2ed1cf79283c487d9558d06d",
           "url": "https://api.github.com/repos/MaxOhn/rosu-map",
           "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2023-12-08T16:44:33Z\", \"default_branch\": \"main\", \"detected_license\": \"MIT\", \"forks\": 5, \"full_name\": \"MaxOhn/rosu-map\", \"language\": \"Rust\", \"parent\": null, \"provider_id\": \"729214661\", \"pushed_at\": \"2025-04-07T11:46:06Z\", \"stars\": 12}",
           "level": "documented",
           "blob_sha": null,
-          "locator": "discovery/receipts/initial-metadata.tsv",
-          "checked_at": "2026-12-13",
+          "locator": null,
+          "checked_at": "2026-12-14",
           "source_type": "repository-metadata",
           "access": "retrieved"
         },
@@ -69667,6 +69988,24 @@
             "value": "LGPL-3.0",
             "observed_at": "2026-12-14T09:46:50Z",
             "receipt": "ev-d83d4ff4146844c11cfba7d4"
+          },
+          "latest_release": {
+            "value": {
+              "tag": "v0.8.4",
+              "published_at": "2026-01-19T00:03:55Z"
+            },
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-e0bcd3f92bcb5799d175e730"
+          },
+          "default_branch_head": {
+            "value": "c179ec7a7ba1180f8c2ccf32d0aeca94828a7199",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-13c4b967c4bf0d761cb6399a"
+          },
+          "default_branch_commit_at": {
+            "value": "2026-01-31T22:21:24Z",
+            "observed_at": "2026-12-14T10:16:32Z",
+            "receipt": "ev-13c4b967c4bf0d761cb6399a"
           }
         },
         "attempts": {
@@ -69685,6 +70024,27 @@
               "language",
               "pushed_at",
               "stars"
+            ]
+          },
+          "release": {
+            "state": "ok",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/llllllllll/slider/releases/latest",
+            "etag": "\"6250331a00ab8c5d60f7c4a927967c256ea3cc2fcefbfde8cff58eea17624b93\"",
+            "detail": null,
+            "fields": [
+              "latest_release"
+            ]
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T10:16:32Z",
+            "source": "https://api.github.com/repos/llllllllll/slider/commits/master",
+            "etag": "\"d73f5c7178bfae127981b41cde36d4ca1ab25e6547b13829e93b6ebe434628f8\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
             ]
           }
         }
@@ -69766,9 +70126,31 @@
       ],
       "metadata_evidence": [
         {
+          "id": "ev-13c4b967c4bf0d761cb6399a",
+          "url": "https://api.github.com/repos/llllllllll/slider/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2026-01-31T22:21:24Z\", \"default_branch_head\": \"c179ec7a7ba1180f8c2ccf32d0aeca94828a7199\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
           "id": "ev-d83d4ff4146844c11cfba7d4",
           "url": "https://api.github.com/repos/llllllllll/slider",
           "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2017-04-15T05:11:17Z\", \"default_branch\": \"master\", \"detected_license\": \"LGPL-3.0\", \"forks\": 25, \"full_name\": \"llllllllll/slider\", \"language\": \"Python\", \"parent\": null, \"provider_id\": \"88325531\", \"pushed_at\": \"2026-01-31T22:21:24Z\", \"stars\": 42}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-e0bcd3f92bcb5799d175e730",
+          "url": "https://api.github.com/repos/llllllllll/slider/releases/latest",
+          "claim": "release projection: {\"latest_release\": {\"published_at\": \"2026-01-19T00:03:55Z\", \"tag\": \"v0.8.4\"}}",
           "level": "documented",
           "blob_sha": null,
           "locator": null,
@@ -74795,6 +75177,16 @@
           "value": "MIT",
           "observed_at": "2026-12-14T09:39:29Z",
           "receipt": "ev-561c1054214c2411e11e5251"
+        },
+        "default_branch_head": {
+          "value": "64b87444b0c68dd8db2660638408973ac8037e1f",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-decb86e1e1105bedca1eb23d"
+        },
+        "default_branch_commit_at": {
+          "value": "2021-11-05T01:04:48Z",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-decb86e1e1105bedca1eb23d"
         }
       },
       "attempts": {
@@ -74813,6 +75205,25 @@
             "language",
             "pushed_at",
             "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/memsdm05/replay/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/memsdm05/replay/commits/master",
+          "etag": "\"5d78145e0d67c3b84bd6b6222e532b69a5f760897734349f39ae125f7abbe2a6\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
           ]
         }
       }
@@ -79244,6 +79655,16 @@
           "value": "GPL-3.0",
           "observed_at": "2026-12-14T09:39:28Z",
           "receipt": "ev-0b8b1bd0f959b6e5c7cb2bcb"
+        },
+        "default_branch_head": {
+          "value": "248ccc070c1f50d48b16b0689305557b75d5e20e",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-18a82064688a689afcb41afe"
+        },
+        "default_branch_commit_at": {
+          "value": "2020-01-18T16:31:37Z",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-18a82064688a689afcb41afe"
         }
       },
       "attempts": {
@@ -79262,6 +79683,25 @@
             "language",
             "pushed_at",
             "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/kifiles/osu-replay-parser/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/kifiles/osu-replay-parser/commits/master",
+          "etag": "\"996e278eedc9f5257331738637a952c6d324b53114a20072ea9b41d34b72297a\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
           ]
         }
       }
@@ -80143,6 +80583,16 @@
           "value": "AGPL-3.0",
           "observed_at": "2026-12-14T09:46:50Z",
           "receipt": "ev-c43c699f68d70f31c586f513"
+        },
+        "default_branch_head": {
+          "value": "73ac46bdc003f285a54c1cd408fd7396e661bb2a",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-3f1b82296e424ea5a5c690e7"
+        },
+        "default_branch_commit_at": {
+          "value": "2026-07-31T14:27:54Z",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-3f1b82296e424ea5a5c690e7"
         }
       },
       "attempts": {
@@ -80170,6 +80620,17 @@
           "etag": null,
           "detail": "rate limit; resume after reset",
           "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/Liam-DeVoe/ossapi/commits/master",
+          "etag": "\"e858213809c4384b17b4d974b80bc9eb3f0aa62a4fac52844cd19f2aae61bf49\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
         }
       }
     },
@@ -84986,6 +85447,24 @@
           "value": "LGPL-3.0",
           "observed_at": "2026-12-14T09:46:50Z",
           "receipt": "ev-d83d4ff4146844c11cfba7d4"
+        },
+        "latest_release": {
+          "value": {
+            "tag": "v0.8.4",
+            "published_at": "2026-01-19T00:03:55Z"
+          },
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-e0bcd3f92bcb5799d175e730"
+        },
+        "default_branch_head": {
+          "value": "c179ec7a7ba1180f8c2ccf32d0aeca94828a7199",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-13c4b967c4bf0d761cb6399a"
+        },
+        "default_branch_commit_at": {
+          "value": "2026-01-31T22:21:24Z",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-13c4b967c4bf0d761cb6399a"
         }
       },
       "attempts": {
@@ -85004,6 +85483,27 @@
             "language",
             "pushed_at",
             "stars"
+          ]
+        },
+        "release": {
+          "state": "ok",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/llllllllll/slider/releases/latest",
+          "etag": "\"6250331a00ab8c5d60f7c4a927967c256ea3cc2fcefbfde8cff58eea17624b93\"",
+          "detail": null,
+          "fields": [
+            "latest_release"
+          ]
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/llllllllll/slider/commits/master",
+          "etag": "\"d73f5c7178bfae127981b41cde36d4ca1ab25e6547b13829e93b6ebe434628f8\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
           ]
         }
       }
@@ -88972,43 +89472,43 @@
       "observations": {
         "detected_license": {
           "value": "MIT",
-          "observed_at": "2026-12-13",
-          "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-2ed1cf79283c487d9558d06d"
         },
         "archived": {
           "value": false,
-          "observed_at": "2026-12-13",
-          "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-2ed1cf79283c487d9558d06d"
         },
         "pushed_at": {
           "value": "2025-04-07T11:46:06Z",
-          "observed_at": "2026-12-13",
-          "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-2ed1cf79283c487d9558d06d"
         },
         "language": {
           "value": "Rust",
-          "observed_at": "2026-12-13",
-          "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-2ed1cf79283c487d9558d06d"
         },
         "default_branch": {
           "value": "main",
-          "observed_at": "2026-12-13",
-          "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-2ed1cf79283c487d9558d06d"
         },
         "stars": {
           "value": 12,
-          "observed_at": "2026-12-13",
-          "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-2ed1cf79283c487d9558d06d"
         },
         "forks": {
           "value": 5,
-          "observed_at": "2026-12-13",
-          "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-2ed1cf79283c487d9558d06d"
         },
         "created_at": {
           "value": "2023-12-08T16:44:33Z",
-          "observed_at": "2026-12-13",
-          "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-2ed1cf79283c487d9558d06d"
         },
         "default_branch_head": {
           "value": "5a9af8abd7808a4045858653ac7225bd3ac506d2",
@@ -89023,12 +89523,21 @@
       },
       "attempts": {
         "repository": {
-          "state": "transient-failure",
-          "at": "2026-12-13T09:57:19Z",
+          "state": "ok",
+          "at": "2026-12-14T10:16:32Z",
           "source": "https://api.github.com/repos/MaxOhn/rosu-map",
-          "etag": null,
-          "detail": "transport failure: URLError",
-          "fields": []
+          "etag": "\"6b930904822d13fd513891455a0879e6187648c0595adaa4c9a33ddc1b7a455d\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
         },
         "release": {
           "state": "not-found-or-hidden",
@@ -90370,6 +90879,16 @@
           "value": "GPL-3.0",
           "observed_at": "2026-12-14T09:51:48Z",
           "receipt": "ev-3d32e00889ef42f93505453e"
+        },
+        "default_branch_head": {
+          "value": "672adf999c193f182941ca2881c273d385f162ba",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-54c9069a568ec422b35b0aa0"
+        },
+        "default_branch_commit_at": {
+          "value": "2026-01-26T00:06:41Z",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-54c9069a568ec422b35b0aa0"
         }
       },
       "attempts": {
@@ -90388,6 +90907,25 @@
             "language",
             "pushed_at",
             "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/ChaquonC/Osu-Beatmap-Discovery/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/ChaquonC/Osu-Beatmap-Discovery/commits/main",
+          "etag": "\"66cadea6e048c45e6e4b0750cfa218173fc7cc5341fbe11e7089d2fb1093df86\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
           ]
         }
       }
@@ -93103,6 +93641,16 @@
           "value": "MIT",
           "observed_at": "2026-12-14T09:39:27Z",
           "receipt": "ev-9a6fb600068334a0d7062a31"
+        },
+        "default_branch_head": {
+          "value": "77610f3c016518306a66e2822ae2598abbcb0dd9",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-fbdab37e44ed8b7aafa60ca8"
+        },
+        "default_branch_commit_at": {
+          "value": "2018-01-27T23:56:17Z",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-fbdab37e44ed8b7aafa60ca8"
         }
       },
       "attempts": {
@@ -93121,6 +93669,25 @@
             "language",
             "pushed_at",
             "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/brichar01/OSUpatternDB/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/brichar01/OSUpatternDB/commits/master",
+          "etag": "\"f666b545e31235ff5a36876ba629820c8507259b3271704b5205d8262b5925e2\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
           ]
         }
       }
@@ -93704,6 +94271,16 @@
           "value": "MIT",
           "observed_at": "2026-12-14T09:51:48Z",
           "receipt": "ev-d97493db77b89f1a4a439686"
+        },
+        "default_branch_head": {
+          "value": "0e057373de67c340cab3ec42eec4aedbd7cb587b",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-a7d9a3e9b6ee7548abd61c14"
+        },
+        "default_branch_commit_at": {
+          "value": "2020-12-08T09:08:57Z",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-a7d9a3e9b6ee7548abd61c14"
         }
       },
       "attempts": {
@@ -93722,6 +94299,25 @@
             "language",
             "pushed_at",
             "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/Coosu/OSharp.Beatmap/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/Coosu/OSharp.Beatmap/commits/master",
+          "etag": "\"7e240e6d143aca2a94199d26e70b664876270fcce21284714b2723353768ce35\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
           ]
         }
       }
@@ -94825,6 +95421,16 @@
           "value": "Unlicense",
           "observed_at": "2026-12-14T09:39:28Z",
           "receipt": "ev-b26ae6dc3beb96f908730633"
+        },
+        "default_branch_head": {
+          "value": "4cc3b836e1ee0e29eeadc7acad6e38824dd67243",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-202ceae01724409e3470696d"
+        },
+        "default_branch_commit_at": {
+          "value": "2025-04-24T16:37:15Z",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-202ceae01724409e3470696d"
         }
       },
       "attempts": {
@@ -94843,6 +95449,25 @@
             "language",
             "pushed_at",
             "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/kovaxis/osu-db/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/kovaxis/osu-db/commits/master",
+          "etag": "\"cb21a3e936beb77271537f2cb5c8d6b227a8510cb6386997898069f3a6342447\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
           ]
         }
       }
@@ -96317,6 +96942,16 @@
           "value": "main",
           "observed_at": "2026-12-14T09:51:48Z",
           "receipt": "ev-1eb21543852a7deab2f89522"
+        },
+        "default_branch_head": {
+          "value": "e13535e66ee4502a5513c4ae4a969a0a5743390d",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-f3aa994bc810a91ea9757a5f"
+        },
+        "default_branch_commit_at": {
+          "value": "2025-01-19T13:36:49Z",
+          "observed_at": "2026-12-14T10:16:32Z",
+          "receipt": "ev-f3aa994bc810a91ea9757a5f"
         }
       },
       "attempts": {
@@ -96334,6 +96969,25 @@
             "language",
             "pushed_at",
             "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/olamushroom/parse-osr/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T10:16:32Z",
+          "source": "https://api.github.com/repos/olamushroom/parse-osr/commits/main",
+          "etag": "\"8bc5e3a49c0f9d00ebe13b1ceb8d1009ea1d1d8393e45391ae2d6ee02d4d1a2a\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
           ]
         }
       }
@@ -106977,12 +107631,12 @@
       "language": 303,
       "default_branch": 317,
       "detected_license": 213,
-      "latest_release": 144,
-      "default_branch_head": 308,
-      "default_branch_commit_at": 308
+      "latest_release": 145,
+      "default_branch_head": 317,
+      "default_branch_commit_at": 317
     },
     "metadata_quality": {
-      "as_of": "2026-12-14T09:51:48Z",
+      "as_of": "2026-12-14T10:16:32Z",
       "fields": {
         "stars": {
           "fresh": 317,
@@ -107025,19 +107679,19 @@
           "unknown": 106
         },
         "latest_release": {
-          "fresh": 144,
+          "fresh": 145,
           "stale": 0,
-          "unknown": 175
+          "unknown": 174
         },
         "default_branch_head": {
-          "fresh": 308,
+          "fresh": 317,
           "stale": 0,
-          "unknown": 11
+          "unknown": 2
         },
         "default_branch_commit_at": {
-          "fresh": 308,
+          "fresh": 317,
           "stale": 0,
-          "unknown": 11
+          "unknown": 2
         }
       }
     },
@@ -107046,8 +107700,8 @@
     "compatibility_asserted_resources": 127,
     "assertions": 179,
     "candidate_states": {
-      "accepted": 216,
-      "unresolved": 4553,
+      "accepted": 224,
+      "unresolved": 5289,
       "rejected": 27
     },
     "coverage_limit": "Bounded sources; unresolved and unseen resources may exist. No global absence or saturation claim."

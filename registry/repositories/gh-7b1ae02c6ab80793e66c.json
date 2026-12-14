@@ -10,43 +10,43 @@
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-2ed1cf79283c487d9558d06d"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-2ed1cf79283c487d9558d06d"
     },
     "pushed_at": {
       "value": "2025-04-07T11:46:06Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-2ed1cf79283c487d9558d06d"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-2ed1cf79283c487d9558d06d"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-2ed1cf79283c487d9558d06d"
     },
     "stars": {
       "value": 12,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-2ed1cf79283c487d9558d06d"
     },
     "forks": {
       "value": 5,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-2ed1cf79283c487d9558d06d"
     },
     "created_at": {
       "value": "2023-12-08T16:44:33Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-229c6d232d6bbd9cccaf3b74"
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-2ed1cf79283c487d9558d06d"
     },
     "default_branch_head": {
       "value": "5a9af8abd7808a4045858653ac7225bd3ac506d2",
@@ -61,12 +61,21 @@
   },
   "attempts": {
     "repository": {
-      "state": "transient-failure",
-      "at": "2026-12-13T09:57:19Z",
+      "state": "ok",
+      "at": "2026-12-14T10:16:32Z",
       "source": "https://api.github.com/repos/MaxOhn/rosu-map",
-      "etag": null,
-      "detail": "transport failure: URLError",
-      "fields": []
+      "etag": "\"6b930904822d13fd513891455a0879e6187648c0595adaa4c9a33ddc1b7a455d\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
     },
     "release": {
       "state": "not-found-or-hidden",

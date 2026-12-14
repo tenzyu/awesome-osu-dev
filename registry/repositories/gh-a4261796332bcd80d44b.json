@@ -47,6 +47,16 @@
       "value": "MIT",
       "observed_at": "2026-12-14T09:51:48Z",
       "receipt": "ev-d97493db77b89f1a4a439686"
+    },
+    "default_branch_head": {
+      "value": "0e057373de67c340cab3ec42eec4aedbd7cb587b",
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-a7d9a3e9b6ee7548abd61c14"
+    },
+    "default_branch_commit_at": {
+      "value": "2020-12-08T09:08:57Z",
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-a7d9a3e9b6ee7548abd61c14"
     }
   },
   "attempts": {
@@ -65,6 +75,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T10:16:32Z",
+      "source": "https://api.github.com/repos/Coosu/OSharp.Beatmap/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T10:16:32Z",
+      "source": "https://api.github.com/repos/Coosu/OSharp.Beatmap/commits/master",
+      "etag": "\"7e240e6d143aca2a94199d26e70b664876270fcce21284714b2723353768ce35\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }
