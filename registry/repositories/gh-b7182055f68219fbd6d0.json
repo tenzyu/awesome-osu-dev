@@ -42,6 +42,16 @@
       "value": "main",
       "observed_at": "2026-12-14T09:51:48Z",
       "receipt": "ev-1eb21543852a7deab2f89522"
+    },
+    "default_branch_head": {
+      "value": "e13535e66ee4502a5513c4ae4a969a0a5743390d",
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-f3aa994bc810a91ea9757a5f"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-01-19T13:36:49Z",
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-f3aa994bc810a91ea9757a5f"
     }
   },
   "attempts": {
@@ -59,6 +69,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T10:16:32Z",
+      "source": "https://api.github.com/repos/olamushroom/parse-osr/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T10:16:32Z",
+      "source": "https://api.github.com/repos/olamushroom/parse-osr/commits/main",
+      "etag": "\"8bc5e3a49c0f9d00ebe13b1ceb8d1009ea1d1d8393e45391ae2d6ee02d4d1a2a\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

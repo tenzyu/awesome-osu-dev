@@ -49,6 +49,16 @@
       "value": "Unlicense",
       "observed_at": "2026-12-14T09:39:28Z",
       "receipt": "ev-b26ae6dc3beb96f908730633"
+    },
+    "default_branch_head": {
+      "value": "4cc3b836e1ee0e29eeadc7acad6e38824dd67243",
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-202ceae01724409e3470696d"
+    },
+    "default_branch_commit_at": {
+      "value": "2025-04-24T16:37:15Z",
+      "observed_at": "2026-12-14T10:16:32Z",
+      "receipt": "ev-202ceae01724409e3470696d"
     }
   },
   "attempts": {
@@ -67,6 +77,25 @@
         "language",
         "pushed_at",
         "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T10:16:32Z",
+      "source": "https://api.github.com/repos/kovaxis/osu-db/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T10:16:32Z",
+      "source": "https://api.github.com/repos/kovaxis/osu-db/commits/master",
+      "etag": "\"cb21a3e936beb77271537f2cb5c8d6b227a8510cb6386997898069f3a6342447\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
       ]
     }
   }

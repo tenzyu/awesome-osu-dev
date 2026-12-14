@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2012-09-27..2013-12-03",
+  "page": 4,
+  "observed_at": "2026-12-14T10:15:31Z",
+  "status": 200,
+  "total_count": 440,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "nishantkumaria/DSpaceOSUKB",
+      "id": "8596355",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pvfjr/osu_ork",
+      "id": "14223797",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mohamedkhairyhassan/iOSUtilities",
+      "id": "8329780",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "peppy/osu-mediawiki",
+      "id": "12201068",
+      "description": "MediaWiki is the collaborative editing software that runs Wikipedia. It powers some of the most highly-trafficked sites on the web, serving content in over a hundred languages to more than half a billion people each month.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nomath4u/OSULUG-Website",
+      "id": "13569060",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "serradinho/iOSUtilities",
+      "id": "13474852",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "yupengyan/DSpaceOSUKB",
+      "id": "11277916",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "xiangyuan/ADiOSUtilities",
+      "id": "8948988",
+      "description": "A collection of static libraries with re-useable iOS awesomeness",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jardamach/iOSUtilities",
+      "id": "7339764",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "anuragsolanki/iOSUtilities",
+      "id": "7479540",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tmushayahama/tftarget",
+      "id": "7022045",
+      "description": "Genomic Transcription Factor Target Web Application. OSU Medical Center.- CSE5911 Capstone ",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JoeCora/hol-mobile_ios",
+      "id": "9758275",
+      "description": "Hymenoptera Online (HOL) mobile app for iOS",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "schilippe/osupport-chrome-ext",
+      "id": "14623869",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bangslosan/TitaniumiOSUniqueIDs",
+      "id": "13916970",
+      "description": "A native iOS module that returns unique iOS IDs (identifierForVendor and advertisingIdentifier)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "orvsd/osuosl-drupal7",
+      "id": "13575414",
+      "description": "New Drupal template for orvsd",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Gclick/cs161",
+      "id": "10066159",
+      "description": "Test repository for CS161 at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Shazzaa/ECE375",
+      "id": "8280622",
+      "description": "ece stuff",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "RyanMcG/authorate",
+      "id": "6791407",
+      "description": "A command line based tool to classify snippets of text as like another group of snippets.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "electrickite/paramStash",
+      "id": "12570184",
+      "description": "A MODX extra that grabs URL parameters from the query string and stashes them in the user session.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "giant090860/iOSUnwindSegueProgramatically",
+      "id": "11592255",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mindbender12/ITL",
+      "id": "13161235",
+      "description": "Information Theory Library by OSU GRAVITY Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "xintong-ai/ITL",
+      "id": "13125084",
+      "description": "Information Theory Library by OSU GRAVITY Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "thwei/ITL",
+      "id": "13834710",
+      "description": "Information Theory Library by OSU GRAVITY Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jrezin/mooculus",
+      "id": "12511891",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-App-Club/Tutorial-1",
+      "id": "6304771",
+      "description": "UILabel, UIButton, UIStepper, oh my",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/Football-Game",
+      "id": "6502498",
+      "description": null,
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "revskill10/mooculus",
+      "id": "12937155",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nulldevs/mooculus",
+      "id": "12735892",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hjqqq/GooglePlusiOSUIViewAnimationSdk",
+      "id": "8822052",
+      "description": "This is a Animation of UIView just like the Google plus iOS App where Views enter with a 3D-like animation.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "AvinashKiran/GooglePlusiOSUIViewAnimationSdk",
+      "id": "9273880",
+      "description": "This is a Animation of UIView just like the Google plus iOS App where Views enter with a 3D-like animation.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "biffhero/mooculus",
+      "id": "12621633",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "muralikrishnag/GooglePlusiOSUIViewAnimationSdk",
+      "id": "11790382",
+      "description": "This is a Animation of UIView just like the Google plus iOS App where Views enter with a 3D-like animation.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hjqqq/PalCard",
+      "id": "8780130",
+      "description": "仙剑奇侠传五前传卡牌小游戏iPhone版",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "teachshits/mooculus",
+      "id": "14718619",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "magicfuture/GooglePlusiOSUIViewAnimationSdk",
+      "id": "7647367",
+      "description": "This is a Animation of UIView just like the Google plus iOS App where Views enter with a 3D-like animation.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mateor/mooculus",
+      "id": "12735896",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kerasking/PalCard",
+      "id": "10127411",
+      "description": "仙剑奇侠传五前传卡牌小游戏iPhone版",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OregonDigital/Dev-Standards",
+      "id": "13397752",
+      "description": "Set of coding standards and developmental best practices at OSU Libraries & Press.",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "clark-archer/mooculus",
+      "id": "12670546",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "fansidele/PalCard",
+      "id": "13098278",
+      "description": "仙剑奇侠传五前传卡牌小游戏iPhone版",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "zacstewart/mooculus",
+      "id": "13352479",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "wuzhengbin/PalCard",
+      "id": "9067960",
+      "description": "仙剑奇侠传五前传卡牌小游戏iPhone版",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "biomassives/akka-meetup-sthlm",
+      "id": "9965296",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 2,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mnizzl/PalCard",
+      "id": "10091446",
+      "description": "仙剑奇侠传五前传卡牌小游戏iPhone版",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "BenjaminPoulain/mooculus",
+      "id": "14632973",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "aashouwang/PalCard",
+      "id": "11065752",
+      "description": "仙剑奇侠传五前传卡牌小游戏iPhone版",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bkero/resume",
+      "id": "7623328",
+      "description": "Public resume and CV",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "huangzongwu/PalCard",
+      "id": "9597276",
+      "description": "仙剑奇侠传五前传卡牌小游戏iPhone版",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "janzx/mooculus",
+      "id": "13733366",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "onstatus/mooculus",
+      "id": "14646801",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cyanogilvie/mooculus",
+      "id": "12702829",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eesc/catman",
+      "id": "9917778",
+      "description": "Catman Drupal 7 theme",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/mailit",
+      "id": "8101967",
+      "description": "This Drupal features module helps people correctly send standardized HTML email to mailing lists. ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-algorithms/cs325",
+      "id": "6133984",
+      "description": "CS 325",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/platform",
+      "id": "10739121",
+      "description": "Our main web services offering",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-underwater/mate2014",
+      "id": "13669329",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "EmmaR-OSU/F5Robot",
+      "id": "8467012",
+      "description": "Code for Team F5's FEH Robotic project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnwhandbook",
+      "id": "7139827",
+      "description": "D7 version of pnw theme",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cnsoft/App42iOSUnity3DPushPlugin",
+      "id": "13611185",
+      "description": "App42 iOS push notification plugin for Unity3D and sample",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kentb/App42iOSUnity3DPushPlugin",
+      "id": "14659500",
+      "description": "App42 iOS push notification plugin for Unity3D and sample",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mclark4386/App42iOSUnity3DPushPlugin",
+      "id": "11995272",
+      "description": "App42 iOS push notification plugin for Unity3D and sample",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-capstone-nvidia-project-2013/Olympus",
+      "id": "9369684",
+      "description": "The pinnacle of creation",
+      "stars": 4,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "church29/cyder",
+      "id": "10514980",
+      "description": "Cyder",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mavewei/pbrt-realistic-camera",
+      "id": "14518186",
+      "description": "Realistic Camera Implementation in PBRT Lab3 CSE 5545 OSU Sp 13 ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eng/puppet-modules",
+      "id": "8558426",
+      "description": "Puppet modules",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cws/puppet-aegir",
+      "id": "9920761",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/SpaceAsteroids",
+      "id": "6927677",
+      "description": "Space Asteroids is a simple iPhone game that uses the gyroscope to fly a spaceship through an asteroid field.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/HelloWorld",
+      "id": "13808122",
+      "description": "A couple sample apps that give you very simple \"Hello World\" functionality",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_subarticles",
+      "id": "8149233",
+      "description": "updates content based on titles wrapped in h3 tags ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/puppet-base",
+      "id": "14438306",
+      "description": "Puppet module for baseline Enterprise Linux systems",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/TableViewExample",
+      "id": "6304809",
+      "description": "The basics of using a UITableView",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_page",
+      "id": "8438777",
+      "description": "Common page configuration and settings",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/media_mediaspace",
+      "id": "6180271",
+      "description": "slightly modified version of CWS module for use with http://media.oregonstate.edu/",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-bio-python/test",
+      "id": "13412025",
+      "description": "test repository",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/Sudoku",
+      "id": "13607300",
+      "description": "GAE instance with (hopefully) android and iOS apps to make it work.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_custom",
+      "id": "13312085",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_announcements",
+      "id": "7511973",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/puppet-yum",
+      "id": "14438742",
+      "description": "Puppet module for managing yum",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/aegir_hacks",
+      "id": "9503992",
+      "description": "This contains some hacks we use in the aegir project. Don't be like us. Don't hack Aegir.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/cws_modules",
+      "id": "6676366",
+      "description": "misc cws modules",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/print_friendly",
+      "id": "11460879",
+      "description": "D7 version of custom print-friendly module",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/homepage_slideshow",
+      "id": "7902317",
+      "description": "slideshow designed for county websites homepage.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_users",
+      "id": "12874424",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_commerce",
+      "id": "12821275",
+      "description": "Catman customizations for commerce related items",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_shiny",
+      "id": "12410826",
+      "description": "Customized Shiny admin theme",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/puppet-manifests",
+      "id": "8558507",
+      "description": "Puppet manifests",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_insect",
+      "id": "8203808",
+      "description": "Setting and configurations for the Insect handbook",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/county_news",
+      "id": "9986268",
+      "description": "Places news blaock on County sites",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/MusicAlbum",
+      "id": "7970502",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/eesc_ext",
+      "id": "6676350",
+      "description": "old install profile",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-bio-python/marg",
+      "id": "13755753",
+      "description": "Margarita's code ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_article",
+      "id": "8438804",
+      "description": "Common article configuration and settings",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/Calculator",
+      "id": "6413242",
+      "description": "A simple calculator that can do basic arithmetic ",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_custom",
+      "id": "8439116",
+      "description": "Custom settings for handbook sites",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_footer",
+      "id": "13484507",
+      "description": "Creates a footer block and configuration page for the Drupal 7 Doug Fir theme",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "alecdhuse/cyder",
+      "id": "10554333",
+      "description": "Cyder",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jirwin/cyder",
+      "id": "10590399",
+      "description": "Cyder",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "uberj/hackabot",
+      "id": "13753857",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "floatingatoll/hackabot",
+      "id": "12332319",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tpendragon/alacarte",
+      "id": "12952961",
+      "description": "Library a la Carte, Phoenix Edition",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}
