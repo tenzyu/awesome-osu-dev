@@ -1,0 +1,27 @@
+name: Temporary identity review checkout export
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  export:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'feat/cross-source-identity-round3-20261214'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Export tracked public checkout
+        run: |
+          git archive --format=tar HEAD | gzip -c > "$RUNNER_TEMP/identity-review-checkout.tar.gz"
+          git rev-parse HEAD > "$RUNNER_TEMP/identity-review-revision.txt"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: identity-review-checkout
+          path: |
+            ${{ runner.temp }}/identity-review-checkout.tar.gz
+            ${{ runner.temp }}/identity-review-revision.txt
+          retention-days: 1
