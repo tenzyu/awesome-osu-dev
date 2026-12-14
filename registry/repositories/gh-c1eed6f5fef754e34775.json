@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-d110a927f1eb8b7565cec7ff"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-d110a927f1eb8b7565cec7ff"
+    },
+    "created_at": {
+      "value": "2023-04-24T15:09:37Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-d110a927f1eb8b7565cec7ff"
+    },
+    "pushed_at": {
+      "value": "2024-03-01T16:10:31Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-d110a927f1eb8b7565cec7ff"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-d110a927f1eb8b7565cec7ff"
+    },
+    "language": {
+      "value": "C",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-d110a927f1eb8b7565cec7ff"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-d110a927f1eb8b7565cec7ff"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-d110a927f1eb8b7565cec7ff"
+    },
+    "default_branch_head": {
+      "value": "5094155027dce2c4a1b61c5fc8c34d4116fdff74",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-d46909189c7e7229505327e9"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-03-01T16:10:25Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-d46909189c7e7229505327e9"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/r10nw7fd3/libcircles",
+      "etag": "\"903428d327a7450b5255d3711de0f901f40f2d81c08aba17be156116cd02ee35\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/r10nw7fd3/libcircles/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/r10nw7fd3/libcircles/commits/master",
+      "etag": "\"41ebbf614bc727b7170d45f750fef0d75fc0236545f1a4ba27e7878f8e1d2db5\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

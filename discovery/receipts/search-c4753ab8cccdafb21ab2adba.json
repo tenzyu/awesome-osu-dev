@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2012-09-27..2015-02-08",
+  "page": 3,
+  "observed_at": "2026-12-14T06:31:46Z",
+  "status": 200,
+  "total_count": 737,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "mattclouts/UMvsOSU",
+      "id": "26670694",
+      "description": "This is a Michigan vs. OSU themed flappy bird game I put together for fun before the game.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "vitonzhang/iOSUtils",
+      "id": "28797812",
+      "description": "Utils class  for iOS development.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "a44281071/osu--Helper",
+      "id": "7305178",
+      "description": "A pro for ppy-Game \"osu!\".Just Click it!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osum-vertnet/osum-birds",
+      "id": "19162225",
+      "description": "Issue tracking for OSUM Bird data in the VertNet portal (portal.vertnet.org).",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Yang-Yin/Yang-OSU",
+      "id": "21042591",
+      "description": "study",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kavendek/ARiOSUtilities",
+      "id": "6949835",
+      "description": "A collection of static libraries with re-useable iOS awesomeness",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kamrun/iOSUtils",
+      "id": "10113161",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hankchan01/osu-bpm",
+      "id": "29141944",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hmaidasani/osum-dashboard",
+      "id": "11802472",
+      "description": "A splunk dashboard written in node.js",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Barikoff/iOSUtils",
+      "id": "24638608",
+      "description": "iOS useful string, date, image functions",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gdplouis/iOSUtils",
+      "id": "28660844",
+      "description": "Obj-C + Swift extensions and utils",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jarecsni/iOSUtils",
+      "id": "21525993",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osum-vertnet/osum-amphibians",
+      "id": "15681134",
+      "description": "Issue tracking for OSUM Amphibian data in the VertNet portal (portal.vertnet.org).",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ourcd/iOSUtils",
+      "id": "9848546",
+      "description": "some common utils which can be used as a submodule of iOS project ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "altern/osu-links",
+      "id": "13711962",
+      "description": "Links to useful OSU and Corvallis resources ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "J3RN/osu-resnet",
+      "id": "8866234",
+      "description": "A simple script to allow computers to connect to Resnet.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ferdi265/osu-ppplz",
+      "id": "23549222",
+      "description": "A wrapper around the osu! api that notifies you on new scores by users.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "elpablo/MacOSUtils",
+      "id": "13105589",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ajwije/2014-12-05-osu",
+      "id": "27343120",
+      "description": "Software Capentry bootcamp at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wentzj/iOSU",
+      "id": "6196766",
+      "description": "Dunno yet.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jasonkalmeida/HackOSU",
+      "id": "14073804",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ManuelManzanera/iOSURLSchemes",
+      "id": "14151688",
+      "description": "iOS Code to use the URL Schemes",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lonsagisawa/osu_mlnymix",
+      "id": "20726523",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/osu_captions",
+      "id": "12816910",
+      "description": "OSU distro - image captioning for media.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "febitcoder/OSU-Classes",
+      "id": "29276018",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "liuwanwei/iOSUtils",
+      "id": "21297854",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SeanChense/iOSUIUtils",
+      "id": "28174704",
+      "description": "a little ui tools kit for iOS ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tomeon/OSU-CS",
+      "id": "13667244",
+      "description": "Code and errata from courses in OSU's online CS program",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/osu_siteinfo",
+      "id": "12958995",
+      "description": "Site Information Module for Drupal",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jdorweiler/osu_homework",
+      "id": "18578119",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "npcking/iOSUnit",
+      "id": "12612340",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/osu_patches",
+      "id": "13807316",
+      "description": "Special patches needed for the Open OSU distribution",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osucomm/osu_message",
+      "id": "29873363",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nbasham/iOSUtil",
+      "id": "6679824",
+      "description": "Utilities for iOS development.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nels-o/osu-beamer",
+      "id": "7895651",
+      "description": "An Oregon State University themed beamer template.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "saragreer/osu-projects",
+      "id": "19758988",
+      "description": "Source code files from class projects",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jachicore/WebOSUI",
+      "id": "20088056",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/osu_text_format",
+      "id": "12652596",
+      "description": "OSU distro - text format export.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nicjay/osu-workorders-android",
+      "id": "23006506",
+      "description": "Work order tracking app @ OSU",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/osu_auth_eng",
+      "id": "8734280",
+      "description": "Authentication module for Drupal",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "illuminist/osu-melodious-ifuudoudou",
+      "id": "11763662",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Os-carsun/OSU-GradeRecode",
+      "id": "20371624",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rafaelwinter/iOSUnitTesting",
+      "id": "11667833",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Odysimus/W7OSU",
+      "id": "24799167",
+      "description": "Documentation for the W7OSU club",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mkralla11/osucom-layout-rails",
+      "id": "7069348",
+      "description": "OSU COM Layout for Rails Applications",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "buyoolabs/iOSUnitTesting",
+      "id": "24142894",
+      "description": "Implementing Unit Testing on XCode",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "heli-diogo/osuxipebeby.github.com",
+      "id": "7287500",
+      "description": "thenermayboheewu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "theShmoo/osue-ws14",
+      "id": "17832566",
+      "description": "Betriebssysteme UE (SS 2014)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/osu-click-through",
+      "id": "12248415",
+      "description": "U.OSU Terms of Service Plugin",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "yas-online/osumirror-data-api",
+      "id": "9719488",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "shukhman/OSU-MF-Projects",
+      "id": "8493306",
+      "description": "Проекты студентов 10ИТ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSURoboticsClub/osurc_eda_libraries",
+      "id": "28109381",
+      "description": "OSURC EDA libraries",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MillhioreF/osu-sdk-master",
+      "id": "9944905",
+      "description": "hi",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "NeilEGlover/OSU_BIO_MED",
+      "id": "25323181",
+      "description": "Oregon State VLSI Research Group's Biomedical Projects",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "skettios/Osu-Skin-Customizer",
+      "id": "28382188",
+      "description": "Skin Customizer",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "programming086/iOSUnitTesting",
+      "id": "20553507",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "varmenise/iOSunitTest",
+      "id": "19698416",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "forgetwzl/ARDrone",
+      "id": "18539420",
+      "description": "OSU CSE 634 group project repository",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ElectronicsOSU/osu-tech-orgs",
+      "id": "29323424",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuar/osuar_config_files",
+      "id": "7848889",
+      "description": "System configuration files",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kvfrans/osu-html5",
+      "id": "27795947",
+      "description": "lol just cause im bored",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "colesda/OSU_Senior_Project",
+      "id": "29606992",
+      "description": "Senior Project for 2015",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "PuneCocoa/iOSUnitTesting",
+      "id": "15159709",
+      "description": "play with unit testing and bots",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dannyburrows/OSU-School-Work",
+      "id": "18278493",
+      "description": "A Placeholder for all my school documents for Oregon States' Online CS Degree",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "smoogipoo/Osu-Jump-Trainer",
+      "id": "12516652",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Skuzzzy/dl_osu_songs",
+      "id": "11543856",
+      "description": "Gets the download links for OSU! Songs",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "runrunrun/iOSUIWithEffects",
+      "id": "9773244",
+      "description": "Collection of interesting UI.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tschuy/android-osu-mealplan",
+      "id": "18723839",
+      "description": "Android app for accessing OSU mealplan data",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chuck1/osu_engr_website",
+      "id": "22696328",
+      "description": "web pages for web.engr.oregonstate.edu/~ryamlc",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuar/osuar_ground_station",
+      "id": "19328011",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MarcoMirisola/iOSUserLocation",
+      "id": "8509641",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jgresham/PinkOutOSU",
+      "id": "22584807",
+      "description": "2014 website for the pink out at ohio state organization",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuosl/osuosl_hieroglyph_theme",
+      "id": "23193620",
+      "description": "A hieroglyph theme for the OSU Open Source Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "erikthiem/osu-cse-print",
+      "id": "14208347",
+      "description": "Remotely print to CSE computers at The Ohio State University.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ahmadkfarag/OSU-TBI-ID",
+      "id": "17154736",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Kauhsa/osu-pp-tracker",
+      "id": "19189587",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "github4bme/wayfinding-osu-capstone",
+      "id": "29626687",
+      "description": "A repo of an OSU capstone for Spring 2015",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "awmrozek/OSU_Simple_Plymouth",
+      "id": "22695503",
+      "description": "Operating System U Ubuntu-based simple Plymouth boot screen",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tmushayahama/osu_info_scrapper",
+      "id": "17495371",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jnemecz/osu-timezone-webapp",
+      "id": "26481930",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chrisgross/osu_ocio_theme",
+      "id": "11660129",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ipalermo/jOSuMO",
+      "id": "30227671",
+      "description": "jOSuMO is a JOSM based editor for SUMO simulation networks.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "glowstone/osupport-chrome-ext",
+      "id": "9583850",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "JohnLZeller/FxOSUPrototypeService",
+      "id": "30340851",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Osukaru/osukaru.github.io",
+      "id": "17977504",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Willian-Zhang/Osu-for-Mac",
+      "id": "26387868",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "seamusmahoney/school-projects",
+      "id": "17183264",
+      "description": "Projects from undergraduate studies at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "fauji/cs161",
+      "id": "10064307",
+      "description": "Test repository for CS161 at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Imvoo/GOsu",
+      "id": "21512846",
+      "description": "Osu API Wrapper written in GoLang.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Fuuzetsu/osz-loader",
+      "id": "22558001",
+      "description": "Loader for .osz files used by the osu! game; includes .osu parser as part of it",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rwsmith1/cs419_W15_G9",
+      "id": "30274767",
+      "description": "OSU CS 419 Group 9 Project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cws/drupal-install-profile",
+      "id": "9920964",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JDSustar/wayfinding-osu-capstone-api",
+      "id": "30377961",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "motionbank/two-osu-online-score",
+      "id": "12161387",
+      "description": "The online score for the TWO project created by our team at OSU ACCAD.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mckays630/2014-10-06-osu",
+      "id": "23895224",
+      "description": "Software Carpentry workshop at Ohio State University",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ConorOSullivan/ConorOSullivan.github.io",
+      "id": "21018116",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ratanakso/WEC-Sim-OSU-Temp",
+      "id": "22660964",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "AsakuraFuuko/osu-mirror",
+      "id": "12123984",
+      "description": "Osu!Mirror",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "yas-online/osu-mirror",
+      "id": "10825157",
+      "description": "Osu!Mirror",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osulibraries/generate_osul_accession_identifiers",
+      "id": "28101890",
+      "description": "Creates a custom Accession identifier on create.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-f1683fa1a07614d4c6e2a917"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-f1683fa1a07614d4c6e2a917"
+    },
+    "created_at": {
+      "value": "2026-08-15T09:59:33Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-f1683fa1a07614d4c6e2a917"
+    },
+    "pushed_at": {
+      "value": "2026-08-17T08:44:30Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-f1683fa1a07614d4c6e2a917"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-f1683fa1a07614d4c6e2a917"
+    },
+    "language": {
+      "value": "TypeScript",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-f1683fa1a07614d4c6e2a917"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-f1683fa1a07614d4c6e2a917"
+    },
+    "default_branch_head": {
+      "value": "1bd0c107eb86d7e74531c4aaab544bda0b3837ad",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-136170145ceaca7c60ba1e47"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-08-17T08:44:30Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-136170145ceaca7c60ba1e47"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/autione/vsrg",
+      "etag": "\"0b80888e08e61d90a5f5b476ea386c4c30455d5b09261cc7b99c9d840d24ad2e\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/autione/vsrg/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/autione/vsrg/commits/main",
+      "etag": "\"be4e5b05771bf6c7c0f2c839ff39fd5503e1d17f8e6eb9de2f6474a31042b423\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

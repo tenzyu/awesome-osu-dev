@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 14,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-198a5a7c1a7655c37e18aea4"
+    },
+    "forks": {
+      "value": 1,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-198a5a7c1a7655c37e18aea4"
+    },
+    "created_at": {
+      "value": "2013-11-06T12:07:53Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-198a5a7c1a7655c37e18aea4"
+    },
+    "pushed_at": {
+      "value": "2013-11-06T21:18:13Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-198a5a7c1a7655c37e18aea4"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-198a5a7c1a7655c37e18aea4"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-198a5a7c1a7655c37e18aea4"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-198a5a7c1a7655c37e18aea4"
+    },
+    "detected_license": {
+      "value": "Unlicense",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-198a5a7c1a7655c37e18aea4"
+    },
+    "default_branch_head": {
+      "value": "f8053266f8453a5daa82ededfa1e4855a7d7e6ee",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-5e394f0b2a31166b853e68e1"
+    },
+    "default_branch_commit_at": {
+      "value": "2013-11-06T21:17:59Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-5e394f0b2a31166b853e68e1"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/Tom94/AiModtpDifficultyCalculator",
+      "etag": "\"4ccf439e484d9540cfb1240b5f1edb8e94daa838ca1c2a284b206cb3f44edea9\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/Tom94/AiModtpDifficultyCalculator/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/Tom94/AiModtpDifficultyCalculator/commits/master",
+      "etag": "\"5d64950e86f18317f1b783550088f9b48ca06b0332f6b4a6709633da83b214f1\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

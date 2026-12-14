@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2012-09-27..2015-02-08",
+  "page": 4,
+  "observed_at": "2026-12-14T06:31:46Z",
+  "status": 200,
+  "total_count": 737,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "cheahengsoon/osu_wp8_app",
+      "id": "16300358",
+      "description": "A Windows Pone 8 app written for a school project. Allows the user to upload a photo taken from their phone to the cloud. Another view is provided which allows others to see previously uploaded photoss geographically near them.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "zhangshijie/iOSUnitTestDemo",
+      "id": "13673784",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tschuy/osu-ieee-inventory-searcher",
+      "id": "16338048",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "biwakonbu/osu-shuttle-bus-bot",
+      "id": "7922723",
+      "description": "Osaka Sangyo University's shuttle bus the service time tweet Bot.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chrisgross/osu_ocio_portfolio_theme",
+      "id": "11660259",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "xxbidiao/AiModtpDifficultyCalculator",
+      "id": "14203711",
+      "description": "osu!tp's beatmap difficulty algorithm implemented with the osu! sdk. (osu!mania port)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gokhanbarisaker/iOSUnitTestSample",
+      "id": "18169767",
+      "description": "Experimental repository",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jbondra/osu-rss-dashboard-widget",
+      "id": "12383017",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "smoogipoo/osu-Twitch-Relay-Public",
+      "id": "15897534",
+      "description": "Public release of the osu!TwitchBot Client and Server",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ajwije/2014-12-06-osu",
+      "id": "27392441",
+      "description": "Dummy Website",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "keeakita/OSU-ResNet-Ruby",
+      "id": "9421714",
+      "description": "A script for logging into ResNet in Ruby",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "eoncoder/iOSUnaExperienciaXcode",
+      "id": "17756556",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hemlebensj/OSU-REU-Fly-Casting-",
+      "id": "21145742",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jbondra/osu-welcome-dashboard-widget",
+      "id": "12331481",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/osu-welcome-dashboard-widget",
+      "id": "12331462",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OHIOhackathon2014/t03OSUFoLyf",
+      "id": "24481997",
+      "description": "Sample repos are the best",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tlimpanont/Osudio-frontend-assignment-code",
+      "id": "20065154",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "careitan/Assignment-Intro-to-Git",
+      "id": "24664734",
+      "description": "Copy location for OSU CS494 Assignment 1",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/osu-sig.github.io",
+      "id": "19587305",
+      "description": "Oregon State University Shared Infrastructure Group",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "crimson12ed/CS494HW2",
+      "id": "11522643",
+      "description": "Homework 2 for OSU CS 494 Class",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pono/osl-logging",
+      "id": "22488024",
+      "description": "Logging platform for OSU Open Source Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/doug-fir-ext-subtheme",
+      "id": "11427429",
+      "description": "OSU Doug Fir Subtheme for Extension sites",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "louiepaul/CS_261_FA_2013",
+      "id": "28726824",
+      "description": "CS 261 Assignment files Fall 2013 OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Howaitorufu/osuApiConnector",
+      "id": "29101163",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cuesta/hangmangui",
+      "id": "10256642",
+      "description": "OSU CS 165 - Hangman GUI - Assignment 7",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSURoboticsClub/underwater",
+      "id": "26615683",
+      "description": "Robot code for the 2015 OSU AUV",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DeamonHunter/Osu-to-NecroDancer-Convert-Tool",
+      "id": "19695727",
+      "description": "Converts .osu files to the NecroDancer Format",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/bsc",
+      "id": "14213842",
+      "description": "drupal 6 theme for ascbsc.osu.edu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "careitan/CS344",
+      "id": "29505415",
+      "description": "Source code for OSU CS344 Homework Assignments",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ThePooN/osuApiConnector",
+      "id": "24685555",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "wulsin/OSUT3Analysis",
+      "id": "22751820",
+      "description": "Repository for code related to the OSU CMS Analysis Template",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "GalvinTjime/hackathon",
+      "id": "24539588",
+      "description": "All code for the OSU Hackathon 2014!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "louiepaul/CS_311_SP_2014",
+      "id": "28726961",
+      "description": "Homework files CS 311 Spring 2014 OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSUParcel/ParcelApp",
+      "id": "17090832",
+      "description": "Parcel App for OSU Google Maps Hackathon",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "amandaharlin/MVC3FinalExam",
+      "id": "11372346",
+      "description": "5/12/2012 adv c# osu okc",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "FukujiMihoko/OsuLevelCalculator",
+      "id": "26042042",
+      "description": "A simple calculator in php were you input the level you want to reach in osu! or the nickname of someone, and it outputs the score needed to reach that level or the remaining score to reach the next level basing it on the algorithm. It's obv for the osu! game, not for the university.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "louiepaul/CS_271_FA_2013",
+      "id": "28727110",
+      "description": "CS 271 Program files Fall 2013 OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/asccomm",
+      "id": "14215644",
+      "description": "Drupal 6 theme for asccomm.osu.edu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "louiepaul/CS_161_SP_2013",
+      "id": "28727470",
+      "description": "Labs from CS 161 Spring 2013 OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kylc/shark",
+      "id": "27113879",
+      "description": "OSU Robotics Club sharks and minnows robot",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nguyminh/CS-161",
+      "id": "27517964",
+      "description": "CS 161: Intro to Computer Science @ OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jbrinson/OSUT3Analysis",
+      "id": "21893829",
+      "description": "Repository for code related to the OSU CMS Analysis Template",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Darkentz/OsuLevelCalculator",
+      "id": "26175337",
+      "description": "A simple calculator in php were you input the level you want to reach in osu! or the nickname of someone, and it outputs the score needed to reach that level or the remaining score to reach the next level basing it on the algorithm. It's obv for the osu! game, not for the university.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Dagni/osuSkinCreator",
+      "id": "15277096",
+      "description": "Dev Version of osu! Skin Creator",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Kasugunai/OsuLevelCalculator",
+      "id": "25163345",
+      "description": "A simple calculator in php were you input the level you want to reach in osu! or the nickname of someone, and it outputs the score needed to reach that level or the remaining score to reach the next level basing it on the algorithm. It's obv for the osu! game, not for the university.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ToniLeys/OsuLevelCalculator",
+      "id": "28194310",
+      "description": "A simple calculator in php were you input the level you want to reach in osu! or the nickname of someone, and it outputs the score needed to reach that level or the remaining score to reach the next level basing it on the algorithm. It's obv for the osu! game, not for the university.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ASCTech/microbiology",
+      "id": "14215851",
+      "description": "Drupal 6 theme for microbiology.osu.edu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "prbbing/OSUT3Analysis",
+      "id": "22836609",
+      "description": "Repository for code related to the OSU CMS Analysis Template",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_494_Winter_2014",
+      "id": "29271968",
+      "description": "Web Development Projects ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "smoogipoo/osu-Square-Jump-Map-Maker",
+      "id": "15371937",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_361_Fall_2014",
+      "id": "29272972",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "changyy/GoogleAnalyticsSdkiOSUsingIDFA",
+      "id": "22809153",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hallaus/CS_344_OSU_SU14",
+      "id": "21445882",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JeffOwOSun/JeffOwOSun.github.io",
+      "id": "22222733",
+      "description": "github pages",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/OSU-iOS-Club-App",
+      "id": "26467530",
+      "description": "The Oregon State University App Club App for iOS",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pramttl/osu-cs494-f14",
+      "id": "24786672",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "louiepaul/CS_325_FA_2014",
+      "id": "28726537",
+      "description": "Project Files for CS_325 Fall 2014 OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jperryhouts/FEM-Final",
+      "id": "14967891",
+      "description": "Final project for OSU MATH 654 -- Numerical Analysis",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "dean/webdev-presentation",
+      "id": "14121023",
+      "description": "Web development presentation for OSU Linux User Group",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osteo-engineering-lab/OsteoEngineering",
+      "id": "15144577",
+      "description": "Website for Dean Osteo Engineering Lab at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "master124454/monogatari-osu-skin",
+      "id": "16740157",
+      "description": "Monogatari osu! skin.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "beavers/beavers-speed-talks",
+      "id": "18546779",
+      "description": "Notes for OSU EECS Grad Student Speed Talks",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "o080o/mercury-robotics-2013",
+      "id": "14937274",
+      "description": "Code for OSU Mercury Robotics competition 2013-2014",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/asc_giveto_counter",
+      "id": "6091745",
+      "description": "CSS and JS for OSU-themed giveto counter.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rireland74/Software1",
+      "id": "7057316",
+      "description": "Java programming projects from Software 1 at OSU.  ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "akrolsmir/owp",
+      "id": "19385072",
+      "description": "HTML5 osu! clone",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nguyminh/CS-162",
+      "id": "27518142",
+      "description": "CS 162 Intro to Computer Science 2 @ OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osulp/valley-rails-generator",
+      "id": "9900192",
+      "description": "Rails generator with OSU L&P preferred defaults.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "IntoxBunny/OSUMobileAppClub.github.io",
+      "id": "24392912",
+      "description": "Website",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "codyhyman/LRAM-CANtiliever",
+      "id": "10230950",
+      "description": "OSU Lab for Robotics and Applied Mechanics CANOpen",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_162_Projects_Summer_2013",
+      "id": "29274261",
+      "description": "Projects in Java ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_325_Projects_Fall_2014",
+      "id": "28726536",
+      "description": "Project Files ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_271_Projects_Fall_2013",
+      "id": "29266971",
+      "description": "MASM assembly language projects ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "williamosullivan/InClassJuly14-William-OSullivan",
+      "id": "21834253",
+      "description": "In Class Assignment",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_311_Projects_Spring_2014",
+      "id": "28727037",
+      "description": "Operating Systems Projects ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_275_Projects_Winter_2014",
+      "id": "29269337",
+      "description": "Mt. Hood Database ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_161_Projects_Spring_2013",
+      "id": "29274166",
+      "description": "CS Basics in Java ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_261_Projects_Fall_2013",
+      "id": "29268909",
+      "description": "Data Structures ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "AsakuraFuuko/osuBeatmapsBlocker_dotNet2",
+      "id": "12123974",
+      "description": "Block video,SB,background and custom you want.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "codecontestpenguins/usethesource",
+      "id": "13875573",
+      "description": "A quick programming challenge hosted by Microsoft at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osulp/diy-dev",
+      "id": "20976155",
+      "description": "Integration of Library DIY with the OSU Libraries site",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "FerasDA/oas-website",
+      "id": "26301357",
+      "description": "Website for the Organization of Arab Students at OSU ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ferdi265/ppplz-format",
+      "id": "23549907",
+      "description": "a module to format output messages from osu-ppplz",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hugey010/HowlerAndroid",
+      "id": "16961639",
+      "description": "Android howler app for osu sp14 mobile dev 5236",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "reynoldsbd3/robot-d5",
+      "id": "17380776",
+      "description": "Code repository for OSU FEH robot project team D5.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tomeon/PositiveContact",
+      "id": "18969093",
+      "description": "Project for OSU's CS496 - Mobile and Cloud Development",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "APCS-K/Per6-Liao-Desu",
+      "id": "20709709",
+      "description": "Osu! with less features.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-cs361-w13/osu-cs361-w13.github.com",
+      "id": "7592559",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "proutproutprout/osu-skins-db",
+      "id": "28704755",
+      "description": "Database for osu! skins",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Kyollo/osu-skins-db",
+      "id": "23023273",
+      "description": "Database for osu! skins",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "goozbach/mvapich2",
+      "id": "6053815",
+      "description": "OSU MVAPICH2 MPI package",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mhouse89/osucabs",
+      "id": "18268007",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "shimotsuki204/osuautorecent",
+      "id": "12304177",
+      "description": "Twitter application that posts user's recent activities automatically",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "0x0mar/osueta",
+      "id": "22227901",
+      "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "PiotrDorosz/osuchan",
+      "id": "20578553",
+      "description": "image board",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "chrisyan117/OSUplayer",
+      "id": "22731370",
+      "description": "A Player 4 All Osuers!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sugarria/osucabs",
+      "id": "18252966",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "zhangfanhpc/OSUFlow",
+      "id": "14731354",
+      "description": "A flow visualization librarry",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "recheliu/OSUFlow",
+      "id": "30119765",
+      "description": "A flow visualization librarry",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Pinperepette/osueta",
+      "id": "21899815",
+      "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}

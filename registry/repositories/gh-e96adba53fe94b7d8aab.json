@@ -7,6 +7,94 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 8,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e13430ca96f7f3fac2283611"
+    },
+    "forks": {
+      "value": 6,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e13430ca96f7f3fac2283611"
+    },
+    "created_at": {
+      "value": "2019-04-18T21:31:22Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e13430ca96f7f3fac2283611"
+    },
+    "pushed_at": {
+      "value": "2024-10-28T09:38:44Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e13430ca96f7f3fac2283611"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e13430ca96f7f3fac2283611"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e13430ca96f7f3fac2283611"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e13430ca96f7f3fac2283611"
+    },
+    "detected_license": {
+      "value": "MIT",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e13430ca96f7f3fac2283611"
+    },
+    "default_branch_head": {
+      "value": "a56c2a02fa97a8cade883ec8e0f5ebda59e43e8a",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-438a98431705805574d87446"
+    },
+    "default_branch_commit_at": {
+      "value": "2024-10-28T09:38:44Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-438a98431705805574d87446"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/Naxesss/MapsetParser",
+      "etag": "\"df322f79a98e55a2b7505efd1a6dcd3eac458c1cb5c4ec49c5f59bf07ad5f40c\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/Naxesss/MapsetParser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/Naxesss/MapsetParser/commits/master",
+      "etag": "\"2c8d540ab4ffd71b302dc3e667a14bd4105f7fd45301dc57373ffaa2f3fa87d8\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "3ba68f1405d278d5318be4203344c1aa33ca5e7b4d50bc7e19ac0a179d67073a",
+  "snapshot_id": "f040918dd09d1904922ea92c156755b539d072d22f6e34dcbf4162c9a02ce32c",
   "schema_version": 3,
   "query_engine_sha256": "2c1bada8da9a40c946676b9abebd3b99037434f392ab12078ef7bf218e493fbf",
   "taxonomy": {
@@ -9401,8 +9401,96 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-5784d6dba358d0ce16fd0c27"
+          },
+          "forks": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-5784d6dba358d0ce16fd0c27"
+          },
+          "created_at": {
+            "value": "2025-11-18T14:34:34Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-5784d6dba358d0ce16fd0c27"
+          },
+          "pushed_at": {
+            "value": "2026-07-29T14:20:03Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-5784d6dba358d0ce16fd0c27"
+          },
+          "archived": {
+            "value": true,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-5784d6dba358d0ce16fd0c27"
+          },
+          "language": {
+            "value": "TypeScript",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-5784d6dba358d0ce16fd0c27"
+          },
+          "default_branch": {
+            "value": "main",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-5784d6dba358d0ce16fd0c27"
+          },
+          "detected_license": {
+            "value": "MIT",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-5784d6dba358d0ce16fd0c27"
+          },
+          "default_branch_head": {
+            "value": "a58f2ffad2312dc23863066a883b9a8dd3195076",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-460a9d8dab8512a7b120378b"
+          },
+          "default_branch_commit_at": {
+            "value": "2026-07-29T14:19:56Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-460a9d8dab8512a7b120378b"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/zzzzv/mania-svg",
+            "etag": "\"6bffb8e395b9d31deea4b40df67ae05acbdb80450af3d9c5c8d1ae11ae095be6\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/zzzzv/mania-svg/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/zzzzv/mania-svg/commits/main",
+            "etag": "\"ef8b95f67a0f3ce394880db21fa19577a6e896a787309ccef55620c6fede4260\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -9417,7 +9505,30 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-460a9d8dab8512a7b120378b",
+          "url": "https://api.github.com/repos/zzzzv/mania-svg/commits/main",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2026-07-29T14:19:56Z\", \"default_branch_head\": \"a58f2ffad2312dc23863066a883b9a8dd3195076\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-5784d6dba358d0ce16fd0c27",
+          "url": "https://api.github.com/repos/zzzzv/mania-svg",
+          "claim": "Repository metadata projection: {\"archived\": true, \"created_at\": \"2025-11-18T14:34:34Z\", \"default_branch\": \"main\", \"detected_license\": \"MIT\", \"forks\": 0, \"full_name\": \"zzzzv/mania-svg\", \"language\": \"TypeScript\", \"parent\": null, \"provider_id\": \"1099077938\", \"pushed_at\": \"2026-07-29T14:20:03Z\", \"stars\": 0}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-1127452469",
@@ -10475,8 +10586,106 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 6,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e9ef23078158079dcc08764d"
+          },
+          "forks": {
+            "value": 3,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e9ef23078158079dcc08764d"
+          },
+          "created_at": {
+            "value": "2026-04-18T16:23:18Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e9ef23078158079dcc08764d"
+          },
+          "pushed_at": {
+            "value": "2026-12-05T05:45:04Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e9ef23078158079dcc08764d"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e9ef23078158079dcc08764d"
+          },
+          "language": {
+            "value": "Rust",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e9ef23078158079dcc08764d"
+          },
+          "default_branch": {
+            "value": "main",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e9ef23078158079dcc08764d"
+          },
+          "detected_license": {
+            "value": "MIT",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e9ef23078158079dcc08764d"
+          },
+          "latest_release": {
+            "value": {
+              "tag": "v1.6.2",
+              "published_at": "2026-12-05T05:09:48Z"
+            },
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-24f7b2de783b0e5315876883"
+          },
+          "default_branch_head": {
+            "value": "c3347b5a472ae2dbc3270c4e8a0778200d1c3e2f",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-2786fef587aa674657ecef7a"
+          },
+          "default_branch_commit_at": {
+            "value": "2026-12-05T05:44:42Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-2786fef587aa674657ecef7a"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/2710165659/osu-beatmap-preview",
+            "etag": "\"04edec8f46c87429d8b0e5b3198295e1a1b7b60a2795386beef2c70f3f4dbe46\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/2710165659/osu-beatmap-preview/releases/latest",
+            "etag": "\"96c388c1844a1d65540865610718c63610d2930bf5e1ee0647517f05999f821f\"",
+            "detail": null,
+            "fields": [
+              "latest_release"
+            ]
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/2710165659/osu-beatmap-preview/commits/main",
+            "etag": "\"5b752466189a9a55786ec04048ca091ee99b12e209c47fba1484e4017b91a111\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -10491,7 +10700,41 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-24f7b2de783b0e5315876883",
+          "url": "https://api.github.com/repos/2710165659/osu-beatmap-preview/releases/latest",
+          "claim": "release projection: {\"latest_release\": {\"published_at\": \"2026-12-05T05:09:48Z\", \"tag\": \"v1.6.2\"}}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-2786fef587aa674657ecef7a",
+          "url": "https://api.github.com/repos/2710165659/osu-beatmap-preview/commits/main",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2026-12-05T05:44:42Z\", \"default_branch_head\": \"c3347b5a472ae2dbc3270c4e8a0778200d1c3e2f\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-e9ef23078158079dcc08764d",
+          "url": "https://api.github.com/repos/2710165659/osu-beatmap-preview",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2026-04-18T16:23:18Z\", \"default_branch\": \"main\", \"detected_license\": \"MIT\", \"forks\": 3, \"full_name\": \"2710165659/osu-beatmap-preview\", \"language\": \"Rust\", \"parent\": null, \"provider_id\": \"1214477705\", \"pushed_at\": \"2026-12-05T05:45:04Z\", \"stars\": 6}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-1214633247",
@@ -12147,8 +12390,90 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-f1683fa1a07614d4c6e2a917"
+          },
+          "forks": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-f1683fa1a07614d4c6e2a917"
+          },
+          "created_at": {
+            "value": "2026-08-15T09:59:33Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-f1683fa1a07614d4c6e2a917"
+          },
+          "pushed_at": {
+            "value": "2026-08-17T08:44:30Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-f1683fa1a07614d4c6e2a917"
+          },
+          "archived": {
+            "value": true,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-f1683fa1a07614d4c6e2a917"
+          },
+          "language": {
+            "value": "TypeScript",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-f1683fa1a07614d4c6e2a917"
+          },
+          "default_branch": {
+            "value": "main",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-f1683fa1a07614d4c6e2a917"
+          },
+          "default_branch_head": {
+            "value": "1bd0c107eb86d7e74531c4aaab544bda0b3837ad",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-136170145ceaca7c60ba1e47"
+          },
+          "default_branch_commit_at": {
+            "value": "2026-08-17T08:44:30Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-136170145ceaca7c60ba1e47"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/autione/vsrg",
+            "etag": "\"0b80888e08e61d90a5f5b476ea386c4c30455d5b09261cc7b99c9d840d24ad2e\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/autione/vsrg/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/autione/vsrg/commits/main",
+            "etag": "\"be4e5b05771bf6c7c0f2c839ff39fd5503e1d17f8e6eb9de2f6474a31042b423\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -12163,7 +12488,30 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-136170145ceaca7c60ba1e47",
+          "url": "https://api.github.com/repos/autione/vsrg/commits/main",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2026-08-17T08:44:30Z\", \"default_branch_head\": \"1bd0c107eb86d7e74531c4aaab544bda0b3837ad\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-f1683fa1a07614d4c6e2a917",
+          "url": "https://api.github.com/repos/autione/vsrg",
+          "claim": "Repository metadata projection: {\"archived\": true, \"created_at\": \"2026-08-15T09:59:33Z\", \"default_branch\": \"main\", \"forks\": 0, \"full_name\": \"autione/vsrg\", \"language\": \"TypeScript\", \"parent\": null, \"provider_id\": \"1334976367\", \"pushed_at\": \"2026-08-17T08:44:30Z\", \"stars\": 0}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-133842340",
@@ -12250,8 +12598,90 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+          },
+          "forks": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+          },
+          "created_at": {
+            "value": "2018-05-17T16:43:50Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+          },
+          "pushed_at": {
+            "value": "2018-05-17T17:36:32Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+          },
+          "archived": {
+            "value": true,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+          },
+          "language": {
+            "value": "Java",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+          },
+          "default_branch_head": {
+            "value": "1b2c2fec000b8a3081bdddb74e9a9a63909801e3",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-a6c6014e51096b474d38a015"
+          },
+          "default_branch_commit_at": {
+            "value": "2018-05-17T17:36:31Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-a6c6014e51096b474d38a015"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/zeroeightysix/osureader",
+            "etag": "\"280d6444c92bb7b802aedca5567342145420069842d5c3af9ea1f82b5f54f2db\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/zeroeightysix/osureader/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/zeroeightysix/osureader/commits/master",
+            "etag": "\"68281710847e3d2f2b27b00b1a9954b06dad0fdf08defa73d805b4758405095d\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -12266,7 +12696,30 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-13ba6d8b496de61aa11d8d8a",
+          "url": "https://api.github.com/repos/zeroeightysix/osureader",
+          "claim": "Repository metadata projection: {\"archived\": true, \"created_at\": \"2018-05-17T16:43:50Z\", \"default_branch\": \"master\", \"forks\": 0, \"full_name\": \"zeroeightysix/osureader\", \"language\": \"Java\", \"parent\": null, \"provider_id\": \"133842340\", \"pushed_at\": \"2018-05-17T17:36:32Z\", \"stars\": 0}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-a6c6014e51096b474d38a015",
+          "url": "https://api.github.com/repos/zeroeightysix/osureader/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2018-05-17T17:36:31Z\", \"default_branch_head\": \"1b2c2fec000b8a3081bdddb74e9a9a63909801e3\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-1343772465",
@@ -13872,8 +14325,96 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+          },
+          "forks": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+          },
+          "created_at": {
+            "value": "2026-10-04T08:11:43Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+          },
+          "pushed_at": {
+            "value": "2026-10-05T15:21:59Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+          },
+          "language": {
+            "value": "C#",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+          },
+          "default_branch": {
+            "value": "main",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+          },
+          "detected_license": {
+            "value": "MIT",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+          },
+          "default_branch_head": {
+            "value": "dbd81a4c0b006783de6eec61983ea3bf708d58c9",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-85d29eaedcc36a8263b7e62d"
+          },
+          "default_branch_commit_at": {
+            "value": "2026-10-05T15:21:00Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-85d29eaedcc36a8263b7e62d"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/post7794/osu-replay-practice",
+            "etag": "\"f1b6fcc9942884e589f1a922258dd35f4dd7a20aeebce24b085c950bd58c5149\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/post7794/osu-replay-practice/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/post7794/osu-replay-practice/commits/main",
+            "etag": "\"45c3f5fe69a0a22e52392fbae07a1257d9e2acb81962642744f3d2e73e7c8d2e\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -13888,7 +14429,30 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-85d29eaedcc36a8263b7e62d",
+          "url": "https://api.github.com/repos/post7794/osu-replay-practice/commits/main",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2026-10-05T15:21:00Z\", \"default_branch_head\": \"dbd81a4c0b006783de6eec61983ea3bf708d58c9\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-fc7c12dc0efcb19cc406c4f6",
+          "url": "https://api.github.com/repos/post7794/osu-replay-practice",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2026-10-04T08:11:43Z\", \"default_branch\": \"main\", \"detected_license\": \"MIT\", \"forks\": 0, \"full_name\": \"post7794/osu-replay-practice\", \"language\": \"C#\", \"parent\": null, \"provider_id\": \"1404122210\", \"pushed_at\": \"2026-10-05T15:21:59Z\", \"stars\": 0}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-1405593978",
@@ -14366,8 +14930,96 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 14,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-198a5a7c1a7655c37e18aea4"
+          },
+          "forks": {
+            "value": 1,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-198a5a7c1a7655c37e18aea4"
+          },
+          "created_at": {
+            "value": "2013-11-06T12:07:53Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-198a5a7c1a7655c37e18aea4"
+          },
+          "pushed_at": {
+            "value": "2013-11-06T21:18:13Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-198a5a7c1a7655c37e18aea4"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-198a5a7c1a7655c37e18aea4"
+          },
+          "language": {
+            "value": "C#",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-198a5a7c1a7655c37e18aea4"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-198a5a7c1a7655c37e18aea4"
+          },
+          "detected_license": {
+            "value": "Unlicense",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-198a5a7c1a7655c37e18aea4"
+          },
+          "default_branch_head": {
+            "value": "f8053266f8453a5daa82ededfa1e4855a7d7e6ee",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-5e394f0b2a31166b853e68e1"
+          },
+          "default_branch_commit_at": {
+            "value": "2013-11-06T21:17:59Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-5e394f0b2a31166b853e68e1"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/Tom94/AiModtpDifficultyCalculator",
+            "etag": "\"4ccf439e484d9540cfb1240b5f1edb8e94daa838ca1c2a284b206cb3f44edea9\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/Tom94/AiModtpDifficultyCalculator/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/Tom94/AiModtpDifficultyCalculator/commits/master",
+            "etag": "\"5d64950e86f18317f1b783550088f9b48ca06b0332f6b4a6709633da83b214f1\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -14382,7 +15034,30 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-198a5a7c1a7655c37e18aea4",
+          "url": "https://api.github.com/repos/Tom94/AiModtpDifficultyCalculator",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2013-11-06T12:07:53Z\", \"default_branch\": \"master\", \"detected_license\": \"Unlicense\", \"forks\": 1, \"full_name\": \"Tom94/AiModtpDifficultyCalculator\", \"language\": \"C#\", \"parent\": null, \"provider_id\": \"14171553\", \"pushed_at\": \"2013-11-06T21:18:13Z\", \"stars\": 14}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-5e394f0b2a31166b853e68e1",
+          "url": "https://api.github.com/repos/Tom94/AiModtpDifficultyCalculator/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2013-11-06T21:17:59Z\", \"default_branch_head\": \"f8053266f8453a5daa82ededfa1e4855a7d7e6ee\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-1417314626",
@@ -14542,8 +15217,100 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+          },
+          "forks": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+          },
+          "created_at": {
+            "value": "2026-10-13T15:09:35Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+          },
+          "pushed_at": {
+            "value": "2026-11-11T09:26:52Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+          },
+          "language": {
+            "value": "C#",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+          },
+          "default_branch": {
+            "value": "main",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+          },
+          "latest_release": {
+            "value": {
+              "tag": "v2.0.0",
+              "published_at": "2026-11-11T09:09:57Z"
+            },
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-a048cd31a8ea4616207d55ec"
+          },
+          "default_branch_head": {
+            "value": "6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-237c2730e2265586f5cbe5eb"
+          },
+          "default_branch_commit_at": {
+            "value": "2026-11-11T09:26:49Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-237c2730e2265586f5cbe5eb"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/RemiliaS3arlet/OsuLazerToStable",
+            "etag": "\"53a6a6493875fbd836e76bb30a649553deff7ee5d05d672073811784f2b47836\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/RemiliaS3arlet/OsuLazerToStable/releases/latest",
+            "etag": "\"e0812eac83f06ae444d18fe2510747106fc9ced668938a43d66400f8428f5ef9\"",
+            "detail": null,
+            "fields": [
+              "latest_release"
+            ]
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/RemiliaS3arlet/OsuLazerToStable/commits/main",
+            "etag": "\"c75b2095ea02aa334ca065ea832d320fb3074d134355d25077648f479ca462d0\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -14558,7 +15325,41 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-237c2730e2265586f5cbe5eb",
+          "url": "https://api.github.com/repos/RemiliaS3arlet/OsuLazerToStable/commits/main",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2026-11-11T09:26:49Z\", \"default_branch_head\": \"6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-4a6cb60247af4b52b46eb4f4",
+          "url": "https://api.github.com/repos/RemiliaS3arlet/OsuLazerToStable",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2026-10-13T15:09:35Z\", \"default_branch\": \"main\", \"forks\": 0, \"full_name\": \"RemiliaS3arlet/OsuLazerToStable\", \"language\": \"C#\", \"parent\": null, \"provider_id\": \"1417314626\", \"pushed_at\": \"2026-11-11T09:26:52Z\", \"stars\": 0}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-a048cd31a8ea4616207d55ec",
+          "url": "https://api.github.com/repos/RemiliaS3arlet/OsuLazerToStable/releases/latest",
+          "claim": "release projection: {\"latest_release\": {\"published_at\": \"2026-11-11T09:09:57Z\", \"tag\": \"v2.0.0\"}}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-1418523278",
@@ -15067,8 +15868,96 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 8,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e13430ca96f7f3fac2283611"
+          },
+          "forks": {
+            "value": 6,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e13430ca96f7f3fac2283611"
+          },
+          "created_at": {
+            "value": "2019-04-18T21:31:22Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e13430ca96f7f3fac2283611"
+          },
+          "pushed_at": {
+            "value": "2024-10-28T09:38:44Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e13430ca96f7f3fac2283611"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e13430ca96f7f3fac2283611"
+          },
+          "language": {
+            "value": "C#",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e13430ca96f7f3fac2283611"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e13430ca96f7f3fac2283611"
+          },
+          "detected_license": {
+            "value": "MIT",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e13430ca96f7f3fac2283611"
+          },
+          "default_branch_head": {
+            "value": "a56c2a02fa97a8cade883ec8e0f5ebda59e43e8a",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-438a98431705805574d87446"
+          },
+          "default_branch_commit_at": {
+            "value": "2024-10-28T09:38:44Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-438a98431705805574d87446"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/Naxesss/MapsetParser",
+            "etag": "\"df322f79a98e55a2b7505efd1a6dcd3eac458c1cb5c4ec49c5f59bf07ad5f40c\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/Naxesss/MapsetParser/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/Naxesss/MapsetParser/commits/master",
+            "etag": "\"2c8d540ab4ffd71b302dc3e667a14bd4105f7fd45301dc57373ffaa2f3fa87d8\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -15083,7 +15972,30 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-438a98431705805574d87446",
+          "url": "https://api.github.com/repos/Naxesss/MapsetParser/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2024-10-28T09:38:44Z\", \"default_branch_head\": \"a56c2a02fa97a8cade883ec8e0f5ebda59e43e8a\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-e13430ca96f7f3fac2283611",
+          "url": "https://api.github.com/repos/Naxesss/MapsetParser",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2019-04-18T21:31:22Z\", \"default_branch\": \"master\", \"detected_license\": \"MIT\", \"forks\": 6, \"full_name\": \"Naxesss/MapsetParser\", \"language\": \"C#\", \"parent\": null, \"provider_id\": \"182160217\", \"pushed_at\": \"2024-10-28T09:38:44Z\", \"stars\": 8}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-1fa38a656c490390",
@@ -16000,8 +16912,106 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 79,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e7325167a412f68083be99ed"
+          },
+          "forks": {
+            "value": 8,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e7325167a412f68083be99ed"
+          },
+          "created_at": {
+            "value": "2020-01-19T07:08:35Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e7325167a412f68083be99ed"
+          },
+          "pushed_at": {
+            "value": "2022-11-19T10:38:53Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e7325167a412f68083be99ed"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e7325167a412f68083be99ed"
+          },
+          "language": {
+            "value": "Kotlin",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e7325167a412f68083be99ed"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e7325167a412f68083be99ed"
+          },
+          "detected_license": {
+            "value": "Apache-2.0",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-e7325167a412f68083be99ed"
+          },
+          "latest_release": {
+            "value": {
+              "tag": "v2.4.0",
+              "published_at": "2022-09-03T14:15:46Z"
+            },
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-5a313e875c8b921f4726cf93"
+          },
+          "default_branch_head": {
+            "value": "99c0a672771c443739a01f27963f7a2a9ed74432",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-864603e8af17057510961300"
+          },
+          "default_branch_commit_at": {
+            "value": "2022-11-19T10:38:53Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-864603e8af17057510961300"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/Mania-Visualization-Project/Mania-Replay-Master",
+            "etag": "\"3320bdc96c0d57716005a0e45920296f4d9c174d84078c003ff82b8b75af7afc\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/Mania-Visualization-Project/Mania-Replay-Master/releases/latest",
+            "etag": "\"900adbb98500ae1dddd01233f83b681e8556b2761920d0007d4a2f41ced8855a\"",
+            "detail": null,
+            "fields": [
+              "latest_release"
+            ]
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/Mania-Visualization-Project/Mania-Replay-Master/commits/master",
+            "etag": "\"0822fa5d1ea53947f0e5cd5fea2a9e20018b857695c0fbc1ff5d28129fafcd56\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -16016,7 +17026,41 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-5a313e875c8b921f4726cf93",
+          "url": "https://api.github.com/repos/Mania-Visualization-Project/Mania-Replay-Master/releases/latest",
+          "claim": "release projection: {\"latest_release\": {\"published_at\": \"2022-09-03T14:15:46Z\", \"tag\": \"v2.4.0\"}}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-864603e8af17057510961300",
+          "url": "https://api.github.com/repos/Mania-Visualization-Project/Mania-Replay-Master/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2022-11-19T10:38:53Z\", \"default_branch_head\": \"99c0a672771c443739a01f27963f7a2a9ed74432\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-e7325167a412f68083be99ed",
+          "url": "https://api.github.com/repos/Mania-Visualization-Project/Mania-Replay-Master",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2020-01-19T07:08:35Z\", \"default_branch\": \"master\", \"detected_license\": \"Apache-2.0\", \"forks\": 8, \"full_name\": \"Mania-Visualization-Project/Mania-Replay-Master\", \"language\": \"Kotlin\", \"parent\": null, \"provider_id\": \"234856508\", \"pushed_at\": \"2022-11-19T10:38:53Z\", \"stars\": 79}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-2dfb7e0dce25497e",
@@ -16779,8 +17823,96 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 2,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-941312ab5ab8796bbe44e792"
+          },
+          "forks": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-941312ab5ab8796bbe44e792"
+          },
+          "created_at": {
+            "value": "2021-09-19T18:36:08Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-941312ab5ab8796bbe44e792"
+          },
+          "pushed_at": {
+            "value": "2021-09-22T10:16:52Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-941312ab5ab8796bbe44e792"
+          },
+          "archived": {
+            "value": true,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-941312ab5ab8796bbe44e792"
+          },
+          "language": {
+            "value": "TypeScript",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-941312ab5ab8796bbe44e792"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-941312ab5ab8796bbe44e792"
+          },
+          "detected_license": {
+            "value": "GPL-3.0",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-941312ab5ab8796bbe44e792"
+          },
+          "default_branch_head": {
+            "value": "cdf32f7c51240abfdfffac8e88cbc16403826eaa",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-c9451dedf8131e527337b65b"
+          },
+          "default_branch_commit_at": {
+            "value": "2021-09-22T10:16:12Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-c9451dedf8131e527337b65b"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/scraeling/unlazer",
+            "etag": "\"f551af4c24e0430a2108e8c9ec015a10c07fa492e0aeb9a7f0ea38763241d492\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/scraeling/unlazer/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/scraeling/unlazer/commits/master",
+            "etag": "\"f5843eec7c1cf30836c27a69b149513fb309209ba882edb94a421178a42367fe\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -16795,7 +17927,30 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-941312ab5ab8796bbe44e792",
+          "url": "https://api.github.com/repos/scraeling/unlazer",
+          "claim": "Repository metadata projection: {\"archived\": true, \"created_at\": \"2021-09-19T18:36:08Z\", \"default_branch\": \"master\", \"detected_license\": \"GPL-3.0\", \"forks\": 0, \"full_name\": \"scraeling/unlazer\", \"language\": \"TypeScript\", \"parent\": null, \"provider_id\": \"408207305\", \"pushed_at\": \"2021-09-22T10:16:52Z\", \"stars\": 2}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-c9451dedf8131e527337b65b",
+          "url": "https://api.github.com/repos/scraeling/unlazer/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2021-09-22T10:16:12Z\", \"default_branch_head\": \"cdf32f7c51240abfdfffac8e88cbc16403826eaa\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-416872882",
@@ -17117,8 +18272,96 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 1,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+          },
+          "forks": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+          },
+          "created_at": {
+            "value": "2021-11-23T20:29:54Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+          },
+          "pushed_at": {
+            "value": "2021-11-23T22:10:44Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+          },
+          "language": {
+            "value": "Go",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+          },
+          "detected_license": {
+            "value": "MIT",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+          },
+          "default_branch_head": {
+            "value": "7939beb231d2f6a47f1ccd5662c92740beb60cdc",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-cb81023dfaaa767ce2a12c80"
+          },
+          "default_branch_commit_at": {
+            "value": "2021-11-23T22:10:33Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-cb81023dfaaa767ce2a12c80"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/robloxxa/go-osr",
+            "etag": "\"cd4d4529d7400b043b26a9b22744b6b9f9bb7d9388d1b6ef98ac7d189df8c21f\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/robloxxa/go-osr/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/robloxxa/go-osr/commits/master",
+            "etag": "\"bdafbc823c983399e5b87e7a11e1f999999f74b0f1ceda52f6176479781740bf\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -17133,7 +18376,30 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-6ba5e59ed9fca48d8e015e0e",
+          "url": "https://api.github.com/repos/robloxxa/go-osr",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2021-11-23T20:29:54Z\", \"default_branch\": \"master\", \"detected_license\": \"MIT\", \"forks\": 0, \"full_name\": \"robloxxa/go-osr\", \"language\": \"Go\", \"parent\": null, \"provider_id\": \"431244319\", \"pushed_at\": \"2021-11-23T22:10:44Z\", \"stars\": 1}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-cb81023dfaaa767ce2a12c80",
+          "url": "https://api.github.com/repos/robloxxa/go-osr/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2021-11-23T22:10:33Z\", \"default_branch_head\": \"7939beb231d2f6a47f1ccd5662c92740beb60cdc\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-4765a5a0710bf0a3",
@@ -17705,8 +18971,90 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+          },
+          "forks": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+          },
+          "created_at": {
+            "value": "2022-05-03T20:26:58Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+          },
+          "pushed_at": {
+            "value": "2022-05-05T03:25:35Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+          },
+          "archived": {
+            "value": true,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+          },
+          "language": {
+            "value": "C#",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+          },
+          "default_branch_head": {
+            "value": "4b1a469ce14aed448e302afffdf98b6788965e18",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-215773f339e4f92957cfb1c5"
+          },
+          "default_branch_commit_at": {
+            "value": "2022-05-05T03:25:35Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-215773f339e4f92957cfb1c5"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/yaggod/OsuBeatmapParser",
+            "etag": "\"0d91dc78f2ce840cf45d61ec324de6e31cc574c3aaaea0aeeb8d121795fe762f\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/yaggod/OsuBeatmapParser/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/yaggod/OsuBeatmapParser/commits/master",
+            "etag": "\"ceff4894ab80975e93fa7379fc84cfcbd4245b8b32e8f64ea2ae48a336bb5311\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -17721,7 +19069,30 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-215773f339e4f92957cfb1c5",
+          "url": "https://api.github.com/repos/yaggod/OsuBeatmapParser/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2022-05-05T03:25:35Z\", \"default_branch_head\": \"4b1a469ce14aed448e302afffdf98b6788965e18\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-edfa5375e3ba8762f4c5ba23",
+          "url": "https://api.github.com/repos/yaggod/OsuBeatmapParser",
+          "claim": "Repository metadata projection: {\"archived\": true, \"created_at\": \"2022-05-03T20:26:58Z\", \"default_branch\": \"master\", \"forks\": 0, \"full_name\": \"yaggod/OsuBeatmapParser\", \"language\": \"C#\", \"parent\": null, \"provider_id\": \"488353249\", \"pushed_at\": \"2022-05-05T03:25:35Z\", \"stars\": 0}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-510096377",
@@ -18468,8 +19839,96 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-d110a927f1eb8b7565cec7ff"
+          },
+          "forks": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-d110a927f1eb8b7565cec7ff"
+          },
+          "created_at": {
+            "value": "2023-04-24T15:09:37Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-d110a927f1eb8b7565cec7ff"
+          },
+          "pushed_at": {
+            "value": "2024-03-01T16:10:31Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-d110a927f1eb8b7565cec7ff"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-d110a927f1eb8b7565cec7ff"
+          },
+          "language": {
+            "value": "C",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-d110a927f1eb8b7565cec7ff"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-d110a927f1eb8b7565cec7ff"
+          },
+          "detected_license": {
+            "value": "MIT",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-d110a927f1eb8b7565cec7ff"
+          },
+          "default_branch_head": {
+            "value": "5094155027dce2c4a1b61c5fc8c34d4116fdff74",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-d46909189c7e7229505327e9"
+          },
+          "default_branch_commit_at": {
+            "value": "2024-03-01T16:10:25Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-d46909189c7e7229505327e9"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/r10nw7fd3/libcircles",
+            "etag": "\"903428d327a7450b5255d3711de0f901f40f2d81c08aba17be156116cd02ee35\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/r10nw7fd3/libcircles/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/r10nw7fd3/libcircles/commits/master",
+            "etag": "\"41ebbf614bc727b7170d45f750fef0d75fc0236545f1a4ba27e7878f8e1d2db5\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -18484,7 +19943,30 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-d110a927f1eb8b7565cec7ff",
+          "url": "https://api.github.com/repos/r10nw7fd3/libcircles",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2023-04-24T15:09:37Z\", \"default_branch\": \"master\", \"detected_license\": \"MIT\", \"forks\": 0, \"full_name\": \"r10nw7fd3/libcircles\", \"language\": \"C\", \"parent\": null, \"provider_id\": \"632032597\", \"pushed_at\": \"2024-03-01T16:10:31Z\", \"stars\": 0}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-d46909189c7e7229505327e9",
+          "url": "https://api.github.com/repos/r10nw7fd3/libcircles/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2024-03-01T16:10:25Z\", \"default_branch_head\": \"5094155027dce2c4a1b61c5fc8c34d4116fdff74\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-638196727",
@@ -19261,8 +20743,90 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-56999ae29edabbcd985d7639"
+          },
+          "forks": {
+            "value": 0,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-56999ae29edabbcd985d7639"
+          },
+          "created_at": {
+            "value": "2023-07-22T14:58:16Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-56999ae29edabbcd985d7639"
+          },
+          "pushed_at": {
+            "value": "2023-07-25T10:20:35Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-56999ae29edabbcd985d7639"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-56999ae29edabbcd985d7639"
+          },
+          "language": {
+            "value": "Python",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-56999ae29edabbcd985d7639"
+          },
+          "default_branch": {
+            "value": "main",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-56999ae29edabbcd985d7639"
+          },
+          "default_branch_head": {
+            "value": "9b9d417958669e1b180be453870b586efd0041ce",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-916376afad65137de15f609d"
+          },
+          "default_branch_commit_at": {
+            "value": "2023-07-25T11:22:44Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-916376afad65137de15f609d"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/AfterCoffee69/osu-replay-parser",
+            "etag": "\"1bbf0d66784745c1c5931423e57b7ab83646f9e4fd745956d2f5ee163f29f457\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "not-found-or-hidden",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/AfterCoffee69/osu-replay-parser/releases/latest",
+            "etag": null,
+            "detail": "HTTP 404",
+            "fields": []
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/AfterCoffee69/osu-replay-parser/commits/main",
+            "etag": "\"fe80fc4fb1f1c7267cefe77c1ae6da3f805ecde1bd74975c2f68f94bd2d75419\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -19299,7 +20863,30 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-56999ae29edabbcd985d7639",
+          "url": "https://api.github.com/repos/AfterCoffee69/osu-replay-parser",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2023-07-22T14:58:16Z\", \"default_branch\": \"main\", \"forks\": 0, \"full_name\": \"AfterCoffee69/osu-replay-parser\", \"language\": \"Python\", \"parent\": null, \"provider_id\": \"669523675\", \"pushed_at\": \"2023-07-25T10:20:35Z\", \"stars\": 0}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-916376afad65137de15f609d",
+          "url": "https://api.github.com/repos/AfterCoffee69/osu-replay-parser/commits/main",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2023-07-25T11:22:44Z\", \"default_branch_head\": \"9b9d417958669e1b180be453870b586efd0041ce\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-710118806",
@@ -21975,8 +23562,106 @@
         "aliases": [],
         "resolution": "resolved",
         "fork_of": null,
-        "observations": {},
-        "attempts": {}
+        "observations": {
+          "stars": {
+            "value": 18,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-93c8373f0588cbbe5e03127f"
+          },
+          "forks": {
+            "value": 5,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-93c8373f0588cbbe5e03127f"
+          },
+          "created_at": {
+            "value": "2025-04-07T11:28:45Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-93c8373f0588cbbe5e03127f"
+          },
+          "pushed_at": {
+            "value": "2026-10-29T17:20:08Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-93c8373f0588cbbe5e03127f"
+          },
+          "archived": {
+            "value": false,
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-93c8373f0588cbbe5e03127f"
+          },
+          "language": {
+            "value": "C#",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-93c8373f0588cbbe5e03127f"
+          },
+          "default_branch": {
+            "value": "master",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-93c8373f0588cbbe5e03127f"
+          },
+          "detected_license": {
+            "value": "MIT",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-93c8373f0588cbbe5e03127f"
+          },
+          "latest_release": {
+            "value": {
+              "tag": "v0.11.4",
+              "published_at": "2026-10-29T17:23:51Z"
+            },
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-26dcf587e286c43309d6c916"
+          },
+          "default_branch_head": {
+            "value": "503f78ad142eead1a3a47f190cf967e469bf52c8",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-25a8c57879f44b64a737a368"
+          },
+          "default_branch_commit_at": {
+            "value": "2026-10-29T17:19:33Z",
+            "observed_at": "2026-12-14T06:32:55Z",
+            "receipt": "ev-25a8c57879f44b64a737a368"
+          }
+        },
+        "attempts": {
+          "repository": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/Airkek/osu-replay-viewer-continued",
+            "etag": "\"4b253e5d3b6fa90d8aae37f8f38bc76ad39a0a7a3612f9a9868e664f6751f04e\"",
+            "detail": null,
+            "fields": [
+              "archived",
+              "created_at",
+              "default_branch",
+              "detected_license",
+              "forks",
+              "language",
+              "pushed_at",
+              "stars"
+            ]
+          },
+          "release": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/Airkek/osu-replay-viewer-continued/releases/latest",
+            "etag": "\"b7d5939319d649253c6c60a0929130ed9918c34cf8d2f7b580051af870c0e9bf\"",
+            "detail": null,
+            "fields": [
+              "latest_release"
+            ]
+          },
+          "commit": {
+            "state": "ok",
+            "at": "2026-12-14T06:32:55Z",
+            "source": "https://api.github.com/repos/Airkek/osu-replay-viewer-continued/commits/master",
+            "etag": "\"b0257cf7df8842d40feab250ece7d6c4d3566b2f7fe24f86ea69e9ba524560ee\"",
+            "detail": null,
+            "fields": [
+              "default_branch_commit_at",
+              "default_branch_head"
+            ]
+          }
+        }
       },
       "evidence": [
         {
@@ -21991,7 +23676,41 @@
           "access": "retrieved"
         }
       ],
-      "metadata_evidence": []
+      "metadata_evidence": [
+        {
+          "id": "ev-25a8c57879f44b64a737a368",
+          "url": "https://api.github.com/repos/Airkek/osu-replay-viewer-continued/commits/master",
+          "claim": "commit projection: {\"default_branch_commit_at\": \"2026-10-29T17:19:33Z\", \"default_branch_head\": \"503f78ad142eead1a3a47f190cf967e469bf52c8\"}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-26dcf587e286c43309d6c916",
+          "url": "https://api.github.com/repos/Airkek/osu-replay-viewer-continued/releases/latest",
+          "claim": "release projection: {\"latest_release\": {\"published_at\": \"2026-10-29T17:23:51Z\", \"tag\": \"v0.11.4\"}}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-93c8373f0588cbbe5e03127f",
+          "url": "https://api.github.com/repos/Airkek/osu-replay-viewer-continued",
+          "claim": "Repository metadata projection: {\"archived\": false, \"created_at\": \"2025-04-07T11:28:45Z\", \"default_branch\": \"master\", \"detected_license\": \"MIT\", \"forks\": 5, \"full_name\": \"Airkek/osu-replay-viewer-continued\", \"language\": \"C#\", \"parent\": null, \"provider_id\": \"961921641\", \"pushed_at\": \"2026-10-29T17:20:08Z\", \"stars\": 18}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-14",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        }
+      ]
     },
     {
       "id": "gh-resource-a23a56b01cea7249",
@@ -71451,8 +73170,96 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 1,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+        },
+        "forks": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+        },
+        "created_at": {
+          "value": "2021-11-23T20:29:54Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+        },
+        "pushed_at": {
+          "value": "2021-11-23T22:10:44Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+        },
+        "language": {
+          "value": "Go",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+        },
+        "detected_license": {
+          "value": "MIT",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-6ba5e59ed9fca48d8e015e0e"
+        },
+        "default_branch_head": {
+          "value": "7939beb231d2f6a47f1ccd5662c92740beb60cdc",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-cb81023dfaaa767ce2a12c80"
+        },
+        "default_branch_commit_at": {
+          "value": "2021-11-23T22:10:33Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-cb81023dfaaa767ce2a12c80"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/robloxxa/go-osr",
+          "etag": "\"cd4d4529d7400b043b26a9b22744b6b9f9bb7d9388d1b6ef98ac7d189df8c21f\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/robloxxa/go-osr/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/robloxxa/go-osr/commits/master",
+          "etag": "\"bdafbc823c983399e5b87e7a11e1f999999f74b0f1ceda52f6176479781740bf\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-1f6f5c92e9f71b8cf3a6",
@@ -71965,8 +73772,106 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 6,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e9ef23078158079dcc08764d"
+        },
+        "forks": {
+          "value": 3,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e9ef23078158079dcc08764d"
+        },
+        "created_at": {
+          "value": "2026-04-18T16:23:18Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e9ef23078158079dcc08764d"
+        },
+        "pushed_at": {
+          "value": "2026-12-05T05:45:04Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e9ef23078158079dcc08764d"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e9ef23078158079dcc08764d"
+        },
+        "language": {
+          "value": "Rust",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e9ef23078158079dcc08764d"
+        },
+        "default_branch": {
+          "value": "main",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e9ef23078158079dcc08764d"
+        },
+        "detected_license": {
+          "value": "MIT",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e9ef23078158079dcc08764d"
+        },
+        "latest_release": {
+          "value": {
+            "tag": "v1.6.2",
+            "published_at": "2026-12-05T05:09:48Z"
+          },
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-24f7b2de783b0e5315876883"
+        },
+        "default_branch_head": {
+          "value": "c3347b5a472ae2dbc3270c4e8a0778200d1c3e2f",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-2786fef587aa674657ecef7a"
+        },
+        "default_branch_commit_at": {
+          "value": "2026-12-05T05:44:42Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-2786fef587aa674657ecef7a"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/2710165659/osu-beatmap-preview",
+          "etag": "\"04edec8f46c87429d8b0e5b3198295e1a1b7b60a2795386beef2c70f3f4dbe46\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/2710165659/osu-beatmap-preview/releases/latest",
+          "etag": "\"96c388c1844a1d65540865610718c63610d2930bf5e1ee0647517f05999f821f\"",
+          "detail": null,
+          "fields": [
+            "latest_release"
+          ]
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/2710165659/osu-beatmap-preview/commits/main",
+          "etag": "\"5b752466189a9a55786ec04048ca091ee99b12e209c47fba1484e4017b91a111\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-225769be4bc291e4f1b9",
@@ -73511,8 +75416,90 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-56999ae29edabbcd985d7639"
+        },
+        "forks": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-56999ae29edabbcd985d7639"
+        },
+        "created_at": {
+          "value": "2023-07-22T14:58:16Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-56999ae29edabbcd985d7639"
+        },
+        "pushed_at": {
+          "value": "2023-07-25T10:20:35Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-56999ae29edabbcd985d7639"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-56999ae29edabbcd985d7639"
+        },
+        "language": {
+          "value": "Python",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-56999ae29edabbcd985d7639"
+        },
+        "default_branch": {
+          "value": "main",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-56999ae29edabbcd985d7639"
+        },
+        "default_branch_head": {
+          "value": "9b9d417958669e1b180be453870b586efd0041ce",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-916376afad65137de15f609d"
+        },
+        "default_branch_commit_at": {
+          "value": "2023-07-25T11:22:44Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-916376afad65137de15f609d"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/AfterCoffee69/osu-replay-parser",
+          "etag": "\"1bbf0d66784745c1c5931423e57b7ab83646f9e4fd745956d2f5ee163f29f457\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/AfterCoffee69/osu-replay-parser/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/AfterCoffee69/osu-replay-parser/commits/main",
+          "etag": "\"fe80fc4fb1f1c7267cefe77c1ae6da3f805ecde1bd74975c2f68f94bd2d75419\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-310fe73efffbc63eaa30",
@@ -76257,8 +78244,96 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 2,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-941312ab5ab8796bbe44e792"
+        },
+        "forks": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-941312ab5ab8796bbe44e792"
+        },
+        "created_at": {
+          "value": "2021-09-19T18:36:08Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-941312ab5ab8796bbe44e792"
+        },
+        "pushed_at": {
+          "value": "2021-09-22T10:16:52Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-941312ab5ab8796bbe44e792"
+        },
+        "archived": {
+          "value": true,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-941312ab5ab8796bbe44e792"
+        },
+        "language": {
+          "value": "TypeScript",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-941312ab5ab8796bbe44e792"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-941312ab5ab8796bbe44e792"
+        },
+        "detected_license": {
+          "value": "GPL-3.0",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-941312ab5ab8796bbe44e792"
+        },
+        "default_branch_head": {
+          "value": "cdf32f7c51240abfdfffac8e88cbc16403826eaa",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-c9451dedf8131e527337b65b"
+        },
+        "default_branch_commit_at": {
+          "value": "2021-09-22T10:16:12Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-c9451dedf8131e527337b65b"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/scraeling/unlazer",
+          "etag": "\"f551af4c24e0430a2108e8c9ec015a10c07fa492e0aeb9a7f0ea38763241d492\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/scraeling/unlazer/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/scraeling/unlazer/commits/master",
+          "etag": "\"f5843eec7c1cf30836c27a69b149513fb309209ba882edb94a421178a42367fe\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-49590d4c6ebd4260c923",
@@ -82774,8 +84849,96 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-5784d6dba358d0ce16fd0c27"
+        },
+        "forks": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-5784d6dba358d0ce16fd0c27"
+        },
+        "created_at": {
+          "value": "2025-11-18T14:34:34Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-5784d6dba358d0ce16fd0c27"
+        },
+        "pushed_at": {
+          "value": "2026-07-29T14:20:03Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-5784d6dba358d0ce16fd0c27"
+        },
+        "archived": {
+          "value": true,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-5784d6dba358d0ce16fd0c27"
+        },
+        "language": {
+          "value": "TypeScript",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-5784d6dba358d0ce16fd0c27"
+        },
+        "default_branch": {
+          "value": "main",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-5784d6dba358d0ce16fd0c27"
+        },
+        "detected_license": {
+          "value": "MIT",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-5784d6dba358d0ce16fd0c27"
+        },
+        "default_branch_head": {
+          "value": "a58f2ffad2312dc23863066a883b9a8dd3195076",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-460a9d8dab8512a7b120378b"
+        },
+        "default_branch_commit_at": {
+          "value": "2026-07-29T14:19:56Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-460a9d8dab8512a7b120378b"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/zzzzv/mania-svg",
+          "etag": "\"6bffb8e395b9d31deea4b40df67ae05acbdb80450af3d9c5c8d1ae11ae095be6\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/zzzzv/mania-svg/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/zzzzv/mania-svg/commits/main",
+          "etag": "\"ef8b95f67a0f3ce394880db21fa19577a6e896a787309ccef55620c6fede4260\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-8f3ede235ec35c281481",
@@ -83530,8 +85693,106 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 18,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-93c8373f0588cbbe5e03127f"
+        },
+        "forks": {
+          "value": 5,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-93c8373f0588cbbe5e03127f"
+        },
+        "created_at": {
+          "value": "2025-04-07T11:28:45Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-93c8373f0588cbbe5e03127f"
+        },
+        "pushed_at": {
+          "value": "2026-10-29T17:20:08Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-93c8373f0588cbbe5e03127f"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-93c8373f0588cbbe5e03127f"
+        },
+        "language": {
+          "value": "C#",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-93c8373f0588cbbe5e03127f"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-93c8373f0588cbbe5e03127f"
+        },
+        "detected_license": {
+          "value": "MIT",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-93c8373f0588cbbe5e03127f"
+        },
+        "latest_release": {
+          "value": {
+            "tag": "v0.11.4",
+            "published_at": "2026-10-29T17:23:51Z"
+          },
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-26dcf587e286c43309d6c916"
+        },
+        "default_branch_head": {
+          "value": "503f78ad142eead1a3a47f190cf967e469bf52c8",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-25a8c57879f44b64a737a368"
+        },
+        "default_branch_commit_at": {
+          "value": "2026-10-29T17:19:33Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-25a8c57879f44b64a737a368"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/Airkek/osu-replay-viewer-continued",
+          "etag": "\"4b253e5d3b6fa90d8aae37f8f38bc76ad39a0a7a3612f9a9868e664f6751f04e\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/Airkek/osu-replay-viewer-continued/releases/latest",
+          "etag": "\"b7d5939319d649253c6c60a0929130ed9918c34cf8d2f7b580051af870c0e9bf\"",
+          "detail": null,
+          "fields": [
+            "latest_release"
+          ]
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/Airkek/osu-replay-viewer-continued/commits/master",
+          "etag": "\"b0257cf7df8842d40feab250ece7d6c4d3566b2f7fe24f86ea69e9ba524560ee\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-96cdd90c9dceae82dba7",
@@ -84668,8 +86929,96 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+        },
+        "forks": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+        },
+        "created_at": {
+          "value": "2026-10-04T08:11:43Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+        },
+        "pushed_at": {
+          "value": "2026-10-05T15:21:59Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+        },
+        "language": {
+          "value": "C#",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+        },
+        "default_branch": {
+          "value": "main",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+        },
+        "detected_license": {
+          "value": "MIT",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-fc7c12dc0efcb19cc406c4f6"
+        },
+        "default_branch_head": {
+          "value": "dbd81a4c0b006783de6eec61983ea3bf708d58c9",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-85d29eaedcc36a8263b7e62d"
+        },
+        "default_branch_commit_at": {
+          "value": "2026-10-05T15:21:00Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-85d29eaedcc36a8263b7e62d"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/post7794/osu-replay-practice",
+          "etag": "\"f1b6fcc9942884e589f1a922258dd35f4dd7a20aeebce24b085c950bd58c5149\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/post7794/osu-replay-practice/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/post7794/osu-replay-practice/commits/main",
+          "etag": "\"45c3f5fe69a0a22e52392fbae07a1257d9e2acb81962642744f3d2e73e7c8d2e\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-a23a56b01cea7249c4a6",
@@ -87474,8 +89823,96 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 14,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-198a5a7c1a7655c37e18aea4"
+        },
+        "forks": {
+          "value": 1,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-198a5a7c1a7655c37e18aea4"
+        },
+        "created_at": {
+          "value": "2013-11-06T12:07:53Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-198a5a7c1a7655c37e18aea4"
+        },
+        "pushed_at": {
+          "value": "2013-11-06T21:18:13Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-198a5a7c1a7655c37e18aea4"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-198a5a7c1a7655c37e18aea4"
+        },
+        "language": {
+          "value": "C#",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-198a5a7c1a7655c37e18aea4"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-198a5a7c1a7655c37e18aea4"
+        },
+        "detected_license": {
+          "value": "Unlicense",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-198a5a7c1a7655c37e18aea4"
+        },
+        "default_branch_head": {
+          "value": "f8053266f8453a5daa82ededfa1e4855a7d7e6ee",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-5e394f0b2a31166b853e68e1"
+        },
+        "default_branch_commit_at": {
+          "value": "2013-11-06T21:17:59Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-5e394f0b2a31166b853e68e1"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/Tom94/AiModtpDifficultyCalculator",
+          "etag": "\"4ccf439e484d9540cfb1240b5f1edb8e94daa838ca1c2a284b206cb3f44edea9\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/Tom94/AiModtpDifficultyCalculator/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/Tom94/AiModtpDifficultyCalculator/commits/master",
+          "etag": "\"5d64950e86f18317f1b783550088f9b48ca06b0332f6b4a6709633da83b214f1\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-b7f5fe755e2808aefde3",
@@ -88944,8 +91381,96 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-d110a927f1eb8b7565cec7ff"
+        },
+        "forks": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-d110a927f1eb8b7565cec7ff"
+        },
+        "created_at": {
+          "value": "2023-04-24T15:09:37Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-d110a927f1eb8b7565cec7ff"
+        },
+        "pushed_at": {
+          "value": "2024-03-01T16:10:31Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-d110a927f1eb8b7565cec7ff"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-d110a927f1eb8b7565cec7ff"
+        },
+        "language": {
+          "value": "C",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-d110a927f1eb8b7565cec7ff"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-d110a927f1eb8b7565cec7ff"
+        },
+        "detected_license": {
+          "value": "MIT",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-d110a927f1eb8b7565cec7ff"
+        },
+        "default_branch_head": {
+          "value": "5094155027dce2c4a1b61c5fc8c34d4116fdff74",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-d46909189c7e7229505327e9"
+        },
+        "default_branch_commit_at": {
+          "value": "2024-03-01T16:10:25Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-d46909189c7e7229505327e9"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/r10nw7fd3/libcircles",
+          "etag": "\"903428d327a7450b5255d3711de0f901f40f2d81c08aba17be156116cd02ee35\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/r10nw7fd3/libcircles/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/r10nw7fd3/libcircles/commits/master",
+          "etag": "\"41ebbf614bc727b7170d45f750fef0d75fc0236545f1a4ba27e7878f8e1d2db5\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-c289da29dc992d557bd3",
@@ -89280,8 +91805,100 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+        },
+        "forks": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+        },
+        "created_at": {
+          "value": "2026-10-13T15:09:35Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+        },
+        "pushed_at": {
+          "value": "2026-11-11T09:26:52Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+        },
+        "language": {
+          "value": "C#",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+        },
+        "default_branch": {
+          "value": "main",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+        },
+        "latest_release": {
+          "value": {
+            "tag": "v2.0.0",
+            "published_at": "2026-11-11T09:09:57Z"
+          },
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-a048cd31a8ea4616207d55ec"
+        },
+        "default_branch_head": {
+          "value": "6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-237c2730e2265586f5cbe5eb"
+        },
+        "default_branch_commit_at": {
+          "value": "2026-11-11T09:26:49Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-237c2730e2265586f5cbe5eb"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/RemiliaS3arlet/OsuLazerToStable",
+          "etag": "\"53a6a6493875fbd836e76bb30a649553deff7ee5d05d672073811784f2b47836\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/RemiliaS3arlet/OsuLazerToStable/releases/latest",
+          "etag": "\"e0812eac83f06ae444d18fe2510747106fc9ced668938a43d66400f8428f5ef9\"",
+          "detail": null,
+          "fields": [
+            "latest_release"
+          ]
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/RemiliaS3arlet/OsuLazerToStable/commits/main",
+          "etag": "\"c75b2095ea02aa334ca065ea832d320fb3074d134355d25077648f479ca462d0\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-c5536aff043388c48d0d",
@@ -90664,8 +93281,90 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+        },
+        "forks": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+        },
+        "created_at": {
+          "value": "2018-05-17T16:43:50Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+        },
+        "pushed_at": {
+          "value": "2018-05-17T17:36:32Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+        },
+        "archived": {
+          "value": true,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+        },
+        "language": {
+          "value": "Java",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-13ba6d8b496de61aa11d8d8a"
+        },
+        "default_branch_head": {
+          "value": "1b2c2fec000b8a3081bdddb74e9a9a63909801e3",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-a6c6014e51096b474d38a015"
+        },
+        "default_branch_commit_at": {
+          "value": "2018-05-17T17:36:31Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-a6c6014e51096b474d38a015"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/zeroeightysix/osureader",
+          "etag": "\"280d6444c92bb7b802aedca5567342145420069842d5c3af9ea1f82b5f54f2db\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/zeroeightysix/osureader/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/zeroeightysix/osureader/commits/master",
+          "etag": "\"68281710847e3d2f2b27b00b1a9954b06dad0fdf08defa73d805b4758405095d\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-d2f6deef73c59749a13c",
@@ -92326,8 +95025,90 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+        },
+        "forks": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+        },
+        "created_at": {
+          "value": "2022-05-03T20:26:58Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+        },
+        "pushed_at": {
+          "value": "2022-05-05T03:25:35Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+        },
+        "archived": {
+          "value": true,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+        },
+        "language": {
+          "value": "C#",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+        },
+        "default_branch_head": {
+          "value": "4b1a469ce14aed448e302afffdf98b6788965e18",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-215773f339e4f92957cfb1c5"
+        },
+        "default_branch_commit_at": {
+          "value": "2022-05-05T03:25:35Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-215773f339e4f92957cfb1c5"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/yaggod/OsuBeatmapParser",
+          "etag": "\"0d91dc78f2ce840cf45d61ec324de6e31cc574c3aaaea0aeeb8d121795fe762f\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/yaggod/OsuBeatmapParser/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/yaggod/OsuBeatmapParser/commits/master",
+          "etag": "\"ceff4894ab80975e93fa7379fc84cfcbd4245b8b32e8f64ea2ae48a336bb5311\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-df5f22c478b477a487a6",
@@ -93270,8 +96051,96 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 8,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e13430ca96f7f3fac2283611"
+        },
+        "forks": {
+          "value": 6,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e13430ca96f7f3fac2283611"
+        },
+        "created_at": {
+          "value": "2019-04-18T21:31:22Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e13430ca96f7f3fac2283611"
+        },
+        "pushed_at": {
+          "value": "2024-10-28T09:38:44Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e13430ca96f7f3fac2283611"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e13430ca96f7f3fac2283611"
+        },
+        "language": {
+          "value": "C#",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e13430ca96f7f3fac2283611"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e13430ca96f7f3fac2283611"
+        },
+        "detected_license": {
+          "value": "MIT",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e13430ca96f7f3fac2283611"
+        },
+        "default_branch_head": {
+          "value": "a56c2a02fa97a8cade883ec8e0f5ebda59e43e8a",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-438a98431705805574d87446"
+        },
+        "default_branch_commit_at": {
+          "value": "2024-10-28T09:38:44Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-438a98431705805574d87446"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/Naxesss/MapsetParser",
+          "etag": "\"df322f79a98e55a2b7505efd1a6dcd3eac458c1cb5c4ec49c5f59bf07ad5f40c\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/Naxesss/MapsetParser/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/Naxesss/MapsetParser/commits/master",
+          "etag": "\"2c8d540ab4ffd71b302dc3e667a14bd4105f7fd45301dc57373ffaa2f3fa87d8\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-ea00bc32e7d6cbcb6f0e",
@@ -94728,8 +97597,90 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-f1683fa1a07614d4c6e2a917"
+        },
+        "forks": {
+          "value": 0,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-f1683fa1a07614d4c6e2a917"
+        },
+        "created_at": {
+          "value": "2026-08-15T09:59:33Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-f1683fa1a07614d4c6e2a917"
+        },
+        "pushed_at": {
+          "value": "2026-08-17T08:44:30Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-f1683fa1a07614d4c6e2a917"
+        },
+        "archived": {
+          "value": true,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-f1683fa1a07614d4c6e2a917"
+        },
+        "language": {
+          "value": "TypeScript",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-f1683fa1a07614d4c6e2a917"
+        },
+        "default_branch": {
+          "value": "main",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-f1683fa1a07614d4c6e2a917"
+        },
+        "default_branch_head": {
+          "value": "1bd0c107eb86d7e74531c4aaab544bda0b3837ad",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-136170145ceaca7c60ba1e47"
+        },
+        "default_branch_commit_at": {
+          "value": "2026-08-17T08:44:30Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-136170145ceaca7c60ba1e47"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/autione/vsrg",
+          "etag": "\"0b80888e08e61d90a5f5b476ea386c4c30455d5b09261cc7b99c9d840d24ad2e\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "not-found-or-hidden",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/autione/vsrg/releases/latest",
+          "etag": null,
+          "detail": "HTTP 404",
+          "fields": []
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/autione/vsrg/commits/main",
+          "etag": "\"be4e5b05771bf6c7c0f2c839ff39fd5503e1d17f8e6eb9de2f6474a31042b423\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-f3de8d2b1524314a491c",
@@ -96364,8 +99315,106 @@
       "aliases": [],
       "resolution": "resolved",
       "fork_of": null,
-      "observations": {},
-      "attempts": {}
+      "observations": {
+        "stars": {
+          "value": 79,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e7325167a412f68083be99ed"
+        },
+        "forks": {
+          "value": 8,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e7325167a412f68083be99ed"
+        },
+        "created_at": {
+          "value": "2020-01-19T07:08:35Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e7325167a412f68083be99ed"
+        },
+        "pushed_at": {
+          "value": "2022-11-19T10:38:53Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e7325167a412f68083be99ed"
+        },
+        "archived": {
+          "value": false,
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e7325167a412f68083be99ed"
+        },
+        "language": {
+          "value": "Kotlin",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e7325167a412f68083be99ed"
+        },
+        "default_branch": {
+          "value": "master",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e7325167a412f68083be99ed"
+        },
+        "detected_license": {
+          "value": "Apache-2.0",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-e7325167a412f68083be99ed"
+        },
+        "latest_release": {
+          "value": {
+            "tag": "v2.4.0",
+            "published_at": "2022-09-03T14:15:46Z"
+          },
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-5a313e875c8b921f4726cf93"
+        },
+        "default_branch_head": {
+          "value": "99c0a672771c443739a01f27963f7a2a9ed74432",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-864603e8af17057510961300"
+        },
+        "default_branch_commit_at": {
+          "value": "2022-11-19T10:38:53Z",
+          "observed_at": "2026-12-14T06:32:55Z",
+          "receipt": "ev-864603e8af17057510961300"
+        }
+      },
+      "attempts": {
+        "repository": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/Mania-Visualization-Project/Mania-Replay-Master",
+          "etag": "\"3320bdc96c0d57716005a0e45920296f4d9c174d84078c003ff82b8b75af7afc\"",
+          "detail": null,
+          "fields": [
+            "archived",
+            "created_at",
+            "default_branch",
+            "detected_license",
+            "forks",
+            "language",
+            "pushed_at",
+            "stars"
+          ]
+        },
+        "release": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/Mania-Visualization-Project/Mania-Replay-Master/releases/latest",
+          "etag": "\"900adbb98500ae1dddd01233f83b681e8556b2761920d0007d4a2f41ced8855a\"",
+          "detail": null,
+          "fields": [
+            "latest_release"
+          ]
+        },
+        "commit": {
+          "state": "ok",
+          "at": "2026-12-14T06:32:55Z",
+          "source": "https://api.github.com/repos/Mania-Visualization-Project/Mania-Replay-Master/commits/master",
+          "etag": "\"0822fa5d1ea53947f0e5cd5fea2a9e20018b857695c0fbc1ff5d28129fafcd56\"",
+          "detail": null,
+          "fields": [
+            "default_branch_commit_at",
+            "default_branch_head"
+          ]
+        }
+      }
     },
     {
       "id": "gh-fb4314b5a5725a80d2ed",
@@ -96906,85 +99955,85 @@
       "discovered": 62
     },
     "metadata_known": {
-      "stars": 278,
-      "forks": 278,
-      "created_at": 277,
-      "pushed_at": 278,
-      "archived": 278,
-      "language": 266,
-      "default_branch": 278,
-      "detected_license": 186,
-      "latest_release": 134,
-      "default_branch_head": 278,
-      "default_branch_commit_at": 278
+      "stars": 293,
+      "forks": 293,
+      "created_at": 292,
+      "pushed_at": 293,
+      "archived": 293,
+      "language": 281,
+      "default_branch": 293,
+      "detected_license": 196,
+      "latest_release": 138,
+      "default_branch_head": 293,
+      "default_branch_commit_at": 293
     },
     "metadata_quality": {
-      "as_of": "2026-12-14T04:39:15Z",
+      "as_of": "2026-12-14T06:32:55Z",
       "fields": {
         "stars": {
-          "fresh": 278,
+          "fresh": 293,
           "stale": 0,
-          "unknown": 17
+          "unknown": 2
         },
         "forks": {
-          "fresh": 278,
+          "fresh": 293,
           "stale": 0,
-          "unknown": 17
+          "unknown": 2
         },
         "created_at": {
-          "fresh": 277,
+          "fresh": 292,
           "stale": 0,
-          "unknown": 18
+          "unknown": 3
         },
         "pushed_at": {
-          "fresh": 278,
+          "fresh": 293,
           "stale": 0,
-          "unknown": 17
+          "unknown": 2
         },
         "archived": {
-          "fresh": 278,
+          "fresh": 293,
           "stale": 0,
-          "unknown": 17
+          "unknown": 2
         },
         "language": {
-          "fresh": 266,
+          "fresh": 281,
           "stale": 0,
-          "unknown": 29
+          "unknown": 14
         },
         "default_branch": {
-          "fresh": 278,
+          "fresh": 293,
           "stale": 0,
-          "unknown": 17
+          "unknown": 2
         },
         "detected_license": {
-          "fresh": 186,
+          "fresh": 196,
           "stale": 0,
-          "unknown": 109
+          "unknown": 99
         },
         "latest_release": {
-          "fresh": 134,
+          "fresh": 138,
           "stale": 0,
-          "unknown": 161
+          "unknown": 157
         },
         "default_branch_head": {
-          "fresh": 278,
+          "fresh": 293,
           "stale": 0,
-          "unknown": 17
+          "unknown": 2
         },
         "default_branch_commit_at": {
-          "fresh": 278,
+          "fresh": 293,
           "stale": 0,
-          "unknown": 17
+          "unknown": 2
         }
       }
     },
-    "zero_star_repositories": 85,
+    "zero_star_repositories": 93,
     "resolved_repositories": 293,
     "compatibility_asserted_resources": 114,
     "assertions": 165,
     "candidate_states": {
-      "accepted": 191,
-      "unresolved": 3686,
+      "accepted": 192,
+      "unresolved": 4588,
       "rejected": 16
     },
     "coverage_limit": "Bounded sources; unresolved and unseen resources may exist. No global absence or saturation claim."

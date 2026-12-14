@@ -7,6 +7,98 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+    },
+    "created_at": {
+      "value": "2026-10-13T15:09:35Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+    },
+    "pushed_at": {
+      "value": "2026-11-11T09:26:52Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-4a6cb60247af4b52b46eb4f4"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v2.0.0",
+        "published_at": "2026-11-11T09:09:57Z"
+      },
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-a048cd31a8ea4616207d55ec"
+    },
+    "default_branch_head": {
+      "value": "6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-237c2730e2265586f5cbe5eb"
+    },
+    "default_branch_commit_at": {
+      "value": "2026-11-11T09:26:49Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-237c2730e2265586f5cbe5eb"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/RemiliaS3arlet/OsuLazerToStable",
+      "etag": "\"53a6a6493875fbd836e76bb30a649553deff7ee5d05d672073811784f2b47836\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/RemiliaS3arlet/OsuLazerToStable/releases/latest",
+      "etag": "\"e0812eac83f06ae444d18fe2510747106fc9ced668938a43d66400f8428f5ef9\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/RemiliaS3arlet/OsuLazerToStable/commits/main",
+      "etag": "\"c75b2095ea02aa334ca065ea832d320fb3074d134355d25077648f479ca462d0\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

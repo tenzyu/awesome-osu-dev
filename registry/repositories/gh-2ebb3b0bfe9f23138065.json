@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-56999ae29edabbcd985d7639"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-56999ae29edabbcd985d7639"
+    },
+    "created_at": {
+      "value": "2023-07-22T14:58:16Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-56999ae29edabbcd985d7639"
+    },
+    "pushed_at": {
+      "value": "2023-07-25T10:20:35Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-56999ae29edabbcd985d7639"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-56999ae29edabbcd985d7639"
+    },
+    "language": {
+      "value": "Python",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-56999ae29edabbcd985d7639"
+    },
+    "default_branch": {
+      "value": "main",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-56999ae29edabbcd985d7639"
+    },
+    "default_branch_head": {
+      "value": "9b9d417958669e1b180be453870b586efd0041ce",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-916376afad65137de15f609d"
+    },
+    "default_branch_commit_at": {
+      "value": "2023-07-25T11:22:44Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-916376afad65137de15f609d"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/AfterCoffee69/osu-replay-parser",
+      "etag": "\"1bbf0d66784745c1c5931423e57b7ab83646f9e4fd745956d2f5ee163f29f457\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/AfterCoffee69/osu-replay-parser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/AfterCoffee69/osu-replay-parser/commits/main",
+      "etag": "\"fe80fc4fb1f1c7267cefe77c1ae6da3f805ecde1bd74975c2f68f94bd2d75419\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

@@ -7,6 +7,88 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+    },
+    "forks": {
+      "value": 0,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+    },
+    "created_at": {
+      "value": "2022-05-03T20:26:58Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+    },
+    "pushed_at": {
+      "value": "2022-05-05T03:25:35Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+    },
+    "archived": {
+      "value": true,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+    },
+    "language": {
+      "value": "C#",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-edfa5375e3ba8762f4c5ba23"
+    },
+    "default_branch_head": {
+      "value": "4b1a469ce14aed448e302afffdf98b6788965e18",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-215773f339e4f92957cfb1c5"
+    },
+    "default_branch_commit_at": {
+      "value": "2022-05-05T03:25:35Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-215773f339e4f92957cfb1c5"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/yaggod/OsuBeatmapParser",
+      "etag": "\"0d91dc78f2ce840cf45d61ec324de6e31cc574c3aaaea0aeeb8d121795fe762f\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "not-found-or-hidden",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/yaggod/OsuBeatmapParser/releases/latest",
+      "etag": null,
+      "detail": "HTTP 404",
+      "fields": []
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/yaggod/OsuBeatmapParser/commits/master",
+      "etag": "\"ceff4894ab80975e93fa7379fc84cfcbd4245b8b32e8f64ea2ae48a336bb5311\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

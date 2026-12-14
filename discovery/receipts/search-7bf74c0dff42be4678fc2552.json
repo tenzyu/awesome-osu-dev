@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2012-09-27..2015-02-08",
+  "page": 6,
+  "observed_at": "2026-12-14T06:31:46Z",
+  "status": 200,
+  "total_count": 737,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "JoshKLiu/osum-dashboard",
+      "id": "11807848",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pono/OSULUG-Website",
+      "id": "26937211",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nibalizer/OSULUG-Website",
+      "id": "16971819",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osurc/osu_ork",
+      "id": "9825056",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ZnickR/osu-sdk",
+      "id": "29115077",
+      "description": "Open source framework to allow extensibility of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nishantkumaria/DSpaceOSUKB",
+      "id": "8596355",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ShaunDonle/osu-sdk",
+      "id": "7312774",
+      "description": "Open source framework to allow extensibility of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pvfjr/osu_ork",
+      "id": "14223797",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mohamedkhairyhassan/iOSUtilities",
+      "id": "8329780",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "peppy/osu-mediawiki",
+      "id": "12201068",
+      "description": "MediaWiki is the collaborative editing software that runs Wikipedia. It powers some of the most highly-trafficked sites on the web, serving content in over a hundred languages to more than half a billion people each month.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nomath4u/OSULUG-Website",
+      "id": "13569060",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ztrot/osu-artwork",
+      "id": "20160686",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Heinzen/osu-api",
+      "id": "22592121",
+      "description": "Public API for accessing osu! related data.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Drafura/osu-sdk",
+      "id": "19790179",
+      "description": "Open source framework to allow extensibility of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gauravjain2308/osu-api",
+      "id": "19930301",
+      "description": "Public API for accessing osu! related data.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MECU/OSU_Tools",
+      "id": "22620052",
+      "description": "List of Oregon State University Tools to use in C++",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "boydcase31/iOSUSBEnum",
+      "id": "17319705",
+      "description": "Utility to enumerate USB (HSIC) devices on iOS",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "serradinho/iOSUtilities",
+      "id": "13474852",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "yupengyan/DSpaceOSUKB",
+      "id": "11277916",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "xiangyuan/ADiOSUtilities",
+      "id": "8948988",
+      "description": "A collection of static libraries with re-useable iOS awesomeness",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jardamach/iOSUtilities",
+      "id": "7339764",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "anuragsolanki/iOSUtilities",
+      "id": "7479540",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Imvoo/Displosu",
+      "id": "20875910",
+      "description": "GoLang remake of my OsuScoreRetriever, this time using the Osu! Api.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "altern/CS581",
+      "id": "16527236",
+      "description": "source code of scripts for programming languages class CS581 at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "iankronquist/archiver",
+      "id": "26101389",
+      "description": "Roughly based off of the assignment for CS 344 at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MillhioreF/MapSpeedChanger",
+      "id": "12501766",
+      "description": "Speeds up or slows down the hitobjects in a .osu file.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sharpau/CS540Project",
+      "id": "16271664",
+      "description": "Group final project for OSU's CS540 Databases class, Winter 2014.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "milapbhojak/osuosl-mirror-sync",
+      "id": "17741859",
+      "description": "OSUOSL Mirror Syncing scripts",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cooldownkey/osu-iPhone",
+      "id": "20351000",
+      "description": "A dated iPhone port by nuudles",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "schilippe/osupport-chrome-ext",
+      "id": "14623869",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bangslosan/TitaniumiOSUniqueIDs",
+      "id": "13916970",
+      "description": "A native iOS module that returns unique iOS IDs (identifierForVendor and advertisingIdentifier)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "msg7086/RoomReservation",
+      "id": "22461189",
+      "description": "OSU Libraries & Press Room Reservation System",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bsilvereagle/hackathon-website",
+      "id": "18305183",
+      "description": "Official website for the OSU Hackathon",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pramttl/osuosl-mirror-sync",
+      "id": "17806111",
+      "description": "OSUOSL Mirror Syncing scripts",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "SUSTC/Room-Reservation",
+      "id": "23569645",
+      "description": "OSU Libraries & Press Room Reservation System",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "meinwald/hackathon-website",
+      "id": "18369831",
+      "description": "Official website for the OSU Hackathon",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MillhioreF/MapSpeedChangerPlus",
+      "id": "13896940",
+      "description": "Converts osu! beatmaps to new speeds.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "harmonh/cs362_W15_G9",
+      "id": "30431771",
+      "description": "OSU CS 362 Group 9 Project",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gitter-badger/osu-API-lib",
+      "id": "24357300",
+      "description": "Simple library to interface with osu!API",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "alpatisunil/iOSUnitTesting",
+      "id": "23895751",
+      "description": "iOS Unit Testing Sample Code",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "a44281071/osu-BeatmapTool",
+      "id": "7315587",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "s-mcf/Ballcenter",
+      "id": "26785475",
+      "description": "OSU Collaboratory project for finding the center of a ball with OpenCV",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Gclick/cs161",
+      "id": "10066159",
+      "description": "Test repository for CS161 at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "awesome/Room-Reservation",
+      "id": "15975642",
+      "description": "OSU Libraries & Press Room Reservation System",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OperatingSystemU/artwork-adwaita-OSu-themes",
+      "id": "21808769",
+      "description": "Modified Adwaita Themes for Manjaro Linux",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "giant090860/iOSUnwindSegueProgramatically",
+      "id": "11592255",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gauravkeshre/iOSUnwindSegueProgramatically",
+      "id": "23424195",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "keeakita/OSU-ResNet-Login",
+      "id": "6235143",
+      "description": "A simple Python script to let those students at OSU who are lucky enough to live in the dorms automate the process of logging in to ResNet.",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "joeygurl/iOSUnwindSegueProgramatically",
+      "id": "19294352",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "azsuth/iOSUnwindSegueProgramatically",
+      "id": "22108190",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "DivineDominion/iOSUnwindSegueProgramatically",
+      "id": "19546286",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MichaelPei/Demo4iOSUITest",
+      "id": "20668893",
+      "description": "Demo4iOSUITest",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "aaronbeekay/SMT-soldering-workshop",
+      "id": "27730707",
+      "description": "Class notes and materials for the Buckeye Current - OSU ECE SMT soldering workshop.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "grace-shen/2014-10-06-osu",
+      "id": "24896162",
+      "description": "Software Carpentry workshop at Ohio State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mindbender12/ITL",
+      "id": "13161235",
+      "description": "Information Theory Library by OSU GRAVITY Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "xintong-ai/ITL",
+      "id": "13125084",
+      "description": "Information Theory Library by OSU GRAVITY Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-App-Club/corvallis-bus-hackathon-iOS-example",
+      "id": "18903831",
+      "description": "An example for accessing the OSU App Club Corvallis Bus Server in iOS",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "thwei/ITL",
+      "id": "13834710",
+      "description": "Information Theory Library by OSU GRAVITY Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-underwater/robosub2015",
+      "id": "26066799",
+      "description": "Code for OSU underwater robotics' autonomous underwater vehicle for the 2015 robosub competition",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ckryaninko/osu-cs494-f14",
+      "id": "24818316",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hjqqq/GooglePlusiOSUIViewAnimationSdk",
+      "id": "8822052",
+      "description": "This is a Animation of UIView just like the Google plus iOS App where Views enter with a 3D-like animation.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tjkoifoly/GooglePlusiOSUIViewAnimationSdk",
+      "id": "18999836",
+      "description": "This is a Animation of UIView just like the Google plus iOS App where Views enter with a 3D-like animation.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "AvinashKiran/GooglePlusiOSUIViewAnimationSdk",
+      "id": "9273880",
+      "description": "This is a Animation of UIView just like the Google plus iOS App where Views enter with a 3D-like animation.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nagyist/houlianpi-Demo4iOSUITest",
+      "id": "27708071",
+      "description": "Demo4iOSUITest",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "muralikrishnag/GooglePlusiOSUIViewAnimationSdk",
+      "id": "11790382",
+      "description": "This is a Animation of UIView just like the Google plus iOS App where Views enter with a 3D-like animation.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "magicfuture/GooglePlusiOSUIViewAnimationSdk",
+      "id": "7647367",
+      "description": "This is a Animation of UIView just like the Google plus iOS App where Views enter with a 3D-like animation.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "meowoid/Android-Wear-Codelab",
+      "id": "26896690",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pramttl/mirror-sync-cli",
+      "id": "22229294",
+      "description": "CLI tool that interfaces with the mirror-sync-api for OSU | Open Source Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dharmik/Android-Wear-Codelab",
+      "id": "23906073",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "PareshMayani/Android-Wear-Codelab",
+      "id": "23875018",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mainelabs/Android-Wear-Codelab",
+      "id": "21234390",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ahmadkfarag/capstone-5911",
+      "id": "16481555",
+      "description": "Capstone 5911 project Mobile App OSU TBI-ID",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "baloomba/Android-Wear-Codelab",
+      "id": "21181437",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Haobot/Android-Wear-Codelab",
+      "id": "25766045",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "KGabson/Android-Wear-Codelab",
+      "id": "21181601",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "aknvictor/Android-Wear-Codelab-Preview",
+      "id": "22477210",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "archietram/OsteoEngineering",
+      "id": "15244323",
+      "description": "Website for Dean Osteo Engineering Lab at OSU",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "MaTriXy/Android-Wear-Codelab",
+      "id": "24819274",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mcgregod/FEM-Final",
+      "id": "15144234",
+      "description": "Final project for OSU MATH 654 -- Numerical Analysis",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sunfranklin/capstone-5911",
+      "id": "16824386",
+      "description": "Capstone 5911 project Mobile App OSU TBI-ID",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tskulbru/Android-Wear-Codelab",
+      "id": "21157792",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "msj624/Android-Wear-Codelab",
+      "id": "23207654",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "zhoujianhanyu/Android-Wear-Codelab",
+      "id": "29294297",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-sig/dashingctl",
+      "id": "22769622",
+      "description": "Dashing dashboard init script",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/tasx",
+      "id": "24771065",
+      "description": "a Grails web application for managing tasks",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/mailit",
+      "id": "8101967",
+      "description": "This Drupal features module helps people correctly send standardized HTML email to mailing lists. ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman",
+      "id": "9917778",
+      "description": "Catman Drupal 7 theme",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CMS/VFPix",
+      "id": "30070948",
+      "description": "Repository for analysis code which runs on the output of the full simulation.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/jaws",
+      "id": "15848386",
+      "description": "2013-2014 ROV",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/evals",
+      "id": "20105045",
+      "description": "Performance Evaluation JSR 286 portlet written for the Luminis/Liferay portal platform.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/platform",
+      "id": "10739121",
+      "description": "Our main web services offering",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "EmmaR-OSU/F5Robot",
+      "id": "8467012",
+      "description": "Code for Team F5's FEH Robotic project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pchiang-osu/wham",
+      "id": "28933338",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/tweeter",
+      "id": "21220218",
+      "description": "Simple, bare-bone copy of twitter in groovy on grails. Meant to be an introductory assignment for groovy on grails.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-underwater/mate2014",
+      "id": "13669329",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnwhandbook",
+      "id": "7139827",
+      "description": "D7 version of pnw theme",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ELM/assignment1",
+      "id": "29002471",
+      "description": "[CS290] assignment1 for Eric Miller",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cdeliz/CSE5236-Project",
+      "id": "24855517",
+      "description": "Android development project for CSE 5236, OSU AU14 Semester, by Chris Deliz and Paul Nessler",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Nithanaroy/igor-cli",
+      "id": "20227007",
+      "description": "A CLI providing IPMI control for OSU-OSL machines",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Nrpickle/ECE272",
+      "id": "27458206",
+      "description": "This is a repo for my ECE272 code (Digital Logic Design Lab). Taken W14 at OSU.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

@@ -7,6 +7,104 @@
   "aliases": [],
   "resolution": "resolved",
   "fork_of": null,
-  "observations": {},
-  "attempts": {}
+  "observations": {
+    "stars": {
+      "value": 79,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e7325167a412f68083be99ed"
+    },
+    "forks": {
+      "value": 8,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e7325167a412f68083be99ed"
+    },
+    "created_at": {
+      "value": "2020-01-19T07:08:35Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e7325167a412f68083be99ed"
+    },
+    "pushed_at": {
+      "value": "2022-11-19T10:38:53Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e7325167a412f68083be99ed"
+    },
+    "archived": {
+      "value": false,
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e7325167a412f68083be99ed"
+    },
+    "language": {
+      "value": "Kotlin",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e7325167a412f68083be99ed"
+    },
+    "default_branch": {
+      "value": "master",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e7325167a412f68083be99ed"
+    },
+    "detected_license": {
+      "value": "Apache-2.0",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-e7325167a412f68083be99ed"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v2.4.0",
+        "published_at": "2022-09-03T14:15:46Z"
+      },
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-5a313e875c8b921f4726cf93"
+    },
+    "default_branch_head": {
+      "value": "99c0a672771c443739a01f27963f7a2a9ed74432",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-864603e8af17057510961300"
+    },
+    "default_branch_commit_at": {
+      "value": "2022-11-19T10:38:53Z",
+      "observed_at": "2026-12-14T06:32:55Z",
+      "receipt": "ev-864603e8af17057510961300"
+    }
+  },
+  "attempts": {
+    "repository": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/Mania-Visualization-Project/Mania-Replay-Master",
+      "etag": "\"3320bdc96c0d57716005a0e45920296f4d9c174d84078c003ff82b8b75af7afc\"",
+      "detail": null,
+      "fields": [
+        "archived",
+        "created_at",
+        "default_branch",
+        "detected_license",
+        "forks",
+        "language",
+        "pushed_at",
+        "stars"
+      ]
+    },
+    "release": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/Mania-Visualization-Project/Mania-Replay-Master/releases/latest",
+      "etag": "\"900adbb98500ae1dddd01233f83b681e8556b2761920d0007d4a2f41ced8855a\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
+    },
+    "commit": {
+      "state": "ok",
+      "at": "2026-12-14T06:32:55Z",
+      "source": "https://api.github.com/repos/Mania-Visualization-Project/Mania-Replay-Master/commits/master",
+      "etag": "\"0822fa5d1ea53947f0e5cd5fea2a9e20018b857695c0fbc1ff5d28129fafcd56\"",
+      "detail": null,
+      "fields": [
+        "default_branch_commit_at",
+        "default_branch_head"
+      ]
+    }
+  }
 }

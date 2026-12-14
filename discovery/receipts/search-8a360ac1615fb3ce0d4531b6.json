@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2012-09-27..2013-12-03",
+  "page": 3,
+  "observed_at": "2026-12-14T06:31:46Z",
+  "status": 200,
+  "total_count": 440,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "kamrun/iOSUtils",
+      "id": "10113161",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hmaidasani/osum-dashboard",
+      "id": "11802472",
+      "description": "A splunk dashboard written in node.js",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ourcd/iOSUtils",
+      "id": "9848546",
+      "description": "some common utils which can be used as a submodule of iOS project ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "altern/osu-links",
+      "id": "13711962",
+      "description": "Links to useful OSU and Corvallis resources ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "J3RN/osu-resnet",
+      "id": "8866234",
+      "description": "A simple script to allow computers to connect to Resnet.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "elpablo/MacOSUtils",
+      "id": "13105589",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wentzj/iOSU",
+      "id": "6196766",
+      "description": "Dunno yet.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jasonkalmeida/HackOSU",
+      "id": "14073804",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ManuelManzanera/iOSURLSchemes",
+      "id": "14151688",
+      "description": "iOS Code to use the URL Schemes",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JohnRobertKingIII/magnone",
+      "id": "13099108",
+      "description": "Magnone Elementary Kinematics & Dynamics",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "npcking/iOSUnit",
+      "id": "12612340",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nbasham/iOSUtil",
+      "id": "6679824",
+      "description": "Utilities for iOS development.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/osu_text_format",
+      "id": "12652596",
+      "description": "OSU distro - text format export.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MiCurry/Bookmarks",
+      "id": "12384757",
+      "description": "A repository of my personal bookmarks for easy sharing and storage.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cws/fabric-aegir",
+      "id": "9920880",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "maxehmookau/iOSUnitTesting",
+      "id": "7964372",
+      "description": "Playing around with OCUnit iOS Unit Testting",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/osu_auth_eng",
+      "id": "8734280",
+      "description": "Authentication module for Drupal",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rafaelwinter/iOSUnitTesting",
+      "id": "11667833",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mkralla11/osucom-layout-rails",
+      "id": "7069348",
+      "description": "OSU COM Layout for Rails Applications",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "heli-diogo/osuxipebeby.github.com",
+      "id": "7287500",
+      "description": "thenermayboheewu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lconz-irr/SAFBuilder",
+      "id": "7101031",
+      "description": "Builds a Simple Archive Format package from files and a spreadsheet",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osuosl-cookbooks/osl-nginx",
+      "id": "12654002",
+      "description": "OSL Nginx Cookbook",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MillhioreF/osu-sdk-master",
+      "id": "9944905",
+      "description": "hi",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "smoogipoo/Osu-Jump-Trainer",
+      "id": "12516652",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "runrunrun/iOSUIWithEffects",
+      "id": "9773244",
+      "description": "Collection of interesting UI.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuosl/osuosl-drupal7",
+      "id": "8508797",
+      "description": "Drupal theme for osuosl.org",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MarcoMirisola/iOSUserLocation",
+      "id": "8509641",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chrisgross/osu_ocio_theme",
+      "id": "11660129",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "doodles526/OSU-Course-Registration",
+      "id": "8643681",
+      "description": "Given a list of CRNs, this will attempt to register every class given at the time it is ran. It is recommended to run this via a cron job to ensure it is ran at the correct time.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "fauji/cs161",
+      "id": "10064307",
+      "description": "Test repository for CS161 at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "IrwinKwan/IFT_Forks_FeatureGenerator",
+      "id": "13810342",
+      "description": "Generates ARFF files from Information Foraging Theory data in an SQLite database for use in WEKA.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "devlinjunker/courses-AVR-Remote-Robot",
+      "id": "6451890",
+      "description": "Lab 6 for ECE 375 - AVR Assembly Program to control a robot from a remote control over IR",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zhangshijie/iOSUnitTestDemo",
+      "id": "13673784",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chrisgross/osu_ocio_portfolio_theme",
+      "id": "11660259",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/osu-welcome-dashboard-widget",
+      "id": "12331462",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cameronawebb/large-data-website",
+      "id": "12895180",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "andy-shaw/project4_nqueens",
+      "id": "13332564",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bradley/iOSUserContactFinder",
+      "id": "12093467",
+      "description": "Lists contacts, with images, in an iOS table view and makes them searchable.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "crimson12ed/CS494HW2",
+      "id": "11522643",
+      "description": "Homework 2 for OSU CS 494 Class",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/bsc",
+      "id": "14213842",
+      "description": "drupal 6 theme for ascbsc.osu.edu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "thearrow/ai-decisiontree",
+      "id": "8169616",
+      "description": "Decision Tree Learner",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "amandaharlin/MVC3FinalExam",
+      "id": "11372346",
+      "description": "5/12/2012 adv c# osu okc",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/asccomm",
+      "id": "14215644",
+      "description": "Drupal 6 theme for asccomm.osu.edu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "a44281071/osu-BeatmapTool",
+      "id": "7315587",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ASCTech/microbiology",
+      "id": "14215851",
+      "description": "Drupal 6 theme for microbiology.osu.edu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "devekar/RestaurantSimulation",
+      "id": "6962128",
+      "description": "Demonstration of Multi-Threading and Synchronization",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Tricoro/OSUplayer",
+      "id": "14817421",
+      "description": "A Player 4 All Osuers!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MillhioreF/MapSpeedChangerPlus",
+      "id": "13896940",
+      "description": "Converts osu! beatmaps to new speeds.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jeisenma/ProgrammingConcepts",
+      "id": "10484645",
+      "description": "Programming Concepts for Artists and Designers (mostly using python)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "AsakuraFuuko/osuBeatmapsBlocker_dotNet2",
+      "id": "12123974",
+      "description": "Block video,SB,background and custom you want.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "thearrow/ai-perceptron",
+      "id": "8413518",
+      "description": "Single-Perceptron Neural Network",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dean/webdev-presentation",
+      "id": "14121023",
+      "description": "Web development presentation for OSU Linux User Group",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rireland74/Software1",
+      "id": "7057316",
+      "description": "Java programming projects from Software 1 at OSU.  ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "codecontestpenguins/usethesource",
+      "id": "13875573",
+      "description": "A quick programming challenge hosted by Microsoft at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuru/odin-agent-osu",
+      "id": "9516935",
+      "description": "WIreless SDN agent for OpenWRT access points",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "goozbach/mvapich2",
+      "id": "6053815",
+      "description": "OSU MVAPICH2 MPI package",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "zhangfanhpc/OSUFlow",
+      "id": "14731354",
+      "description": "A flow visualization librarry",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "chunmingchen/OSUFlow",
+      "id": "12255095",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "xintong-ai/OSUFlow",
+      "id": "12255267",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jmock03/osuaiaa",
+      "id": "10393386",
+      "description": "Website for the OSU American Institute of Aeronautics and Astronautics",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cdmihai/eclipseRecorder",
+      "id": "13422415",
+      "description": "This is the code that will record the clients edits for the COPE studies",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "altern/eclipseRecorder",
+      "id": "14129869",
+      "description": "This is the code that will record the clients edits for the COPE studies",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MichaelHilton/clientRecorder",
+      "id": "13504292",
+      "description": "This is the code that will record the clients edits for the COPE studies",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jbernhard/iss-oscar",
+      "id": "11208381",
+      "description": "The OSU hypersurface sampler iSS, modified to read OSCAR format.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "edunham/classes",
+      "id": "6163465",
+      "description": "half-finished thing trying to build 2-year OSU plans",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "yhqfnu/iOSUtilities",
+      "id": "12340862",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "justinnoah/OSULUG-Website",
+      "id": "8019506",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Shondhi/DSpaceOSUKB",
+      "id": "9750184",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mind3xp/iOSUSBEnum",
+      "id": "9991253",
+      "description": "Utility to enumerate USB (HSIC) devices on iOS",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "swebshet1013/DSpaceOSUKB",
+      "id": "13832188",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ilmarion/iOSUtilities",
+      "id": "6273177",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "zdsumit/iOSUtilities",
+      "id": "7353392",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "RavuAlHemio/osue-exercises",
+      "id": "7040365",
+      "description": "OSUE exercises",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ciccio/DSpaceOSUKB",
+      "id": "14145834",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mfcar/DSpaceOSUKB",
+      "id": "7169931",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "terefe1/DSpaceOSUKB",
+      "id": "14588140",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "fengjian0106/iOSUtilities",
+      "id": "7303677",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "imclab/iOSUtilities",
+      "id": "13769313",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gp4pgit/iOSUtilities",
+      "id": "13320182",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "frank0ch0a/iOSUtilities",
+      "id": "11897673",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "aycabta/osusume-lingrbot",
+      "id": "11785593",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "atwoodliu/iOSUtilities",
+      "id": "7685831",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "slaptot/iOSUtilities",
+      "id": "10049006",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "chancez/OSULUG-Website",
+      "id": "6255092",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "madhavan-rp/ARiOSUtilities",
+      "id": "7271019",
+      "description": "A collection of static libraries with re-useable iOS awesomeness",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kihyunwon/iOSUtilities",
+      "id": "14265574",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "moxuse/iOSUtilities",
+      "id": "9804123",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "wjcwukong/iOSUtilities",
+      "id": "11087812",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "clinew/OSULUG-Website",
+      "id": "7945725",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "planetminguez/iOSUSBEnum",
+      "id": "9695414",
+      "description": "Utility to enumerate USB (HSIC) devices on iOS",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "LisaVigorShine/iOSUtilities",
+      "id": "10115343",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mvail/DSpaceOSUKB",
+      "id": "9650091",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "DjonderKlab/iOSUtilities",
+      "id": "7476518",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gouldingken/crowdgaugeOSU",
+      "id": "8656094",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "emersonbroga/iOSUtilities",
+      "id": "6105443",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "paulgi/DSpaceOSUKB",
+      "id": "9004689",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bcoballes/DSpaceOSUKB",
+      "id": "11244100",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "vijeevv/DSpaceOSUKB",
+      "id": "11307885",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JoshKLiu/osum-dashboard",
+      "id": "11807848",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osurc/osu_ork",
+      "id": "9825056",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}

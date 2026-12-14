@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2012-09-27..2013-12-03",
+  "page": 1,
+  "observed_at": "2026-12-14T06:31:46Z",
+  "status": 200,
+  "total_count": 440,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "ppy/osu-api",
+      "id": "11120888",
+      "description": "Public API for accessing osu! related data.",
+      "stars": 336,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "c0r3dump3d/osueta",
+      "id": "13298933",
+      "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack.",
+      "stars": 163,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zardoru/raindrop",
+      "id": "7361988",
+      "description": "yet another beatgame. ",
+      "stars": 132,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nojhamster/osu-parser",
+      "id": "14509892",
+      "description": "converts osu files into javascript objects",
+      "stars": 57,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/mooculus",
+      "id": "7209042",
+      "description": "Mooculus",
+      "stars": 123,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Troogle/OSUplayer",
+      "id": "13708422",
+      "description": "A Player 4 All Osuers!",
+      "stars": 71,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CMS/DisappTrks",
+      "id": "13272469",
+      "description": "Analysis code for search for disappearing tracks, EXO-12-034, EXO-16-044, EXO-19-010",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "delguoqing/osu2tja",
+      "id": "8031579",
+      "description": "自己玩osu和太鼓次郎时谱面进行转换的一个小工具，写得相当之乱，只管能用，最近要小修改一下正好试用一下GitHub。",
+      "stars": 14,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "GRAVITYLab/OSUFlow",
+      "id": "12254783",
+      "description": "A flow visualization library",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bradley/iOSUnwindSegueProgramatically",
+      "id": "10273367",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 64,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "evagabriela/pairup",
+      "id": "9110944",
+      "description": "Project: host an event for girls to pair up for couple hours and hack. ",
+      "stars": 20,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "posixninja/iOSUSBEnum",
+      "id": "9653582",
+      "description": "Utility to enumerate USB (HSIC) devices on iOS",
+      "stars": 21,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kyle-github/littlesmalltalk",
+      "id": "9940479",
+      "description": "Little Smalltalk fork",
+      "stars": 63,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CMS/OSUT3Analysis",
+      "id": "12592543",
+      "description": "Repository for code related to the OSU CMS Analysis Template",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mayuur/GooglePlusiOSUIViewAnimationSdk",
+      "id": "7547466",
+      "description": "This is a Animation of UIView just like the Google plus iOS App where Views enter with a 3D-like animation.",
+      "stars": 24,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "koodaamo/banking.statements.osuuspankki",
+      "id": "14102203",
+      "description": "Plugin for ofxstatement to read CSV files exported from the online banking service of the Finnish Osuuspankki bank.",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osulp/Room-Reservation",
+      "id": "12929843",
+      "description": "OSU Libraries & Press Room Reservation System",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "shephertz/App42iOSUnity3DPushPlugin",
+      "id": "11969501",
+      "description": "App42 iOS push notification plugin for Unity3D and sample",
+      "stars": 13,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jfut/ganeti-rpm",
+      "id": "6257185",
+      "description": "Ganeti RPM Packaging",
+      "stars": 29,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hamamatsu-rb/coding-dojo",
+      "id": "8177916",
+      "description": null,
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Mizore/osu-mirror",
+      "id": "10798379",
+      "description": "Osu!Mirror",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ChangeOrientedProgrammingEnvironment/eclipseRecorder",
+      "id": "13334866",
+      "description": "I record code edits and other development events for the COPE studies",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Net/cyder",
+      "id": "10348058",
+      "description": "Cyder",
+      "stars": 11,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OregonStateMarsRover/Rover2014",
+      "id": "13109520",
+      "description": null,
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tdsteiger/SVD-Update",
+      "id": "9929095",
+      "description": null,
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ULHPC/launcher-scripts",
+      "id": "8714383",
+      "description": "(DEPRECATED) A set of launcher scripts to be used with OAR and Slurm for running jobs on the UL HPC platform",
+      "stars": 14,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "akechi/osusume-lingrbot",
+      "id": "9290045",
+      "description": null,
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Tom94/AiModtpDifficultyCalculator",
+      "id": "14171553",
+      "description": "osu!tp's beatmap difficulty algorithm implemented with the osu! sdk.",
+      "stars": 14,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dogbert/webOSunlock",
+      "id": "7022638",
+      "description": null,
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rixtox/monogatari-osu-skin",
+      "id": "13244854",
+      "description": "Monogatari osu! skin.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "aevv/osu-sh",
+      "id": "6023229",
+      "description": "open source speed hack for the game \"osu!\"",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "xiwo4525/AGE-Taiko",
+      "id": "9418338",
+      "description": "易语言开源游戏T-AIKO",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rajaditya-m/pbrt-realistic-camera",
+      "id": "8964634",
+      "description": "Realistic Camera Implementation in PBRT Lab3 CSE 5545 OSU Sp 13 ",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "watashi/osu-db",
+      "id": "7365438",
+      "description": "A tool to manipulate osu! beatmap and local scores datebase.",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RedbackThomson/OsuRequestBot",
+      "id": "14893090",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "houlianpi/Demo4iOSUITest",
+      "id": "13904155",
+      "description": "Demo4iOSUITest",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "test-kitchen/kitchen-openstack",
+      "id": "8614070",
+      "description": "OpenStack Compute driver for Test-Kitchen",
+      "stars": 54,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ShallI/HitSpeedTest",
+      "id": "11564490",
+      "description": "osu!favo",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Kagu-chan/osuSkinCreator",
+      "id": "10272287",
+      "description": "Dev Version of osu! Skin Creator",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "GRAVITYLab/ITL",
+      "id": "13108895",
+      "description": "Information Theory Library by OSU GRAVITY Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mengskysama/OSU-Win8-Table-Fixed",
+      "id": "12990132",
+      "description": "Fix a bug in Windows8 when click the pen in Table sysmsg causing OSU! darg.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "southpaw13/OSU",
+      "id": "9532776",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ashindlecker/OsuBot",
+      "id": "6909861",
+      "description": null,
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "devekar/ImageSegmentation",
+      "id": "6571971",
+      "description": "B.Tech. Project : Image Segmentation using Network Flow Algorithms such as Edmond-Karp and Push-Relabel",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "thearrow/ai-GMM",
+      "id": "8735837",
+      "description": "Gaussian Mixture Model Unsupervised Clustering",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/ClubInfo",
+      "id": "13332228",
+      "description": "Here is where general information about the club will be posted.",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mengstr/OSUS",
+      "id": "14791549",
+      "description": "Tester for Open Source USB Stacks",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "imshashank/osuevents",
+      "id": "14072065",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Saren-Arterius/TaikoJiroOwatatsujinConverter",
+      "id": "13119986",
+      "description": "Horrible and old code, avoid using. Convert your Taiko Fumen from Jiro to Owata, or from Owata to Jiro. Written in Python3?",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Danielm91/osu_ork",
+      "id": "6198760",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cws/drupal-install-profile",
+      "id": "9920964",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ShallI/osu-Helper",
+      "id": "13519671",
+      "description": "a bridge between QQ and osu!",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "openstax/openstax_utilities",
+      "id": "9205193",
+      "description": "Utlities for OpenStax sites",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wboykinm/usda-phz",
+      "id": "11925577",
+      "description": "USDA Plant Hardiness Zones",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/technicity",
+      "id": "8630591",
+      "description": "A crowd source street view based survey tool",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-capstone-nvidia-project-2013/Zeus",
+      "id": "6286357",
+      "description": "The main repository for our graphics engine.",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "grhbit/osuTablet",
+      "id": "7577126",
+      "description": "Mobile(iPhone, Android, PS Vita) Controller for Rhythm Game 'osu!' with standard and taiko",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "smoogipoo/AR11Maker",
+      "id": "13740763",
+      "description": "Converts osu! beatmaps to AR11",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ebukva/bs_BA",
+      "id": "7813700",
+      "description": "Rječnik i affix pravila za provjeru pravopisa na bosanskom jeziku.",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Android-PHP-Group/BareSip-Android",
+      "id": "9019777",
+      "description": "A port of Baresip for the Android platform",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuosl/Goblin",
+      "id": "8914024",
+      "description": "Google email opt-in system developed by Portland State University and shared to all",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASCTech/osu-click-through",
+      "id": "12248415",
+      "description": "U.OSU Terms of Service Plugin",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jbondra/osu-rss-dashboard-widget",
+      "id": "12383017",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jbondra/osu-welcome-dashboard-widget",
+      "id": "12331481",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "karason/lisp-robit",
+      "id": "10657617",
+      "description": "internet relay chat automaton",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "secretdataz/OsuRecord",
+      "id": "14065227",
+      "description": "Backend code for osu!record",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "johnmave126/osu-menu",
+      "id": "12337315",
+      "description": "A osu! like side menu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/osu_profile",
+      "id": "12618835",
+      "description": "OSU distro - Drupal install profile.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Sakisan/osu-skin",
+      "id": "10132370",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "blissfulyoshi/TaikoComboAssigner",
+      "id": "8659157",
+      "description": "Assign osu!taiko combos automatically",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Sebmaster/osu-web",
+      "id": "9844626",
+      "description": null,
+      "stars": 2,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eng/osu_shiny",
+      "id": "12759870",
+      "description": "OSU distro - installation theme.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sreid/cornellcup-metroswift",
+      "id": "12747166",
+      "description": "Report from the 2013 Cornell Cup Competition MetroSwift team from Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Tsukihime/osu-share",
+      "id": "9473193",
+      "description": "share your maps to other osu! gamers",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Skuzzzy/dl_osu_songs",
+      "id": "11543856",
+      "description": "Gets the download links for OSU! Songs",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "a44281071/osu--Helper",
+      "id": "7305178",
+      "description": "A pro for ppy-Game \"osu!\".Just Click it!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Mxater/Osu-mp3Extract",
+      "id": "10526702",
+      "description": "Extractor de mp3 de osu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "AsakuraFuuko/osuComponents",
+      "id": "12124023",
+      "description": "Reusable stuff for osu! projects. Beatmap readers and other things.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/osu_patches",
+      "id": "13807316",
+      "description": "Special patches needed for the Open OSU distribution",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tomeon/OSU-CS",
+      "id": "13667244",
+      "description": "Code and errata from courses in OSU's online CS program",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "motionbank/two-osu-online-score",
+      "id": "12161387",
+      "description": "The online score for the TWO project created by our team at OSU ACCAD.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "peterdietz/osudevelopers",
+      "id": "8966558",
+      "description": "Build a directory of developers, teams, and applications on the OSU campus.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MillhioreF/MapSpeedChanger",
+      "id": "12501766",
+      "description": "Speeds up or slows down the hitobjects in a .osu file.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SilverBayTech/iOSUnitTesting",
+      "id": "8237116",
+      "description": "iOS Unit Testing Sample Code",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "erikthiem/osu-cse-print",
+      "id": "14208347",
+      "description": "Remotely print to CSE computers at The Ohio State University.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pfeff/betamax-demo",
+      "id": "8360036",
+      "description": "Betamax Demo",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RobotoRaccoon/RobotoRaccoonOsuSkin",
+      "id": "9126232",
+      "description": "RobotoRaccoon's osu! Skin - osu.ppy.sh",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/shibboleth_metagen",
+      "id": "8951953",
+      "description": "Some code to help generate a shibboleth metadata file from multiple Aegir instances using hosting_flags (http://source.engineering.osu.edu/project/hosting_flags)",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ploska4/OSUnixLabs",
+      "id": "6867174",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "akankshalonhari/OSUMobileApps",
+      "id": "8342473",
+      "description": "Team 8 OSU Mobile App Development",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-underwater/materov2013",
+      "id": "7157398",
+      "description": "Code for the 2013 MATE ROV competition",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "migichen/OSUFlowVTK",
+      "id": "11426312",
+      "description": "Flow visualization library integrated with VTK",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "maxwellE/OSUMobileApps",
+      "id": "8189265",
+      "description": "Team 8 OSU Mobile App Development",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Tageteg/osumBot",
+      "id": "14042654",
+      "description": "RuneScape automation software.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "thynson/osu-natsunoringo",
+      "id": "7662607",
+      "description": "osu beatmap",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "afuhrtrumpet/OSUHackathon2013",
+      "id": "14561609",
+      "description": "Web-based modular alarm clock application created at OSU hackathon",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RedbackThomson/OsuRanker",
+      "id": "14835973",
+      "description": "Loads all high scores for your Osu! beatmaps, so that you can determine the next best maps to play.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "spence7/OSUCAP7",
+      "id": "13756495",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zxdrive/OsuRSS",
+      "id": "10938671",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "NanoAi/OsuSkins",
+      "id": "7270800",
+      "description": "Osu Skins Go Here.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

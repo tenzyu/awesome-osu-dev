@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2012-09-27..2015-02-08",
+  "page": 7,
+  "observed_at": "2026-12-14T06:31:46Z",
+  "status": 200,
+  "total_count": 737,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "cnsoft/App42iOSUnity3DPushPlugin",
+      "id": "13611185",
+      "description": "App42 iOS push notification plugin for Unity3D and sample",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Moqi/App42iOSUnity3DPushPlugin",
+      "id": "26383315",
+      "description": "App42 iOS push notification plugin for Unity3D and sample",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kentb/App42iOSUnity3DPushPlugin",
+      "id": "14659500",
+      "description": "App42 iOS push notification plugin for Unity3D and sample",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mclark4386/App42iOSUnity3DPushPlugin",
+      "id": "11995272",
+      "description": "App42 iOS push notification plugin for Unity3D and sample",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "fierlion/GCalAgg",
+      "id": "24855406",
+      "description": "Import/Aggregate Google Calendars.  Import OSU Course catalog (or other) data with web scraper (Beautiful Soup)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "CodyRay/custom-orders",
+      "id": "27005171",
+      "description": "Project for OSU's CS 275 Database and Web Design Course by Cody Hoeft and Kyle Nichols",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "methylene/friedman-n",
+      "id": "12132445",
+      "description": "Playing with n(2); see http://www.math.osu.edu/~friedman.8/pdf/finiteseq10_8_98.pdf",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-W15/Assignment-Intro-to-Git",
+      "id": "28758822",
+      "description": "The basics of Git usage",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mavewei/pbrt-realistic-camera",
+      "id": "14518186",
+      "description": "Realistic Camera Implementation in PBRT Lab3 CSE 5545 OSU Sp 13 ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-mist/dart-frog",
+      "id": "16122869",
+      "description": "Connect App",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/TableViewExample",
+      "id": "6304809",
+      "description": "The basics of using a UITableView",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/CTS",
+      "id": "17556980",
+      "description": "A Objective-C wrapper for Connexionz Transportation Systems (i.e. Corvallis Transportation System)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/puppet-modules",
+      "id": "8558426",
+      "description": "Puppet modules",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cws/puppet-aegir",
+      "id": "9920761",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/SpaceAsteroids",
+      "id": "6927677",
+      "description": "Space Asteroids is a simple iPhone game that uses the gyroscope to fly a spaceship through an asteroid field.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/eng_build",
+      "id": "18848876",
+      "description": "OpenOSU Engineering Build",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/HelloWorld",
+      "id": "13808122",
+      "description": "A couple sample apps that give you very simple \"Hello World\" functionality",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_subarticles",
+      "id": "8149233",
+      "description": "updates content based on titles wrapped in h3 tags ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pchiang-osu/wham-UI",
+      "id": "29263767",
+      "description": "Sketches and UI for wham device.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/puppet-base",
+      "id": "14438306",
+      "description": "Puppet module for baseline Enterprise Linux systems",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/media_mediaspace",
+      "id": "6180271",
+      "description": "slightly modified version of CWS module for use with http://media.oregonstate.edu/",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/custom_oap",
+      "id": "15169529",
+      "description": "Helper module for EESC maintained sites. Use for adding custom items to sites using the OSU Drupal 7 Doug Fir theme.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_gallery",
+      "id": "20267178",
+      "description": "Provides an image gallery field for nodes",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_page",
+      "id": "8438777",
+      "description": "Common page configuration and settings",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ELM/assignment4-part1-",
+      "id": "30445261",
+      "description": "CS 290 Eric Miller assignment4-part1 ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-bio-python/test",
+      "id": "13412025",
+      "description": "test repository",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/Sudoku",
+      "id": "13607300",
+      "description": "GAE instance with (hopefully) android and iOS apps to make it work.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_custom",
+      "id": "13312085",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_announcements",
+      "id": "7511973",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_user",
+      "id": "18449324",
+      "description": "Provides user related functionality",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/puppet-yum",
+      "id": "14438742",
+      "description": "Puppet module for managing yum",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_commerce",
+      "id": "12821275",
+      "description": "Catman customizations for commerce related items",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_shiny",
+      "id": "12410826",
+      "description": "Customized Shiny admin theme",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/cws_modules",
+      "id": "6676366",
+      "description": "misc cws modules",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/kmdata-list",
+      "id": "26763518",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ESRA/osr_control",
+      "id": "30332173",
+      "description": "Rocketry control firmware. Currently just a link to the Aerial Robotics Team's control firmware with rocketry-specific settings.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/print_friendly",
+      "id": "11460879",
+      "description": "D7 version of custom print-friendly module",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/homepage_slideshow",
+      "id": "7902317",
+      "description": "slideshow designed for county websites homepage.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_users",
+      "id": "12874424",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cs361-w13/rideshare",
+      "id": "8573093",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/TekbotController",
+      "id": "19296036",
+      "description": "A bluetooth controller app for Tekbots",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_insect",
+      "id": "8203808",
+      "description": "Setting and configurations for the Insect handbook",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/county_news",
+      "id": "9986268",
+      "description": "Places news blaock on County sites",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/puppet-manifests",
+      "id": "8558507",
+      "description": "Puppet manifests",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-Tester/Assignment3",
+      "id": "30340237",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ELM/cs290-assignment3",
+      "id": "29715705",
+      "description": "[CS290] assignment3 for Eric Miller",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ESRA/osr_ground",
+      "id": "30331774",
+      "description": "Rocketry Ground Control",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_article",
+      "id": "8438804",
+      "description": "Common article configuration and settings",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/mysql-ruby",
+      "id": "25047905",
+      "description": "Ruby wrapper for mysql",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_invoice",
+      "id": "18997309",
+      "description": "Catman customized clone of commerce_invoice",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ELM/cs290-assignment2",
+      "id": "29330353",
+      "description": "[CS290] assignment2 for Eric Miller",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/eesc_ext",
+      "id": "6676350",
+      "description": "old install profile",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pubs_custom",
+      "id": "24605188",
+      "description": "Provides customizations for pubs site",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-bio-python/marg",
+      "id": "13755753",
+      "description": "Margarita's code ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/interview",
+      "id": "16931610",
+      "description": "A set of helpful materials and resources for an app/engineering interview",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Net/list_expiration",
+      "id": "17448953",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_announcement",
+      "id": "21714422",
+      "description": "Announcement module for Catman",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_custom",
+      "id": "8439116",
+      "description": "Custom settings for handbook sites",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_footer",
+      "id": "13484507",
+      "description": "Creates a footer block and configuration page for the Drupal 7 Doug Fir theme",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "BootyPlatooners/CollegeMoodMeter",
+      "id": "24778300",
+      "description": "A Twitter analysis program that identifies students from particular colleges (OSU vs. Michigan!) and determines the schools' overall moods.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Nrpickle/EECS162",
+      "id": "27466058",
+      "description": "This is a repo for my EECS162 code (Intro to C++ II). Taken W14 at OSU. Taken for fun.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hpcslag/Taiko_Touch",
+      "id": "28262884",
+      "description": "PLAY OSU Taiko game run as touch-coffee-board windows7 / JavaSE7(TCP/IP) - Client Version. recommend the use of RJ45",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rutgerfarry/HungryStudents",
+      "id": "26689877",
+      "description": "An iOS app that helps students at Oregon State University find and share free food. My OSU + Google Hackathon 2014 project.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/oap_video_carousel",
+      "id": "15115613",
+      "description": "Feature for displaying related YouTube videos from articles",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/cab-risk-calculator",
+      "id": "28239184",
+      "description": "Code to calculate IS CAB Change Risk",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/jersey-java-test",
+      "id": "29374810",
+      "description": "test Jersey implementation of Web APIs",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS496-W15/class-information",
+      "id": "28650214",
+      "description": "General CS496 Class Information",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_print_friendly",
+      "id": "7512037",
+      "description": "D7 version of print-friendly module",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Android-PHP-Group/baresip",
+      "id": "9019695",
+      "description": "portable and modular SIP User-Agent",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/eesc_publishing_proposal",
+      "id": "11460986",
+      "description": "Proposal form and related goodies",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/iOS-introduction",
+      "id": "19219646",
+      "description": "An introduction to iOS and Objective C",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/grails-api-test",
+      "id": "29271062",
+      "description": "test Grails implementation of Web APIs",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/oap_feature_story",
+      "id": "15115026",
+      "description": "Rotating slideshow feature for the OAP site",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/mealbux-subsidy-eDoc",
+      "id": "16921519",
+      "description": "Mealbux Subsidy Request form for Oregon State University using Kuali's eDoc form",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/Google-Calendar-Widget",
+      "id": "27508453",
+      "description": "Google calendar widget for Dashing",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/working-waterfronts-api",
+      "id": "24165030",
+      "description": "Django implementation of Working Waterfronts API",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_user_email",
+      "id": "9986019",
+      "description": "Sets a custom new user notification email for website.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/Fancy-List-Widget",
+      "id": "28880155",
+      "description": "More heavily weighted towards the right than standard list widget. Also supports icons for labels. ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pnw_related_content",
+      "id": "7512350",
+      "description": "PNW related content content types",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ZenPacks.community.HPProCurve",
+      "id": "9036866",
+      "description": "Zenoss ZenPack for HP ProCurve switches",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/newman_to_catman",
+      "id": "21714525",
+      "description": "Feed importers for importing/updating Newman data",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/itsm-api-test",
+      "id": "26631135",
+      "description": "Sample groovy script to test out ITSM's rest api",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/activiti-api-test",
+      "id": "26289821",
+      "description": "Testing Activiti's REST APIs",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_top_hat",
+      "id": "14000059",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/javascript",
+      "id": "19546203",
+      "description": "JavaScript Style Guide",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-sig/sig-puppet-bootstrap",
+      "id": "22391319",
+      "description": "Set up git to work through a proxy, then clone the sig-puppet repo",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/working-waterfronts-mobile",
+      "id": "27733835",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-cws/scrum2b",
+      "id": "12415601",
+      "description": "Scrum Tool plugin for Redmine",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CMS/pxar",
+      "id": "29979848",
+      "description": "Life is too short for perfection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-sig/pyvmomi",
+      "id": "16385322",
+      "description": "VMware vSphere API Python Bindings",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eng/fitzgerald",
+      "id": "8584065",
+      "description": "Data collection on the sunny side of the streetview.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-iftekhar/jline2",
+      "id": "6073685",
+      "description": "The new Jline",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eng/streetscore",
+      "id": "8584256",
+      "description": "Pairwise surveys to evaluate places.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eesc/ext_print_theme",
+      "id": "15752540",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ruby",
+      "id": "19546126",
+      "description": "Ruby Style Guide",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "paulnessler/CSE5236-Project",
+      "id": "24942306",
+      "description": "Android development project for CSE 5236, OSU AU14 Semester, by Chris Deliz and Paul Nessler",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tmushayahama/cse_5236",
+      "id": "15923915",
+      "description": "A mobile app for an OSU CSE 5236 class. A four person team will be working on this app throughout a semester period. ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "statc0der/fossroi",
+      "id": "14831782",
+      "description": "At InsightsNOW!, the Hazelnut Marketing Board / OSU FIC, and JiWire I worked on ROI... let's see what I can do that's FOSS",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "finchmeg/DSpace",
+      "id": "23716293",
+      "description": "Fork of DSpace Institutional Repository for Ohio State University Library, to power the OSU Knowledge Bank",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-Android-PHP-Group/sipdroid-experiment",
+      "id": "8038993",
+      "description": "We are currently trying to solve the issue of video conferencing on the tablet we are working on",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}
