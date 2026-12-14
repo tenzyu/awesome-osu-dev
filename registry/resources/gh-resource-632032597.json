@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-632032597",
+  "name": "libcircles (r10nw7fd3)",
+  "url": "https://github.com/r10nw7fd3/libcircles",
+  "category": "replay",
+  "kind": "library",
+  "description": "C replay parser library documenting file input and callback-based in-memory parsing, using easylzma for replay decompression.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "README exposes a parsing API; exact format revisions, mode coverage and completeness are not established. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-632032597-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "5094155027dce2c4a1b61c5fc8c34d4116fdff74",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-9e4a1c86ae35afd741f47dfe"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-c1eed6f5fef754e34775",
+  "evidence_ids": [
+    "ev-9e4a1c86ae35afd741f47dfe"
+  ],
+  "relevance": "accepted"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-961921641",
+  "name": "osu-replay-viewer-continued (Airkek)",
+  "url": "https://github.com/Airkek/osu-replay-viewer-continued",
+  "category": "rendering",
+  "kind": "project",
+  "description": "Continuation of nahkd123/osu-replay-viewer using osu!lazer components and FFmpeg for replay viewing and video recording; README documents skin import and API v2 replay downloads.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author documents dependency on upstream viewer, lazer graphics and FFmpeg; no current-version rendering parity or execution verification. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-961921641-assertion-1",
+      "capability": "replay.render",
+      "scope": {
+        "target": "format",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "503f78ad142eead1a3a47f190cf967e469bf52c8",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-2c270c198fb09927dffecdb9"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-9628fad182faa2553492",
+  "evidence_ids": [
+    "ev-2c270c198fb09927dffecdb9"
+  ],
+  "relevance": "accepted"
+}

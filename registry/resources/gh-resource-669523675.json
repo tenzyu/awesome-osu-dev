@@ -1,0 +1,83 @@
+{
+  "id": "gh-resource-669523675",
+  "name": "osu-replay-parser (AfterCoffee69)",
+  "url": "https://github.com/AfterCoffee69/osu-replay-parser",
+  "category": "replay",
+  "kind": "project",
+  "description": "Python GUI and batch-report utility whose inspected replay_parser.py delegates .osr loading to osrparse and writes score, combo, hit counts and calculated accuracy to local text reports.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "source-verified",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "builds-on",
+      "target": "osrparse"
+    }
+  ],
+  "limitations": "The inspected formula uses 300/100/50/miss counts; applicability to other modes and zero-denominator handling are not established. No execution verification. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-669523675-assertion-1",
+      "capability": "replay.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "9b9d417958669e1b180be453870b586efd0041ce",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "partial",
+      "verification": "source-verified",
+      "evidence_ids": [
+        "ev-f8d71c288df134b6002ecb3c"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Inspected wrapper calls osrparse Replay.from_path for single files or directory batches; reports selected statistics only.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-2ebb3b0bfe9f23138065",
+  "evidence_ids": [
+    "ev-986c129b088a49242ea1d9e5",
+    "ev-ad10b74f53273b5940410eba",
+    "ev-f8d71c288df134b6002ecb3c"
+  ],
+  "relevance": "accepted"
+}

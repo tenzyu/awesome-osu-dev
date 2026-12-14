@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-133842340",
+  "name": "osureader (zeroeightysix)",
+  "url": "https://github.com/zeroeightysix/osureader",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Java library documenting parsing the osu! .osu beatmap file format and Gradle/Maven usage.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "The README references the file-format specification; exact supported revisions, sections and correctness have not been checked. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-133842340-assertion-1",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "1b2c2fec000b8a3081bdddb74e9a9a63909801e3",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-f8493e76a06c2134cef58002"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-d23edf67bc64192f288c",
+  "evidence_ids": [
+    "ev-f8493e76a06c2134cef58002"
+  ],
+  "relevance": "accepted"
+}

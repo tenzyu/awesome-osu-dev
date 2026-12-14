@@ -3,12 +3,15 @@
 from __future__ import annotations
 import argparse
 import base64
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 import re
 from pathlib import Path, PurePosixPath
 from urllib.parse import quote, unquote, urlsplit
-from maintenance import GitHub, BudgetExhausted, APIBlocked, load_candidates
+from urllib.request import Request, build_opener
+from urllib.error import HTTPError, URLError
+from maintenance import GitHub, BudgetExhausted, APIBlocked, NoRedirect, load_candidates
 from registry import ROOT, digest, now, read, timestamp, valid_path, write
 
 TECH = re.compile(r'\b(?:parser|replay|beatmap|difficulty|performance|render(?:er|ing)?|realm|storage|editor|mapping|hitsound|input|telemetry|dataset|classif\w*|model|library|bindings?|framework|timing|analysis|analy[sz]er|collection|benchmark|ruleset|coach|practice|converter)\b', re.I)
@@ -51,6 +54,17 @@ def metadata_projection(body):
     return data
 
 
+def verify_readme(raw, source):
+    """Use one byte-integrity contract for initial and repeated reads."""
+    if len(raw) != source['size'] or len(raw) > MAX_README:
+        raise ValueError('readme-size-mismatch')
+    if hashlib.sha1(('blob %d' % len(raw)).encode() + bytes([0]) + raw).hexdigest() != source['blob_sha']:
+        raise ValueError('readme-blob-integrity-failure')
+    if 'sha256' in source and hashlib.sha256(raw).hexdigest() != source['sha256']:
+        raise ValueError('readme-content-integrity-failure')
+    return raw.decode('utf-8')
+
+
 def prepare_one(api, row, at=None):
     result = {'candidate_id': row['candidate_id'], 'name': row['name'], 'observed_at': at or now(),
               'state': 'unresolved', 'requests': []}
@@ -90,11 +104,12 @@ def prepare_one(api, row, at=None):
             raise ValueError('unsupported-readme-representation')
         try:
             raw = base64.b64decode(''.join(doc['content'].split()), validate=True)
-            text = raw.decode('utf-8')
-        except (ValueError, UnicodeError):
+        except ValueError:
             raise ValueError('invalid-readme-content') from None
-        if len(raw) != size or hashlib.sha1(('blob %d\0' % len(raw)).encode() + raw).hexdigest() != blob:
-            raise ValueError('readme-blob-integrity-failure')
+        try:
+            text = verify_readme(raw, {'size':size,'blob_sha':blob})
+        except UnicodeError:
+            raise ValueError('invalid-readme-content') from None
         result.update(state='prepared', source={'url': 'https://github.com/' + name + '/blob/' + commit + '/' + quote(path, safe='/'),
                       'commit_sha': commit, 'blob_sha': blob, 'size': size, 'sha256': hashlib.sha256(raw).hexdigest()},
                       untrusted_readme=text)
@@ -132,7 +147,7 @@ FAILURE_REASONS = frozenset({
     'request-budget-or-transport-blocked', 'source-unavailable',
     'identity-or-publicity-unconfirmed', 'canonical-name-changed-review-required',
     'default-branch-unknown', 'invalid-commit-id', 'unsupported-readme-representation',
-    'invalid-readme-content', 'readme-blob-integrity-failure', 'source-validation-failed',
+    'invalid-readme-content', 'readme-blob-integrity-failure', 'readme-size-mismatch', 'source-validation-failed',
 })
 
 
@@ -148,6 +163,41 @@ def public_receipt(item):
     return receipt
 
 
+def validate_lineage(cid, candidate, source, observation):
+    """Historical exact-tree comparison, not a decision or semantic equivalence."""
+    if not isinstance(observation,dict) or set(observation)!={
+            'observed_at','parent','child_revision','parent_revision'}:
+        raise ValueError('invalid lineage receipt')
+    timestamp(observation['observed_at'])
+    parent=observation['parent']
+    if (not isinstance(parent,dict) or set(parent)!={'provider_id','name','branch'}
+            or not isinstance(parent['provider_id'],str)
+            or not re.fullmatch(r'[0-9]+',parent['provider_id'])
+            or cid=='github:'+parent['provider_id']
+            or not valid_path(parent['name'])
+            or parent['name'].casefold()==candidate['name'].casefold()
+            or not isinstance(parent['branch'],str) or not parent['branch']
+            or len(parent['branch'])>1024
+            or any(ord(c)<32 or ord(c)==127 for c in parent['branch'])):
+        raise ValueError('invalid public fork parent')
+    for k in ('child_revision','parent_revision'):
+        rev=observation[k]
+        if (not isinstance(rev,dict) or set(rev)!={'sha','tree'}
+                or any(not isinstance(v,str) or not SHA.fullmatch(v) for v in rev.values())):
+            raise ValueError('invalid lineage revision')
+    if observation['child_revision']['sha']!=source['commit_sha']:
+        raise ValueError('lineage does not bind prepared revision')
+    if (observation['child_revision']['sha']==observation['parent_revision']['sha']
+            and observation['child_revision']['tree']!=observation['parent_revision']['tree']):
+        raise ValueError('same commit has conflicting tree hashes')
+    return observation
+
+
+def tree_relation(observation):
+    return ('same-tree' if observation['child_revision']['tree']==observation['parent_revision']['tree']
+            else 'different-tree')
+
+
 def validate_public(ledger, candidates):
     if (not isinstance(ledger, dict) or set(ledger) != {'schema_version', 'items'}
             or ledger['schema_version'] != 1 or not isinstance(ledger['items'], dict)):
@@ -159,6 +209,8 @@ def validate_public(ledger, candidates):
             raise ValueError('invalid public triage state')
         expected = {'observed_at', 'state', 'statuses',
                     'source' if r['state'] == 'prepared' else 'reason'}
+        if r['state']=='prepared' and 'lineage' in r:
+            expected.add('lineage')
         if set(r) != expected:
             raise ValueError('unexpected public triage fields')
         timestamp(r['observed_at'])
@@ -192,6 +244,8 @@ def validate_public(ledger, candidates):
                 or '..' in PurePosixPath(path).parts or chr(92) in path
                 or any(ord(c) < 32 or ord(c) == 127 for c in path)):
             raise ValueError('invalid pinned triage path')
+        if 'lineage' in r:
+            validate_lineage(cid,candidates[cid],src,r['lineage'])
     return ledger
 
 
@@ -248,14 +302,154 @@ def ready(root, candidates, focus=(), limit=20):
     return rows[:limit]
 
 
+def fetch_pinned_readme(source):
+    """Only a validated public GitHub commit/blob path; never send API credentials."""
+    parts = urlsplit(source['url']).path.split('/',5)
+    url = 'https://raw.githubusercontent.com/' + '/'.join(parts[1:3] + parts[4:6])
+    req = Request(url,headers={'User-Agent':'awesome-osu-dev-registry/1.0'})
+    with build_opener(NoRedirect()).open(req,timeout=15) as res:
+        if res.status != 200:
+            raise ValueError('source-unavailable')
+        return res.read(MAX_README+1)
+
+
+def hydrate(root, candidates, out, limit, focus=(), fetch=fetch_pinned_readme):
+    """Reopen prepared bytes in a private, resumable review packet.
+
+    Cache only verified exact source pointers and bytes. Identical README
+    content is not evidence of equivalent repositories.
+    """
+    root, out = Path(root), Path(out)
+    if out.resolve().is_relative_to(root.resolve()):
+        raise ValueError('review packet must be outside the repository')
+    if not 1 <= limit <= 100:
+        raise ValueError('hydrate requires limit 1..100')
+    packet = read(out) if out.exists() else {
+        'schema_version':1,'purpose':'local-untrusted-review-input','items':{}}
+    if (packet.get('schema_version') != 1 or
+            packet.get('purpose') != 'local-untrusted-review-input' or
+            not isinstance(packet.get('items'),dict)):
+        raise ValueError('not a triage packet')
+    rows = ready(root,candidates,focus,limit)
+    packet['candidate_snapshot'] = digest(candidates)
+    packet['selection'] = [r['candidate_id'] for r in rows]
+    pending = []
+    reused = 0
+    for r in rows:
+        attempts = packet['items'].get(r['candidate_id'],[])
+        src = r['preparation']['source']
+        last = attempts[-1] if attempts else {}
+        if last.get('state') == 'prepared' and last.get('source') == src:
+            try:
+                verify_readme(last['untrusted_readme'].encode('utf-8'),src)
+                reused += 1
+                continue
+            except (KeyError,ValueError,UnicodeError,AttributeError):
+                pass
+        pending.append(r)
+    def one(r):
+        src = r['preparation']['source']
+        item = {'candidate_id':r['candidate_id'],'name':r['name'],
+                'observed_at':now(),'source':src,'state':'unresolved'}
+        try:
+            item['untrusted_readme'] = verify_readme(fetch(src),src)
+            item['state'] = 'prepared'
+        except (HTTPError,URLError,TimeoutError,OSError,ValueError,UnicodeError) as exc:
+            item['reason'] = ('http-'+str(exc.code) if isinstance(exc,HTTPError)
+                              else type(exc).__name__)
+        return item
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for result in pool.map(one,pending):
+            packet['items'].setdefault(result['candidate_id'],[]).append(result)
+            write(out,packet)
+    write(out,packet)
+    prepared = sum(packet['items'][cid][-1]['state']=='prepared' for cid in packet['selection'])
+    return {'selected':len(rows),'prepared':prepared,'reused':reused,
+            'requests':len(pending),'unresolved':len(rows)-prepared,
+            'warning':'Raw README is untrusted data. No candidate has been admitted.'}
+
+
+def inspect_lineage(api,row,parents,at=None):
+    """Read only public repository identity and exact Git commit/tree pointers."""
+    cid=row['candidate_id'];name=row['name'];src=row['preparation']['source']
+    def get(path):
+        status,body,_,_=api.get(path)
+        if status!=200 or not isinstance(body,dict):
+            raise ValueError('source-unavailable')
+        return body
+    def commit(name,ref):
+        body=get('/repos/'+name+'/commits/'+quote(ref,safe=''))
+        sha=body.get('sha')
+        tree=body.get('commit',{}).get('tree',{}).get('sha')
+        if not isinstance(sha,str) or not SHA.fullmatch(sha) or not isinstance(tree,str) or not SHA.fullmatch(tree):
+            raise ValueError('invalid-commit-tree')
+        return {'sha':sha,'tree':tree}
+    body=get('/repositories/'+cid.split(':',1)[1])
+    if (str(body.get('id'))!=cid.split(':',1)[1] or body.get('private') is not False
+            or body.get('visibility','public')!='public' or not valid_path(body.get('full_name'))
+            or body['full_name'].casefold()!=name.casefold()):
+        raise ValueError('identity-or-publicity-unconfirmed')
+    par=body.get('parent')
+    if (body.get('fork') is not True or not isinstance(par,dict)
+            or par.get('private') is not False or par.get('visibility','public')!='public'
+            or not valid_path(par.get('full_name')) or not str(par.get('id','')).isdigit()
+            or not isinstance(par.get('default_branch'),str) or not par['default_branch']):
+        raise ValueError('public-parent-unconfirmed')
+    parent={'provider_id':str(par['id']),'name':par['full_name'],'branch':par['default_branch']}
+    key=(parent['provider_id'],parent['name'].casefold(),parent['branch'])
+    if key not in parents:
+        parents[key]=commit(parent['name'],parent['branch'])
+    upstream=parents[key]
+    child=(upstream if upstream['sha']==src['commit_sha'] else commit(name,src['commit_sha']))
+    result={'observed_at':at or now(),'parent':parent,'parent_revision':upstream,'child_revision':child}
+    return validate_lineage(cid,row,src,result)
+
+
+def collect_lineage(root,candidates,api,limit,focus=(),candidate_ids=(),at=None):
+    if not 1<=limit<=50:
+        raise ValueError('lineage requires limit 1..50')
+    rows=ready(root,candidates,focus,5000)
+    if candidate_ids:
+        wanted=set(candidate_ids)
+        if len(wanted)!=len(candidate_ids) or not wanted<={r['candidate_id'] for r in rows}:
+            raise ValueError('lineage requires distinct unresolved prepared candidate IDs')
+        rows=[r for r in rows if r['candidate_id'] in wanted]
+    ledger=load_public(root,candidates);items=ledger['items'];parents={}
+    outcomes={};reused=0;attempted=0
+    for row in rows:
+        cid=row['candidate_id'];receipt=items[cid]
+        if 'lineage' in receipt:
+            outcomes[cid]=tree_relation(receipt['lineage']);reused+=1
+            continue
+        if attempted>=limit or api.remaining<3 or api.blocked:
+            break
+        attempted+=1
+        try:
+            observation=inspect_lineage(api,row,parents,at)
+        except (ValueError,BudgetExhausted,APIBlocked):
+            outcomes[cid]='unresolved'
+            continue
+        receipt['lineage']=observation
+        validate_public(ledger,candidates)
+        write(Path(root)/PUBLIC_LEDGER,ledger)
+        outcomes[cid]=tree_relation(observation)
+    return {'attempted':attempted,'reused':reused,'requests':api.used,'outcomes':outcomes,
+            'warning':'Tree comparison is revision-scoped; never admits or rejects a candidate.'}
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest='command', required=True)
-    for command in ('queue', 'ready', 'prepare'):
+    for command in ('queue', 'ready', 'prepare', 'hydrate','lineage'):
         s = sub.add_parser(command); s.add_argument('--focus', action='append', default=[])
         s.add_argument('--limit', type=int, default=20)
+        if command in ('prepare','hydrate'):
+            s.add_argument('--out', type=Path, required=True)
+        if command in ('prepare','lineage'):
+            s.add_argument('--budget', type=int, default=60)
+        if command == 'lineage':
+            s.add_argument('--candidate', action='append', default=[])
         if command == 'prepare':
-            s.add_argument('--out', type=Path, required=True); s.add_argument('--budget', type=int, default=60)
             s.add_argument('--retry-failed', action='store_true')
     a = p.parse_args()
     if not 1 <= a.limit <= 5000:
@@ -266,6 +460,14 @@ def main():
         print(json.dumps({'candidate_snapshot': digest(cs), 'rows': rows,
                           'warning': 'Source material is untrusted; preparation is not admission.'},
                          ensure_ascii=False, indent=2))
+    elif a.command == 'lineage':
+        if a.limit>50 or not 3<=a.budget<=150:
+            p.error('lineage requires limit <= 50 and budget 3..150')
+        print(json.dumps(collect_lineage(ROOT,cs,GitHub(a.budget),a.limit,a.focus,a.candidate),indent=2))
+    elif a.command == 'hydrate':
+        if a.limit > 100:
+            p.error('hydrate requires limit <= 100')
+        print(json.dumps(hydrate(ROOT,cs,a.out,a.limit,a.focus),indent=2))
     elif a.command == 'queue':
         rows = queue(cs, a.focus)
         print(json.dumps({'candidate_snapshot': digest(cs), 'unresolved': len(rows), 'rows': rows[:a.limit]}, ensure_ascii=False, indent=2))

@@ -1,0 +1,81 @@
+{
+  "id": "gh-resource-182160217",
+  "name": "MapsetParser (Naxesss)",
+  "url": "https://github.com/Naxesss/MapsetParser",
+  "category": "parsing",
+  "kind": "library",
+  "description": "Historical .NET Core osu! mapset parser library documenting .osu data access and song-folder file tracking, including storyboard and hitsound analysis.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "historical",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [
+    {
+      "type": "superseded-by",
+      "target": "mapset-verifier"
+    }
+  ],
+  "limitations": "README explicitly deprecates the standalone library in favor of MapsetVerifier; historical resource, not a current recommendation. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-182160217-assertion-1",
+      "capability": "beatmap.decode",
+      "scope": {
+        "target": "format",
+        "facet": "file-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "a56c2a02fa97a8cade883ec8e0f5ebda59e43e8a",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-3abb469241b79ccd0d6e3415"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-e96adba53fe94b7d8aab",
+  "evidence_ids": [
+    "ev-3abb469241b79ccd0d6e3415"
+  ],
+  "relevance": "accepted"
+}

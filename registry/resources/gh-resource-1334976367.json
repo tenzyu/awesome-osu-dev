@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-1334976367",
+  "name": "vsrg (autione)",
+  "url": "https://github.com/autione/vsrg",
+  "category": "mapping",
+  "kind": "project",
+  "description": "Tool documenting visualization and conversion of osu!mania beatmaps to Roblox-readable ModuleScripts.",
+  "tags": [],
+  "rulesets": [
+    "mania"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "experimental",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Author describes an old rushed project and says visualizer does not support speed or BPM changes. No gameplay or conversion fidelity guarantee. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "agnostic"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-1334976367-assertion-1",
+      "capability": "mapping.convert",
+      "scope": {
+        "target": "format",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "1bd0c107eb86d7e74531c4aaab544bda0b3837ad",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "mania"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-e612635364c996baa6a371e1"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Documented conversion to Roblox-readable ModuleScripts; not osu! ruleset conversion.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-f2f436b8a5e023b4d7ab",
+  "evidence_ids": [
+    "ev-e612635364c996baa6a371e1"
+  ],
+  "relevance": "accepted"
+}

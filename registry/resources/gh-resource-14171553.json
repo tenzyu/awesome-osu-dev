@@ -1,0 +1,76 @@
+{
+  "id": "gh-resource-14171553",
+  "name": "AiModtpDifficultyCalculator (Tom94)",
+  "url": "https://github.com/Tom94/AiModtpDifficultyCalculator",
+  "category": "difficulty",
+  "kind": "project",
+  "description": "README describes an implementation of osu!tp beatmap difficulty calculation using the osu! SDK.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "Minimal historical documentation does not establish algorithm revision, supported modes, or equivalence to current difficulty calculation. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "unknown"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-14171553-assertion-1",
+      "capability": "difficulty.calculate",
+      "scope": {
+        "target": "other",
+        "facet": "other",
+        "subject_version": {
+          "kind": "exact",
+          "value": "f8053266f8453a5daa82ededfa1e4855a7d7e6ee",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "unknown"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-3efd833f4402b98240a7a10e"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "README names the osu!tp algorithm; source and algorithm revision unverified.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-b7a11c8b3d62fe81f781",
+  "evidence_ids": [
+    "ev-3efd833f4402b98240a7a10e"
+  ],
+  "relevance": "accepted"
+}

@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import triage as T
-from registry import read
+from registry import read, write
 from maintenance import BudgetExhausted
 
 
@@ -130,5 +130,60 @@ class TriageTest(unittest.TestCase):
         item['source']['url'] = url
         item['statuses'] = [200,200,404]
         with self.assertRaises(ValueError): T.validate_public(ledger,self.cs)
+
+    def test_hydration_reuses_exact_verified_bytes_and_repairs_corrupt_cache(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)/'repo';root.mkdir();out=Path(d)/'private.json'
+            T.prepare_public(root,self.cs,API(self.responses()),1,'2026-12-13')
+            original=(root/T.PUBLIC_LEDGER).read_bytes();calls=[]
+            def fetch(src):
+                calls.append(src)
+                return self.raw
+            a=T.hydrate(root,self.cs,out,2,fetch=fetch)
+            b=T.hydrate(root,self.cs,out,2,fetch=fetch)
+            self.assertEqual((a['prepared'],a['requests'],b['reused'],b['requests']),(1,1,1,0))
+            packet=read(out);packet['items']['github:1'][-1]['untrusted_readme']='corrupt'
+            write(out,packet)
+            c=T.hydrate(root,self.cs,out,2,fetch=fetch)
+            self.assertEqual((c['prepared'],c['requests'],len(calls)),(1,1,2))
+            self.assertEqual(original,(root/T.PUBLIC_LEDGER).read_bytes())
+            with self.assertRaisesRegex(ValueError,'outside'):
+                T.hydrate(root,self.cs,root/'unsafe.json',1,fetch=fetch)
+
+    def test_hydration_hash_mismatch_is_unresolved(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)/'repo';root.mkdir();out=Path(d)/'private.json'
+            T.prepare_public(root,self.cs,API(self.responses()),1,'2026-12-13')
+            a=T.hydrate(root,self.cs,out,1,fetch=lambda _:b'x'*len(self.raw))
+            self.assertEqual(a['unresolved'],1)
+            self.assertNotIn('untrusted_readme',read(out)['items']['github:1'][-1])
+
+    def test_lineage_is_revision_scoped_reusable_and_not_an_admission(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);T.prepare_public(root,self.cs,API(self.responses()),1,'2026-12-13')
+            parent={'id':9,'full_name':'x/upstream','private':False,'visibility':'public','default_branch':'main'}
+            body={**self.body,'fork':True,'parent':parent}
+            tree='c'*40;upstream='b'*40
+            replies=[('/repositories/1',200,body),
+                     ('/repos/x/upstream/commits/main',200,{'sha':upstream,'commit':{'tree':{'sha':tree}}}),
+                     ('/repos/x/parser/commits/'+self.commit,200,{'sha':self.commit,'commit':{'tree':{'sha':tree}}})]
+            result=T.collect_lineage(root,self.cs,API(replies),1,candidate_ids=['github:1'],at='2026-12-13')
+            self.assertEqual(result['outcomes'],{'github:1':'same-tree'})
+            again=T.collect_lineage(root,self.cs,API([]),1,candidate_ids=['github:1'])
+            self.assertEqual((again['requests'],again['reused']),(0,1))
+            ledger=T.load_public(root,self.cs);rec=ledger['items']['github:1']
+            self.assertEqual(T.ready(root,self.cs)[0]['preparation']['lineage'],rec['lineage'])
+            rec['lineage']['child_revision']['sha']='d'*40
+            with self.assertRaisesRegex(ValueError,'prepared revision'):
+                T.validate_public(ledger,self.cs)
+            self.assertEqual(self.cs['github:1']['state'],'unresolved')
+
+    def test_lineage_does_not_publish_private_parent_or_guess_equivalence(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);T.prepare_public(root,self.cs,API(self.responses()),1,'2026-12-13')
+            body={**self.body,'fork':True,'parent':{'id':9,'full_name':'x/private','private':True}}
+            result=T.collect_lineage(root,self.cs,API([('/repositories/1',200,body),('unused',404,None),('unused',404,None)]),1)
+            self.assertEqual(result['outcomes'],{'github:1':'unresolved'})
+            self.assertNotIn('lineage',T.load_public(root,self.cs)['items']['github:1'])
 
 if __name__=='__main__':unittest.main()

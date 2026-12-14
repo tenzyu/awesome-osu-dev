@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Reopen verified prepared README bytes in resumable private packets, and record public fork parent/commit/tree comparisons without equating matching documentation with repository identity.
+
 - Snapshot-bound canonical admission with candidate graph validation, primary
   review receipts, deferred blockers, and rollback for ordinary write failures.
 - Runtime query validation consumes the published query schema; differential

@@ -1,0 +1,77 @@
+{
+  "id": "gh-resource-408207305",
+  "name": "unlazer (scraeling)",
+  "url": "https://github.com/scraeling/unlazer",
+  "category": "storage",
+  "kind": "project",
+  "description": "Windows-only tool documenting export of an osu!lazer beatmap library back to osu!stable, with an optional symlink approach.",
+  "tags": [],
+  "rulesets": [
+    "unknown"
+  ],
+  "license": {
+    "code": "unknown",
+    "weights": "unknown",
+    "data": "unknown",
+    "resources": "unknown"
+  },
+  "status": "unknown",
+  "verification": "documented",
+  "last_verified": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "curated": false,
+  "aliases": [],
+  "parent": null,
+  "relations": [],
+  "limitations": "The README warns against editing symlinked files; no source or execution verification of file safety or current schema support. No third-party execution or license verification.",
+  "origins": [
+    "review:prepared-2026-12-14"
+  ],
+  "legacy_clients": [
+    "lazer",
+    "stable"
+  ],
+  "assertions": [
+    {
+      "id": "gh-resource-408207305-assertion-1",
+      "capability": "storage.export",
+      "scope": {
+        "target": "lazer",
+        "facet": "storage-read",
+        "subject_version": {
+          "kind": "exact",
+          "value": "cdf32f7c51240abfdfffac8e88cbc16403826eaa",
+          "scheme": "git-commit"
+        },
+        "target_version": {
+          "kind": "unspecified",
+          "value": null,
+          "scheme": null
+        },
+        "rulesets": [
+          "unknown"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "constraints": []
+      },
+      "outcome": "supported",
+      "verification": "documented",
+      "evidence_ids": [
+        "ev-e4b0397997c138a780646024"
+      ],
+      "last_verified": "2026-12-14",
+      "disposition": "current",
+      "limitations": [
+        "Exact target version and execution unverified.",
+        "Revision-scoped evidence; no execution verification."
+      ]
+    }
+  ],
+  "repository_id": "gh-491a5c24d8479335f1e9",
+  "evidence_ids": [
+    "ev-e4b0397997c138a780646024"
+  ],
+  "relevance": "accepted"
+}

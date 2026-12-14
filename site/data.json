@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "6910c4910ac8a88b7c9f31d56a910fd22b839a655d9994c9245fbb406cdf84cf",
+  "snapshot_id": "3ba68f1405d278d5318be4203344c1aa33ca5e7b4d50bc7e19ac0a179d67073a",
   "schema_version": 3,
   "query_engine_sha256": "2c1bada8da9a40c946676b9abebd3b99037434f392ab12078ef7bf218e493fbf",
   "taxonomy": {
@@ -9354,6 +9354,72 @@
       ]
     },
     {
+      "id": "gh-resource-1099077938",
+      "name": "mania-svg (zzzzv)",
+      "url": "https://github.com/zzzzv/mania-svg",
+      "category": "rendering",
+      "kind": "library",
+      "description": "Archived TypeScript library documenting vertical-strip rendering of osu!mania beatmaps to SVG, using externally parsed beatmap data.",
+      "tags": [],
+      "rulesets": [
+        "mania"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "archived",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README states that .osu parsing is not included and large note counts make SVG slow; superseded by zzzzv/mania-image. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "agnostic"
+      ],
+      "assertions": [],
+      "repository_id": "gh-8f082c6a051678ff27c8",
+      "evidence_ids": [
+        "ev-3906c15a9b9afe3179bd4f52"
+      ],
+      "relevance": "accepted",
+      "repository": "zzzzv/mania-svg",
+      "repository_info": {
+        "id": "gh-8f082c6a051678ff27c8",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "1099077938",
+        "path": "zzzzv/mania-svg",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-3906c15a9b9afe3179bd4f52",
+          "url": "https://github.com/zzzzv/mania-svg/blob/a58f2ffad2312dc23863066a883b9a8dd3195076/README.md",
+          "claim": "Archived TypeScript library documenting vertical-strip rendering of osu!mania beatmaps to SVG, using externally parsed beatmap data. README states that .osu parsing is not included and large note counts make SVG slow; superseded by zzzzv/mania-image.",
+          "level": "documented",
+          "blob_sha": "674232c202d603fd0797ab2a426b3035409ace48",
+          "locator": "README lines 1-157",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
+    },
+    {
       "id": "gh-resource-1127452469",
       "name": "osu-to-UltraStar (OliBomby)",
       "url": "https://github.com/OliBomby/osu-to-UltraStar",
@@ -10281,6 +10347,151 @@
           "access": "retrieved"
         }
       ]
+    },
+    {
+      "id": "gh-resource-1214477705",
+      "name": "osu-beatmap-preview (2710165659)",
+      "url": "https://github.com/2710165659/osu-beatmap-preview",
+      "category": "rendering",
+      "kind": "project",
+      "description": "Independent beatmap and replay preview tool documenting four-mode beatmap visualization, local .osu/.osz and .osr inputs, CLI PNG/GIF/MP4 export and interactive browser playback.",
+      "tags": [],
+      "rulesets": [
+        "std",
+        "taiko",
+        "catch",
+        "mania"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Documented beatmap mode coverage does not establish full replay support or judgment parity; no execution verification. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "unknown"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-1214477705-assertion-1",
+          "capability": "beatmap.decode",
+          "scope": {
+            "target": "format",
+            "facet": "file-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "c3347b5a472ae2dbc3270c4e8a0778200d1c3e2f",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "std",
+              "taiko",
+              "catch",
+              "mania"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-45e55f6dfffdb2c0542a6d21"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Exact target version and execution unverified.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        },
+        {
+          "id": "gh-resource-1214477705-assertion-2",
+          "capability": "replay.render",
+          "scope": {
+            "target": "format",
+            "facet": "other",
+            "subject_version": {
+              "kind": "exact",
+              "value": "c3347b5a472ae2dbc3270c4e8a0778200d1c3e2f",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-45e55f6dfffdb2c0542a6d21"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "README documents replay preview/export; complete mode and mod coverage unverified.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-20f73105450906e7c680",
+      "evidence_ids": [
+        "ev-45e55f6dfffdb2c0542a6d21"
+      ],
+      "relevance": "accepted",
+      "repository": "2710165659/osu-beatmap-preview",
+      "repository_info": {
+        "id": "gh-20f73105450906e7c680",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "1214477705",
+        "path": "2710165659/osu-beatmap-preview",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-45e55f6dfffdb2c0542a6d21",
+          "url": "https://github.com/2710165659/osu-beatmap-preview/blob/c3347b5a472ae2dbc3270c4e8a0778200d1c3e2f/README.md",
+          "claim": "Independent beatmap and replay preview tool documenting four-mode beatmap visualization, local .osu/.osz and .osr inputs, CLI PNG/GIF/MP4 export and interactive browser playback. Documented beatmap mode coverage does not establish full replay support or judgment parity; no execution verification.",
+          "level": "documented",
+          "blob_sha": "9191d2854e75e36b3fe3490d815ffb65ab2c2193",
+          "locator": "README lines 1-103",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
     },
     {
       "id": "gh-resource-1214633247",
@@ -11852,6 +12063,212 @@
       ]
     },
     {
+      "id": "gh-resource-1334976367",
+      "name": "vsrg (autione)",
+      "url": "https://github.com/autione/vsrg",
+      "category": "mapping",
+      "kind": "project",
+      "description": "Tool documenting visualization and conversion of osu!mania beatmaps to Roblox-readable ModuleScripts.",
+      "tags": [],
+      "rulesets": [
+        "mania"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "experimental",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Author describes an old rushed project and says visualizer does not support speed or BPM changes. No gameplay or conversion fidelity guarantee. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "agnostic"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-1334976367-assertion-1",
+          "capability": "mapping.convert",
+          "scope": {
+            "target": "format",
+            "facet": "other",
+            "subject_version": {
+              "kind": "exact",
+              "value": "1bd0c107eb86d7e74531c4aaab544bda0b3837ad",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "mania"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-e612635364c996baa6a371e1"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Documented conversion to Roblox-readable ModuleScripts; not osu! ruleset conversion.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-f2f436b8a5e023b4d7ab",
+      "evidence_ids": [
+        "ev-e612635364c996baa6a371e1"
+      ],
+      "relevance": "accepted",
+      "repository": "autione/vsrg",
+      "repository_info": {
+        "id": "gh-f2f436b8a5e023b4d7ab",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "1334976367",
+        "path": "autione/vsrg",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-e612635364c996baa6a371e1",
+          "url": "https://github.com/autione/vsrg/blob/1bd0c107eb86d7e74531c4aaab544bda0b3837ad/README.md",
+          "claim": "Tool documenting visualization and conversion of osu!mania beatmaps to Roblox-readable ModuleScripts. Author describes an old rushed project and says visualizer does not support speed or BPM changes. No gameplay or conversion fidelity guarantee.",
+          "level": "documented",
+          "blob_sha": "07569c31d9f89166f395b18dcfa58f50ca4882b6",
+          "locator": "README lines 1-28",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
+    },
+    {
+      "id": "gh-resource-133842340",
+      "name": "osureader (zeroeightysix)",
+      "url": "https://github.com/zeroeightysix/osureader",
+      "category": "parsing",
+      "kind": "library",
+      "description": "Java library documenting parsing the osu! .osu beatmap file format and Gradle/Maven usage.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "The README references the file-format specification; exact supported revisions, sections and correctness have not been checked. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "unknown"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-133842340-assertion-1",
+          "capability": "beatmap.decode",
+          "scope": {
+            "target": "format",
+            "facet": "file-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "1b2c2fec000b8a3081bdddb74e9a9a63909801e3",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-f8493e76a06c2134cef58002"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Exact target version and execution unverified.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-d23edf67bc64192f288c",
+      "evidence_ids": [
+        "ev-f8493e76a06c2134cef58002"
+      ],
+      "relevance": "accepted",
+      "repository": "zeroeightysix/osureader",
+      "repository_info": {
+        "id": "gh-d23edf67bc64192f288c",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "133842340",
+        "path": "zeroeightysix/osureader",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-f8493e76a06c2134cef58002",
+          "url": "https://github.com/zeroeightysix/osureader/blob/1b2c2fec000b8a3081bdddb74e9a9a63909801e3/README.md",
+          "claim": "Java library documenting parsing the osu! .osu beatmap file format and Gradle/Maven usage. The README references the file-format specification; exact supported revisions, sections and correctness have not been checked.",
+          "level": "documented",
+          "blob_sha": "86d1b58248ae75ae9ef72fc18f468d2d1be07193",
+          "locator": "README lines 1-55",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
+    },
+    {
       "id": "gh-resource-1343772465",
       "name": "osuMapEditor (None1637)",
       "url": "https://github.com/None1637/osuMapEditor",
@@ -13408,6 +13825,72 @@
       ]
     },
     {
+      "id": "gh-resource-1404122210",
+      "name": "osu-replay-practice (post7794)",
+      "url": "https://github.com/post7794/osu-replay-practice",
+      "category": "practice",
+      "kind": "research-code",
+      "description": "Experimental osu!lazer-derived standard practice branch documenting replay and autoplay takeover plus targeted segment practice.",
+      "tags": [],
+      "rulesets": [
+        "std"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "experimental",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "The author describes isolation of practice sessions and prohibition of score submissions; these protections and runtime behavior have not been audited. Index for local practice research, not competitive use. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "lazer"
+      ],
+      "assertions": [],
+      "repository_id": "gh-a1ccd08cfe1a7afb578f",
+      "evidence_ids": [
+        "ev-af15d4072ebac2b4256feb3a"
+      ],
+      "relevance": "accepted",
+      "repository": "post7794/osu-replay-practice",
+      "repository_info": {
+        "id": "gh-a1ccd08cfe1a7afb578f",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "1404122210",
+        "path": "post7794/osu-replay-practice",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-af15d4072ebac2b4256feb3a",
+          "url": "https://github.com/post7794/osu-replay-practice/blob/dbd81a4c0b006783de6eec61983ea3bf708d58c9/README.md",
+          "claim": "Experimental osu!lazer-derived standard practice branch documenting replay and autoplay takeover plus targeted segment practice. The author describes isolation of practice sessions and prohibition of score submissions; these protections and runtime behavior have not been audited. Index for local practice research, not competitive use.",
+          "level": "documented",
+          "blob_sha": "1abb6ed2110d3f82c44bc178cbd8e533d6ec32b6",
+          "locator": "README lines 1-125",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
+    },
+    {
       "id": "gh-resource-1405593978",
       "name": "kiki-beatmapviewer (Lacrymiraosu)",
       "url": "https://github.com/Lacrymiraosu/kiki-beatmapviewer",
@@ -13797,6 +14280,285 @@
           "access": "retrieved"
         }
       ]
+    },
+    {
+      "id": "gh-resource-14171553",
+      "name": "AiModtpDifficultyCalculator (Tom94)",
+      "url": "https://github.com/Tom94/AiModtpDifficultyCalculator",
+      "category": "difficulty",
+      "kind": "project",
+      "description": "README describes an implementation of osu!tp beatmap difficulty calculation using the osu! SDK.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Minimal historical documentation does not establish algorithm revision, supported modes, or equivalence to current difficulty calculation. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "unknown"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-14171553-assertion-1",
+          "capability": "difficulty.calculate",
+          "scope": {
+            "target": "other",
+            "facet": "other",
+            "subject_version": {
+              "kind": "exact",
+              "value": "f8053266f8453a5daa82ededfa1e4855a7d7e6ee",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-3efd833f4402b98240a7a10e"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "README names the osu!tp algorithm; source and algorithm revision unverified.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-b7a11c8b3d62fe81f781",
+      "evidence_ids": [
+        "ev-3efd833f4402b98240a7a10e"
+      ],
+      "relevance": "accepted",
+      "repository": "Tom94/AiModtpDifficultyCalculator",
+      "repository_info": {
+        "id": "gh-b7a11c8b3d62fe81f781",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "14171553",
+        "path": "Tom94/AiModtpDifficultyCalculator",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-3efd833f4402b98240a7a10e",
+          "url": "https://github.com/Tom94/AiModtpDifficultyCalculator/blob/f8053266f8453a5daa82ededfa1e4855a7d7e6ee/README.md",
+          "claim": "README describes an implementation of osu!tp beatmap difficulty calculation using the osu! SDK. Minimal historical documentation does not establish algorithm revision, supported modes, or equivalence to current difficulty calculation.",
+          "level": "documented",
+          "blob_sha": "1f986d4122ce817b4c73daefdefd879cf935b2ea",
+          "locator": "README lines 1-4",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
+    },
+    {
+      "id": "gh-resource-1417314626",
+      "name": "OsuLazerToStable (RemiliaS3arlet)",
+      "url": "https://github.com/RemiliaS3arlet/OsuLazerToStable",
+      "category": "storage",
+      "kind": "project",
+      "description": "Windows GUI migration utility documenting read-only access to lazer client.realm and hashed files, reconstruction of stable Songs directories and migration of collections into collection.db.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Documented read-only source behavior and backup are author claims, not verified safety guarantees; collection writes require stable to be closed and exact Realm schema compatibility is unverified. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "stable",
+        "lazer"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-1417314626-assertion-1",
+          "capability": "storage.realm.read",
+          "scope": {
+            "target": "lazer",
+            "facet": "storage-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "windows"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-2d088e7a88cef72587bf7fe1"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "README documents client.realm and hashed file access; schema revisions unverified.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        },
+        {
+          "id": "gh-resource-1417314626-assertion-2",
+          "capability": "storage.export",
+          "scope": {
+            "target": "lazer",
+            "facet": "storage-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "windows"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-2d088e7a88cef72587bf7fe1"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Documented reconstruction of stable Songs folders; no tested storage compatibility.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        },
+        {
+          "id": "gh-resource-1417314626-assertion-3",
+          "capability": "storage.collection",
+          "scope": {
+            "target": "stable",
+            "facet": "storage-write",
+            "subject_version": {
+              "kind": "exact",
+              "value": "6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "windows"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-2d088e7a88cef72587bf7fe1"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "README documents writing collections to collection.db with backup; actual preservation not tested.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-c4f28abb33fd4ead7dac",
+      "evidence_ids": [
+        "ev-2d088e7a88cef72587bf7fe1"
+      ],
+      "relevance": "accepted",
+      "repository": "RemiliaS3arlet/OsuLazerToStable",
+      "repository_info": {
+        "id": "gh-c4f28abb33fd4ead7dac",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "1417314626",
+        "path": "RemiliaS3arlet/OsuLazerToStable",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-2d088e7a88cef72587bf7fe1",
+          "url": "https://github.com/RemiliaS3arlet/OsuLazerToStable/blob/6edac1735f0fda5b21f15d2aa1e9d0bb52b986bd/README.md",
+          "claim": "Windows GUI migration utility documenting read-only access to lazer client.realm and hashed files, reconstruction of stable Songs directories and migration of collections into collection.db. Documented read-only source behavior and backup are author claims, not verified safety guarantees; collection writes require stable to be closed and exact Realm schema compatibility is unverified.",
+          "level": "documented",
+          "blob_sha": "1804a2750dcdf1d07d17f401f0c41bbc964365ba",
+          "locator": "README lines 1-130",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
     },
     {
       "id": "gh-resource-1418523278",
@@ -14214,6 +14976,114 @@
           "access": "retrieved"
         }
       ]
+    },
+    {
+      "id": "gh-resource-182160217",
+      "name": "MapsetParser (Naxesss)",
+      "url": "https://github.com/Naxesss/MapsetParser",
+      "category": "parsing",
+      "kind": "library",
+      "description": "Historical .NET Core osu! mapset parser library documenting .osu data access and song-folder file tracking, including storyboard and hitsound analysis.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "historical",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [
+        {
+          "type": "superseded-by",
+          "target": "mapset-verifier"
+        }
+      ],
+      "limitations": "README explicitly deprecates the standalone library in favor of MapsetVerifier; historical resource, not a current recommendation. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "unknown"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-182160217-assertion-1",
+          "capability": "beatmap.decode",
+          "scope": {
+            "target": "format",
+            "facet": "file-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "a56c2a02fa97a8cade883ec8e0f5ebda59e43e8a",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-3abb469241b79ccd0d6e3415"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Exact target version and execution unverified.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-e96adba53fe94b7d8aab",
+      "evidence_ids": [
+        "ev-3abb469241b79ccd0d6e3415"
+      ],
+      "relevance": "accepted",
+      "repository": "Naxesss/MapsetParser",
+      "repository_info": {
+        "id": "gh-e96adba53fe94b7d8aab",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "182160217",
+        "path": "Naxesss/MapsetParser",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-3abb469241b79ccd0d6e3415",
+          "url": "https://github.com/Naxesss/MapsetParser/blob/a56c2a02fa97a8cade883ec8e0f5ebda59e43e8a/README.md",
+          "claim": "Historical .NET Core osu! mapset parser library documenting .osu data access and song-folder file tracking, including storyboard and hitsound analysis. README explicitly deprecates the standalone library in favor of MapsetVerifier; historical resource, not a current recommendation.",
+          "level": "documented",
+          "blob_sha": "35abac21923968394bd739576db5d67d5d9b1f0f",
+          "locator": "README lines 1-88",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
     },
     {
       "id": "gh-resource-1fa38a656c490390",
@@ -15044,6 +15914,111 @@
       ]
     },
     {
+      "id": "gh-resource-234856508",
+      "name": "Mania-Replay-Master (Mania-Visualization-Project)",
+      "url": "https://github.com/Mania-Visualization-Project/Mania-Replay-Master",
+      "category": "rendering",
+      "kind": "project",
+      "description": "Mania Replay Master documents replay visualization and video rendering with note judgments and hit positions for osu!mania, osu!taiko and Malody key mode.",
+      "tags": [],
+      "rulesets": [
+        "mania",
+        "taiko"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README names supported games; judgment accuracy and compatibility with particular client revisions are not established. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "unknown"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-234856508-assertion-1",
+          "capability": "replay.render",
+          "scope": {
+            "target": "format",
+            "facet": "other",
+            "subject_version": {
+              "kind": "exact",
+              "value": "99c0a672771c443739a01f27963f7a2a9ed74432",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "mania",
+              "taiko"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-3b00071df41eb453ab721023"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Exact target version and execution unverified.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-fb14e271fc6ad92ef277",
+      "evidence_ids": [
+        "ev-3b00071df41eb453ab721023"
+      ],
+      "relevance": "accepted",
+      "repository": "Mania-Visualization-Project/Mania-Replay-Master",
+      "repository_info": {
+        "id": "gh-fb14e271fc6ad92ef277",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "234856508",
+        "path": "Mania-Visualization-Project/Mania-Replay-Master",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-3b00071df41eb453ab721023",
+          "url": "https://github.com/Mania-Visualization-Project/Mania-Replay-Master/blob/99c0a672771c443739a01f27963f7a2a9ed74432/README.md",
+          "claim": "Mania Replay Master documents replay visualization and video rendering with note judgments and hit positions for osu!mania, osu!taiko and Malody key mode. README names supported games; judgment accuracy and compatibility with particular client revisions are not established.",
+          "level": "documented",
+          "blob_sha": "8ae9897dfa1e2341ee2f549434a2b96679ed6164",
+          "locator": "README lines 1-68",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
+    },
+    {
       "id": "gh-resource-2dfb7e0dce25497e",
       "name": "osu_lazer_dedupe",
       "url": "https://github.com/Ohdmire/osu_lazer_dedupe",
@@ -15719,6 +16694,110 @@
       ]
     },
     {
+      "id": "gh-resource-408207305",
+      "name": "unlazer (scraeling)",
+      "url": "https://github.com/scraeling/unlazer",
+      "category": "storage",
+      "kind": "project",
+      "description": "Windows-only tool documenting export of an osu!lazer beatmap library back to osu!stable, with an optional symlink approach.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "The README warns against editing symlinked files; no source or execution verification of file safety or current schema support. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "lazer",
+        "stable"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-408207305-assertion-1",
+          "capability": "storage.export",
+          "scope": {
+            "target": "lazer",
+            "facet": "storage-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "cdf32f7c51240abfdfffac8e88cbc16403826eaa",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "windows"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-e4b0397997c138a780646024"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Exact target version and execution unverified.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-491a5c24d8479335f1e9",
+      "evidence_ids": [
+        "ev-e4b0397997c138a780646024"
+      ],
+      "relevance": "accepted",
+      "repository": "scraeling/unlazer",
+      "repository_info": {
+        "id": "gh-491a5c24d8479335f1e9",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "408207305",
+        "path": "scraeling/unlazer",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-e4b0397997c138a780646024",
+          "url": "https://github.com/scraeling/unlazer/blob/cdf32f7c51240abfdfffac8e88cbc16403826eaa/README.md",
+          "claim": "Windows-only tool documenting export of an osu!lazer beatmap library back to osu!stable, with an optional symlink approach. The README warns against editing symlinked files; no source or execution verification of file safety or current schema support.",
+          "level": "documented",
+          "blob_sha": "83a1d898d3a5e98ca818329c59757402d3627175",
+          "locator": "README lines 1-20",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
+    },
+    {
       "id": "gh-resource-416872882",
       "name": "osu-replay-parser (mertdogan12)",
       "url": "https://github.com/mertdogan12/osu-replay-parser",
@@ -15952,6 +17031,109 @@
           "access": "retrieved"
         }
       ]
+    },
+    {
+      "id": "gh-resource-431244319",
+      "name": "go-osr (robloxxa)",
+      "url": "https://github.com/robloxxa/go-osr",
+      "category": "replay",
+      "kind": "library",
+      "description": "Go replay parser inspired by node-osr, documenting replay file reading and unmarshalling from byte arrays.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README examples demonstrate parser API; exact format revisions, modes and fields unverified. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "unknown"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-431244319-assertion-1",
+          "capability": "replay.decode",
+          "scope": {
+            "target": "format",
+            "facet": "file-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "7939beb231d2f6a47f1ccd5662c92740beb60cdc",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-67c3546d93c72fa0d20f32f5"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Exact target version and execution unverified.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-1ebaa9462f207262bdab",
+      "evidence_ids": [
+        "ev-67c3546d93c72fa0d20f32f5"
+      ],
+      "relevance": "accepted",
+      "repository": "robloxxa/go-osr",
+      "repository_info": {
+        "id": "gh-1ebaa9462f207262bdab",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "431244319",
+        "path": "robloxxa/go-osr",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-67c3546d93c72fa0d20f32f5",
+          "url": "https://github.com/robloxxa/go-osr/blob/7939beb231d2f6a47f1ccd5662c92740beb60cdc/README.md",
+          "claim": "Go replay parser inspired by node-osr, documenting replay file reading and unmarshalling from byte arrays. README examples demonstrate parser API; exact format revisions, modes and fields unverified.",
+          "level": "documented",
+          "blob_sha": "18db1d5a7e1fcd86e565b74d567f1c676bc5ef56",
+          "locator": "README lines 1-97",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
     },
     {
       "id": "gh-resource-4765a5a0710bf0a3",
@@ -16437,6 +17619,109 @@
           "access": "retrieved"
         }
       ]
+    },
+    {
+      "id": "gh-resource-488353249",
+      "name": "OsuBeatmapParser (yaggod)",
+      "url": "https://github.com/yaggod/OsuBeatmapParser",
+      "category": "parsing",
+      "kind": "library",
+      "description": "Regular-expression-based osu! beatmap parser documenting key/value section and timing point parsing.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README lists slider path calculation and mania holds as TODO; hitsounds, events and colors are outside its stated priorities. Incomplete format support. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "unknown"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-488353249-assertion-1",
+          "capability": "beatmap.decode",
+          "scope": {
+            "target": "format",
+            "facet": "file-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "4b1a469ce14aed448e302afffdf98b6788965e18",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "partial",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-8ae16494597837834c1b518e"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "README describes key/value sections and timing points; slider paths and mania holds listed as TODO.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-df45207b1ef4700b4208",
+      "evidence_ids": [
+        "ev-8ae16494597837834c1b518e"
+      ],
+      "relevance": "accepted",
+      "repository": "yaggod/OsuBeatmapParser",
+      "repository_info": {
+        "id": "gh-df45207b1ef4700b4208",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "488353249",
+        "path": "yaggod/OsuBeatmapParser",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-8ae16494597837834c1b518e",
+          "url": "https://github.com/yaggod/OsuBeatmapParser/blob/4b1a469ce14aed448e302afffdf98b6788965e18/README.md",
+          "claim": "Regular-expression-based osu! beatmap parser documenting key/value section and timing point parsing. README lists slider path calculation and mania holds as TODO; hitsounds, events and colors are outside its stated priorities. Incomplete format support.",
+          "level": "documented",
+          "blob_sha": "54e668df9fa64fdf44d6be4e2f59b884b37e41d1",
+          "locator": "README lines 1-20",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
     },
     {
       "id": "gh-resource-510096377",
@@ -17097,6 +18382,109 @@
           "access": "retrieved"
         }
       ]
+    },
+    {
+      "id": "gh-resource-632032597",
+      "name": "libcircles (r10nw7fd3)",
+      "url": "https://github.com/r10nw7fd3/libcircles",
+      "category": "replay",
+      "kind": "library",
+      "description": "C replay parser library documenting file input and callback-based in-memory parsing, using easylzma for replay decompression.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "README exposes a parsing API; exact format revisions, mode coverage and completeness are not established. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "unknown"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-632032597-assertion-1",
+          "capability": "replay.decode",
+          "scope": {
+            "target": "format",
+            "facet": "file-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "5094155027dce2c4a1b61c5fc8c34d4116fdff74",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-9e4a1c86ae35afd741f47dfe"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Exact target version and execution unverified.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-c1eed6f5fef754e34775",
+      "evidence_ids": [
+        "ev-9e4a1c86ae35afd741f47dfe"
+      ],
+      "relevance": "accepted",
+      "repository": "r10nw7fd3/libcircles",
+      "repository_info": {
+        "id": "gh-c1eed6f5fef754e34775",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "632032597",
+        "path": "r10nw7fd3/libcircles",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-9e4a1c86ae35afd741f47dfe",
+          "url": "https://github.com/r10nw7fd3/libcircles/blob/5094155027dce2c4a1b61c5fc8c34d4116fdff74/README.md",
+          "claim": "C replay parser library documenting file input and callback-based in-memory parsing, using easylzma for replay decompression. README exposes a parsing API; exact format revisions, mode coverage and completeness are not established.",
+          "level": "documented",
+          "blob_sha": "e8695f0619b6e4682a596443135fbee2c887b015",
+          "locator": "README lines 1-56",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
     },
     {
       "id": "gh-resource-638196727",
@@ -17780,6 +19168,138 @@
           "access": "retrieved"
         }
       ]
+    },
+    {
+      "id": "gh-resource-669523675",
+      "name": "osu-replay-parser (AfterCoffee69)",
+      "url": "https://github.com/AfterCoffee69/osu-replay-parser",
+      "category": "replay",
+      "kind": "project",
+      "description": "Python GUI and batch-report utility whose inspected replay_parser.py delegates .osr loading to osrparse and writes score, combo, hit counts and calculated accuracy to local text reports.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "source-verified",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [
+        {
+          "type": "builds-on",
+          "target": "osrparse"
+        }
+      ],
+      "limitations": "The inspected formula uses 300/100/50/miss counts; applicability to other modes and zero-denominator handling are not established. No execution verification. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "unknown"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-669523675-assertion-1",
+          "capability": "replay.decode",
+          "scope": {
+            "target": "format",
+            "facet": "file-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "9b9d417958669e1b180be453870b586efd0041ce",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "partial",
+          "verification": "source-verified",
+          "evidence_ids": [
+            "ev-f8d71c288df134b6002ecb3c"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Inspected wrapper calls osrparse Replay.from_path for single files or directory batches; reports selected statistics only.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-2ebb3b0bfe9f23138065",
+      "evidence_ids": [
+        "ev-986c129b088a49242ea1d9e5",
+        "ev-ad10b74f53273b5940410eba",
+        "ev-f8d71c288df134b6002ecb3c"
+      ],
+      "relevance": "accepted",
+      "repository": "AfterCoffee69/osu-replay-parser",
+      "repository_info": {
+        "id": "gh-2ebb3b0bfe9f23138065",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "669523675",
+        "path": "AfterCoffee69/osu-replay-parser",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-986c129b088a49242ea1d9e5",
+          "url": "https://github.com/AfterCoffee69/osu-replay-parser/blob/9b9d417958669e1b180be453870b586efd0041ce/README.md",
+          "claim": "README lists osrparse and customtkinter dependencies, GUI entry point and report output location.",
+          "level": "documented",
+          "blob_sha": "f941d4913952bf1bbb37e3377da67423d1d5ab74",
+          "locator": "README lines 1-8",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-ad10b74f53273b5940410eba",
+          "url": "https://github.com/AfterCoffee69/osu-replay-parser/blob/9b9d417958669e1b180be453870b586efd0041ce/gui.py",
+          "claim": "Inspected GUI callbacks select a single .osr or a folder and call parser_file/parser_folder.",
+          "level": "source-verified",
+          "blob_sha": "f10c81394638ab807ab0a153da4b80ec6a9908cc",
+          "locator": "gui.py lines 1-36",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-f8d71c288df134b6002ecb3c",
+          "url": "https://github.com/AfterCoffee69/osu-replay-parser/blob/9b9d417958669e1b180be453870b586efd0041ce/replay_parser.py",
+          "claim": "Inspected functions call Replay.from_path, calculate accuracy from hit counts, and write selected score statistics to text reports.",
+          "level": "source-verified",
+          "blob_sha": "5342d7481cbf8eea2fe023ac55cbbf3e1cc8755f",
+          "locator": "replay_parser.py lines 1-67",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
     },
     {
       "id": "gh-resource-710118806",
@@ -20369,6 +21889,109 @@
           "access": "retrieved"
         }
       ]
+    },
+    {
+      "id": "gh-resource-961921641",
+      "name": "osu-replay-viewer-continued (Airkek)",
+      "url": "https://github.com/Airkek/osu-replay-viewer-continued",
+      "category": "rendering",
+      "kind": "project",
+      "description": "Continuation of nahkd123/osu-replay-viewer using osu!lazer components and FFmpeg for replay viewing and video recording; README documents skin import and API v2 replay downloads.",
+      "tags": [],
+      "rulesets": [
+        "unknown"
+      ],
+      "license": {
+        "code": "unknown",
+        "weights": "unknown",
+        "data": "unknown",
+        "resources": "unknown"
+      },
+      "status": "unknown",
+      "verification": "documented",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "curated": false,
+      "aliases": [],
+      "parent": null,
+      "relations": [],
+      "limitations": "Author documents dependency on upstream viewer, lazer graphics and FFmpeg; no current-version rendering parity or execution verification. No third-party execution or license verification.",
+      "origins": [
+        "review:prepared-2026-12-14"
+      ],
+      "legacy_clients": [
+        "unknown"
+      ],
+      "assertions": [
+        {
+          "id": "gh-resource-961921641-assertion-1",
+          "capability": "replay.render",
+          "scope": {
+            "target": "format",
+            "facet": "other",
+            "subject_version": {
+              "kind": "exact",
+              "value": "503f78ad142eead1a3a47f190cf967e469bf52c8",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "documented",
+          "evidence_ids": [
+            "ev-2c270c198fb09927dffecdb9"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Exact target version and execution unverified.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-9628fad182faa2553492",
+      "evidence_ids": [
+        "ev-2c270c198fb09927dffecdb9"
+      ],
+      "relevance": "accepted",
+      "repository": "Airkek/osu-replay-viewer-continued",
+      "repository_info": {
+        "id": "gh-9628fad182faa2553492",
+        "provider": "github",
+        "host": "github.com",
+        "provider_id": "961921641",
+        "path": "Airkek/osu-replay-viewer-continued",
+        "aliases": [],
+        "resolution": "resolved",
+        "fork_of": null,
+        "observations": {},
+        "attempts": {}
+      },
+      "evidence": [
+        {
+          "id": "ev-2c270c198fb09927dffecdb9",
+          "url": "https://github.com/Airkek/osu-replay-viewer-continued/blob/503f78ad142eead1a3a47f190cf967e469bf52c8/readme.md",
+          "claim": "Continuation of nahkd123/osu-replay-viewer using osu!lazer components and FFmpeg for replay viewing and video recording; README documents skin import and API v2 replay downloads. Author documents dependency on upstream viewer, lazer graphics and FFmpeg; no current-version rendering parity or execution verification.",
+          "level": "documented",
+          "blob_sha": "35501ffcf96e6d0d3628fd8ebb2d2b4adc4543c1",
+          "locator": "README lines 1-147",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
+        }
+      ],
+      "metadata_evidence": []
     },
     {
       "id": "gh-resource-a23a56b01cea7249",
@@ -25800,8 +27423,8 @@
       "name": "corsace-parser",
       "url": "https://github.com/Corsace/corsace-parser",
       "category": "parsing",
-      "kind": "project",
-      "description": "Repository surfaced by capability search; inspect primary source before use",
+      "kind": "library",
+      "description": "Rust/Wasm parser library whose inspected lib.rs exports JS-facing replay/beatmap parsing, difficulty attributes, and gradual strain functions. Cargo.toml identifies wasm-bindgen and rosu-pp dependencies.",
       "tags": [],
       "rulesets": [
         "unknown"
@@ -25813,27 +27436,140 @@
         "resources": "unknown"
       },
       "status": "unknown",
-      "verification": "discovered",
-      "last_verified": null,
-      "last_checked": "2026-12-13",
+      "verification": "source-verified",
+      "last_verified": "2026-12-14",
+      "last_checked": "2026-12-14",
       "curated": false,
       "aliases": [],
       "parent": null,
       "relations": [],
-      "limitations": "Repository-name discovery only; functionality, legality, safety, license and maintenance are not established. Not a recommendation.",
+      "limitations": "Verified exported functions delegate to internal parser methods; algorithm internals, all modes, target versions and runtime correctness were not tested. No third-party execution or license verification.",
       "origins": [
+        "review:prepared-2026-12-14",
         "round:v2"
       ],
-      "repository_id": "gh-42bf272eedf63aa25083",
       "legacy_clients": [
         "unknown"
       ],
+      "assertions": [
+        {
+          "id": "lead-corsace-corsace-parser-assertion-1",
+          "capability": "replay.decode",
+          "scope": {
+            "target": "format",
+            "facet": "file-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "9aa77428bf3492d8833f7c1a086f1050f07c0709",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "source-verified",
+          "evidence_ids": [
+            "ev-5101e92538a9a49c1087654e"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Source verifies parseReplay/parseReplayExtra entry points and delegation, not decoder correctness.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        },
+        {
+          "id": "lead-corsace-corsace-parser-assertion-2",
+          "capability": "beatmap.decode",
+          "scope": {
+            "target": "format",
+            "facet": "file-read",
+            "subject_version": {
+              "kind": "exact",
+              "value": "9aa77428bf3492d8833f7c1a086f1050f07c0709",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "source-verified",
+          "evidence_ids": [
+            "ev-5101e92538a9a49c1087654e"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Source verifies parseBeatmap entry point and delegation.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        },
+        {
+          "id": "lead-corsace-corsace-parser-assertion-3",
+          "capability": "difficulty.calculate",
+          "scope": {
+            "target": "format",
+            "facet": "other",
+            "subject_version": {
+              "kind": "exact",
+              "value": "9aa77428bf3492d8833f7c1a086f1050f07c0709",
+              "scheme": "git-commit"
+            },
+            "target_version": {
+              "kind": "unspecified",
+              "value": null,
+              "scheme": null
+            },
+            "rulesets": [
+              "unknown"
+            ],
+            "platforms": [
+              "unknown"
+            ],
+            "constraints": []
+          },
+          "outcome": "supported",
+          "verification": "source-verified",
+          "evidence_ids": [
+            "ev-5101e92538a9a49c1087654e"
+          ],
+          "last_verified": "2026-12-14",
+          "disposition": "current",
+          "limitations": [
+            "Source verifies exported attributes/strains functions; exact rating parity not established.",
+            "Revision-scoped evidence; no execution verification."
+          ]
+        }
+      ],
+      "repository_id": "gh-42bf272eedf63aa25083",
       "evidence_ids": [
+        "ev-48bfdb863138385328f73154",
         "ev-4a1d0a04f173773fe5f5058a",
+        "ev-5101e92538a9a49c1087654e",
+        "ev-8ba4abcb3b181a63e22417c3",
         "ev-c8f2fb6f0a9ed045607bb747"
       ],
-      "relevance": "unresolved",
-      "assertions": [],
+      "relevance": "accepted",
       "repository": "Corsace/corsace-parser",
       "repository_info": {
         "id": "gh-42bf272eedf63aa25083",
@@ -25937,6 +27673,17 @@
       },
       "evidence": [
         {
+          "id": "ev-48bfdb863138385328f73154",
+          "url": "https://github.com/Corsace/corsace-parser/blob/9aa77428bf3492d8833f7c1a086f1050f07c0709/Cargo.toml",
+          "claim": "Manifest identifies corsace-parser version 0.2.3, crate types cdylib/rlib, wasm-bindgen, rosu-pp and libosu dependencies.",
+          "level": "source-verified",
+          "blob_sha": "565f51912e325ae44948110cf7a0a160a61d3c48",
+          "locator": "Cargo.toml lines 1-39",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        },
+        {
           "id": "ev-4a1d0a04f173773fe5f5058a",
           "url": "https://github.com/search?q=osu+replay+parser+language%3ARust&type=repositories",
           "claim": "Connector search returned Corsace/corsace-parser.",
@@ -25946,6 +27693,28 @@
           "checked_at": "2026-12-13",
           "source_type": "directory",
           "access": "retrieved-directory-only"
+        },
+        {
+          "id": "ev-5101e92538a9a49c1087654e",
+          "url": "https://github.com/Corsace/corsace-parser/blob/9aa77428bf3492d8833f7c1a086f1050f07c0709/src/lib.rs",
+          "claim": "Inspected wasm-bindgen exports parseReplay, parseReplayExtra, parseBeatmap, parseBeatmapAttributes and parseBeatmapStrains and their delegation to internal parser methods.",
+          "level": "source-verified",
+          "blob_sha": "e717e31aecde2bff09e708c5214bc09e35fab3fc",
+          "locator": "src/lib.rs lines 1-144",
+          "checked_at": "2026-12-14",
+          "source_type": "source-code",
+          "access": "retrieved"
+        },
+        {
+          "id": "ev-8ba4abcb3b181a63e22417c3",
+          "url": "https://github.com/Corsace/corsace-parser/blob/9aa77428bf3492d8833f7c1a086f1050f07c0709/README.md",
+          "claim": "README documents the Rust/Wasm build/test workflow. It is insufficient alone to establish format support.",
+          "level": "documented",
+          "blob_sha": "7f7f3f5256f69681b0f55e72e5ac3334d5ba49b6",
+          "locator": "README lines 1-21",
+          "checked_at": "2026-12-14",
+          "source_type": "primary-document",
+          "access": "retrieved"
         },
         {
           "id": "ev-c8f2fb6f0a9ed045607bb747",
@@ -69674,6 +71443,18 @@
       }
     },
     {
+      "id": "gh-1ebaa9462f207262bdab",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "431244319",
+      "path": "robloxxa/go-osr",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
+    },
+    {
       "id": "gh-1f6f5c92e9f71b8cf3a6",
       "provider": "github",
       "host": "github.com",
@@ -70174,6 +71955,18 @@
           ]
         }
       }
+    },
+    {
+      "id": "gh-20f73105450906e7c680",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "1214477705",
+      "path": "2710165659/osu-beatmap-preview",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
     },
     {
       "id": "gh-225769be4bc291e4f1b9",
@@ -71708,6 +73501,18 @@
           ]
         }
       }
+    },
+    {
+      "id": "gh-2ebb3b0bfe9f23138065",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "669523675",
+      "path": "AfterCoffee69/osu-replay-parser",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
     },
     {
       "id": "gh-310fe73efffbc63eaa30",
@@ -74442,6 +76247,18 @@
           ]
         }
       }
+    },
+    {
+      "id": "gh-491a5c24d8479335f1e9",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "408207305",
+      "path": "scraeling/unlazer",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
     },
     {
       "id": "gh-49590d4c6ebd4260c923",
@@ -80949,6 +82766,18 @@
       }
     },
     {
+      "id": "gh-8f082c6a051678ff27c8",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "1099077938",
+      "path": "zzzzv/mania-svg",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
+    },
+    {
       "id": "gh-8f3ede235ec35c281481",
       "provider": "github",
       "host": "github.com",
@@ -81691,6 +83520,18 @@
           ]
         }
       }
+    },
+    {
+      "id": "gh-9628fad182faa2553492",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "961921641",
+      "path": "Airkek/osu-replay-viewer-continued",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
     },
     {
       "id": "gh-96cdd90c9dceae82dba7",
@@ -82817,6 +84658,18 @@
           ]
         }
       }
+    },
+    {
+      "id": "gh-a1ccd08cfe1a7afb578f",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "1404122210",
+      "path": "post7794/osu-replay-practice",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
     },
     {
       "id": "gh-a23a56b01cea7249c4a6",
@@ -85613,6 +87466,18 @@
       }
     },
     {
+      "id": "gh-b7a11c8b3d62fe81f781",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "14171553",
+      "path": "Tom94/AiModtpDifficultyCalculator",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
+    },
+    {
       "id": "gh-b7f5fe755e2808aefde3",
       "provider": "github",
       "host": "github.com",
@@ -87071,6 +88936,18 @@
       }
     },
     {
+      "id": "gh-c1eed6f5fef754e34775",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "632032597",
+      "path": "r10nw7fd3/libcircles",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
+    },
+    {
       "id": "gh-c289da29dc992d557bd3",
       "provider": "github",
       "host": "github.com",
@@ -87393,6 +89270,18 @@
           ]
         }
       }
+    },
+    {
+      "id": "gh-c4f28abb33fd4ead7dac",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "1417314626",
+      "path": "RemiliaS3arlet/OsuLazerToStable",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
     },
     {
       "id": "gh-c5536aff043388c48d0d",
@@ -88765,6 +90654,18 @@
           ]
         }
       }
+    },
+    {
+      "id": "gh-d23edf67bc64192f288c",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "133842340",
+      "path": "zeroeightysix/osureader",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
     },
     {
       "id": "gh-d2f6deef73c59749a13c",
@@ -90417,6 +92318,18 @@
       }
     },
     {
+      "id": "gh-df45207b1ef4700b4208",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "488353249",
+      "path": "yaggod/OsuBeatmapParser",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
+    },
+    {
       "id": "gh-df5f22c478b477a487a6",
       "provider": "github",
       "host": "github.com",
@@ -91347,6 +93260,18 @@
           ]
         }
       }
+    },
+    {
+      "id": "gh-e96adba53fe94b7d8aab",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "182160217",
+      "path": "Naxesss/MapsetParser",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
     },
     {
       "id": "gh-ea00bc32e7d6cbcb6f0e",
@@ -92793,6 +94718,18 @@
           ]
         }
       }
+    },
+    {
+      "id": "gh-f2f436b8a5e023b4d7ab",
+      "provider": "github",
+      "host": "github.com",
+      "provider_id": "1334976367",
+      "path": "autione/vsrg",
+      "aliases": [],
+      "resolution": "resolved",
+      "fork_of": null,
+      "observations": {},
+      "attempts": {}
     },
     {
       "id": "gh-f3de8d2b1524314a491c",
@@ -94960,13 +96897,13 @@
     }
   ],
   "coverage": {
-    "resources": 343,
-    "repositories": 280,
+    "resources": 358,
+    "repositories": 295,
     "selected": 178,
     "verification": {
-      "documented": 272,
-      "source-verified": 8,
-      "discovered": 63
+      "documented": 286,
+      "source-verified": 10,
+      "discovered": 62
     },
     "metadata_known": {
       "stars": 278,
@@ -94987,68 +96924,68 @@
         "stars": {
           "fresh": 278,
           "stale": 0,
-          "unknown": 2
+          "unknown": 17
         },
         "forks": {
           "fresh": 278,
           "stale": 0,
-          "unknown": 2
+          "unknown": 17
         },
         "created_at": {
           "fresh": 277,
           "stale": 0,
-          "unknown": 3
+          "unknown": 18
         },
         "pushed_at": {
           "fresh": 278,
           "stale": 0,
-          "unknown": 2
+          "unknown": 17
         },
         "archived": {
           "fresh": 278,
           "stale": 0,
-          "unknown": 2
+          "unknown": 17
         },
         "language": {
           "fresh": 266,
           "stale": 0,
-          "unknown": 14
+          "unknown": 29
         },
         "default_branch": {
           "fresh": 278,
           "stale": 0,
-          "unknown": 2
+          "unknown": 17
         },
         "detected_license": {
           "fresh": 186,
           "stale": 0,
-          "unknown": 94
+          "unknown": 109
         },
         "latest_release": {
           "fresh": 134,
           "stale": 0,
-          "unknown": 146
+          "unknown": 161
         },
         "default_branch_head": {
           "fresh": 278,
           "stale": 0,
-          "unknown": 2
+          "unknown": 17
         },
         "default_branch_commit_at": {
           "fresh": 278,
           "stale": 0,
-          "unknown": 2
+          "unknown": 17
         }
       }
     },
     "zero_star_repositories": 85,
-    "resolved_repositories": 278,
-    "compatibility_asserted_resources": 100,
-    "assertions": 146,
+    "resolved_repositories": 293,
+    "compatibility_asserted_resources": 114,
+    "assertions": 165,
     "candidate_states": {
-      "accepted": 175,
-      "unresolved": 3711,
-      "rejected": 7
+      "accepted": 191,
+      "unresolved": 3686,
+      "rejected": 16
     },
     "coverage_limit": "Bounded sources; unresolved and unseen resources may exist. No global absence or saturation claim."
   }
