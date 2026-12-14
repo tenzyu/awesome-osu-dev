@@ -81,6 +81,36 @@ evidence using `ev-` plus the first 24 hex characters of the canonical
 JSON digest (see `registry.digest`). Existing lead identities and evidence
 are preserved. Do not use legacy hints as support for assertions.
 
+When a published Cargo package already has a resource, use the
+**associate** decision with its existing resource_id instead of submitting
+a replacement resource. The evidence array must include the prepared
+README and these typed identity observations:
+
+- cargo-registry: package name and registry-declared repository from
+  the crates.io package API.
+- cargo-manifest: package name, version and declared repository from
+  Cargo.toml at the prepared Git revision.
+- github-repository: requested path, resolved path and stable provider
+  ID from the public GitHub repository API.
+
+Put these fields in the optional evidence identity object with the
+corresponding kind. Registry and provider observations are checked-at
+observations of mutable APIs, not Git blobs; the manifest and prepared
+README are pinned. If declared repository paths differ, each must be
+resolved to the same provider ID. Association preserves the existing
+resource ID, URL, assertions and prior evidence. It does not make a
+new compatibility claim. A package coordinate is derived from a
+recognized published-package URL or a complete binding, not a separately
+maintained alias table. The canonical validator rejects competing owners
+of the same known package key, unproven package/repository links and
+conflicting observations. Different packages and components may share a
+repository; forks remain distinct provider identities.
+
+This is a Cargo-specific evidence adapter, not a universal entity
+resolution oracle. Unrecognized URLs and unproved semantic duplicates
+remain subject to review. Typed observations are reviewed source facts;
+schema validation does not independently authenticate external claims.
+
 The command checks the entire proposed graph in an isolated temporary
 directory; invalid batches and stale bases make no live writes.
 A repeated identical batch is a no-op. Normal write exceptions roll back

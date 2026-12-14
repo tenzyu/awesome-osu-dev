@@ -10,6 +10,7 @@ import shutil
 import tempfile
 
 from registry import Registry, add_resource, digest, load_candidates, read, write, sync_candidate
+from identity import candidate_binding, pinned_primary, resource_key, review_evidence
 
 
 def base(reg):
@@ -93,20 +94,30 @@ def canonical_decision(reg, cs, d, preparations):
             raise ValueError('unexpected deferred decision fields')
         c['deferred']={'digest':digest(d),'preparation_sha256':prep['sha256'],'reason':reason}
         return
-    if decision not in ('accept','reject'):
+    fields = {'candidate_id','decision','reason','evidence'}
+    if decision == 'accept':
+        fields.add('resource')
+    elif decision == 'associate':
+        fields.add('resource_id')
+    elif decision != 'reject':
         raise ValueError('invalid review decision')
-    if set(d) != ({'candidate_id','decision','reason','evidence','resource'} if decision=='accept'
-                  else {'candidate_id','decision','reason','evidence'}):
+    if set(d) != fields:
         raise ValueError('unexpected canonical decision fields')
     if not isinstance(d['evidence'],list) or not d['evidence']:
         raise ValueError('review requires primary evidence')
     evidence = d['evidence']
-    if not all(e.get('access')=='retrieved' and
-               e.get('source_type') not in ('directory','repository-metadata','inherited-ledger')
-               and e.get('url') and e.get('blob_sha') and e.get('locator') for e in evidence):
+    if not all(review_evidence(e) and e.get('url') and e.get('locator') and
+               (e.get('blob_sha') or e.get('identity',{}).get('kind') in
+                ('cargo-registry','github-repository')) for e in evidence):
         raise ValueError('new GitHub reviews require retrieved, revision-pinned primary evidence')
-    if not any(e['url']==prep['url'] and e['blob_sha']==prep['blob_sha'] for e in evidence):
+    if not any(pinned_primary(e) and e['url']==prep['url'] and
+               e['blob_sha']==prep['blob_sha'] for e in evidence):
         raise ValueError('review does not bind prepared evidence')
+    binding = candidate_binding(evidence,c,prep)
+    if decision == 'reject' and binding:
+        raise ValueError('package identity association requires a resource')
+    if decision == 'associate' and not binding:
+        raise ValueError('association requires package identity evidence')
     ev_ids = [reg.add_evidence(e) for e in evidence]
     if len(set(ev_ids)) != len(ev_ids):
         raise ValueError('duplicate review evidence')
@@ -115,24 +126,38 @@ def canonical_decision(reg, cs, d, preparations):
             raise ValueError('cannot reject an indexed candidate automatically')
         c['state'] = 'rejected'
     else:
-        r = copy.deepcopy(d['resource'])
-        if 'repository_id' in r or 'evidence_ids' in r or 'relevance' in r:
-            raise ValueError('admission owns repository, evidence and relevance links')
         known = reg.by_provider(c['provider_id'])
-        repo = reg.resolve_repo(known[0]['path'] if known else c['name'],c['provider_id'],requested=c['name'])
-        r.update(repository_id=repo['id'],evidence_ids=ev_ids,relevance='accepted')
-        # An existing discovered lead can be upgraded, but never silently replace
-        # another identity or discard prior evidence/claims.
-        old = reg.resources.get(r['id'])
-        if old:
-            if old['repository_id'] != repo['id'] or old['url'] != r['url']:
-                raise ValueError('resource identity conflict '+r['id'])
-            if old['relevance'] == 'accepted':
-                raise ValueError('already accepted resource requires explicit revision')
+        if binding:
+            for requested,path in binding.resolutions:
+                repo = reg.resolve_repo(path,binding.provider_id,requested=requested)
+        else:
+            repo = reg.resolve_repo(known[0]['path'] if known else c['name'],c['provider_id'],requested=c['name'])
+        if decision == 'associate':
+            old = reg.resources.get(d['resource_id'])
+            if not old:
+                raise ValueError('unknown association resource '+d['resource_id'])
+            if old['relevance'] != 'accepted' or resource_key(reg,old) != binding.key:
+                raise ValueError('association target has a different package identity')
+            if old['repository_id'] not in (None,repo['id']):
+                raise ValueError('conflicting association repository identity')
+            r = copy.deepcopy(old)
+            r['repository_id'] = repo['id']
             r['evidence_ids'] = sorted(set(old['evidence_ids'])|set(ev_ids))
-            r['origins'] = sorted(set(old['origins'])|set(r['origins']))
-            if not all(a in r['assertions'] for a in old['assertions']):
-                raise ValueError('cannot discard existing assertions')
+        else:
+            r = copy.deepcopy(d['resource'])
+            if 'repository_id' in r or 'evidence_ids' in r or 'relevance' in r:
+                raise ValueError('admission owns repository, evidence and relevance links')
+            r.update(repository_id=repo['id'],evidence_ids=ev_ids,relevance='accepted')
+            old = reg.resources.get(r['id'])
+            if old:
+                if old['repository_id'] != repo['id'] or old['url'] != r['url']:
+                    raise ValueError('resource identity conflict '+r['id'])
+                if old['relevance'] == 'accepted':
+                    raise ValueError('already accepted resource requires explicit association or revision')
+                r['evidence_ids'] = sorted(set(old['evidence_ids'])|set(ev_ids))
+                r['origins'] = sorted(set(old['origins'])|set(r['origins']))
+                if not all(a in r['assertions'] for a in old['assertions']):
+                    raise ValueError('cannot discard existing assertions')
         reg.save('resources',r)
         sync_candidate(reg,cs,cid)
     c.pop('deferred',None)
