@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2015-02-09..2016-04-16",
+  "page": 7,
+  "observed_at": "2026-12-14T19:42:12Z",
+  "status": 200,
+  "total_count": 942,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "ScoreUnder/opsu",
+      "id": "31800993",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ErunamoJAZZ/osu-web",
+      "id": "44260278",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Poncho-osu/osu-api",
+      "id": "52987679",
+      "description": "Public API for accessing osu! related data.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sumpcre/git-osu",
+      "id": "47841376",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Sakisan/osu-web",
+      "id": "53530920",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JokesR2/opsu",
+      "id": "55426124",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "longlongCODE/opsu",
+      "id": "56214029",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Norathk/osu-web",
+      "id": "51115502",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Phillels/OSULUG-Website",
+      "id": "43700174",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tyru/osusume-lingrbot",
+      "id": "50669652",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Hughp135/osu-web",
+      "id": "51937681",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "shivamMg/osuosl-pelican",
+      "id": "50272024",
+      "description": "Pelican site for osuosl.org",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Methos-/osu-api",
+      "id": "35688482",
+      "description": "Public API for accessing osu! related data.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mcpower/osugame_funcp",
+      "id": "54811531",
+      "description": "Userscript adding osu! related functionality to /r/osugame",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Reuhania/osu-Sync",
+      "id": "30682764",
+      "description": "Forum Link: http://bit.ly/1AaGMsU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "LynneSimpson/git-osu",
+      "id": "47841426",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hieplam/osu-sdk",
+      "id": "53786653",
+      "description": "Open source framework to allow extensibility of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "steve-locy/git-osu",
+      "id": "47841465",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "edinpeter/osu-uwrt.github.io",
+      "id": "45440463",
+      "description": "http://go.osu.edu/uwrt",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "DarkTigrus/opsu",
+      "id": "32744638",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "chong601/opsu",
+      "id": "32022803",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pono/osuosl-pelican",
+      "id": "43028720",
+      "description": "Pelican site for osuosl.org",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tkiem/git-osu",
+      "id": "47841363",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "oksoil/git-osu",
+      "id": "47841374",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Margarita-Mauro/git-osu",
+      "id": "47841473",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Erich-McMillan/Osu-Stats",
+      "id": "54511426",
+      "description": "an ios osu stats tracker coded in swift",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hjrhjr/osu-sdk",
+      "id": "45237220",
+      "description": "Open source framework to allow extensibility of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ReachGoal123/iOSUtils",
+      "id": "41469954",
+      "description": "some common utils which can be used as a submodule of iOS project ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "avishekp4/DSpaceOSUKB",
+      "id": "31502175",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Bannersean/osu-sgl",
+      "id": "39443618",
+      "description": "Port of the SGL for .NET 2.0 and an osu! storyboard code editor",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "obiedave/git-osu",
+      "id": "47841405",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kaleembrohi/DSpaceOSUKB",
+      "id": "35734165",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Jonasrems/opsu",
+      "id": "37024766",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jarcode-foss/opsu",
+      "id": "37796671",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jpollard/bfs-project-matlab",
+      "id": "46883655",
+      "description": "BFS implementation using matlab for OSU cse 2321 Foundations 1 - Algo",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gungorbasa/HEImageSegmentation",
+      "id": "53097067",
+      "description": "HEImage Segmentation project with ConvNets for Deep Learning class at OSU.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "LaurenPhilbrook/SeniorCapstoneProject",
+      "id": "48252867",
+      "description": "OSU capstone project. Corvallis Recycler android app, website, api and database.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lblackwell/assignment4-part1",
+      "id": "34964595",
+      "description": "Assignment 4 Part 1, OSU CS 290 Web Development: PHP Exercises",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "not-omer/collection.db",
+      "id": "36689484",
+      "description": "[old] library for reading and modifying osu's collection.db file",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lblackwell/cs290-assignment3part2",
+      "id": "34533092",
+      "description": "Assignment 3 Part 2, OSU CS 290 Web Development: Gist Fetcher",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "broofa/cs496",
+      "id": "34144498",
+      "description": "Material for OSU-Cascades CS 496 - Mobile and Cloud Software Development",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hank205/OSU_Printing_App",
+      "id": "36629163",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ssdoz2sk/osu-music-player",
+      "id": "50407413",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JimJoyce/OSU-research-1",
+      "id": "35970479",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "HelloWorld017/osu-music-player",
+      "id": "31012148",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MorS25/ARDrone-1",
+      "id": "40228666",
+      "description": "OSU CSE 634 group project repository",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kempnz/TitaniumiOSUniqueIDs",
+      "id": "36259218",
+      "description": "A native iOS module that returns unique iOS IDs (UUID in user's Keychain, identifierForVendor and advertisingIdentifier)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hamedrahimian/OSU-Informs-Tutorial",
+      "id": "38275961",
+      "description": "The Ohio State University, Institute for Operations Research and Management Science (INFORMS) student chapter ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jfuzzy/osu-copy-cop",
+      "id": "54158653",
+      "description": ":cop: Put copy in. Get plain language out.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "596611561/osu-cn-mirror",
+      "id": "39616488",
+      "description": "An osu! beatmap download mirror in qiniu.com",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gino8080/TitaniumiOSUniqueIDs",
+      "id": "35220637",
+      "description": "A native iOS module that returns unique iOS IDs (UUID in user's Keychain, identifierForVendor and advertisingIdentifier)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jarroldp/osusec.github.io",
+      "id": "36040217",
+      "description": "The official website for OSU Security Club",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "vaiolis/osu-songs-copier",
+      "id": "43721385",
+      "description": "Extracts osu song mp3 files from their beatmap folders and copies them to a single directory.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "marcostudios/ripple",
+      "id": "55616021",
+      "description": "Ripple is a custom osu! server.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Cloudxtreme/ripple",
+      "id": "55319195",
+      "description": "Ripple is a custom osu! server.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ssdsham/ParkingAppAndroid",
+      "id": "35119570",
+      "description": "Android app to locate the nearest off street parking around OSU Campus",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "U-siro/ripple",
+      "id": "53985007",
+      "description": "Ripple is a custom osu! server.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jump4r/ProceduralGenerationFinal",
+      "id": "35016811",
+      "description": "Generating a procedurally generated tube based off of osu beatmap and music",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lblackwell/assignment1",
+      "id": "33286927",
+      "description": "Assignment 1, OSU CS 290 Web Development: Introduction to Git and Github",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bkildow/mm",
+      "id": "49646303",
+      "description": "Drupal 8 module to integrate with OSU's Media Magnet web service",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "subertd/CS325Group7",
+      "id": "43329372",
+      "description": "The academic projects of Don, Lucia, and Chase for OSU CS325 F15",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "youxian/Demo4iOSUITest",
+      "id": "31417505",
+      "description": "Demo4iOSUITest",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "arodbits/iOSUnwindSegueProgramatically",
+      "id": "34024987",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "omkelderman/osu-client-api-concept",
+      "id": "54068392",
+      "description": "A concept for osu! client API for third party desktop applications.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "appcelerator-forks/joseandro.TitaniumiOSUniqueIDs",
+      "id": "38251599",
+      "description": "A native iOS module that returns unique iOS IDs (UUID in user's Keychain, identifierForVendor and advertisingIdentifier)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ritece/iOSUnwindSegueProgramatically",
+      "id": "39760310",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Nanaanim27/old-osu-java-projects",
+      "id": "44709221",
+      "description": "a few old java projects i did at osu",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "IdeaCore/Titanium-TitaniumiOSUniqueIDs",
+      "id": "33546715",
+      "description": "A native iOS module that returns unique iOS IDs (UUID in user's Keychain, identifierForVendor and advertisingIdentifier)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "RedbackThomson/osu-client-api-concept",
+      "id": "54073497",
+      "description": "A concept for osu! client API for third party desktop applications.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mitchellporter/iOSUserContactFinder",
+      "id": "45500263",
+      "description": "Lists contacts, with images, in an iOS table view and makes them searchable.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "modulexcite/OSU_PrintingHelper_Windows",
+      "id": "52549951",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "marsdxx/Demo4iOSUITest",
+      "id": "32631475",
+      "description": "Demo4iOSUITest",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ggthedev/iOSUnwindSegueProgramatically",
+      "id": "34966002",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "NiHikKi/ppplz",
+      "id": "48673760",
+      "description": "irc bot for the osu!bancho server",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "horvathaa/cs362w16core",
+      "id": "50386050",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sinasab/News_Scraper",
+      "id": "32424939",
+      "description": "Scrapes recent news from OSU News page and outputs to local html document",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "polarman3d/iOSUnwindSegueProgramatically",
+      "id": "37276425",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "corbelld/cs362w16core",
+      "id": "50404293",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "patterkr/cs362w16core",
+      "id": "50395371",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "courtbonn/cs362w16core",
+      "id": "50159652",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kagamikami/cs362w16core",
+      "id": "50304794",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sophl/cs362w16core",
+      "id": "50409446",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "lucywyman/cs362w16core",
+      "id": "49833646",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jfranc34/cs362w16core",
+      "id": "49968437",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "matsuish/cs362w16core",
+      "id": "50376920",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Maxdimm/cs362w16core",
+      "id": "49907301",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "simonwoosh/cs362w16core",
+      "id": "50264483",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "baileyal/cs362w16core",
+      "id": "50381914",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JWortman30/Cabs-Bus-Tracker",
+      "id": "31791572",
+      "description": "Windows Phone CABS bus tracking application for visitors of OSU's Columbus campus",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "panda4man/CSE3901-Project-3-Part-2",
+      "id": "30565543",
+      "description": "Create a bash script which does some curl HTML scraping of OSU websites.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MsrLab-org/libosu",
+      "id": "51327762",
+      "description": "A useful library which simplifies the operations of editing osu! beatmaps by programming.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "onealja/cs362w16core",
+      "id": "50267096",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "maysw/cs362w16core",
+      "id": "50302820",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "eilertsm/cs362w16core",
+      "id": "50267911",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "watsonge5769/cs362w16core",
+      "id": "50327507",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "HPMongo/Final_project",
+      "id": "36476573",
+      "description": "Final project for OSU Spring 2015 class - online shopping site with MySQL database",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ralstinj/CS290-Assignment1",
+      "id": "49175659",
+      "description": "This repository is to fulfill requirements for Assignment 1 of CS 290 @OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "subertd/496FinalProject",
+      "id": "37002394",
+      "description": "This is the Android component for the OSU Cs496-400 S15 Final Project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Trugger198/cs362w16core",
+      "id": "50342941",
+      "description": "Class core for 362 W 16, OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "skeltont/OS2",
+      "id": "55007758",
+      "description": "central repository for all work done in OSU's [CS444] OPERATING SYSTEMS 2",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

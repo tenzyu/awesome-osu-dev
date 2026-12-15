@@ -167,7 +167,7 @@ Full returned lists, baseline identities, retrieval failures and reconciled IDs:
 
 ## Registry operational coverage
 
-Snapshot ID: `e921b350726265cc6245bbd775f01371a9c62214945c6004c12859475ccf0d31`
+Snapshot ID: `e346efd9aeb904b8aa01b51c146f429767cfe5cf207518415c92af1587ac984b`
 
 Resolved repository identities: 317/319. Confirmed zero-star repositories: 108. Scoped assertions: 179 across 127 resources.
 
@@ -201,8 +201,8 @@ Freshness evaluated at the stored snapshot cutoff `2026-12-14T10:16:32Z` (not a 
 | default_branch_head | 317 | 0 | 2 |
 | default_branch_commit_at | 317 | 0 | 2 |
 
-Candidate decision states: `{"accepted": 224, "rejected": 27, "unresolved": 5289}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
+Candidate decision states: `{"accepted": 224, "rejected": 27, "unresolved": 6311}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
 
-Pending candidate evidence preparation: {"prepared": 138, "unattempted": 5130, "unresolved": 21}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
+Pending candidate evidence preparation: {"prepared": 183, "unattempted": 6102, "unresolved": 26}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
 Prepared candidates with recorded semantic review blockers: 89.
 Pending fork comparisons at captured child/parent revisions: {"different-tree": 22, "same-tree": 2}. Equal tracked trees are not a decision; different trees are not a functional difference claim.
