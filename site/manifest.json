@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "snapshot_id": "e346efd9aeb904b8aa01b51c146f429767cfe5cf207518415c92af1587ac984b",
-  "metadata_observation_cutoff": "2026-12-14T10:16:32Z",
+  "snapshot_id": "b2621c3c220f750bf201d94ef182db48e795a52f123b4fec30837ffb7735e8d7",
+  "metadata_observation_cutoff": "2026-12-15T23:30:22Z",
   "vocabulary_sha256": "3abcd159e2e685f2bb76677ffd9d3ee0627b052fc37f4a3070eab50759dc7f0d",
   "query_engine_sha256": "2c1bada8da9a40c946676b9abebd3b99037434f392ab12078ef7bf218e493fbf",
   "files": {
@@ -12,8 +12,8 @@
     "README.md": "42ca4f33e8d1feddb52ca90ec8cd65207acb9ca4d3e988bcfe7441671419cb28",
     "docs/catalog.md": "78f3388af3d3be406db8b91e0eb69c69f5d2f73228f5a2612589960fefd34635",
     "docs/catalog-index.json": "79c03167d321a663fa86d7d14c5c08da4b95a64957908b3566e336b9a4df572c",
-    "docs/coverage.md": "b6927e89521bffdcf93cd8e1f1ecad44848d54a242a392329f1f31625a40745b",
-    "site/data.json": "a60d4acd1d88771dd283a2934bf7b3fd929e25789b9984c7085132ba479c5478",
-    "site/catalog.html": "be0eed34439b02fb176e5448a2b7402a75127871e057afef275af93e7c6b4804"
+    "docs/coverage.md": "ef46911530544cf5ef4cf81f4e5da284722498f58f9be25c1540ac9c1858c6a2",
+    "site/data.json": "99f8c0b513de1fe13e4ee293d71c8bda23b1d85619e485f07230f8e13a4ad740",
+    "site/catalog.html": "bea045f1e6744d7b35d08c4004b12a03eb34fc328ca5199f670b3350b1b53b3e"
   }
 }

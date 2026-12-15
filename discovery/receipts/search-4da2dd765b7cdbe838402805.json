@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2014-07-08..2015-02-08",
+  "page": 2,
+  "observed_at": "2026-12-15T23:29:13Z",
+  "status": 200,
+  "total_count": 823,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "andrew-zhou/OsuAssist",
+      "id": "28607786",
+      "description": "Osu beatmap downloader.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "GladeLiu/gladeliu.github.io",
+      "id": "24282305",
+      "description": "OSU-IEM",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "leonardbosu/OSUCS290",
+      "id": "29102752",
+      "description": "Git Repository for OSU CS290",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nrjl/volturnus",
+      "id": "29761442",
+      "description": "vLBV300 OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gitter-badger/osu-API-lib",
+      "id": "24357300",
+      "description": "Simple library to interface with osu!API",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "vofp/CS556",
+      "id": "29145481",
+      "description": "OSU Computer Vision",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "imshashank/dm6",
+      "id": "27656258",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "avoinsystems/banking.statements.osuuspankki",
+      "id": "28807933",
+      "description": "Plugin for ofxstatement to read CSV files exported from the online banking service of the Finnish Osuuspankki bank.",
+      "stars": 3,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ElectronicsOSU/osu-tech-orgs",
+      "id": "29323424",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osulp/find-a-friend",
+      "id": "23324238",
+      "description": "Schedule study groups in the Valley Library.",
+      "stars": 2,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JDSustar/wayfinding-osu-capstone-api",
+      "id": "30377961",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OHIOhackathon2014/OSU-Hackathon-Sushi-Project",
+      "id": "24776469",
+      "description": "2D platform targetted Game making app ",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "NeilEGlover/OSU_BIO_MED",
+      "id": "25323181",
+      "description": "Oregon State VLSI Research Group's Biomedical Projects",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nguyminh/CS-261",
+      "id": "27518203",
+      "description": "CS 261 Data Structures @ OSU",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ajwije/2014-12-06-osu",
+      "id": "27392441",
+      "description": "Dummy Website",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nguyminh/CS-225",
+      "id": "27518172",
+      "description": "CS 225 Discrete math @ OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Maker23/osu_classes",
+      "id": "25546232",
+      "description": "Class work from oregonstate.edu",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jKazej/Hitohira-Collab-",
+      "id": "30381961",
+      "description": "osu! mapping collab project",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nguyminh/CS-271",
+      "id": "27525765",
+      "description": "CS 271 Assembly Language @ OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Wieku/josu",
+      "id": "26606536",
+      "description": "Java port of osu! game made for fun. (abandoned)",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nguyminh/CS-275",
+      "id": "27517922",
+      "description": "CS 275 database @ OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ESRA/osr_ground",
+      "id": "30331774",
+      "description": "Rocketry Ground Control",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ferdi265/ppplz-server",
+      "id": "23571144",
+      "description": "A server application for osu-ppplz.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Willian-Zhang/Osu-for-Mac",
+      "id": "26387868",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ferdi265/osu-irc",
+      "id": "23550511",
+      "description": "A module for connecting to irc.ppy.sh.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "niesmo/Tick-It",
+      "id": "25408582",
+      "description": "Football OSU Ticket",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "GalvinTjime/hackathon",
+      "id": "24539588",
+      "description": "All code for the OSU Hackathon 2014!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "careitan/Assignment-Intro-to-Git",
+      "id": "24664734",
+      "description": "Copy location for OSU CS494 Assignment 1",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wallacek/OSUVrui",
+      "id": "27065611",
+      "description": "OSU's VRui project senior capstone project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jackyyf/WikiOsu",
+      "id": "28828184",
+      "description": "A simple osu api wrapper. (Hide your api key.)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nguyminh/CS-494",
+      "id": "27517628",
+      "description": "CS 494 Web Development @ OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ferdi265/ppplz-format",
+      "id": "23549907",
+      "description": "a module to format output messages from osu-ppplz",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nguyminh/CS-162",
+      "id": "27518142",
+      "description": "CS 162 Intro to Computer Science 2 @ OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nguyminh/CS-161",
+      "id": "27517964",
+      "description": "CS 161: Intro to Computer Science @ OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Nvirjskly/Midi2Osumania",
+      "id": "25416956",
+      "description": "A way to convert midi files to osu!mania beatmaps",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ripazhakgggdkp/ftb2omgui",
+      "id": "23447901",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dan-fern/MATLAB-Tutorial",
+      "id": "30136123",
+      "description": "OSU Class for learning basic MATLAB for CEOAS/CCE people",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "fierlion/GCalAgg",
+      "id": "24855406",
+      "description": "Import/Aggregate Google Calendars.  Import OSU Course catalog (or other) data with web scraper (Beautiful Soup)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "raymoo/mesu",
+      "id": "28493302",
+      "description": "what is an osu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cdeliz/CSE5236-Project",
+      "id": "24855517",
+      "description": "Android development project for CSE 5236, OSU AU14 Semester, by Chris Deliz and Paul Nessler",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_161_Projects_Spring_2013",
+      "id": "29274166",
+      "description": "CS Basics in Java ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_311_Projects_Spring_2014",
+      "id": "28727037",
+      "description": "Operating Systems Projects ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rmcconnell14/OSU_Classes",
+      "id": "30164626",
+      "description": "Programs created for my classes",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OHIOhackathon2014/e-Tix",
+      "id": "25899045",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_162_Projects_Summer_2013",
+      "id": "29274261",
+      "description": "Projects in Java ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_271_Projects_Fall_2013",
+      "id": "29266971",
+      "description": "MASM assembly language projects ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_325_Projects_Fall_2014",
+      "id": "28726536",
+      "description": "Project Files ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "quozd/awesome-dotnet",
+      "id": "21894635",
+      "description": "A collection of awesome .NET libraries, tools, frameworks and software",
+      "stars": 21774,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Colecf/SkypeCurrentApplication",
+      "id": "27842845",
+      "description": "Automatically sets your skype mood based on what applications you're currently running",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "iankronquist/loud-pipes",
+      "id": "26574326",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osucomm/osu_message",
+      "id": "29873363",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "albinohat/step_stats_watcher",
+      "id": "30060632",
+      "description": "A script to place Stepmania player stats in text files as well as the differences in those stats",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "HeckinChonkers/HelloQueueDemo",
+      "id": "28680700",
+      "description": "A work in progress for a twitch bot",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Nigh/osu-Taiko_automate",
+      "id": "22033058",
+      "description": "osu-Taiko_automate",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Fuuzetsu/free-taiko",
+      "id": "29473204",
+      "description": "Free software port of osu! taiko mode",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "phommata/CS419",
+      "id": "30183964",
+      "description": "Software Projects",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "esaliya/MPINET-CSharp-OMB",
+      "id": "21698766",
+      "description": "MPI.NET implementation of MPI kernel operations in Ohio Micro Benchmark suite available at http://mvapich.cse.ohio-state.edu/download/mvapich/osu-micro-benchmarks-4.3.1.tar.gz",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_261_Projects_Fall_2013",
+      "id": "29268909",
+      "description": "Data Structures ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mobileapposu/old_iOSNote",
+      "id": "25616554",
+      "description": "Here are all of our iOS notes. Each folder is the date of a lecture and contains the details you need.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ratanakso/WEC-Sim-OSU-Temp",
+      "id": "22660964",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "imshashank/data-mining",
+      "id": "25008606",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "FancyFurret/osum4est.github.io",
+      "id": "26449567",
+      "description": "Website",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gitpan/Text-ParagraphDiff",
+      "id": "25523413",
+      "description": "Read-only release history for Text-ParagraphDiff",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Nrpickle/EECS162",
+      "id": "27466058",
+      "description": "This is a repo for my EECS162 code (Intro to C++ II). Taken W14 at OSU. Taken for fun.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "user1m/studybuddy",
+      "id": "29487719",
+      "description": "StudyBuddy is supposed to help facilitate learning by giving students a place to ask questions and get help from their peers.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gitpan/Exporter-Dispatch",
+      "id": "25649179",
+      "description": "Read-only release history for Exporter-Dispatch",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuosl/presentation-osuosl",
+      "id": "30387270",
+      "description": "Overview presentation about the OSL",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "fuji97/Osu-Beat",
+      "id": "26647825",
+      "description": "An Osu-storyboard's editor in Java",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rltraylor/hd44780_driver",
+      "id": "25930943",
+      "description": "C and header files for controlling HD44780 LCD displays",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SMurph32/clock",
+      "id": "26839174",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SeanC2222/CS_161-Programming-Fundamentals-I",
+      "id": "26474288",
+      "description": "Coursework from CS 161 - Programming Fundamentals I",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_275_Projects_Winter_2014",
+      "id": "29269337",
+      "description": "Mt. Hood Database ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kylc/shark",
+      "id": "27113879",
+      "description": "OSU Robotics Club sharks and minnows robot",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ripazhakgggdkp/ftb2om2",
+      "id": "28124844",
+      "description": "New FtB to o!m converter",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "iceblade112/opsu",
+      "id": "28314308",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "SuperNascher/opsu",
+      "id": "30476008",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mana15/osu-sh",
+      "id": "28415015",
+      "description": "open source speed hack for the game \"osu!\"",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "BrettKoenig/ServerInC",
+      "id": "26604618",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sdyether/osu-score-scraper",
+      "id": "27127495",
+      "description": "Web scraper for the ranked score metric in osu! game.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rigertd/osu_code_share",
+      "id": "26452329",
+      "description": "Where code files go after being turned in",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mattclouts/UMvsOSU",
+      "id": "26670694",
+      "description": "This is a Michigan vs. OSU themed flappy bird game I put together for fun before the game.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "PizzaLovers007/opsu",
+      "id": "30505528",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Rynocerous/6-DOF-Arm",
+      "id": "29452874",
+      "description": "A repo for my 6 Degree of Freedom Robotic Arm. A personal project funded by the OSU Robotics Club.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Harrings/CS290",
+      "id": "29168532",
+      "description": "OSU 2014 winter CS290",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "colesda/Senior_Project",
+      "id": "29606815",
+      "description": "Senior Project for OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "webuilder240/osushi",
+      "id": "23751117",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SintaxGamer/OSU_Pebble",
+      "id": "29665651",
+      "description": "Osu stats for pebble.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Swtdream/OSUfootprint",
+      "id": "25363351",
+      "description": "android app_OSU_footprint",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emmamaypaul/OSU_CS_361_Fall_2014",
+      "id": "29272972",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ElliotHYLee/OSURE",
+      "id": "29701573",
+      "description": "rocket attitude control - auto pilot",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JTReed/OSUndergrad",
+      "id": "23605299",
+      "description": "Undergrad Operating Systems Projects",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "landaire/osutil",
+      "id": "28696972",
+      "description": "Utilities for Go that should be in the standard library but aren't",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tfahl/printfo",
+      "id": "23926506",
+      "description": "Printer Information Script & Visulization",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hpcslag/Taiko_Touch_Server",
+      "id": "28263141",
+      "description": "Taiko_Touch Client Customer to Server. using .NET 4.5 C++",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "haiyuehan/OSUSVT",
+      "id": "23161539",
+      "description": "This is the code for the Oregon State University Solar Vehicle Team's Racecar.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gitter-badger/osumodder",
+      "id": "27096095",
+      "description": "The Github repository for osu!modder",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osutemp/osutemp",
+      "id": "27438943",
+      "description": "temp file",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "quincy22/Osuu",
+      "id": "30438821",
+      "description": "OSUUUUUU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "happypandaface/osuauv",
+      "id": "26695639",
+      "description": "Oregon State University Autonomous Underwater Vehicle",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DClayton12/OSUitems",
+      "id": "23939777",
+      "description": "Independent projects completed.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

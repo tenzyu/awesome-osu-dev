@@ -57,6 +57,14 @@
       "value": "2026-07-31T14:27:54Z",
       "observed_at": "2026-12-14T10:16:32Z",
       "receipt": "ev-3f1b82296e424ea5a5c690e7"
+    },
+    "latest_release": {
+      "value": {
+        "tag": "v5.3.6",
+        "published_at": "2026-07-31T14:29:01Z"
+      },
+      "observed_at": "2026-12-15T23:30:22Z",
+      "receipt": "ev-39eb6da24092c10a8b0c5a4a"
     }
   },
   "attempts": {
@@ -78,12 +86,14 @@
       ]
     },
     "release": {
-      "state": "rate-limited",
-      "at": "2026-12-14T09:46:51Z",
+      "state": "ok",
+      "at": "2026-12-15T23:30:22Z",
       "source": "https://api.github.com/repos/Liam-DeVoe/ossapi/releases/latest",
-      "etag": null,
-      "detail": "rate limit; resume after reset",
-      "fields": []
+      "etag": "\"3b39915805313ec5b5b8615c5dbffa1b8c3c22d1905c7420e3aa2833f670910a\"",
+      "detail": null,
+      "fields": [
+        "latest_release"
+      ]
     },
     "commit": {
       "state": "ok",

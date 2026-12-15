@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2014-07-08..2015-02-08",
+  "page": 5,
+  "observed_at": "2026-12-15T23:29:13Z",
+  "status": 200,
+  "total_count": 823,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "atgrubb23/cs290-assignment3",
+      "id": "29715857",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pramttl/mirror-sync-cli",
+      "id": "22229294",
+      "description": "CLI tool that interfaces with the mirror-sync-api for OSU | Open Source Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hazmatzo/Algorithms-InterviewPrep",
+      "id": "21968070",
+      "description": "A guideline and syllabus used in the Algorithms and Interview Prep meetup ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hanbo386/PalCard",
+      "id": "27329496",
+      "description": "仙剑奇侠传五前传卡牌小游戏iPhone版",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "codergirlruby/Algorithms-InterviewPrep",
+      "id": "23680745",
+      "description": "A guideline and syllabus used in the Algorithms and Interview Prep meetup ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "armstrla/cs290-assignment3",
+      "id": "29741200",
+      "description": "Repo for Web Development assignment 3",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dharmik/Android-Wear-Codelab",
+      "id": "23906073",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "chrieric/cs290-assignmen3",
+      "id": "30166417",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "PareshMayani/Android-Wear-Codelab",
+      "id": "23875018",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "lynda-phan/cs290-assignment3",
+      "id": "30004415",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "richardm82/cs290-assignment3",
+      "id": "29691288",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "flyingg/cs290-assignment3",
+      "id": "29942687",
+      "description": "Repository for Assignment #3",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "eslamif/Web-Development-Assgn-3-Part-1",
+      "id": "29696940",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mrmguy/cs290-assignment3a",
+      "id": "29756825",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Harrings/cs290-assignment-3",
+      "id": "29831510",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dohertki/Basic-JavaScript-Assignment-W15",
+      "id": "29671518",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ericianni/cs290-assignment3",
+      "id": "29535824",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "orst-iqbald/cs290-assignment3",
+      "id": "29893854",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "michealwillard/CS290-assignment3",
+      "id": "29762569",
+      "description": "CS 290 Assignment 3",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rousee-CS290/CS290-assignment3",
+      "id": "29505082",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sunstror/CS290-assignment3",
+      "id": "29836726",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "goadam/cs290-assignment3",
+      "id": "30050705",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nayaraosu/assignment3-part1",
+      "id": "30051102",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "doliaro/cs290-assignment3",
+      "id": "29798137",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nloayza/mooculus",
+      "id": "30135785",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "leonardbosu/cs290-assignment3",
+      "id": "30128481",
+      "description": "Assignment 3",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "walzmatthew/cs290-assignment3",
+      "id": "30054514",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ELM/cs290-assignment3-part-1",
+      "id": "30169231",
+      "description": "Contains only the files for the first part of assignment 3",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jobediah/cs290-assignment3",
+      "id": "29478129",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jaksas/cs290-assignment3",
+      "id": "29786376",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "thompsonkt/cs290-assignment3",
+      "id": "30096357",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "StabbyMcDuck/cs290-assignment3",
+      "id": "29945041",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "aknvictor/Android-Wear-Codelab-Preview",
+      "id": "22477210",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Haobot/Android-Wear-Codelab",
+      "id": "25766045",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MaTriXy/Android-Wear-Codelab",
+      "id": "24819274",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "msj624/Android-Wear-Codelab",
+      "id": "23207654",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "yunsik22/cs290-assignment3",
+      "id": "30137178",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zhoujianhanyu/Android-Wear-Codelab",
+      "id": "29294297",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "davidlowryduda/mooculus",
+      "id": "25672460",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-sig/dashingctl",
+      "id": "22769622",
+      "description": "Dashing dashboard init script",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/tasx",
+      "id": "24771065",
+      "description": "a Grails web application for managing tasks",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CMS/VFPix",
+      "id": "30070948",
+      "description": "Repository for analysis code which runs on the output of the full simulation.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ELM/assignment1",
+      "id": "29002471",
+      "description": "[CS290] assignment1 for Eric Miller",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mch3/curriculum",
+      "id": "26886303",
+      "description": "WWU DevOps curriculum",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pchiang-osu/wham",
+      "id": "28933338",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/ublog",
+      "id": "25176897",
+      "description": "uBlog is a simple blogging web app created in order to learn Grails with Groovy.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "marvladimirovna/pairup",
+      "id": "28157701",
+      "description": "Project: host an event for girls to pair up for couple hours and hack. ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "andreacornaglia/pairup",
+      "id": "28108802",
+      "description": "Project: host an event for girls to pair up for couple hours and hack. ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "reillysiemens/curriculum",
+      "id": "25661969",
+      "description": "http://reillysiemens.github.io/curriculum",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nievie/pairup",
+      "id": "24524844",
+      "description": "Project: host an event for girls to pair up for couple hours and hack. ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "dkhamsing/open-source-ios-apps",
+      "id": "29887499",
+      "description": ":iphone: Collaborative List of Open-Source iOS Apps",
+      "stars": 53851,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sibahota059/iOS-1",
+      "id": "26749084",
+      "description": "An objective-c library for making iPhone & iPad development easier and less redundant.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "luiseduardohdbackup/iOS",
+      "id": "27454233",
+      "description": "An objective-c library for making iPhone & iPad development easier and less redundant.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mwestphal/astrochem",
+      "id": "25820644",
+      "description": "A code to compute the abundances of chemical species in the interstellar medium",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Nrpickle/ECE272",
+      "id": "27458206",
+      "description": "This is a repo for my ECE272 code (Digital Logic Design Lab). Taken W14 at OSU.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Moqi/App42iOSUnity3DPushPlugin",
+      "id": "26383315",
+      "description": "App42 iOS push notification plugin for Unity3D and sample",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nayaraosu/assignment3-part2",
+      "id": "30051116",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JarLowrey/MicrosoftCompetition2014",
+      "id": "26299014",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS290-W15/JavaScript-With-AJAX-and-HTML",
+      "id": "29843933",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mangi07/cs290_webDev_assg4_AJAX_localStorage",
+      "id": "29916769",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "xtephenw/cs290-assignment3-part-2",
+      "id": "30120922",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "atgrubb23/cs290-assignment3-part2",
+      "id": "29845616",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ademan/digimend-kernel-drivers",
+      "id": "28683318",
+      "description": "DIGImend graphics tablet drivers for the Linux kernel",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "setzer22/digimend-kernel-drivers",
+      "id": "27644680",
+      "description": "DIGImend graphics tablet drivers for the Linux kernel",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "zenny/digimend-kernel-drivers",
+      "id": "25509261",
+      "description": "DIGImend graphics tablet drivers for the Linux kernel",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-W15/Assignment-Intro-to-Git",
+      "id": "28758822",
+      "description": "The basics of Git usage",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "emacsmirror/dismal",
+      "id": "28568651",
+      "description": "Dis Mode Ain't Lotus: Spreadsheet program Emacs",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jwasinger/cyder",
+      "id": "28315627",
+      "description": "Cyder",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "brancalr/cs290-assignment3-part2",
+      "id": "30174267",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ELM/assignment4-part1-",
+      "id": "30445261",
+      "description": "CS 290 Eric Miller assignment4-part1 ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/Services-Widget",
+      "id": "28888901",
+      "description": "Dashing widget to display current status (up/down) of service and percent uptime",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/Birthday-Widget",
+      "id": "27509160",
+      "description": "Birthday widget for Dashing",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/kmdata-list",
+      "id": "26763518",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ESRA/osr_control",
+      "id": "30332173",
+      "description": "Rocketry control firmware. Currently just a link to the Aerial Robotics Team's control firmware with rocketry-specific settings.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pchiang-osu/wham-UI",
+      "id": "29263767",
+      "description": "Sketches and UI for wham device.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/Backups-Widget",
+      "id": "29324165",
+      "description": "Backups widget for dashing",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-ELM/cs290-assignment2",
+      "id": "29330353",
+      "description": "[CS290] assignment2 for Eric Miller",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/pubs_custom",
+      "id": "24605188",
+      "description": "Provides customizations for pubs site",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_announcement",
+      "id": "21714422",
+      "description": "Announcement module for Catman",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/mysql-ruby",
+      "id": "25047905",
+      "description": "Ruby wrapper for mysql",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "redaktor/awesome-public-datasets",
+      "id": "27587574",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 2,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "BootyPlatooners/CollegeMoodMeter",
+      "id": "24778300",
+      "description": "A Twitter analysis program that identifies students from particular colleges (OSU vs. Michigan!) and determines the schools' overall moods.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hpcslag/Taiko_Touch",
+      "id": "28262884",
+      "description": "PLAY OSU Taiko game run as touch-coffee-board windows7 / JavaSE7(TCP/IP) - Client Version. recommend the use of RJ45",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "shafiahmed/awesome-public-datasets",
+      "id": "27836565",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS290-Tester/cs290-assignment3-1",
+      "id": "30339339",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "benjamingregory/awesome-public-datasets",
+      "id": "27876204",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mikezhouhan/awesome-public-datasets",
+      "id": "27862019",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hadyelsahar/awesome-public-datasets",
+      "id": "30145799",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "CheMcCandless/awesome-public-datasets",
+      "id": "27850973",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "alvinaloy/awesome-public-datasets",
+      "id": "27851014",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "howecaptivate/Assignment-Intro-to-Git",
+      "id": "24645083",
+      "description": "The basics of Git usage",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "indoorhill/College-Reaper",
+      "id": "21874829",
+      "description": "The SYN/ACK group's CSE 3901 final project at OSU, hopefully with future deployment into the wild.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "eluttner/awesome-public-datasets",
+      "id": "27764973",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nishantsbi/awesome-public-datasets",
+      "id": "27823625",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Tritops/Assignment-Intro-to-Git",
+      "id": "24828695",
+      "description": "The basics of Git usage",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "crunchdata/awesome-public-datasets",
+      "id": "27827445",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "minskybelieve/awesome-public-datasets",
+      "id": "27860185",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hallies/awesome-public-datasets",
+      "id": "27853385",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "xinshuishou/awesome-public-datasets",
+      "id": "27853561",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ml-ai-nlp-ir/awesome-public-datasets",
+      "id": "27891707",
+      "description": "A awesome list of (large-scale) public datasets on the Internet. (On-going collection)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}

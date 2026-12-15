@@ -1,0 +1,203 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2013-12-04..2014-07-07",
+  "page": 4,
+  "observed_at": "2026-12-15T23:29:13Z",
+  "status": 200,
+  "total_count": 324,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "osu-sig/pyvmomi",
+      "id": "16385322",
+      "description": "VMware vSphere API Python Bindings",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eesc/ext_print_theme",
+      "id": "15752540",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/google-ping",
+      "id": "17093975",
+      "description": "Google Maps Hackathon Project",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/ruby",
+      "id": "19546126",
+      "description": "Ruby Style Guide",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-sig/javascript",
+      "id": "19546203",
+      "description": "JavaScript Style Guide",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "helenwilliamson/akka-meetup-sthlm",
+      "id": "17290072",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ajantis/akka-meetup-sthlm",
+      "id": "15298015",
+      "description": "Akka kata to be used during the Stockholm Scala Meetup group  ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-mist/kuali-hello-world-blog",
+      "id": "16220575",
+      "description": "Sample hello world blog post to play with eDocLite",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/kuali-rice-standalone-install",
+      "id": "16296596",
+      "description": "Fabric script to install standalone demo version of kuali rice. It can be used with vagrant. The proper approach would be to convert this to puppet/chef, but I don't have time.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/andriod-http-example",
+      "id": "18816748",
+      "description": "An example of fetching json asynchronously through an http request.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/http-demo-ios",
+      "id": "18821064",
+      "description": "Added a simple http demo",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/PHP_CodeSniffer",
+      "id": "15828231",
+      "description": "PHP_CodeSniffer tokenises PHP, JavaScript and CSS files and detects violations of a defined set of coding standards.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eng/jquery.easing",
+      "id": "15498003",
+      "description": "jQuery Easing Plugin",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "edsu/flickr-commons-metadata",
+      "id": "16108357",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "dlz/storiaDelGiappone",
+      "id": "16242420",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kellan/flickr-commons-metadata",
+      "id": "15423491",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hugovk/flickr-commons-metadata",
+      "id": "15392229",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "imclab/flickr-commons-metadata",
+      "id": "17205018",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bmarick/BB-Software",
+      "id": "16095870",
+      "description": "This is developed as part of my Senior Design project for OSU. You can see more details about our project at https://sites.google.com/a/onid.oregonstate.edu/ece44x201342/",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mgeier/test-tool",
+      "id": "16944193",
+      "description": null,
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Vae-soli/xmlui-webapp",
+      "id": "18797063",
+      "description": "Ohio State University - Knowledge Bank - XMLUI. Includes a book-reader and an image gallery. Replaces JSPUI / http://kb.osu.edu by Jan 2011",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "aroomacanvas/QuaCRS",
+      "id": "21462694",
+      "description": "Quality Control project | OSUCCC",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SuperTimo99/WhatsAppiOS",
+      "id": "15873945",
+      "description": "WhatsAppIOS",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SuperTimo99/WhatsApp",
+      "id": "15873496",
+      "description": "WhatsApp",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

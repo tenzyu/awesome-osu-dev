@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2013-12-04..2014-07-07",
+  "page": 2,
+  "observed_at": "2026-12-15T23:29:13Z",
+  "status": 200,
+  "total_count": 324,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "rxkt/Osu_Java",
+      "id": "19988219",
+      "description": "Osu! recreation attempt.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bmarick/BB-Hardware",
+      "id": "15827313",
+      "description": "This is developed as part of my Senior Design project for OSU. You can see more details about our project at https://sites.google.com/a/onid.oregonstate.edu/ece44x201342/",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tmushayahama/cse_5236",
+      "id": "15923915",
+      "description": "A mobile app for an OSU CSE 5236 class. A four person team will be working on this app throughout a semester period. ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tschuy/osu-ieee-inventory-searcher",
+      "id": "16338048",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "protag/cas-theme",
+      "id": "20929658",
+      "description": "Oregon State University CAS Theme. This is the Jasig CAS project with the view files modified for OSU's CAS.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "barawn/firmware-surf4-a7",
+      "id": "17412002",
+      "description": "Firmware for the SURF4 Artix-7 FPGA.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Lokorfi/osu-ds-master",
+      "id": "20143140",
+      "description": "An osu! port.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nonbinaryprogrammer/goFish_Poker",
+      "id": "21228936",
+      "description": "OSU-EECS162-Assignment2",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nonbinaryprogrammer/connectFour",
+      "id": "21228817",
+      "description": "OSU-EECS162-Assignment1",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mamounothman/Youtube-video-accessibility-controls",
+      "id": "20435917",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cargillj/CTS_Realtime_Adapter",
+      "id": "18935680",
+      "description": "An adapter for the Corvallis Bus API supplying GTFS-realtime data to Google for the Corvallis Transit System.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rakeshmohan46/topologicalsort",
+      "id": "21191214",
+      "description": "Given a data file containing the number of nodes and vertices,edges, the program does topological sort of the nodes",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Dagni/osuSkinCreator",
+      "id": "15277096",
+      "description": "Dev Version of osu! Skin Creator",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cooldownkey/osu-iPhone",
+      "id": "20351000",
+      "description": "A dated iPhone port by nuudles",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "saragreer/osu-projects",
+      "id": "19758988",
+      "description": "Source code files from class projects",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "petercraigmile/F_distributions",
+      "id": "19298653",
+      "description": "R functions involving the noncentral F distribution",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/corvallis-bus-hackathon-iOS-example",
+      "id": "18903831",
+      "description": "An example for accessing the OSU App Club Corvallis Bus Server in iOS",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "akrolsmir/opsu",
+      "id": "21482632",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ryanmp/cs480",
+      "id": "16331159",
+      "description": "Wrote a compiler for ITBL to Gforth in Python",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dot1q/Misc",
+      "id": "19122945",
+      "description": "Snippets and files that are helpful",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/evals",
+      "id": "20105045",
+      "description": "Performance Evaluation JSR 286 portlet written for the Luminis/Liferay portal platform.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ryanmp/cs325",
+      "id": "16297277",
+      "description": "Analysis of Algorithms @ OSU",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "creitz/MarioGame",
+      "id": "19354403",
+      "description": "Mario Game, OSU Project",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "petercraigmile/GSSM",
+      "id": "19286226",
+      "description": " R code to approximately simulate stationary Gaussian processes using the Gaussian Spectral Synthesis Method (GSSM).",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "biwakonbu/osu-bus-table",
+      "id": "17279181",
+      "description": "osu bus table api",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MircoJo/Osutest",
+      "id": "20295024",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/transport",
+      "id": "18946600",
+      "description": "Corvallis Bus Hackathon Project",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Sakisan/osube",
+      "id": "16293772",
+      "description": "news feed from osu players",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dscottS3/osujobs",
+      "id": "15400294",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jcoliver/OSUScratchpads",
+      "id": "18150753",
+      "description": "A fork of the Scratchpads project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Belasyse/OSUpdate",
+      "id": "15136555",
+      "description": "OSUpdate Project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ARUOSUpdate/OSUpdate",
+      "id": "15136696",
+      "description": "ARU Project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "naosuke66/osusume",
+      "id": "14992928",
+      "description": "テスト",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "goulash/osutil",
+      "id": "15640288",
+      "description": "Package utils provides various utility functions for interaction with the operating system.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Erkankoc/OSUpdate",
+      "id": "15136633",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "taichi/osutil",
+      "id": "16974708",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DeStilleGast/osu-api",
+      "id": "20139164",
+      "description": "Public API for accessing osu! related data.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "forgetwzl/ARDrone",
+      "id": "18539420",
+      "description": "OSU CSE 634 group project repository",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gauravjain2308/osu-api",
+      "id": "19930301",
+      "description": "Public API for accessing osu! related data.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "petercraigmile/ArealProcesses",
+      "id": "19320721",
+      "description": "The statistical analysis of areal (lattice) processes",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "master124454/monogatari-osu-skin",
+      "id": "16740157",
+      "description": "Monogatari osu! skin.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "dannyburrows/Scheduling",
+      "id": "20788511",
+      "description": "A scheduling application built for Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "APCS-K/Per6-Liao-Desu",
+      "id": "20709709",
+      "description": "Osu! with less features.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tschuy/android-osu-mealplan",
+      "id": "18723839",
+      "description": "Android app for accessing OSU mealplan data",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "aangelbeats/osu-web",
+      "id": "21378679",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "petercraigmile/truncatedNormals",
+      "id": "19951527",
+      "description": "An R package with functions for univariate truncated normal distributions",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "alesshka/AppDevelopment",
+      "id": "18198226",
+      "description": "OSU AppCenter Mobile App Development",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "iiL0SEY/osu-sdk",
+      "id": "18304068",
+      "description": "Open source framework to allow extensibility of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "xugangfm/iOSUpdate",
+      "id": "18665443",
+      "description": "iOS升级方案",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "shahdhiren/iOSUIAutomation",
+      "id": "15127652",
+      "description": "Project contains the UIAutomation scripts in post action of Archive for CI integration with OS X Server",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "snreid/osu_project",
+      "id": "17306168",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osum-vertnet/osum-reptiles",
+      "id": "15681113",
+      "description": "Issue tracking for OSUM Reptile data in the VertNet portal (portal.vertnet.org).",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Drafura/osu-sdk",
+      "id": "19790179",
+      "description": "Open source framework to allow extensibility of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gaecom/iOSUtil",
+      "id": "17498537",
+      "description": "iOS开发小工具集合",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Chiyozel/osu-sdk",
+      "id": "17838581",
+      "description": "Open source framework to allow extensibility of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ztrot/osu-artwork",
+      "id": "20160686",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osum-vertnet/osum-fish",
+      "id": "15350492",
+      "description": "Issue tracking for OSUM Fish data in the VertNet portal (portal.vertnet.org).",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "vukk/banking.statements.osuuspankki",
+      "id": "17532346",
+      "description": "Plugin for ofxstatement to read CSV files exported from the online banking service of the Finnish Osuuspankki bank.",
+      "stars": 2,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jawiegehts/osu-Songs",
+      "id": "14995009",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osum-vertnet/osum-mammals",
+      "id": "15681086",
+      "description": "Issue tracking for OSUM Mammal data in the VertNet portal (portal.vertnet.org).",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "icavrak/TinyOSUSB",
+      "id": "18608791",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "beruns/tuwien-osue",
+      "id": "15930085",
+      "description": "OSUE Delivers",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSUSVT/osusvt-telemetry",
+      "id": "19652305",
+      "description": "Oregon State University Solar Car Team - Telemetry Framework for 2015",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jarecsni/iOSUtils",
+      "id": "21525993",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osum-vertnet/osum-amphibians",
+      "id": "15681134",
+      "description": "Issue tracking for OSUM Amphibian data in the VertNet portal (portal.vertnet.org).",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osum-vertnet/osum-birds",
+      "id": "19162225",
+      "description": "Issue tracking for OSUM Bird data in the VertNet portal (portal.vertnet.org).",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "liuwanwei/iOSUtils",
+      "id": "21297854",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "malvre/iOSUtils",
+      "id": "19855269",
+      "description": "Coleção de métodos em Objective-C que ajudam no dia-a-dia",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jachicore/WebOSUI",
+      "id": "20088056",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rrgayhart/usda-phz",
+      "id": "16962198",
+      "description": "USDA Plant Hardiness Zones",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-sig/vmware-pyscripts",
+      "id": "15912081",
+      "description": "python (pyVmomi) scripts for VMware",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "petercraigmile/DaviesHarte",
+      "id": "19246216",
+      "description": "Simulation of stationary Gaussian time series using the Davies-Harte algorithm in R",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "theShmoo/osue-ws14",
+      "id": "17832566",
+      "description": "Betriebssysteme UE (SS 2014)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "33akash/SAFBuilder",
+      "id": "18490534",
+      "description": "Builds a Simple Archive Format package from files and a spreadsheet",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "varmenise/iOSunitTest",
+      "id": "19698416",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "programming086/iOSUnitTesting",
+      "id": "20553507",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "PuneCocoa/iOSUnitTesting",
+      "id": "15159709",
+      "description": "play with unit testing and bots",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dannyburrows/OSU-School-Work",
+      "id": "18278493",
+      "description": "A Placeholder for all my school documents for Oregon States' Online CS Degree",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Kauhsa/osu-pp-tracker",
+      "id": "19189587",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuar/osuar_ground_station",
+      "id": "19328011",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Osukaru/osukaru.github.io",
+      "id": "17977504",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cmrf-osu/cmrf.org.ohio-state.edu",
+      "id": "16149957",
+      "description": "Website of the Council for the Medieval and Renaissance Faire at The Ohio State University",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/corvallis-bus-hackathon-Android-example",
+      "id": "18932483",
+      "description": "Android example for pulling down Corvallis Bus data in json, breaking it up, and displaying it.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "glacials/salty_bot",
+      "id": "20457487",
+      "description": "Twitch chat bot",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "seamusmahoney/school-projects",
+      "id": "17183264",
+      "description": "Projects from undergraduate studies at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/grab-bag",
+      "id": "16299434",
+      "description": "Useful external repositories",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ConorOSullivan/ConorOSullivan.github.io",
+      "id": "21018116",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jnemecz/osu-universal-turing-machine",
+      "id": "15206534",
+      "description": "Universal Turing Machine",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "awesome/Room-Reservation",
+      "id": "15975642",
+      "description": "OSU Libraries & Press Room Reservation System",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gokhanbarisaker/iOSUnitTestSample",
+      "id": "18169767",
+      "description": "Experimental repository",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hemlebensj/OSU-REU-Fly-Casting-",
+      "id": "21145742",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "eoncoder/iOSUnaExperienciaXcode",
+      "id": "17756556",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tlimpanont/Osudio-frontend-assignment-code",
+      "id": "20065154",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-sig/osu-sig.github.io",
+      "id": "19587305",
+      "description": "Oregon State University Shared Infrastructure Group",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ahmadkfarag/capstone-5911",
+      "id": "16481555",
+      "description": "Capstone 5911 project Mobile App OSU TBI-ID",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sunfranklin/capstone-5911",
+      "id": "16824386",
+      "description": "Capstone 5911 project Mobile App OSU TBI-ID",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Nithanaroy/igor-cli",
+      "id": "20227007",
+      "description": "A CLI providing IPMI control for OSU-OSL machines",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "evagabriela/FoodFinder_ruby",
+      "id": "16396989",
+      "description": "A simple ruby project used to teach a beginner developers about the great magic of ruby",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "moxen9/rideshare",
+      "id": "15977686",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ucb-sejits/akx",
+      "id": "20659551",
+      "description": "A port of the asp matrix powers specializer",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}
