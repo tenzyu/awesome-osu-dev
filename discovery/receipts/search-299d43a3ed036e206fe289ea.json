@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2013-12-04..2014-07-07",
+  "page": 3,
+  "observed_at": "2026-12-15T23:29:13Z",
+  "status": 200,
+  "total_count": 324,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "GrimHawke/kaku",
+      "id": "15718336",
+      "description": "Japanese writing teaching game /Comp Sci seminar 2013 team project (co-authors Tommy Luo and Nick Bui) /built with Pygame",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "aidlance/cs480",
+      "id": "16037415",
+      "description": "Compiler for OSU's CS 480 (Translators) class",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "devekar/RUDP",
+      "id": "17294917",
+      "description": "Reliable UDP; developed on bitbucket",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "petercraigmile/spectral",
+      "id": "19287852",
+      "description": "R routines for carrying out the univariate spectral analysis of time series",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osteo-engineering-lab/OsteoEngineering",
+      "id": "15144577",
+      "description": "Website for Dean Osteo Engineering Lab at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSUParcel/CorvallisBusApp",
+      "id": "18946668",
+      "description": "Corvallis Bus App for OSU Bus App Hackathon",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "akrolsmir/owp",
+      "id": "19385072",
+      "description": "HTML5 osu! clone",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "chongxiangzhongdian/CTS_Realtime_Adapter",
+      "id": "18947877",
+      "description": "An adapter for the Corvallis Bus API supplying GTFS-realtime data to Google for the Corvallis Transit System.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jerryathome/Rover2014",
+      "id": "21332097",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "VinceRafale/osuevents",
+      "id": "17241604",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hugey010/HowlerAndroid",
+      "id": "16961639",
+      "description": "Android howler app for osu sp14 mobile dev 5236",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dgsrz/OSUplayer",
+      "id": "17984668",
+      "description": "A Player 4 All Osuers!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "NitroP/OSUplayer",
+      "id": "16794221",
+      "description": "A Player 4 All Osuers!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tomeon/PositiveContact",
+      "id": "18969093",
+      "description": "Project for OSU's CS496 - Mobile and Cloud Development",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jchrszcz/detrendingRT",
+      "id": "19942787",
+      "description": "R functions to detrend response time (RT) sequences",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mhouse89/osucabs",
+      "id": "18268007",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "PiotrDorosz/osuchan",
+      "id": "20578553",
+      "description": "image board",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sugarria/osucabs",
+      "id": "18252966",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "marchese29/osucabs",
+      "id": "18213074",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "rubenroy/osumo",
+      "id": "16674556",
+      "description": "Offline SUMO. Test site available at http://osumo.paas.allizom.org/",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "TheoChevalier/osumo",
+      "id": "20554036",
+      "description": "Offline SUMO. Test site available at http://osumo.paas.allizom.org/",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "r0f3n/osueta",
+      "id": "16877209",
+      "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ayanbiswas/OSUFlow",
+      "id": "18642391",
+      "description": "A flow visualization librarry",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cdmihai/eclipseReplayer",
+      "id": "18338429",
+      "description": "I replay recorded events into an Eclipse instance",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "altern/eclipseReplayer",
+      "id": "15789550",
+      "description": "CompareWithSnapshot",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MichaelHilton/eclipseReplayer",
+      "id": "16183363",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "dannydig/clientRecorder",
+      "id": "17330495",
+      "description": "This is the code that will record the clients edits for the COPE studies",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "vineeta29june/CSE5911-capstone",
+      "id": "16363511",
+      "description": "Kinect Rehab project",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bofford/CSE5911-capstone",
+      "id": "16115838",
+      "description": "Kinect Rehab project",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jamspoon/iarc",
+      "id": "17755759",
+      "description": "Code for 2012 IARC competition (6th mission)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nonbinaryprogrammer/games",
+      "id": "21254079",
+      "description": "OSU-EECS162-Assignment3-Go Fish and Poker (5 card stud)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "meinwald/hackathon-website",
+      "id": "18369831",
+      "description": "Official website for the OSU Hackathon",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "vignesh-mr/CSE5911-capstone",
+      "id": "16363117",
+      "description": "Kinect Rehab project",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jasonvasquez/DTiOSUtility",
+      "id": "16444288",
+      "description": "common utilities that will be useful across projects",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ShantiSR/iOSURLSchemes",
+      "id": "17072661",
+      "description": "iOS Code to use the URL Schemes",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "imehulpatel/iOSUIAutomation",
+      "id": "15129347",
+      "description": "Project contains the UIAutomation scripts in post action of Archive for CI integration with OS X Server",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cartermp/ClubInfo",
+      "id": "19330155",
+      "description": "Here is where general information about the club will be posted.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Omarj/iOSUtilities",
+      "id": "17134521",
+      "description": "Snippets and Scripts Collection",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "insitemobile/iOSUtilities",
+      "id": "16972904",
+      "description": "Snippets and Scripts Collection",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tpendragon/OSULUG-Website",
+      "id": "19287647",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Vae-soli/DSpaceOSUKB",
+      "id": "18666708",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "lucywyman/OSULUG-Website",
+      "id": "17575121",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cartermp/OSULUG-Website",
+      "id": "19394339",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nibalizer/OSULUG-Website",
+      "id": "16971819",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "boydcase31/iOSUSBEnum",
+      "id": "17319705",
+      "description": "Utility to enumerate USB (HSIC) devices on iOS",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "altern/CS581",
+      "id": "16527236",
+      "description": "source code of scripts for programming languages class CS581 at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "madrien/drupal-install-profile",
+      "id": "16141569",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSULUG/weechat",
+      "id": "21402115",
+      "description": "Starting configuration for the WeeChat IRC client",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jinliangxu/matlabsvm",
+      "id": "18399101",
+      "description": "N fold one against all muti-class classfication using OSU SVM",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "AlanSherman/.weechat",
+      "id": "21401211",
+      "description": "weechat config files",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sharpau/CS540Project",
+      "id": "16271664",
+      "description": "Group final project for OSU's CS540 Databases class, Winter 2014.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "milapbhojak/osuosl-mirror-sync",
+      "id": "17741859",
+      "description": "OSUOSL Mirror Syncing scripts",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bsilvereagle/hackathon-website",
+      "id": "18305183",
+      "description": "Official website for the OSU Hackathon",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pramttl/osuosl-mirror-sync",
+      "id": "17806111",
+      "description": "OSUOSL Mirror Syncing scripts",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "benlk/cmrf.org.ohio-state.edu",
+      "id": "16449221",
+      "description": "Website of the Council for the Medieval and Renaissance Faire at The Ohio State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "joeygurl/iOSUnwindSegueProgramatically",
+      "id": "19294352",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MichaelPei/Demo4iOSUITest",
+      "id": "20668893",
+      "description": "Demo4iOSUITest",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "DivineDominion/iOSUnwindSegueProgramatically",
+      "id": "19546286",
+      "description": "Basic example of calling and unwinding a segue programatically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "atahari/python",
+      "id": "21517727",
+      "description": "pythin_programming",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jcoyne/ActiveTriples",
+      "id": "21447256",
+      "description": "ActiveTriples",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "whatgoodisaroad/VParser",
+      "id": "18073476",
+      "description": "Variational Monadic Parser Combinator Library",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ringleader-molly/huion-driver",
+      "id": "21290067",
+      "description": "Linux kernel driver for Huion graphics tablets",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tpendragon/ActiveTriples",
+      "id": "19115533",
+      "description": "ActiveTriples",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "amostafa91/Bootloader",
+      "id": "19164365",
+      "description": "A simple bootloader for linux kernel",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "goyal71/Get-The-Answer",
+      "id": "18932886",
+      "description": "Gives detailed information using Object recognition in an image provided",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tjkoifoly/GooglePlusiOSUIViewAnimationSdk",
+      "id": "18999836",
+      "description": "This is a Animation of UIView just like the Google plus iOS App where Views enter with a 3D-like animation.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "afeihao/PalCard",
+      "id": "18429541",
+      "description": "仙剑奇侠传五前传卡牌小游戏iPhone版",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pollyman/PalCard",
+      "id": "20092500",
+      "description": "仙剑奇侠传五前传卡牌小游戏iPhone版",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "chaocc/PalCard",
+      "id": "18792636",
+      "description": "仙剑奇侠传五前传卡牌小游戏iPhone版",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "BaneWong/PalCard",
+      "id": "17167394",
+      "description": "仙剑奇侠传五前传卡牌小游戏iPhone版",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gpciceri/mooculus",
+      "id": "20894672",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pramttl/mirror-sync-api",
+      "id": "17905220",
+      "description": "API for scheduling projects for updates via rsync. This is a component of Google Summer of Code 2014 project with OSU Open Source Lab on FTP Mirror syncing architecture.",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jongaro/mooculus",
+      "id": "20773267",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "zolzaya/mooculus",
+      "id": "18425912",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mainelabs/Android-Wear-Codelab",
+      "id": "21234390",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "chbergeron/mooculus",
+      "id": "21251132",
+      "description": "Mooculus",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "KGabson/Android-Wear-Codelab",
+      "id": "21181601",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "baloomba/Android-Wear-Codelab",
+      "id": "21181437",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mcgregod/FEM-Final",
+      "id": "15144234",
+      "description": "Final project for OSU MATH 654 -- Numerical Analysis",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tskulbru/Android-Wear-Codelab",
+      "id": "21157792",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-mist/tweeter",
+      "id": "21220218",
+      "description": "Simple, bare-bone copy of twitter in groovy on grails. Meant to be an introductory assignment for groovy on grails.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "onphenomenon/pairup",
+      "id": "20182001",
+      "description": "Project: host an event for girls to pair up for couple hours and hack. ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eesc/custom_oap",
+      "id": "15169529",
+      "description": "Helper module for EESC maintained sites. Use for adding custom items to sites using the OSU Drupal 7 Doug Fir theme.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/extension_gallery",
+      "id": "20267178",
+      "description": "Provides an image gallery field for nodes",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kim523/technicity",
+      "id": "15945397",
+      "description": "A crowd source street view based survey tool",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-eesc/catman_user",
+      "id": "18449324",
+      "description": "Provides user related functionality",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/interview",
+      "id": "16931610",
+      "description": "A set of helpful materials and resources for an app/engineering interview",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eng/eng_build",
+      "id": "18848876",
+      "description": "OpenOSU Engineering Build",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/CTS",
+      "id": "17556980",
+      "description": "A Objective-C wrapper for Connexionz Transportation Systems (i.e. Corvallis Transportation System)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/catman_invoice",
+      "id": "18997309",
+      "description": "Catman customized clone of commerce_invoice",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/TekbotController",
+      "id": "19296036",
+      "description": "A bluetooth controller app for Tekbots",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Net/list_expiration",
+      "id": "17448953",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "electrickite/shibboleth",
+      "id": "21050553",
+      "description": "Adds Shibboleth authentication to MODX Revolution",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "B-Rich/hackabot",
+      "id": "21499763",
+      "description": "The big pile of code behind the big cuddly sea cow.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "yjarosz/tutorials",
+      "id": "19525177",
+      "description": "Tutorials for the usage of the UL HPC platform",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JeffersonLab/jlab-standard-chroma-build",
+      "id": "20072989",
+      "description": "Support nightly and static builds of the chroma suite, as well as other codes in the suite",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/oap_feature_story",
+      "id": "15115026",
+      "description": "Rotating slideshow feature for the OAP site",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/mealbux-subsidy-eDoc",
+      "id": "16921519",
+      "description": "Mealbux Subsidy Request form for Oregon State University using Kuali's eDoc form",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-App-Club/iOS-introduction",
+      "id": "19219646",
+      "description": "An introduction to iOS and Objective C",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-eesc/oap_video_carousel",
+      "id": "15115613",
+      "description": "Feature for displaying related YouTube videos from articles",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

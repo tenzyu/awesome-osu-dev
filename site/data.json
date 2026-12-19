@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "e346efd9aeb904b8aa01b51c146f429767cfe5cf207518415c92af1587ac984b",
+  "snapshot_id": "b2621c3c220f750bf201d94ef182db48e795a52f123b4fec30837ffb7735e8d7",
   "schema_version": 3,
   "query_engine_sha256": "2c1bada8da9a40c946676b9abebd3b99037434f392ab12078ef7bf218e493fbf",
   "taxonomy": {
@@ -45007,7 +45007,7 @@
         "attempts": {
           "repository": {
             "state": "not-found-or-hidden",
-            "at": "2026-12-14T09:39:30Z",
+            "at": "2026-12-15T23:30:22Z",
             "source": "https://api.github.com/repos/sawshadev/osu.py",
             "etag": null,
             "detail": "HTTP 404",
@@ -45482,7 +45482,7 @@
         "attempts": {
           "repository": {
             "state": "not-found-or-hidden",
-            "at": "2026-12-14T09:39:30Z",
+            "at": "2026-12-15T23:30:22Z",
             "source": "https://api.github.com/repos/shockpast/akatsuki-pp-js",
             "etag": null,
             "detail": "HTTP 404",
@@ -55169,6 +55169,14 @@
             "value": "2026-07-31T14:27:54Z",
             "observed_at": "2026-12-14T10:16:32Z",
             "receipt": "ev-3f1b82296e424ea5a5c690e7"
+          },
+          "latest_release": {
+            "value": {
+              "tag": "v5.3.6",
+              "published_at": "2026-07-31T14:29:01Z"
+            },
+            "observed_at": "2026-12-15T23:30:22Z",
+            "receipt": "ev-39eb6da24092c10a8b0c5a4a"
           }
         },
         "attempts": {
@@ -55190,12 +55198,14 @@
             ]
           },
           "release": {
-            "state": "rate-limited",
-            "at": "2026-12-14T09:46:51Z",
+            "state": "ok",
+            "at": "2026-12-15T23:30:22Z",
             "source": "https://api.github.com/repos/Liam-DeVoe/ossapi/releases/latest",
-            "etag": null,
-            "detail": "rate limit; resume after reset",
-            "fields": []
+            "etag": "\"3b39915805313ec5b5b8615c5dbffa1b8c3c22d1905c7420e3aa2833f670910a\"",
+            "detail": null,
+            "fields": [
+              "latest_release"
+            ]
           },
           "commit": {
             "state": "ok",
@@ -55286,6 +55296,17 @@
         }
       ],
       "metadata_evidence": [
+        {
+          "id": "ev-39eb6da24092c10a8b0c5a4a",
+          "url": "https://api.github.com/repos/Liam-DeVoe/ossapi/releases/latest",
+          "claim": "release projection: {\"latest_release\": {\"published_at\": \"2026-07-31T14:29:01Z\", \"tag\": \"v5.3.6\"}}",
+          "level": "documented",
+          "blob_sha": null,
+          "locator": null,
+          "checked_at": "2026-12-15",
+          "source_type": "repository-metadata",
+          "access": "retrieved"
+        },
         {
           "id": "ev-3f1b82296e424ea5a5c690e7",
           "url": "https://api.github.com/repos/Liam-DeVoe/ossapi/commits/master",
@@ -80593,6 +80614,14 @@
           "value": "2026-07-31T14:27:54Z",
           "observed_at": "2026-12-14T10:16:32Z",
           "receipt": "ev-3f1b82296e424ea5a5c690e7"
+        },
+        "latest_release": {
+          "value": {
+            "tag": "v5.3.6",
+            "published_at": "2026-07-31T14:29:01Z"
+          },
+          "observed_at": "2026-12-15T23:30:22Z",
+          "receipt": "ev-39eb6da24092c10a8b0c5a4a"
         }
       },
       "attempts": {
@@ -80614,12 +80643,14 @@
           ]
         },
         "release": {
-          "state": "rate-limited",
-          "at": "2026-12-14T09:46:51Z",
+          "state": "ok",
+          "at": "2026-12-15T23:30:22Z",
           "source": "https://api.github.com/repos/Liam-DeVoe/ossapi/releases/latest",
-          "etag": null,
-          "detail": "rate limit; resume after reset",
-          "fields": []
+          "etag": "\"3b39915805313ec5b5b8615c5dbffa1b8c3c22d1905c7420e3aa2833f670910a\"",
+          "detail": null,
+          "fields": [
+            "latest_release"
+          ]
         },
         "commit": {
           "state": "ok",
@@ -85521,7 +85552,7 @@
       "attempts": {
         "repository": {
           "state": "not-found-or-hidden",
-          "at": "2026-12-14T09:39:30Z",
+          "at": "2026-12-15T23:30:22Z",
           "source": "https://api.github.com/repos/shockpast/akatsuki-pp-js",
           "etag": null,
           "detail": "HTTP 404",
@@ -85550,7 +85581,7 @@
       "attempts": {
         "repository": {
           "state": "not-found-or-hidden",
-          "at": "2026-12-14T09:39:30Z",
+          "at": "2026-12-15T23:30:22Z",
           "source": "https://api.github.com/repos/sawshadev/osu.py",
           "etag": null,
           "detail": "HTTP 404",
@@ -107631,12 +107662,12 @@
       "language": 303,
       "default_branch": 317,
       "detected_license": 213,
-      "latest_release": 145,
+      "latest_release": 146,
       "default_branch_head": 317,
       "default_branch_commit_at": 317
     },
     "metadata_quality": {
-      "as_of": "2026-12-14T10:16:32Z",
+      "as_of": "2026-12-15T23:30:22Z",
       "fields": {
         "stars": {
           "fresh": 317,
@@ -107679,9 +107710,9 @@
           "unknown": 106
         },
         "latest_release": {
-          "fresh": 145,
+          "fresh": 146,
           "stale": 0,
-          "unknown": 174
+          "unknown": 173
         },
         "default_branch_head": {
           "fresh": 317,
@@ -107701,7 +107732,7 @@
     "assertions": 179,
     "candidate_states": {
       "accepted": 224,
-      "unresolved": 6311,
+      "unresolved": 7032,
       "rejected": 27
     },
     "coverage_limit": "Bounded sources; unresolved and unseen resources may exist. No global absence or saturation claim."
