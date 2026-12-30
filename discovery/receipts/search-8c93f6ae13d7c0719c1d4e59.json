@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2016-11-19..2017-06-22",
+  "page": 3,
+  "observed_at": "2026-12-30T10:57:07Z",
+  "status": 200,
+  "total_count": 859,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "ValliereMagic/osuTournamentScoreS",
+      "id": "74849394",
+      "description": "osu! Tournament Scoring system",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuosl/pelican_theme_osu2017",
+      "id": "90195940",
+      "description": "Pelican theme matching OSU's 2017 web branding.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "erranterudite/OSUCCS",
+      "id": "77229378",
+      "description": "OSU CCS App",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Adoresim/Skin",
+      "id": "79058060",
+      "description": "Skins for osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SarahCawley/Capstone",
+      "id": "82141044",
+      "description": "OSU Capstone Project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "shadowbanter/osu-files",
+      "id": "87696585",
+      "description": "my osu stuff",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kylepj/Capstone",
+      "id": "74411772",
+      "description": "OSU capstone project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kylepj/API-cloud-backend",
+      "id": "74410183",
+      "description": "OSU capstone project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "subnotes/gemini",
+      "id": "87651791",
+      "description": "OSU Capstone Project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "maxmaceachern/Employee-Recognition-Website",
+      "id": "77485570",
+      "description": "OSU Capstone Project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nosue/cassandra2",
+      "id": "94307208",
+      "description": "osu! Bancho server",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "olivasd/OSU-CS290-Tester",
+      "id": "78952593",
+      "description": "OSU-CS290-Tester",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "danbeyer/Operating-Systems---Shell-C",
+      "id": "82984946",
+      "description": "OSU Operating Systems",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "k-kiis-tech/OSU-projects",
+      "id": "77111903",
+      "description": "OSU Class Projects",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "neotifa/SewSmart",
+      "id": "74241010",
+      "description": "OSU Hackathon 2016",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "grzesjam/osuMusCopAndTag",
+      "id": "85243249",
+      "description": "Simple python script to copy music from Osu! and change TagID and name of file to correct one.",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "Glasses-are-90-me/Osu-Beatmap-Repackager",
+      "id": "94665500",
+      "description": "For use to import Osu! beatmaps to Osu!lazer without downloading",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RoryDeken/Buckeye-Ipsum",
+      "id": "82984466",
+      "description": "A Lorem Ipsum Generator that is all OSU and OSU branded",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "longjo/CS290",
+      "id": "87633387",
+      "description": "webDev Spring 2017 OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Sean-DK/osu-practice",
+      "id": "89005150",
+      "description": "Beatmap selector for osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "n04h/N04h-Edit",
+      "id": "83067499",
+      "description": "osu! my skin XD",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Sorakri/cs290",
+      "id": "87762383",
+      "description": "depository for osu cs290",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jordansgrant/CS475",
+      "id": "88430172",
+      "description": "OSU CS475 Parallel Programming",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ivanmius/MIDI_chord",
+      "id": "74183596",
+      "description": "OSU Hackathon project 2016",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tonortiz/SortingMachine-with-Heapsort",
+      "id": "83475876",
+      "description": "OSU Project number 5",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rutgerfarry/cs325",
+      "id": "80563201",
+      "description": "Analysis of Algorithms @OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hardergeorge/CS325_Winter17",
+      "id": "80882515",
+      "description": "OSU CS325 Winter 2017",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tonortiz/SortingMachine-with-Heapsort-1-",
+      "id": "83476027",
+      "description": "Project 5 OSU CSE ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Russspruce/how_to_github",
+      "id": "83768964",
+      "description": "OSU How-To Project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hawthord/OSU-CS290",
+      "id": "78608021",
+      "description": "Repository for OSU, CS290",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-STARLAB/lab_setup",
+      "id": "91029637",
+      "description": "This file will help you setup the simplescalar under Ubuntu 12",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/coordinate-converter",
+      "id": "89642692",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DevinBecker/Robotics_2017",
+      "id": "86641512",
+      "description": "OSU Robotics Competiton 2017",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "npouliquen/HackOhio",
+      "id": "74213035",
+      "description": "2016 OSU Hackathon Project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "NomThePuppet/CS290_WebDev",
+      "id": "87753214",
+      "description": "osu online course repository",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "stravant/osuhistory",
+      "id": "81876657",
+      "description": "Collect and Display historical user ranking information for the Rhythm game osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ecisneros8/osupac",
+      "id": "78558489",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "shashanktiwary/osumedutech",
+      "id": "93229626",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "danyollee/OSUOSL",
+      "id": "85008957",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tapgar/osurlg",
+      "id": "87418135",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cbeaudrie/OSUOrganics",
+      "id": "81296178",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "shredcoder/OSUWebspace",
+      "id": "77195851",
+      "description": "webapp written in GOlang for my oregon state webspace ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "vaeduffblvrk/osuwake",
+      "id": "80630033",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "clevermastaflow2/osuas",
+      "id": "95165558",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "samtjacobs/OSUmasterychallenge",
+      "id": "75151499",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "enatti/osusi",
+      "id": "92370184",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSUKA1/OSUKA",
+      "id": "80725387",
+      "description": "first_app",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "radiian/OSUITC",
+      "id": "82529484",
+      "description": "Repo for all things OSU IT Club",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuswe/osusweapp",
+      "id": "83093388",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hhubris/osupgrades",
+      "id": "90461977",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "miazhang12/OSUBuilding",
+      "id": "81154830",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Victoralin10/OSuni",
+      "id": "95040116",
+      "description": "Simulación de un sistema operativo como proyecto del curso ST324. Facultad de Ingeniería de Sistemas de la Universidad Nacional de Ingeniería. ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "retixi/osusume",
+      "id": "74242963",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "IamEld3st/osuacc",
+      "id": "87350714",
+      "description": "A small page to show latest accuracy scores from a MP lobby in osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "vmarkevych/osuripoff",
+      "id": "91475368",
+      "description": "click the circles",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Sakanakunn/osusumekun",
+      "id": "87616447",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zavalroman/osubaka",
+      "id": "75004699",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hannahhe/OSUHackathon",
+      "id": "88304165",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OpenSourceUiA/osuia",
+      "id": "93554455",
+      "description": "OpenSourceUiA nettside",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "moore3071/OSUtrition",
+      "id": "81602014",
+      "description": "Mobile Apps class project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "n-kurasawa/osushi",
+      "id": "93932448",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "linuxbox10/osupdatermips",
+      "id": "79480794",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rutgerfarry/cs331",
+      "id": "88676736",
+      "description": "Introduction to Artificial Intelligence @OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dylanw3000/CS475",
+      "id": "91111150",
+      "description": "Parallel Programming Class at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "themightyscot/cs290",
+      "id": "78463853",
+      "description": "for cs290 class at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "drrick42/Element-Zeta-Game-Final",
+      "id": "76989159",
+      "description": "OSU Capstone Project AU 16",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wilsjame/CS261",
+      "id": "87688743",
+      "description": "Data Structures OSU Spring '17",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gregwario/helloOSU",
+      "id": "78326709",
+      "description": "test repo for OSU CS290",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hirofumiosumi/osumi-0515",
+      "id": "91321634",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RMarc96/OSU-Classes",
+      "id": "91018684",
+      "description": "Repo for keeping class materials and memories and whatnot",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "aoowweenn/osu-rs",
+      "id": "87481804",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "GVmG/osu_ar",
+      "id": "87468206",
+      "description": "A visualization of Approach Rate effect on notes in the rhythm game osu! (not interactive)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Josephfilbert/osu-Hardlinker",
+      "id": "80510629",
+      "description": "Hardlinker for osu! music and video files to save space",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ahmedbedewy/osu-bedewy",
+      "id": "87243647",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Hansausage/osu-brew",
+      "id": "78429663",
+      "description": "Experimental osu! client for the 3DS using ctrulib, sf2dlib, and sfil",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "AntonHakansson/MicroOSU",
+      "id": "78853093",
+      "description": "PIC school project",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "h3oCharles/osu-skin",
+      "id": "83919462",
+      "description": "-[ TheMadCharles ]-'s Skin",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "ghostDevGit/osu--Indirect",
+      "id": "88884246",
+      "description": "ghost! Product",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "HackedFuture/Project-Osu",
+      "id": "76228824",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "neotifa/SampleTestAutomationSuite",
+      "id": "87249545",
+      "description": "Testing OSU 3901 Carmen Course",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Team-NiNE/petit-admin",
+      "id": "87176284",
+      "description": "osu!petit's Admin Site.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gobeavs/cs290",
+      "id": "78909359",
+      "description": "OSU CS 290 Winter 2017",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ChocolateSwan/WEB_osurikova",
+      "id": "88492757",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "maple3142/osu_export",
+      "id": "85956138",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Team-NiNE/petit-apply",
+      "id": "86964957",
+      "description": "osu!petit's Apply Site.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuripple/levbod",
+      "id": "77707428",
+      "description": "le very basic osu!direct",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Kontorted/KontortedSkins",
+      "id": "78257083",
+      "description": "Kontorted skin compilation for osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "EdrowsLuo/osu-whathelper",
+      "id": "82808600",
+      "description": "一个android端的osu工具",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "garrisonf/Teensy-Button",
+      "id": "92969941",
+      "description": "Done at OSU's hWeekend.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jorolf/Vitaru",
+      "id": "91797153",
+      "description": "custom gamemode for osu!lazer",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Eve-ning/pattern-generator",
+      "id": "86683823",
+      "description": "Creates osu!mania patterns randomly",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OSUC/osuc_snapshot",
+      "id": "75328674",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "esbentax/osu-map",
+      "id": "74864382",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dtram52/CS290",
+      "id": "78961991",
+      "description": "OSU - CS290 Web Development Assignments",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "doIIarplus/osu-replayer",
+      "id": "88941887",
+      "description": "Program that plays back replay files (.osr) for osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lordscales91/Osu-Replays",
+      "id": "84656197",
+      "description": "A way to get all your hidden replays",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "a1aw/osumer-updater",
+      "id": "78203819",
+      "description": "An updater/installer for osumer",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ecpii/mdp-osu",
+      "id": "94102579",
+      "description": "Another Markdown Previewer (tailored for osu!wiki)",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "jxu/osu-analyzer",
+      "id": "76323604",
+      "description": "Analyze replays and beatmaps",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "kitware-data-solutions/osumo-ansible",
+      "id": "85855863",
+      "description": "A Vagrant/Ansible deployment for OSUMO",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    }
+  ],
+  "error": null
+}

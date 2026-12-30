@@ -10,61 +10,61 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c08857c96cf90382e95a08c5"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2c7899c4bc19ca7bf8800bdd"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c08857c96cf90382e95a08c5"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2c7899c4bc19ca7bf8800bdd"
     },
     "created_at": {
       "value": "2026-10-08T16:52:15Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c08857c96cf90382e95a08c5"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2c7899c4bc19ca7bf8800bdd"
     },
     "pushed_at": {
       "value": "2026-10-08T16:54:40Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c08857c96cf90382e95a08c5"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2c7899c4bc19ca7bf8800bdd"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c08857c96cf90382e95a08c5"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2c7899c4bc19ca7bf8800bdd"
     },
     "language": {
       "value": "JavaScript",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c08857c96cf90382e95a08c5"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2c7899c4bc19ca7bf8800bdd"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c08857c96cf90382e95a08c5"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2c7899c4bc19ca7bf8800bdd"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c08857c96cf90382e95a08c5"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2c7899c4bc19ca7bf8800bdd"
     },
     "default_branch_head": {
       "value": "b28ddfb7dae2c28d126ad157082a934abf6131d1",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-589e8f41958a12ef355ef678"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f21d0356b5590c4038e00bc4"
     },
     "default_branch_commit_at": {
       "value": "2026-10-08T16:54:36Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-589e8f41958a12ef355ef678"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f21d0356b5590c4038e00bc4"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/trytodupe/o3c-tapscope",
-      "etag": null,
+      "etag": "\"20a0f4f20342849fff8b1533b4d0e05230380a748b4ef2176fd130dbf50c3adc\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/trytodupe/o3c-tapscope/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/trytodupe/o3c-tapscope/commits/main",
-      "etag": "\"58ab1e54f0fc472507e367e382d769622aba2b2a39547a0640f69cc9f7d7ec08\"",
+      "etag": "\"8e9390a9fcfd38e95cb779c00758de45228b6b7f9226799f3452a99705723ec2\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

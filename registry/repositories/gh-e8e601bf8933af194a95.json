@@ -10,56 +10,56 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c1764e4933cd89617f4cbfc3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-545ad9f6fe3c020b39993ba2"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c1764e4933cd89617f4cbfc3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-545ad9f6fe3c020b39993ba2"
     },
     "created_at": {
       "value": "2026-12-05T20:16:16Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c1764e4933cd89617f4cbfc3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-545ad9f6fe3c020b39993ba2"
     },
     "pushed_at": {
       "value": "2026-12-05T20:17:00Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c1764e4933cd89617f4cbfc3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-545ad9f6fe3c020b39993ba2"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c1764e4933cd89617f4cbfc3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-545ad9f6fe3c020b39993ba2"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c1764e4933cd89617f4cbfc3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-545ad9f6fe3c020b39993ba2"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c1764e4933cd89617f4cbfc3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-545ad9f6fe3c020b39993ba2"
     },
     "default_branch_head": {
       "value": "1b86299fbb724037ff74d1a73fc450567d8ded0c",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-e853e0250fc340124f57b5fe"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ff2879a45a263904153caad2"
     },
     "default_branch_commit_at": {
       "value": "2026-12-05T20:13:56Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-e853e0250fc340124f57b5fe"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ff2879a45a263904153caad2"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/RiaLnN/osu-lazer-presence",
-      "etag": null,
+      "etag": "\"4a6100c38d0060811fec63f47173ad1eee15fa0e92234fd1bfd00ba9b36695ad\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/RiaLnN/osu-lazer-presence/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/RiaLnN/osu-lazer-presence/commits/main",
-      "etag": "\"9c10b8442c288c7c3e7ab4c0b49e7df440a2efee4017fbd86a8d1d40b99d57db\"",
+      "etag": "\"e75a135696705ddb658a9768406a87db2557ee3d2bff343e94c04f4e71eb653d\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

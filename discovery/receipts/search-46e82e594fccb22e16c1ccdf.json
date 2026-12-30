@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2016-04-17..2016-11-18",
+  "page": 6,
+  "observed_at": "2026-12-30T10:57:07Z",
+  "status": 200,
+  "total_count": 614,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "osu-mist/dublabs-vcf-files",
+      "id": "57234577",
+      "description": "Code leveraged by jenkins to produce vcf files for osu buildings and dining locations.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cser017/OSU_PrintingHelper_iOS",
+      "id": "63473083",
+      "description": "version 1.2.0",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "yuriy-bezrukov/js_ConcentrationInTheIndustry",
+      "id": "57976909",
+      "description": "Work for OSU, showing the concentration of firms in the industry for Economics classes",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "KrisnaIrawan/OSU-CS290-Tester-1",
+      "id": "61957751",
+      "description": "CS 290 Test",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bmwyatt/PLNT-5110",
+      "id": "70260148",
+      "description": "This repository contains files related to assignments for the PLNT 5110 course at OSU.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Dereku/beatmap-analyzer",
+      "id": "72765600",
+      "description": "Parser, difficulty and performance calculator for osu! beatmaps.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "JustBenj/riptide",
+      "id": "71073562",
+      "description": "Documentation for OSU's RoboSub 2016 AUV, Riptide.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tsbreuer/beatmap-analyzer",
+      "id": "69396860",
+      "description": "Parser, difficulty and performance calculator for osu! beatmaps.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jeannegarciano/Android-Wear-Codelab",
+      "id": "63707911",
+      "description": "Android Wear codelab for the GDG OSU Stillwater",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "IEEE-OSU/Sumobot",
+      "id": "71486673",
+      "description": "2017 IEEE SAC Sumobot Competition",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/timeline",
+      "id": "69498229",
+      "description": "A visual representation of the history of CASS",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dfb-osu/Notepad",
+      "id": "68476235",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-uwrt/avr1634",
+      "id": "65169905",
+      "description": "ATtiny1634",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "hartleyn-osu/CS290Repo",
+      "id": "69843171",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Flapjack/Test",
+      "id": "64779002",
+      "description": "TestRepository",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/relaytest",
+      "id": "70088115",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/hubot",
+      "id": "62833867",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dfb-osu/BJT",
+      "id": "67136351",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dfb-osu/TestTemplate",
+      "id": "66324570",
+      "description": "TestTemplate",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wilsonja-osu/cs290",
+      "id": "61580677",
+      "description": "First week",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hartleyn-osu/290Repo",
+      "id": "69843319",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-LRAM/DASHBoard",
+      "id": "59788769",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jonese1234/osr-stuff",
+      "id": "66959040",
+      "description": "reading osu! replays and making cool stuff with them",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "iConor/riptide-ros",
+      "id": "68987097",
+      "description": "Robot Operating System packages for OSU's Riptide AUV.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ThePooN/storasbot",
+      "id": "68529564",
+      "description": "A Discord bot for osu! leaderboad tracking and notifications.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "lutz294/riptide-ros",
+      "id": "69187739",
+      "description": "Robot Operating System packages for OSU's Riptide AUV.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "DoubleSlashDesign2/App42iOSUnity3DPushPlugin",
+      "id": "62958663",
+      "description": "App42 iOS push notification plugin for Unity3D and sample",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "fbxiang/ChordEditor",
+      "id": "67427605",
+      "description": "A manually chord transcription tool made by C# based on OSU! sound data and beat info.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hueter/network-chat-demo",
+      "id": "72399698",
+      "description": "From OSU Networking class - implementation of a simple chat server and client in Python and C.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "fnk0/TicEmojiToe",
+      "id": "73885279",
+      "description": "Simple Tic Tac Toe using Emojis. Created for GDG OSU Stillwater as  a codelab for students.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pckv/votebot",
+      "id": "62337679",
+      "description": "an IRC bot offering an alternative to osu! voting threads.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mhamann3/mixingsoftware",
+      "id": "61008076",
+      "description": "m-files used by the Ocean Mixing Group at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tsbreuer/bancho-api",
+      "id": "69396854",
+      "description": "Common API for custom osu!Bancho client and server software.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ThePooN/nodesu",
+      "id": "64865920",
+      "description": "A node.js library for osu!'s services (api & chat)",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sumpcre/Coordination",
+      "id": "64237549",
+      "description": "Repo to help the OSU SWC/DC instructors coordinate ourselves",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mccordd/Vantage",
+      "id": "66301304",
+      "description": "A text C++ game created originally for OSU's CS162, you awake with amnesia in strange circumstances...",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Dereku/bancho-api",
+      "id": "72765739",
+      "description": "Common API for custom osu!Bancho client and server software.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pombredanne/fenestra",
+      "id": "64735817",
+      "description": "A dashboard displaying stats about the OSU Open Source Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Zegelink/LightBox_Teensy3.1_SonarSensor",
+      "id": "59877955",
+      "description": "This project is done during HWeekend in OSU. It uses two sonar sensors to control 2x3 LEDs.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mzhang28/bancho-api",
+      "id": "63571539",
+      "description": "Common API for custom osu!Bancho client and server software.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "r-bowman/Coordination",
+      "id": "63268761",
+      "description": "Repo to help the OSU SWC/DC instructors coordinate ourselves",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "b01902077/pbrt-realistic-camera",
+      "id": "73779194",
+      "description": "Realistic Camera Implementation in PBRT Lab3 CSE 5545 OSU Sp 13 ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "arasharchor/HEImageSegmentation",
+      "id": "65057054",
+      "description": "HEImage Segmentation project with ConvNets for Deep Learning class at OSU.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "wangs0007/pbrt-realistic-camera",
+      "id": "69572280",
+      "description": "Realistic Camera Implementation in PBRT Lab3 CSE 5545 OSU Sp 13 ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-mist/api-vagrant",
+      "id": "59683592",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OPEnSLab-OSU/Wind_Vane",
+      "id": "65238352",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/ansible-elasticsearch",
+      "id": "60281551",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dfb-osu/CS261-F16",
+      "id": "68476539",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "maria-powell-osu/ruby",
+      "id": "68311195",
+      "description": "Ruby Exercises",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-snmpd",
+      "id": "64326918",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-postfix",
+      "id": "73964400",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "42chris/CSE5236TrailerApp",
+      "id": "70842933",
+      "description": "Project for OSU CSE 5236: An Android app that allows users to create short, personalized movie-trailer-style videos.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-itis/ansible-fixsplunk",
+      "id": "63369092",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Geomatics/firsttry-kellumko",
+      "id": "59155391",
+      "description": "firsttry-kellumko created by GitHub Classroom",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/vagrant-hubot",
+      "id": "62834049",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-particle-astrophysics/taumc",
+      "id": "56723148",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OPEnSLab-OSU/Getting-Started",
+      "id": "65751995",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tangzhen-osu/cs534-id3",
+      "id": "73350234",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "gamblej-osu/ST599_R",
+      "id": "71158111",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/ansible-hubot",
+      "id": "62833913",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/careers-api",
+      "id": "72156335",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dschlitt/foal-score-android",
+      "id": "56454199",
+      "description": "Repository is now inactive. Moved to code.OSU repo --The FoalScore Android application for Katarzyna Dembek and Ramiro Toribio ",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "prophet60091/mobileApp",
+      "id": "72711095",
+      "description": "Mobile App using the Ionic Framework to track locations and beers, for a OSU project in mobile app development",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "megantfanning/ETA-Endless-Runner",
+      "id": "65498989",
+      "description": "Networked 2 player endless runner in python for  capstone OSU: CS 419 ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "xubingyue/beatfever",
+      "id": "59653639",
+      "description": "An open-source reimplementation of the osu! \"game engine\" in Lua/Love2d",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "AntonioModer/beatfever",
+      "id": "64013059",
+      "description": "An open-source reimplementation of the osu! \"game engine\" in Lua/Love2d",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Dereku/bancho-client",
+      "id": "72765530",
+      "description": "A custom client for osu!Bancho with basic command, multiplayer and packet handling.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tmcarlisle/building-carpentries-communities",
+      "id": "56541819",
+      "description": "Draft paper about the experience of building Carpentries communities at OU and OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "laufers/building-carpentries-communities",
+      "id": "56541574",
+      "description": "Draft paper about the experience of building Carpentries communities at OU and OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "vendethiel/osssss",
+      "id": "59841359",
+      "description": "Simple osu api wrapper that I can use with both requests and aiohttp",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sclayton29/building-carpentries-communities",
+      "id": "58085823",
+      "description": "Draft paper about the experience of building Carpentries communities at OU and OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-mist/id-images-api",
+      "id": "64254174",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "OPEnSLab-OSU/Soil-Vapor-Sampling",
+      "id": "63640694",
+      "description": "Location to find the 3D model of the coupler",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/mock-grades-api",
+      "id": "67081777",
+      "description": "Mock / test api for grades because we love fake test data :) .",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS362-F16/assignments-robins21",
+      "id": "69058933",
+      "description": "assignments-robins21 created by GitHub Classroom",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-ceti/ceti-sb-ios",
+      "id": "58365129",
+      "description": "The IOS version of the Delphos City School Business app",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dfb-osu/master-assignment-5",
+      "id": "73298770",
+      "description": "Priority queues",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-LRAM/GSP-LRAM-UserFiles",
+      "id": "72472147",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/sdg-deployment-scripts",
+      "id": "56713749",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/oauth2-consent-prototype",
+      "id": "66891803",
+      "description": "Prototype consent app for oauth2.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/ansible-dropwizard-api",
+      "id": "59686272",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/old-terms-api",
+      "id": "63448744",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "dfb-osu/OpenGLText",
+      "id": "71035049",
+      "description": "Efficient and clean text rendering for OpenGL",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-mist/course-subjects-api",
+      "id": "63664183",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS362-F16/assignments-bridgesmith17",
+      "id": "69172942",
+      "description": "assignments-bridgesmith17 created by GitHub Classroom",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hartleyn-osu/how-to-final",
+      "id": "74096910",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/class-search-api",
+      "id": "62675361",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dfb-osu/TestHWRepo",
+      "id": "66858802",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-uwrt/arbotix",
+      "id": "65169655",
+      "description": "Drivers and hardware definitions for the arbotix",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "osu-mist/api-load-test",
+      "id": "68852839",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "megantfanning/schoolwork_Portfolio",
+      "id": "65050187",
+      "description": "some of the more interesting projected that I made while at OSU.  Includes game of life, a shell, FTP service and some websites.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CMS/delphes",
+      "id": "60206799",
+      "description": "A framework for fast simulation of a generic collider experiment",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "patrickrlooney/TicEmojiToe",
+      "id": "73975155",
+      "description": "Simple Tic Tac Toe using Emojis. Created for GDG OSU Stillwater as  a codelab for students.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "BLumia/ChordEditor",
+      "id": "67698309",
+      "description": "A manually chord transcription tool made by C# based on OSU! sound data and beat info.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-mist/apigee-kvm-entry-reset",
+      "id": "72879402",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-mist/id-images-load-testing",
+      "id": "73217154",
+      "description": "This repository is used to run load testing against the id-images api.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Carpentry/2016-10-13-okstate",
+      "id": "68128670",
+      "description": "Software Carpentry Workshop",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/sdg-python-error-logging",
+      "id": "63712939",
+      "description": "Python error logging service",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS-325/Project_Three_LP",
+      "id": "73020492",
+      "description": "Project Three: Linear Programming",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-Carpentry/2017-01-03-okstate",
+      "id": "73854113",
+      "description": "Software Carpentry Workshop",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

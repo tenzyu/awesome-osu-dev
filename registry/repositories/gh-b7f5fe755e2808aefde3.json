@@ -10,56 +10,56 @@
   "observations": {
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-54a6b10452fcdc776b565f9a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-07708e84c24cad9eb5321dc6"
     },
     "pushed_at": {
       "value": "2026-01-16T23:48:48Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-54a6b10452fcdc776b565f9a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-07708e84c24cad9eb5321dc6"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-54a6b10452fcdc776b565f9a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-07708e84c24cad9eb5321dc6"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-54a6b10452fcdc776b565f9a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-07708e84c24cad9eb5321dc6"
     },
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-54a6b10452fcdc776b565f9a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-07708e84c24cad9eb5321dc6"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-54a6b10452fcdc776b565f9a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-07708e84c24cad9eb5321dc6"
     },
     "created_at": {
       "value": "2026-01-16T21:22:27Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-54a6b10452fcdc776b565f9a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-07708e84c24cad9eb5321dc6"
     },
     "default_branch_head": {
       "value": "dddd72789b41ac2616a45e5b4c7dd09235562f47",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-65e579d57c0dc6f093c82332"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-66dac562ba4b35b881e7402c"
     },
     "default_branch_commit_at": {
       "value": "2026-01-16T23:48:44Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-65e579d57c0dc6f093c82332"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-66dac562ba4b35b881e7402c"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/cmyui/ReplayAnalyzer",
-      "etag": null,
+      "etag": "\"fde0edfa199c0d191bea7c3fce6b19393a715b1da6d260d67b74801f6c34291a\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/cmyui/ReplayAnalyzer/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/cmyui/ReplayAnalyzer/commits/main",
-      "etag": "\"2033ca882dd427fe2e20d67db725654718792debc75f0ee691ba4e3db8cae15c\"",
+      "etag": "\"9a905541a00a1b622db8074a0c0e75ca5647a4b3eaea12fc58766d345fea9e8e\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

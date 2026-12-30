@@ -9,70 +9,70 @@
   "fork_of": null,
   "observations": {
     "stars": {
-      "value": 157,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6cc57ea9e5213c790a444b02"
+      "value": 158,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f7d0ab0b6c77bc4100f591cc"
     },
     "forks": {
       "value": 8,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6cc57ea9e5213c790a444b02"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f7d0ab0b6c77bc4100f591cc"
     },
     "created_at": {
       "value": "2019-03-22T02:24:33Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6cc57ea9e5213c790a444b02"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f7d0ab0b6c77bc4100f591cc"
     },
     "pushed_at": {
       "value": "2026-07-16T19:47:17Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6cc57ea9e5213c790a444b02"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f7d0ab0b6c77bc4100f591cc"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6cc57ea9e5213c790a444b02"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f7d0ab0b6c77bc4100f591cc"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6cc57ea9e5213c790a444b02"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f7d0ab0b6c77bc4100f591cc"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6cc57ea9e5213c790a444b02"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f7d0ab0b6c77bc4100f591cc"
     },
     "detected_license": {
       "value": "AGPL-3.0",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6cc57ea9e5213c790a444b02"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f7d0ab0b6c77bc4100f591cc"
     },
     "latest_release": {
       "value": {
         "tag": "v2.15.6",
         "published_at": "2023-02-07T07:42:05Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-6e21d5ec66f216b7ccad6c7e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-205c5a35ee79c083efb369e5"
     },
     "default_branch_head": {
       "value": "841cc5c04ba3eb9cbcc1b5435be3842cfbc87f77",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-c5b3357d1e67cbc27551a708"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-581ed4bed6b3bc0ec79b15aa"
     },
     "default_branch_commit_at": {
       "value": "2026-05-31T22:28:18Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-c5b3357d1e67cbc27551a708"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-581ed4bed6b3bc0ec79b15aa"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/circleguard/circleguard",
-      "etag": null,
+      "etag": "\"19e345194a8f208bbc88a23a3ab15fc6a0f8db3dd4388fa19d5e0bf005122603\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/circleguard/circleguard/releases/latest",
-      "etag": "\"b4f6145645d2085e9d0db566f0301ab6fe28d718d592d5f4983d6d44bd7bebcc\"",
+      "etag": "\"81a19c6e2a14d9b49ff0326ea626c14acc4d47d42a6eea6ed8ceabc8f7b826ba\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/circleguard/circleguard/commits/master",
-      "etag": "\"c9ff435e515131141b7ffafc1c65c1a4382a0547f99d5cf5f03c82ae3b976754\"",
+      "etag": "\"53fdc5563a73fe3b9dbae5c98b734937ea56e3b1d47c5f8611c3adf8c083bab9\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

@@ -10,69 +10,69 @@
   "observations": {
     "detected_license": {
       "value": "LGPL-3.0",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-9fbc51c25d7722ca6b1cc2c2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e0fff97ba971348c4ad58639"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-9fbc51c25d7722ca6b1cc2c2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e0fff97ba971348c4ad58639"
     },
     "pushed_at": {
-      "value": "2026-12-13T02:51:52Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-9fbc51c25d7722ca6b1cc2c2"
+      "value": "2026-12-30T04:43:37Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e0fff97ba971348c4ad58639"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-9fbc51c25d7722ca6b1cc2c2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e0fff97ba971348c4ad58639"
     },
     "default_branch": {
       "value": "0.6.x",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-9fbc51c25d7722ca6b1cc2c2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e0fff97ba971348c4ad58639"
     },
     "stars": {
-      "value": 4334,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-9fbc51c25d7722ca6b1cc2c2"
+      "value": 4404,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e0fff97ba971348c4ad58639"
     },
     "forks": {
-      "value": 596,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-9fbc51c25d7722ca6b1cc2c2"
+      "value": 608,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e0fff97ba971348c4ad58639"
     },
     "created_at": {
       "value": "2019-09-30T02:58:36Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-9fbc51c25d7722ca6b1cc2c2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e0fff97ba971348c4ad58639"
     },
     "latest_release": {
       "value": {
         "tag": "v0.6.8.1",
         "published_at": "2026-10-29T00:55:10Z"
       },
-      "observed_at": "2026-12-13",
-      "receipt": "ev-685697f986239c8489aa113e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-389e06203e49f297e66ae897"
     },
     "default_branch_head": {
-      "value": "c6c283c28dfa59c02fdc359deaf73d23ec0fee76",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-f0328d2a52bc3039521c2dd2"
+      "value": "cc7174537061df39eaaeac4b3ae9ebe2fe0ec35f",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d36ffdd101e8edf57693579a"
     },
     "default_branch_commit_at": {
-      "value": "2026-12-13T02:51:51Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-f0328d2a52bc3039521c2dd2"
+      "value": "2026-12-30T04:43:36Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d36ffdd101e8edf57693579a"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/OpenTabletDriver/OpenTabletDriver",
-      "etag": null,
+      "etag": "\"3466c6bfa3ec4cecd83edd17ca0adb9bb9ebbaff0c99350ef611f841f1660fe9\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/OpenTabletDriver/OpenTabletDriver/releases/latest",
-      "etag": null,
+      "etag": "\"8fd9139b357b5e914e3748f10ab9d38af27a301fc20ce3990e728ccefa4f3606\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/OpenTabletDriver/OpenTabletDriver/commits/0.6.x",
-      "etag": "\"ba73dfad42d1677c6b59dd054c2e927de0381728e69f3216267653bd5e08470f\"",
+      "etag": "\"a12e7ee1dc5d0f4171bd58533aa9f17e356db8cb1fe117b40161f8390f4b63dc\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

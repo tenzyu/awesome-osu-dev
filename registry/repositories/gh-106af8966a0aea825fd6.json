@@ -10,61 +10,61 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5fb323edc9f6def17329c83b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6aa2fac29924f5466dbbf908"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5fb323edc9f6def17329c83b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6aa2fac29924f5466dbbf908"
     },
     "created_at": {
       "value": "2026-09-30T17:08:06Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5fb323edc9f6def17329c83b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6aa2fac29924f5466dbbf908"
     },
     "pushed_at": {
       "value": "2026-10-01T07:22:05Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5fb323edc9f6def17329c83b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6aa2fac29924f5466dbbf908"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5fb323edc9f6def17329c83b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6aa2fac29924f5466dbbf908"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5fb323edc9f6def17329c83b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6aa2fac29924f5466dbbf908"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5fb323edc9f6def17329c83b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6aa2fac29924f5466dbbf908"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5fb323edc9f6def17329c83b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6aa2fac29924f5466dbbf908"
     },
     "default_branch_head": {
       "value": "2cf6c2853f9feba3a9c7335cd35f2c99975ceb25",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-46aca782d142d5a137c1b64f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e2c69371ee238314c23c0230"
     },
     "default_branch_commit_at": {
       "value": "2026-10-01T07:00:22Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-46aca782d142d5a137c1b64f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e2c69371ee238314c23c0230"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/tt-saku/bpm-timing-analyzer",
-      "etag": null,
+      "etag": "\"5390e8da48305309ef976ae28514997e13cbc02e7392d33615248869b3cffee4\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/tt-saku/bpm-timing-analyzer/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/tt-saku/bpm-timing-analyzer/commits/main",
-      "etag": "\"ec8d43f7bb4f2e4f9df4a8ac19ff8f867a57d347f87210627198fcd7420040a3\"",
+      "etag": "\"0f08cf0b060e236987cde99ca1939228b6d4b0b04ca297ec2c2bd274de705c68\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

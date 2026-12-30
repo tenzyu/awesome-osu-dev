@@ -10,69 +10,69 @@
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7c14819312afbf17e27cb35e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6f8394445e1868a1bfecb281"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7c14819312afbf17e27cb35e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6f8394445e1868a1bfecb281"
     },
     "pushed_at": {
       "value": "2022-10-30T20:05:28Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7c14819312afbf17e27cb35e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6f8394445e1868a1bfecb281"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7c14819312afbf17e27cb35e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6f8394445e1868a1bfecb281"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7c14819312afbf17e27cb35e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6f8394445e1868a1bfecb281"
     },
     "stars": {
       "value": 6,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7c14819312afbf17e27cb35e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6f8394445e1868a1bfecb281"
     },
     "forks": {
       "value": 1,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7c14819312afbf17e27cb35e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6f8394445e1868a1bfecb281"
     },
     "created_at": {
       "value": "2021-09-19T23:30:53Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7c14819312afbf17e27cb35e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6f8394445e1868a1bfecb281"
     },
     "latest_release": {
       "value": {
         "tag": "v2022.05.01",
         "published_at": "2022-05-01T17:52:03Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-9469c9f3ce5df1c5e9cf1691"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3ddf4562b0849a17f2b2734f"
     },
     "default_branch_head": {
       "value": "f48507fd4a56c2496c1dbe24648d707423909913",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-7e0ad9235b8a601f7c425cf1"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-83076f9f8c111da023a8b0ab"
     },
     "default_branch_commit_at": {
       "value": "2022-10-30T20:05:28Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-7e0ad9235b8a601f7c425cf1"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-83076f9f8c111da023a8b0ab"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/abraker-osu/osu_aim_tool",
-      "etag": null,
+      "etag": "\"e1fd847b11567781e0f55fecb2cc5231a905c0f47399a6fa378cd4fee269ba07\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/abraker-osu/osu_aim_tool/releases/latest",
-      "etag": "\"34f14b4e53dd1ab7224b5f6bd1877a81983dd0183d988abc2ff5cf895ec09c60\"",
+      "etag": "\"186f41aadef9b82f21a5adc7c7188fecf2d3a0bf52fb84a63face292c6f47fc9\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/abraker-osu/osu_aim_tool/commits/master",
-      "etag": "\"dd55495ca3f3bc348d4c7b53ed5e35ec840a0040774a2407e0c962f2f3abcdde\"",
+      "etag": "\"f65c0b55824d72775fab655fb593dad113aa8caee0b470750650ca3406710556\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

@@ -10,56 +10,56 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-46563a68f19e0f69c172c17d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-414e58ba7e8d9c40c86fe7e0"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-46563a68f19e0f69c172c17d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-414e58ba7e8d9c40c86fe7e0"
     },
     "created_at": {
       "value": "2026-07-30T07:41:31Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-46563a68f19e0f69c172c17d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-414e58ba7e8d9c40c86fe7e0"
     },
     "pushed_at": {
       "value": "2026-08-13T14:42:47Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-46563a68f19e0f69c172c17d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-414e58ba7e8d9c40c86fe7e0"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-46563a68f19e0f69c172c17d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-414e58ba7e8d9c40c86fe7e0"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-46563a68f19e0f69c172c17d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-414e58ba7e8d9c40c86fe7e0"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-46563a68f19e0f69c172c17d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-414e58ba7e8d9c40c86fe7e0"
     },
     "default_branch_head": {
       "value": "de92011dca5419b83d3066d8f4e3c7493644d459",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-a0e19e2d5c6059765477a2b7"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f81ba9319b15ed5cf38ebbae"
     },
     "default_branch_commit_at": {
       "value": "2026-08-13T04:06:37Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-a0e19e2d5c6059765477a2b7"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f81ba9319b15ed5cf38ebbae"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/TrueRou/perfcho.pp",
-      "etag": null,
+      "etag": "\"50514384bf8e8fbda2b5ae9a252c8bd923f7f1dc62d0ac99d23d6b1a447252e2\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/TrueRou/perfcho.pp/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/TrueRou/perfcho.pp/commits/master",
-      "etag": "\"4d1390530793d924c0bbbba41e7bff6859f81dabee83a8c5de94dcc9a63663de\"",
+      "etag": "\"a622453e32c64c457bd70d4e37d92bf635b8c6d4a3cd40d30efc1169ba718665\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

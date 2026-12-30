@@ -10,64 +10,64 @@
   "observations": {
     "stars": {
       "value": 4,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-59ce4a0a48913e365e519d58"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f60d0084f75be16ace3c84cb"
     },
     "forks": {
       "value": 2,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-59ce4a0a48913e365e519d58"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f60d0084f75be16ace3c84cb"
     },
     "created_at": {
       "value": "2021-04-14T14:51:44Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-59ce4a0a48913e365e519d58"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f60d0084f75be16ace3c84cb"
     },
     "pushed_at": {
       "value": "2025-07-15T11:58:18Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-59ce4a0a48913e365e519d58"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f60d0084f75be16ace3c84cb"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-59ce4a0a48913e365e519d58"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f60d0084f75be16ace3c84cb"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-59ce4a0a48913e365e519d58"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f60d0084f75be16ace3c84cb"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-59ce4a0a48913e365e519d58"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f60d0084f75be16ace3c84cb"
     },
     "latest_release": {
       "value": {
         "tag": "v0.6.0",
         "published_at": "2024-11-09T14:48:43Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-0f2e67ca4bed2cb99118ee95"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-86bb28206b736d70700b7612"
     },
     "default_branch_head": {
       "value": "c7d2e8bbfdc119df3710e9c485a191dbb8e1135b",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-f6c064ddf442252ca354723c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-8b4988346a1e479d806e6509"
     },
     "default_branch_commit_at": {
       "value": "2025-07-15T11:58:07Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-f6c064ddf442252ca354723c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-8b4988346a1e479d806e6509"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/OliBomby/Mapping_Tools_Core",
-      "etag": null,
+      "etag": "\"ab5f3589a6ccb7b2cb167fa57bc456b6f0e747880e89bf2d73e5657665655b2d\"",
       "detail": null,
       "fields": [
         "archived",
@@ -81,9 +81,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/OliBomby/Mapping_Tools_Core/releases/latest",
-      "etag": "\"dfdd7e694ed495404522b013e11336e9f210fed5594fb8e5238a086470b3ecd3\"",
+      "etag": "\"98511652e0c207ed8b2756e5de331bb2ddb8294981353f17e515670672b5a90e\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -91,9 +91,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/OliBomby/Mapping_Tools_Core/commits/master",
-      "etag": "\"8341f40b4bb3d8a028156eea0b3152492692e760d1bf4fc54104441df325d9f0\"",
+      "etag": "\"04f3233ae4da23329497719d387d68437a0bec8851a0aaa2f6f82bbe2cee5a2d\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

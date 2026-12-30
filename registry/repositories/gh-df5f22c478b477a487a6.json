@@ -10,56 +10,56 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8640dc61dcb27109f62b9bf1"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-40400bfc7c33d36790e289c4"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8640dc61dcb27109f62b9bf1"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-40400bfc7c33d36790e289c4"
     },
     "created_at": {
       "value": "2026-09-21T19:05:54Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8640dc61dcb27109f62b9bf1"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-40400bfc7c33d36790e289c4"
     },
     "pushed_at": {
       "value": "2026-11-20T12:22:27Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8640dc61dcb27109f62b9bf1"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-40400bfc7c33d36790e289c4"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8640dc61dcb27109f62b9bf1"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-40400bfc7c33d36790e289c4"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8640dc61dcb27109f62b9bf1"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-40400bfc7c33d36790e289c4"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8640dc61dcb27109f62b9bf1"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-40400bfc7c33d36790e289c4"
     },
     "default_branch_head": {
       "value": "62bebd7154a0d69358ff27d122df030160a90212",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-3e241cfd95673f35b8ba18d8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5b6084796916ec6945b03621"
     },
     "default_branch_commit_at": {
       "value": "2026-11-20T12:22:26Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-3e241cfd95673f35b8ba18d8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5b6084796916ec6945b03621"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/toroktomi/osu-replay-analysis",
-      "etag": null,
+      "etag": "\"5e661aab03d3e28f92cdda4972cddfab2f0cacfdf16584c29c1827e8d19f9c35\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/toroktomi/osu-replay-analysis/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/toroktomi/osu-replay-analysis/commits/main",
-      "etag": "\"eddb8da5d7c72276892a830d4740384618dd7017bcd6c89347464824666cce84\"",
+      "etag": "\"0afa6eea139b395dac118d0d964a3ea41ad0aae58356f8c44f35fab75ca2cb31\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

@@ -10,61 +10,61 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7e0b13fbb7e9aceb673c4362"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7aec6250cb55a86c9a16bd26"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7e0b13fbb7e9aceb673c4362"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7aec6250cb55a86c9a16bd26"
     },
     "created_at": {
       "value": "2026-08-07T02:04:09Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7e0b13fbb7e9aceb673c4362"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7aec6250cb55a86c9a16bd26"
     },
     "pushed_at": {
       "value": "2026-10-09T01:21:03Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7e0b13fbb7e9aceb673c4362"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7aec6250cb55a86c9a16bd26"
     },
     "archived": {
       "value": true,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7e0b13fbb7e9aceb673c4362"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7aec6250cb55a86c9a16bd26"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7e0b13fbb7e9aceb673c4362"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7aec6250cb55a86c9a16bd26"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7e0b13fbb7e9aceb673c4362"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7aec6250cb55a86c9a16bd26"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7e0b13fbb7e9aceb673c4362"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7aec6250cb55a86c9a16bd26"
     },
     "default_branch_head": {
       "value": "919405d6327dbdc3e4afbc533a35c69dad51d3dd",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-9c42103a6a1ce8d2f6dff570"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-fad0fa5e153423221fb8e4d8"
     },
     "default_branch_commit_at": {
       "value": "2026-10-09T01:20:46Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-9c42103a6a1ce8d2f6dff570"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-fad0fa5e153423221fb8e4d8"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/osu-tournament-rating/otr-replay",
-      "etag": null,
+      "etag": "\"b669c2e714c71dd8deaf0a18d500fb60975771046277dfb319907cc4ebdaf623\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/osu-tournament-rating/otr-replay/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/osu-tournament-rating/otr-replay/commits/master",
-      "etag": "\"efbe38bd0dd096d55fbdf2d5cf76d89618446f3fe32caa9e1b5fdb07f7534638\"",
+      "etag": "\"057cad73bda2499eced0886094ca6ed98a24842c4afac282527bd027deab6a12\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

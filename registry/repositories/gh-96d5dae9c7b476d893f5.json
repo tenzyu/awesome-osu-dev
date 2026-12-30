@@ -10,56 +10,56 @@
   "observations": {
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32f52af49a5031eea4247569"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5314de1b88cae86692252e98"
     },
     "pushed_at": {
       "value": "2024-11-03T18:56:49Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32f52af49a5031eea4247569"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5314de1b88cae86692252e98"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32f52af49a5031eea4247569"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5314de1b88cae86692252e98"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32f52af49a5031eea4247569"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5314de1b88cae86692252e98"
     },
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32f52af49a5031eea4247569"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5314de1b88cae86692252e98"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32f52af49a5031eea4247569"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5314de1b88cae86692252e98"
     },
     "created_at": {
       "value": "2024-10-22T17:02:31Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32f52af49a5031eea4247569"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5314de1b88cae86692252e98"
     },
     "default_branch_head": {
       "value": "c9861ea77a8fa953574e636a02e91ed2a1c666ad",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-783ad498f016706cb7b44cb3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3f4d8cabc0e6ad88396b49ba"
     },
     "default_branch_commit_at": {
       "value": "2024-11-03T18:56:33Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-783ad498f016706cb7b44cb3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3f4d8cabc0e6ad88396b49ba"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/LarsBollmann/osu_replay_parser",
-      "etag": null,
+      "etag": "\"454fa6db0dcd1f7b85ce62938643dc0f45872322f09611c4c42a31932a7464da\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/LarsBollmann/osu_replay_parser/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/LarsBollmann/osu_replay_parser/commits/master",
-      "etag": "\"8c0b12c3c11e686ed4ad42e2170e219e5554165ed604ce672c3ff2945700f979\"",
+      "etag": "\"0e7932a6e94ccc6183e40053ad8041dbe8546ad979b493e853f4e1f800310f34\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

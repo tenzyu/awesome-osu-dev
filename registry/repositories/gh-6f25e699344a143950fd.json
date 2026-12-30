@@ -10,69 +10,69 @@
   "observations": {
     "stars": {
       "value": 79,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-dc1247c49c1545f771acf481"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4d405315f94f7944d1d96e49"
     },
     "forks": {
       "value": 18,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-dc1247c49c1545f771acf481"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4d405315f94f7944d1d96e49"
     },
     "created_at": {
       "value": "2018-05-27T05:13:36Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-dc1247c49c1545f771acf481"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4d405315f94f7944d1d96e49"
     },
     "pushed_at": {
       "value": "2026-11-24T09:37:52Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-dc1247c49c1545f771acf481"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4d405315f94f7944d1d96e49"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-dc1247c49c1545f771acf481"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4d405315f94f7944d1d96e49"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-dc1247c49c1545f771acf481"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4d405315f94f7944d1d96e49"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-dc1247c49c1545f771acf481"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4d405315f94f7944d1d96e49"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-dc1247c49c1545f771acf481"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4d405315f94f7944d1d96e49"
     },
     "latest_release": {
       "value": {
         "tag": "2024.1104.0",
         "published_at": "2024-11-06T05:46:40Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-c4a3c2575faf10724e8d67f7"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f1336422e46773ced598b784"
     },
     "default_branch_head": {
       "value": "e26e09838903cb66c52ac64c21570a51651a6383",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-631cf37bfe50b9a513fcb77e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-40beca4a16d7bc581e236672"
     },
     "default_branch_commit_at": {
       "value": "2026-11-24T09:09:09Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-631cf37bfe50b9a513fcb77e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-40beca4a16d7bc581e236672"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-difficulty-calculator",
-      "etag": null,
+      "etag": "\"932a52f153bca29dead8ad3f0ca70af2a22b4d0a887399a0ebd05f80ccd90831\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-difficulty-calculator/releases/latest",
-      "etag": "\"37bf60b0585e828c7c9cbc44d31c1b18bc8886dffa7945dd144949b3de30cda9\"",
+      "etag": "\"1ef03186c3c4e66867c1ea933d6cc37797c8d8f5d27eee0e9cd745e7e2c11744\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-difficulty-calculator/commits/master",
-      "etag": "\"7bb13626bb3950c0b93b4caeac74af76397464e077e8f31ba36dc05992aafeef\"",
+      "etag": "\"c21d4724cb262d9b865a0a9f23195c062d78d1e92f001b84d4421d0b9b312807\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

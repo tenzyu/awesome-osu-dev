@@ -9,65 +9,65 @@
   "fork_of": null,
   "observations": {
     "stars": {
-      "value": 69,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-eede222223292fb44688db42"
+      "value": 68,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-67c2f27befbf178e43d1e99b"
     },
     "forks": {
-      "value": 6,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-eede222223292fb44688db42"
+      "value": 5,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-67c2f27befbf178e43d1e99b"
     },
     "created_at": {
       "value": "2023-10-29T17:03:48Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-eede222223292fb44688db42"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-67c2f27befbf178e43d1e99b"
     },
     "pushed_at": {
       "value": "2025-07-02T19:04:37Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-eede222223292fb44688db42"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-67c2f27befbf178e43d1e99b"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-eede222223292fb44688db42"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-67c2f27befbf178e43d1e99b"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-eede222223292fb44688db42"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-67c2f27befbf178e43d1e99b"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-eede222223292fb44688db42"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-67c2f27befbf178e43d1e99b"
     },
     "latest_release": {
       "value": {
         "tag": "v1.5.0-beta",
         "published_at": "2025-05-30T15:49:04Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-18ecdc8ddebced4fed8a15c9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-058077aaa0f6822d30d69e6d"
     },
     "default_branch_head": {
       "value": "da50e8c74d87b9a00bc5941877348620fd9285bc",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-7f093b1dd401592aa67706dd"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-be72fa0e97f2c56ebe40b8d6"
     },
     "default_branch_commit_at": {
       "value": "2025-07-02T19:04:37Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-7f093b1dd401592aa67706dd"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-be72fa0e97f2c56ebe40b8d6"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/teamkongehund/Tempora",
-      "etag": null,
+      "etag": "\"5a0f7cec5a579d663f271eb9653c53fb7fc3a9b243751bec822b5a3119212fed\"",
       "detail": null,
       "fields": [
         "archived",
@@ -81,9 +81,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/teamkongehund/Tempora/releases/latest",
-      "etag": "\"58cec6a99d2f030eb6298878bff4c30082f85107bc585a52507415eab181c39c\"",
+      "etag": "\"623ee19df72f76796a21822fb3c22c733cb1c8ba0d429378aa099b671feccb7c\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -91,9 +91,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/teamkongehund/Tempora/commits/master",
-      "etag": "\"030494cc20ed423cf13e5a327c4166636daf9ce4654f4be7c536a0e63f4a4881\"",
+      "etag": "\"a5d8f2b8ed7353cf75faff86d8be7fe72788ae0051832169776701a0f6f304d4\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

@@ -10,56 +10,56 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8c12a301f53dd867931927b3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0d66205fd066d9e0bb49fca5"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8c12a301f53dd867931927b3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0d66205fd066d9e0bb49fca5"
     },
     "created_at": {
       "value": "2023-10-13T21:37:27Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8c12a301f53dd867931927b3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0d66205fd066d9e0bb49fca5"
     },
     "pushed_at": {
       "value": "2023-11-04T14:54:08Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8c12a301f53dd867931927b3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0d66205fd066d9e0bb49fca5"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8c12a301f53dd867931927b3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0d66205fd066d9e0bb49fca5"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8c12a301f53dd867931927b3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0d66205fd066d9e0bb49fca5"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8c12a301f53dd867931927b3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0d66205fd066d9e0bb49fca5"
     },
     "default_branch_head": {
       "value": "a04ef452dd75a0fd2c48fceb3765532103cb7f0a",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-049336cb1b34390d023c2060"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-88d50d86f2f246fbb9888add"
     },
     "default_branch_commit_at": {
       "value": "2023-11-04T14:54:31Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-049336cb1b34390d023c2060"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-88d50d86f2f246fbb9888add"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/SunnyCord/DifficultyAttributeService",
-      "etag": null,
+      "etag": "\"f920a33245a6b18a596f48443ef57367ccd69511d601a9591e5fbc8b20d452b4\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/SunnyCord/DifficultyAttributeService/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/SunnyCord/DifficultyAttributeService/commits/master",
-      "etag": "\"21c119fddea2f4b5003674b17c0944981a4191f1308ecf85b9308b694e704dc7\"",
+      "etag": "\"0ad962f02f21e67a9046367774592722af819c76098b83c71d1152e1726c0dc9\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

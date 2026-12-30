@@ -10,69 +10,69 @@
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9f53241bfada71a4eddeed46"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9f53241bfada71a4eddeed46"
     },
     "pushed_at": {
       "value": "2025-04-06T19:20:04Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9f53241bfada71a4eddeed46"
     },
     "language": {
       "value": "TypeScript",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9f53241bfada71a4eddeed46"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9f53241bfada71a4eddeed46"
     },
     "stars": {
-      "value": 5,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+      "value": 4,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9f53241bfada71a4eddeed46"
     },
     "forks": {
       "value": 3,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9f53241bfada71a4eddeed46"
     },
     "created_at": {
       "value": "2021-10-23T10:29:30Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-32dd7fe79f63c8b4adbb26ab"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9f53241bfada71a4eddeed46"
     },
     "latest_release": {
       "value": {
         "tag": "4.0.1",
         "published_at": "2025-04-06T19:20:04Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-cbc386656b512b27e21bb148"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dd2c7809e68e44843efe61cf"
     },
     "default_branch_head": {
       "value": "bb0cd9b62ebdbd2e4500ab81c7e7c4268090dda7",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-cff00d7992aba03456419572"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-14123881c498662abf9e376b"
     },
     "default_branch_commit_at": {
       "value": "2025-04-06T19:17:10Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-cff00d7992aba03456419572"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-14123881c498662abf9e376b"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/kionell/osu-catch-stable",
-      "etag": null,
+      "etag": "\"a311c00a27f6c85297d179d9ee988634951e4cf3f3de491452216d7dd6c2a5ec\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/kionell/osu-catch-stable/releases/latest",
-      "etag": "\"fef83658d537d129e57b6e399090db00e4064b7aa7d1b9c365383ab2692a9cb9\"",
+      "etag": "\"cf18ddccda39baacd67439e2eb5efada8957fed979e6260c76a86d0f459ca1de\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/kionell/osu-catch-stable/commits/master",
-      "etag": "\"590e717dbedc99bbd27f2a7cb04d6f589f2b6f458d21738e8ba7147fe9482535\"",
+      "etag": "\"7bf43c54ceb86c0b274be713985c5457b6e9fd5795879918aab41a07e9638d37\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

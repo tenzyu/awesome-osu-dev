@@ -10,61 +10,61 @@
   "observations": {
     "stars": {
       "value": 40,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-39475490bb810797d1bcf07c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5876e18925fc14191af14865"
     },
     "forks": {
       "value": 22,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-39475490bb810797d1bcf07c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5876e18925fc14191af14865"
     },
     "created_at": {
       "value": "2020-11-22T17:21:34Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-39475490bb810797d1bcf07c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5876e18925fc14191af14865"
     },
     "pushed_at": {
       "value": "2026-09-27T22:06:44Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-39475490bb810797d1bcf07c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5876e18925fc14191af14865"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-39475490bb810797d1bcf07c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5876e18925fc14191af14865"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-39475490bb810797d1bcf07c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5876e18925fc14191af14865"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-39475490bb810797d1bcf07c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5876e18925fc14191af14865"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-39475490bb810797d1bcf07c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5876e18925fc14191af14865"
     },
     "default_branch_head": {
       "value": "669c5971e4f6b337e5b2b7a6c9405ef9945785e1",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-74d29f4f569255acb86ca52a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5b3852c96fddfea0ca8b7925"
     },
     "default_branch_commit_at": {
       "value": "2026-07-27T18:08:46Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-74d29f4f569255acb86ca52a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5b3852c96fddfea0ca8b7925"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/MaxOhn/rosu-v2",
-      "etag": null,
+      "etag": "\"7b07943dcb33e26d6cb94819d2c4edc01a5ef659d697d7f16d19a27ebe799e5e\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/MaxOhn/rosu-v2/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/MaxOhn/rosu-v2/commits/main",
-      "etag": "\"5d008242d0216da357e480c2439117ec651dfb87bb65a8adffd01c4a09650604\"",
+      "etag": "\"6604ce8b78cf63262da291b2da7af2fb4d2a8cdeb15c1841bf6fca6c8fd70bc3\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

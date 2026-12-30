@@ -9,70 +9,70 @@
   "fork_of": null,
   "observations": {
     "stars": {
-      "value": 184,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-4560507393b61777684a6581"
+      "value": 186,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f8355365e3afe168ad9eefa9"
     },
     "forks": {
       "value": 38,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-4560507393b61777684a6581"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f8355365e3afe168ad9eefa9"
     },
     "created_at": {
       "value": "2016-02-23T03:00:08Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-4560507393b61777684a6581"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f8355365e3afe168ad9eefa9"
     },
     "pushed_at": {
       "value": "2026-10-24T09:24:49Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-4560507393b61777684a6581"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f8355365e3afe168ad9eefa9"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-4560507393b61777684a6581"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f8355365e3afe168ad9eefa9"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-4560507393b61777684a6581"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f8355365e3afe168ad9eefa9"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-4560507393b61777684a6581"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f8355365e3afe168ad9eefa9"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-4560507393b61777684a6581"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f8355365e3afe168ad9eefa9"
     },
     "latest_release": {
       "value": {
         "tag": "1.98",
         "published_at": "2026-10-24T09:24:49Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-2a69651f6fb3ce1083d3224f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-414cb0388469f042d2a01dcd"
     },
     "default_branch_head": {
       "value": "15367cc7dd9d556f2b3113cc196afea99778a760",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-c0257244b7c23cdd274e3855"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4b8b71b34bcfb2b547a25376"
     },
     "default_branch_commit_at": {
       "value": "2026-10-24T09:20:16Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-c0257244b7c23cdd274e3855"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4b8b71b34bcfb2b547a25376"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Damnae/storybrew",
-      "etag": null,
+      "etag": "\"3f5c252c5105a8df19a8cc79b0ff18ccb3d27e95bec45633c844041a4fa5348b\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Damnae/storybrew/releases/latest",
-      "etag": "\"4761d55f5928070cf4a3fc2fa2455fe6b763fe0efc886c0cb82d24879291851e\"",
+      "etag": "\"e7ce3e505084f9cca40dcc59b1cefffe62caeafef4f643de10d469dde9469527\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Damnae/storybrew/commits/master",
-      "etag": "\"0f3636bf78172210e2b11d506f44e102864f373339b9c8f5812f66aa80736b5a\"",
+      "etag": "\"06bb1297530057abee5e282b523edf910b371300bd0575edf975faad167fc4f2\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

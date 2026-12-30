@@ -9,70 +9,70 @@
   "fork_of": null,
   "observations": {
     "stars": {
-      "value": 607,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+      "value": 617,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1341bf7f09755c40b6494504"
     },
     "forks": {
-      "value": 53,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+      "value": 56,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1341bf7f09755c40b6494504"
     },
     "created_at": {
       "value": "2023-03-06T16:13:52Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1341bf7f09755c40b6494504"
     },
     "pushed_at": {
-      "value": "2026-12-12T14:43:09Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+      "value": "2026-12-26T10:07:11Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1341bf7f09755c40b6494504"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1341bf7f09755c40b6494504"
     },
     "language": {
       "value": "TypeScript",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1341bf7f09755c40b6494504"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1341bf7f09755c40b6494504"
     },
     "detected_license": {
       "value": "LGPL-3.0",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6ed9b8595b5a89bb9388d0fc"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1341bf7f09755c40b6494504"
     },
     "latest_release": {
       "value": {
         "tag": "v4.27.0",
         "published_at": "2026-12-12T14:50:38Z"
       },
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6c89db95f3fdcb1eafa3031b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-666d0e8950030f09b9ab1bb5"
     },
     "default_branch_head": {
-      "value": "ebf3d22b36e535133ff026feded2c3730df1500d",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-a8526284aa17884e476764af"
+      "value": "b8008fa60d559231480529d7141b8784fd4a2917",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b09d8e925182b3eb6cd0aabf"
     },
     "default_branch_commit_at": {
-      "value": "2026-12-12T14:38:32Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-a8526284aa17884e476764af"
+      "value": "2026-12-26T10:07:10Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b09d8e925182b3eb6cd0aabf"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/tosuapp/tosu",
-      "etag": null,
+      "etag": "\"bf872a3381e834c558362cfbe0dfa0b1f5b62afa8cec06b7763d858830dbe3cb\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/tosuapp/tosu/releases/latest",
-      "etag": null,
+      "etag": "\"abe416ae8ae0f3e4851495235ae6f03a19f3b8bc7823894e3ce8f8889b202b7a\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/tosuapp/tosu/commits/master",
-      "etag": "\"d5b045847ce976518dbf4073b8f4f17a5e28bb9b496ef8bc5e2ae81d5d467489\"",
+      "etag": "\"3c9d1a9d342bc040d6b06d7727fc4b0fe7e927f07e262ca891b226686e158365\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

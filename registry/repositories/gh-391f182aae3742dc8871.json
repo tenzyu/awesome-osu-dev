@@ -10,56 +10,56 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5f10a6e9d285a44ccc0edbd4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-903f55a5be24ea9f2a691d26"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5f10a6e9d285a44ccc0edbd4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-903f55a5be24ea9f2a691d26"
     },
     "created_at": {
       "value": "2026-11-09T13:42:50Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5f10a6e9d285a44ccc0edbd4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-903f55a5be24ea9f2a691d26"
     },
     "pushed_at": {
       "value": "2026-11-09T16:23:27Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5f10a6e9d285a44ccc0edbd4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-903f55a5be24ea9f2a691d26"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5f10a6e9d285a44ccc0edbd4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-903f55a5be24ea9f2a691d26"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5f10a6e9d285a44ccc0edbd4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-903f55a5be24ea9f2a691d26"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5f10a6e9d285a44ccc0edbd4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-903f55a5be24ea9f2a691d26"
     },
     "default_branch_head": {
       "value": "3c71d4ce2931c0a5e05e454bbdd3de1973ead8b4",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-4897d340ecd9c74a9c02e125"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-88c2b14fd210511b51fdea33"
     },
     "default_branch_commit_at": {
       "value": "2026-11-09T16:23:24Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-4897d340ecd9c74a9c02e125"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-88c2b14fd210511b51fdea33"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/dani211e/ML-OsuDataFormatter",
-      "etag": null,
+      "etag": "\"8e67989ac1838b09c268710e5734753206be6d7897698c2078758c7139baa567\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/dani211e/ML-OsuDataFormatter/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/dani211e/ML-OsuDataFormatter/commits/master",
-      "etag": "\"6840f7dcf4343ad6ddcd38dd4d26e5c432a756df742bd70d5ca75c10ccf070f1\"",
+      "etag": "\"fc515b6f7299b152845634fd53f1e075021443589d6342955f3458ed027d046f\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

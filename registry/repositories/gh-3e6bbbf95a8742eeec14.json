@@ -10,61 +10,61 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ab6850f5164437c38d95ecca"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ae802ea4ca91b408c047d44b"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ab6850f5164437c38d95ecca"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ae802ea4ca91b408c047d44b"
     },
     "created_at": {
       "value": "2026-09-11T01:38:56Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ab6850f5164437c38d95ecca"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ae802ea4ca91b408c047d44b"
     },
     "pushed_at": {
       "value": "2026-09-29T11:04:15Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ab6850f5164437c38d95ecca"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ae802ea4ca91b408c047d44b"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ab6850f5164437c38d95ecca"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ae802ea4ca91b408c047d44b"
     },
     "language": {
       "value": "JavaScript",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ab6850f5164437c38d95ecca"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ae802ea4ca91b408c047d44b"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ab6850f5164437c38d95ecca"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ae802ea4ca91b408c047d44b"
     },
     "detected_license": {
       "value": "ISC",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ab6850f5164437c38d95ecca"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ae802ea4ca91b408c047d44b"
     },
     "default_branch_head": {
       "value": "f6a215bda21c85c4b8ccc7d482a8c890110b5846",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-ee8006137b8d7a1edc764847"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-362efee0a0fef5f15af89c71"
     },
     "default_branch_commit_at": {
       "value": "2026-09-29T11:04:13Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-ee8006137b8d7a1edc764847"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-362efee0a0fef5f15af89c71"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/clack120/lazerfuse",
-      "etag": null,
+      "etag": "\"a91820c1cce6d08e151ce00c3864a8de761ef6dfde3f601f425a4d03cdfeb5b2\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/clack120/lazerfuse/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/clack120/lazerfuse/commits/main",
-      "etag": "\"154a8f704dc33059efda5b6adfc896e72cb269511ba5ebca48d1080b84af347b\"",
+      "etag": "\"b903131c24bafa2fd691cfebd002802174e1725c46ff32c7c5b6046eabdb008e\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

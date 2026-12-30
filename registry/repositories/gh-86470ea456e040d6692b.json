@@ -10,61 +10,61 @@
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-018f57335c37ae05ba8ecc5d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-91e1f206c3440e4237455ea7"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-018f57335c37ae05ba8ecc5d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-91e1f206c3440e4237455ea7"
     },
     "pushed_at": {
       "value": "2026-07-16T13:59:25Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-018f57335c37ae05ba8ecc5d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-91e1f206c3440e4237455ea7"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-018f57335c37ae05ba8ecc5d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-91e1f206c3440e4237455ea7"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-018f57335c37ae05ba8ecc5d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-91e1f206c3440e4237455ea7"
     },
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-018f57335c37ae05ba8ecc5d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-91e1f206c3440e4237455ea7"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-018f57335c37ae05ba8ecc5d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-91e1f206c3440e4237455ea7"
     },
     "created_at": {
       "value": "2026-07-15T11:21:36Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-018f57335c37ae05ba8ecc5d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-91e1f206c3440e4237455ea7"
     },
     "default_branch_head": {
       "value": "736bef382767cad1988ebdf75849af157191caee",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-769f70377cd1fc09e4088aa7"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3c34a4f0195f6363336d2ef5"
     },
     "default_branch_commit_at": {
       "value": "2026-07-16T13:58:35Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-769f70377cd1fc09e4088aa7"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3c34a4f0195f6363336d2ef5"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/remeliah/osr-rs",
-      "etag": null,
+      "etag": "\"40977b827e8f6216944b6f0ef1b9b855f52b45de45a1486062f93fa9105ddd9f\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,9 +79,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/remeliah/osr-rs/commits/main",
-      "etag": null,
+      "etag": "\"44ccd9e416eafc4628656b9ddb0afa19212512c890beb0a951685032cf4b713c\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",
@@ -90,7 +90,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/remeliah/osr-rs/releases/latest",
       "etag": null,
       "detail": "HTTP 404",

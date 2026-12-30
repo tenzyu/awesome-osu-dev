@@ -10,64 +10,64 @@
   "observations": {
     "stars": {
       "value": 326,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5901097f6759826d150732a3"
     },
     "forks": {
-      "value": 20,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+      "value": 21,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5901097f6759826d150732a3"
     },
     "created_at": {
       "value": "2017-04-10T16:39:28Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5901097f6759826d150732a3"
     },
     "pushed_at": {
-      "value": "2026-09-30T17:06:13Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+      "value": "2026-12-22T15:35:02Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5901097f6759826d150732a3"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5901097f6759826d150732a3"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5901097f6759826d150732a3"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-647c96df5ffb67a8ae4c3a90"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5901097f6759826d150732a3"
     },
     "latest_release": {
       "value": {
         "tag": "v1.3.0",
         "published_at": "2026-09-30T17:23:05Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-a1dc9e871efc9a7c9fe0de9f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5009836b565f5f7690a75f44"
     },
     "default_branch_head": {
       "value": "d3b2bf6c080783c5d4d9d6556da215b78d88e980",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-463aa290823f9f77f882990f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-8a5ce946590fd8dfdef7952d"
     },
     "default_branch_commit_at": {
       "value": "2026-09-30T17:05:12Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-463aa290823f9f77f882990f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-8a5ce946590fd8dfdef7952d"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Piotrekol/CollectionManager",
-      "etag": null,
+      "etag": "\"72a1a1adef4e5d33f23ac2ff0629ea8fe5560284b3fc42f32ff5898cb4237b6c\"",
       "detail": null,
       "fields": [
         "archived",
@@ -81,9 +81,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Piotrekol/CollectionManager/releases/latest",
-      "etag": "\"ad676ffa6457f38fd8b185a3d2531e5ef1a40597c16208933a0835d39b9d4cd1\"",
+      "etag": "\"cca0dcfc75477064144a9b8305b3acd3dac609ec0541fc34025e147dc23bb8a9\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -91,9 +91,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Piotrekol/CollectionManager/commits/master",
-      "etag": "\"b8b395c730d770cc8d7bbb00c4a60d9c1d845b0881d2f0339658c72019bacf61\"",
+      "etag": "\"b5958278100945aaf980489a9e12057e9954694ba886c28f9dbbfc93d1a94616\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

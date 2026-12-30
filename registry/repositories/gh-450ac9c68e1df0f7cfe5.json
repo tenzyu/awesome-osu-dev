@@ -10,69 +10,69 @@
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8cbcc9552acc296f537b9612"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-86ce2d1e70f99fd7f67ca1ce"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8cbcc9552acc296f537b9612"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-86ce2d1e70f99fd7f67ca1ce"
     },
     "pushed_at": {
-      "value": "2026-12-07T07:31:21Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8cbcc9552acc296f537b9612"
+      "value": "2026-12-22T07:57:46Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-86ce2d1e70f99fd7f67ca1ce"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8cbcc9552acc296f537b9612"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-86ce2d1e70f99fd7f67ca1ce"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8cbcc9552acc296f537b9612"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-86ce2d1e70f99fd7f67ca1ce"
     },
     "stars": {
-      "value": 2054,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8cbcc9552acc296f537b9612"
+      "value": 2063,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-86ce2d1e70f99fd7f67ca1ce"
     },
     "forks": {
-      "value": 527,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8cbcc9552acc296f537b9612"
+      "value": 530,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-86ce2d1e70f99fd7f67ca1ce"
     },
     "created_at": {
       "value": "2016-08-26T03:45:35Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-8cbcc9552acc296f537b9612"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-86ce2d1e70f99fd7f67ca1ce"
     },
     "latest_release": {
       "value": {
-        "tag": "2026.1203.0",
-        "published_at": "2026-12-03T07:37:09Z"
+        "tag": "2026.1222.0",
+        "published_at": "2026-12-22T08:54:19Z"
       },
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c549f84aa5d7e59784350ec9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3fd94dec4b8302e8493dd69a"
     },
     "default_branch_head": {
-      "value": "fe47c276c0e980b9e5eee2ac27bcf2a33ee281b3",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-d24a126507f65905d0c5171a"
+      "value": "5b63f685ccf45aaecb2bbd89d49f702ac2ffe022",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0da772ab6c8039012bf8947f"
     },
     "default_branch_commit_at": {
-      "value": "2026-12-07T07:31:16Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-d24a126507f65905d0c5171a"
+      "value": "2026-12-22T06:46:34Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0da772ab6c8039012bf8947f"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-framework",
-      "etag": null,
+      "etag": "\"73223985e675d41f60a2ff4c6b3bb84ac08a10231691af37641d191f6135f190\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-framework/releases/latest",
-      "etag": null,
+      "etag": "\"1180db5e7aae1c637b59eabd29c95c58dddc3f0cb58e127c3a28af8b1ee536a5\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-framework/commits/master",
-      "etag": "\"8ffddfcca249dbdd7fb6e0168675c570860d95c70e83b5d0163c7d071209960d\"",
+      "etag": "\"f78a366ac9b05eeb8d735419e04c3a9721565439cb8b28c12e77b0955bb43f51\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

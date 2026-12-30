@@ -10,64 +10,64 @@
   "observations": {
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7fe164edc16239e25baf018b"
     },
     "pushed_at": {
       "value": "2026-11-16T04:50:48Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7fe164edc16239e25baf018b"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7fe164edc16239e25baf018b"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7fe164edc16239e25baf018b"
     },
     "stars": {
-      "value": 9,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+      "value": 10,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7fe164edc16239e25baf018b"
     },
     "forks": {
       "value": 3,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7fe164edc16239e25baf018b"
     },
     "created_at": {
       "value": "2026-02-25T09:28:11Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-40e3959e4fdbb91c0ba0dc4a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7fe164edc16239e25baf018b"
     },
     "latest_release": {
       "value": {
         "tag": "aimmod-latest",
         "published_at": "2026-09-30T20:17:15Z"
       },
-      "observed_at": "2026-12-13",
-      "receipt": "ev-26369f439fa28810993eaadf"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-14e909ec5ab37b598ee4785f"
     },
     "default_branch_head": {
       "value": "1126a8623a05cb0448331f190082126f518a3c01",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-033e5ad81906252f749c4f62"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dff171fce8a939bbae23d140"
     },
     "default_branch_commit_at": {
       "value": "2026-11-04T01:36:54Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-033e5ad81906252f749c4f62"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dff171fce8a939bbae23d140"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/veryCrunchy/aimmod",
-      "etag": null,
+      "etag": "\"b112a3e226f46a19c83098fa1c1cbe9277535d435b46a9ac9d68f86666512236\"",
       "detail": null,
       "fields": [
         "archived",
@@ -81,9 +81,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/veryCrunchy/aimmod/releases/latest",
-      "etag": null,
+      "etag": "\"6e208127166e20ec5c74c65b687752aa517b7a62159cf13d207052aadc747f72\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -91,9 +91,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/veryCrunchy/aimmod/commits/main",
-      "etag": "\"5fad162b7c20f3c0c60d24c1d110d0c5069f36305a9d3c33786cf18574fb9282\"",
+      "etag": "\"a1131bb444e9c13d66920feaddc259c11e1f66b022cb918a5bd0bc17c618900f\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

@@ -10,56 +10,56 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1f518b2e82ba3a03a549af10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9484dae036e46f032f5f35bf"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1f518b2e82ba3a03a549af10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9484dae036e46f032f5f35bf"
     },
     "created_at": {
       "value": "2026-10-20T15:34:41Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1f518b2e82ba3a03a549af10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9484dae036e46f032f5f35bf"
     },
     "pushed_at": {
       "value": "2026-10-22T14:25:22Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1f518b2e82ba3a03a549af10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9484dae036e46f032f5f35bf"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1f518b2e82ba3a03a549af10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9484dae036e46f032f5f35bf"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1f518b2e82ba3a03a549af10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9484dae036e46f032f5f35bf"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1f518b2e82ba3a03a549af10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9484dae036e46f032f5f35bf"
     },
     "default_branch_head": {
       "value": "8f489d21c4d77234f7473a650f6fd2e1c2a8a9af",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-9fed6a4b78499a0b349eac7b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-757ab04bd20aad6b087f4eb4"
     },
     "default_branch_commit_at": {
       "value": "2026-10-22T14:23:49Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-9fed6a4b78499a0b349eac7b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-757ab04bd20aad6b087f4eb4"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Dekovner/osu-autotiming",
-      "etag": null,
+      "etag": "\"7e0051509f431fa0cc68817c130244c578ca3a3ff1bfc53a7c34e4f40ea32517\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Dekovner/osu-autotiming/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Dekovner/osu-autotiming/commits/main",
-      "etag": "\"ed8aeda1e673f5db0e265ee347e662505baf470e358e8a16dfda302488a4c9b8\"",
+      "etag": "\"806074d315b582760825f649b7982002000b35919eac5d26bfd538b3bb62cefd\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",
