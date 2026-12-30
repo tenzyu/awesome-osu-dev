@@ -10,69 +10,69 @@
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-82a5572a0be2a9d13860e853"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1f10b3afed31805610a0275e"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-82a5572a0be2a9d13860e853"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1f10b3afed31805610a0275e"
     },
     "pushed_at": {
-      "value": "2026-11-13T22:30:36Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-82a5572a0be2a9d13860e853"
+      "value": "2026-12-26T11:30:52Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1f10b3afed31805610a0275e"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-82a5572a0be2a9d13860e853"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1f10b3afed31805610a0275e"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-82a5572a0be2a9d13860e853"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1f10b3afed31805610a0275e"
     },
     "stars": {
-      "value": 669,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-82a5572a0be2a9d13860e853"
+      "value": 692,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1f10b3afed31805610a0275e"
     },
     "forks": {
-      "value": 89,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-82a5572a0be2a9d13860e853"
+      "value": 90,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1f10b3afed31805610a0275e"
     },
     "created_at": {
       "value": "2024-05-22T16:17:47Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-82a5572a0be2a9d13860e853"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1f10b3afed31805610a0275e"
     },
     "latest_release": {
       "value": {
         "tag": "v32.0.0",
         "published_at": "2026-05-23T18:04:23Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-4ba53c443c2f619b88c7177d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-adb1abe64c0c69c34d9f6dfb"
     },
     "default_branch_head": {
-      "value": "d31a634710945d74eb8efb72d54c0ea85a6d60c2",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-85b4595dccb743d59bda7c12"
+      "value": "c8f928679293794b5e22d1817a6627a809ecf242",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3dcedeef92652ca17828f6f9"
     },
     "default_branch_commit_at": {
-      "value": "2026-11-13T22:30:27Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-85b4595dccb743d59bda7c12"
+      "value": "2026-12-26T11:30:52Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3dcedeef92652ca17828f6f9"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/OliBomby/Mapperatorinator",
-      "etag": null,
+      "etag": "\"1a1d29b1abbdd9099205a9b04b97680c62344f48711ec70ff929994218f9b65e\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/OliBomby/Mapperatorinator/releases/latest",
-      "etag": "\"7bd4ea7e65ce0790f54bb0ec82ca4f21dcd9693ef1a78f4bdc8b20ed993c1d36\"",
+      "etag": "\"94580ea4cd638e44688ec5b0db711670cfceb3c6943ccdadabe42d5bb8569242\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/OliBomby/Mapperatorinator/commits/main",
-      "etag": "\"2724e0076f38007bef525d1f5caac67a2ac17c65679a911b5091a80c08fcb63b\"",
+      "etag": "\"abf3183e5bfe8e2da4d8b03146e1f81b08512b338a2d7072e8d8ed43afa770dd\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

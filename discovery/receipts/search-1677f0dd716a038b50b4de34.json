@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2016-04-17..2016-11-18",
+  "page": 4,
+  "observed_at": "2026-12-30T10:57:07Z",
+  "status": 200,
+  "total_count": 614,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "LeNiglo/Osu-MakeIt-AR10",
+      "id": "61512150",
+      "description": "Make any beatmap the way you want, by",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "le-emily/OSU_ConwaysGameOfLife",
+      "id": "73738228",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Dabraleli/OsuBot-3.0",
+      "id": "60075701",
+      "description": "Another reworked version of my Osubot. Enjoy!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bJeffrey/Gimbal-Design---OSU-Robotics-Club",
+      "id": "59055421",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "arokem/2016-09-19-ttt-osu",
+      "id": "66318339",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "74ls00/OsuKB-MP9R-1",
+      "id": "57451623",
+      "description": "Keyboard for osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "slim-builder/PizzaBusinessGame",
+      "id": "68558373",
+      "description": "OSU CS 162 Final Project - Pizza Business Game",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JasonCFisher/Sample-Coarsework",
+      "id": "61242555",
+      "description": "Select programming assignments from OSU computer science program",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ladnir/cs534",
+      "id": "70082956",
+      "description": "repo for code produced for CS534 at OSU",
+      "stars": 0,
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "maiportfolio/CS162",
+      "id": "64978380",
+      "description": "OSU CS162 Assignments",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "dubzzzz/skins",
+      "id": "62271853",
+      "description": "Skins for Osu! nothing much too look at.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "CristianChPuma/SBWriter",
+      "id": "69314484",
+      "description": "Library written in c# to generate storyboards (osu!)",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "krunoPeric/Axolotl",
+      "id": "66051132",
+      "description": "FastCGI-based RESTful server software for OSU Robotics Club",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "w-thomas/cs419-final",
+      "id": "69422445",
+      "description": "Final for OSU CS 419 - A Text Adventure Game",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wilsonja/Computer-Architecture-and-Assembly-Language",
+      "id": "66305516",
+      "description": "Projects for OSU Computer Architecture and Assembly Language course",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wilsonja/Intro-to-Computer-Science-I",
+      "id": "66305327",
+      "description": "Projects for OSU Intro to Computer Science I course",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuripple/ppwatch",
+      "id": "60035610",
+      "description": "Get real-time PP updates as you play osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ScottHull/Field-Camp-Tools",
+      "id": "61179435",
+      "description": "Tools I made at OSU Geology Field Camp, 2016.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "loganintech/order_cookies",
+      "id": "73153462",
+      "description": "Orders cookies from OSU's Food 2 U Service",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ITaparia/Ohio-State-MPC---Music-Producers-Club",
+      "id": "72375326",
+      "description": "The official website for the OSU Music Producers Club",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wilsonja/Intro-to-Computer-Science-II",
+      "id": "66305455",
+      "description": "Projects for OSU Intro to Computer Science II course",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jasher33/cs-290-example",
+      "id": "62001968",
+      "description": "First example repository for CS290 OSU summer term 2016.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ddevault/osu-resources",
+      "id": "70713991",
+      "description": "assets used by osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Stuver/VPSL",
+      "id": "64339057",
+      "description": "Style sheets for pages on u.osu.edu/vegprolab",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "brandonlee503/directory-api",
+      "id": "70140989",
+      "description": "OSU Directory Web API",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "reedjosh/adventure_cave",
+      "id": "64456008",
+      "description": "Adventure Cave Game in C for OSU's OS1",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "schachtjOSU/CS261_DataStructures",
+      "id": "62656791",
+      "description": "Computer Science course with OSU which teaches Data Structures",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RedNesto/osu-resources",
+      "id": "70265787",
+      "description": "assets used by osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "megasha/osu-resources",
+      "id": "70655652",
+      "description": "assets used by osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "RemieRichards/osu-resources",
+      "id": "68993040",
+      "description": "assets used by osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Tsundere-Mailbox/osu-resources",
+      "id": "68523037",
+      "description": "assets used by osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "weimingtom/osu-resources",
+      "id": "66777521",
+      "description": "assets used by osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "TPGPL/osu-resources",
+      "id": "70392338",
+      "description": "assets used by osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Jonasrems/osu-resources",
+      "id": "73501161",
+      "description": "assets used by osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "smoogipoo/osu-resources",
+      "id": "67277312",
+      "description": "assets used by osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MillhioreF/osu-resources",
+      "id": "70202988",
+      "description": "assets used by osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "chaosbolt29/osueta",
+      "id": "57129187",
+      "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "AlyxiaFox/osukps",
+      "id": "66672438",
+      "description": "A keys-per-second meter for osu! (or any rythm game), useful for live streaming and making videos",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "swordlegend/osurf",
+      "id": "72348141",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tungalbert99/osujs",
+      "id": "66621560",
+      "description": "Clone of popular rhythm game osu! in Javascript",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jkahrs/osutil",
+      "id": "57299603",
+      "description": "Access to operating system functionality dependent of every platform.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "chen500/osurf",
+      "id": "70220307",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ChengLiOSU/OSUFlow",
+      "id": "61728571",
+      "description": "A flow visualization library",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "12stiggy12/osukps",
+      "id": "66672533",
+      "description": "A keys-per-second meter for osu! (or any rythm game), useful for live streaming and making videos",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "RootedWarfare/osueta",
+      "id": "62788423",
+      "description": "A  simple Python script to exploit the OpenSSH User Enumeration Timing Attack.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "motechs2016/OSup-",
+      "id": "71987918",
+      "description": "企业邮件管理系统",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "DearZui/osurf",
+      "id": "69557734",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "palourde/osutil",
+      "id": "71018252",
+      "description": "Access to operating system functionality dependent of every platform.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kkirsche/osutil",
+      "id": "56814818",
+      "description": "Access to operating system functionality dependent of every platform.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "dwm203/osubp",
+      "id": "64520854",
+      "description": "Ohio State University GPU-accelerated radar imaging",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Erinaaaaaaa/osukps",
+      "id": "72933275",
+      "description": "A keys-per-second meter for osu! (or any rythm game), useful for live streaming and making videos",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Perelandric/osutil",
+      "id": "72444042",
+      "description": "Additional functionality for Go's os package",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pyama86/osutil",
+      "id": "65052210",
+      "description": "Access to operating system functionality dependent of every platform.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "githubxiongyee/osutil",
+      "id": "67112215",
+      "description": "Access to operating system functionality dependent of every platform.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "tbackus127/RathDiffCalc",
+      "id": "70174826",
+      "description": "Component-based difficulty calculator for osu! that returns a set of values, and not just a single value (abandoned; will merge into osu!tools).",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osulp/LibAnswers",
+      "id": "68620296",
+      "description": "Custom headers/footers/css for OSU's implementation of LibAnswers",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "qwertystop/ArcBeat",
+      "id": "69772108",
+      "description": "A cooperative or competitive music game importing from Osu! beatmaps",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "david-bell-brown/streamur",
+      "id": "68254234",
+      "description": "Tool for training unstable rate and streaming endurance for osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "maxrchung/Dualive",
+      "id": "61171958",
+      "description": "Quarks - Dualive / osu! storyboard made with S2RYBRUH and custom utilities",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Awlexus/osu-wiki",
+      "id": "73580208",
+      "description": "future home of osu! wiki",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ameliaikeda/osu-web",
+      "id": "72190785",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Edythator/osu-wiki",
+      "id": "67329556",
+      "description": "future home of osu! wiki",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "BossOfGames/osu-web",
+      "id": "68834562",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "notdrago/osu-web",
+      "id": "58690360",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "andrewzhaosc/opsu",
+      "id": "63449571",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "DemonHiatus/opsu",
+      "id": "69467619",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "autismpp/osu-wiki",
+      "id": "69793205",
+      "description": "future home of osu! wiki",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "BrianBarros/osu-web",
+      "id": "67889502",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Trosk/osu-web",
+      "id": "71041101",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "RedbackThomson/osu-web",
+      "id": "61554449",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Vexus178/opsu",
+      "id": "59898433",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Risers/osu-web",
+      "id": "64544408",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "maxibaezcandia/osu-web",
+      "id": "67309224",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "s21Deniss/osu-web",
+      "id": "60068867",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "chudooder/osu-web",
+      "id": "64724441",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MasterSwords33/osu-web",
+      "id": "67309291",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Yoshimitsu45/osu-transport",
+      "id": "74074929",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "WorldSEnder/osu-web",
+      "id": "65325489",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "TPGPL/osu-wiki",
+      "id": "67287281",
+      "description": "future home of osu! wiki",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "omkelderman/osu-framework",
+      "id": "69900437",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "NeoAdonis/osu-framework",
+      "id": "71014410",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Tsundere-Mailbox/osu-framework",
+      "id": "68523036",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "wiktorek140/opsu",
+      "id": "65328847",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pronoespro/osu-web",
+      "id": "67309198",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "Screaming-Match/osu-web",
+      "id": "68116701",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Enaisikei/osu-wiki",
+      "id": "72743957",
+      "description": "future home of osu! wiki",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "AldanaL/osu-web",
+      "id": "67309225",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Matojeje/osu-wiki",
+      "id": "68242423",
+      "description": "future home of osu! wiki",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "KevinPayravi/ACMWsite",
+      "id": "72179176",
+      "description": "The OSU ACM-W site ",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "iljoaquin/osu-web",
+      "id": "67309249",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ptar124/osu-wiki",
+      "id": "71236866",
+      "description": "future home of osu! wiki",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "CelesteFoongQL/OSULUG-Website",
+      "id": "64582171",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ZLima12/osu-framework",
+      "id": "70609908",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "IrateGod/osu-web",
+      "id": "61239090",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "marcostudios/osu-web",
+      "id": "71247927",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "FTUBE/osu-api",
+      "id": "60959940",
+      "description": "Public API for accessing osu! related data.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "EmanuelVisintin/osu-web",
+      "id": "67888779",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hakudev/osu-web",
+      "id": "68706842",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nico129/osu-web",
+      "id": "67309634",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bigdan27/opsu",
+      "id": "68007033",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}

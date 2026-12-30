@@ -10,69 +10,69 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-953e138e1139fd4caeeb21b2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e866be1ac7763835a1fe854d"
     },
     "forks": {
       "value": 3,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-953e138e1139fd4caeeb21b2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e866be1ac7763835a1fe854d"
     },
     "created_at": {
       "value": "2019-06-01T03:14:29Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-953e138e1139fd4caeeb21b2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e866be1ac7763835a1fe854d"
     },
     "pushed_at": {
       "value": "2024-10-30T22:37:54Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-953e138e1139fd4caeeb21b2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e866be1ac7763835a1fe854d"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-953e138e1139fd4caeeb21b2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e866be1ac7763835a1fe854d"
     },
     "language": {
       "value": "Go",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-953e138e1139fd4caeeb21b2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e866be1ac7763835a1fe854d"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-953e138e1139fd4caeeb21b2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e866be1ac7763835a1fe854d"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-953e138e1139fd4caeeb21b2"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e866be1ac7763835a1fe854d"
     },
     "latest_release": {
       "value": {
         "tag": "v1.0.2",
         "published_at": "2024-10-30T22:37:54Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-f439f24c639bd020acbe3f69"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e1f1aefc82440f678dd378a8"
     },
     "default_branch_head": {
       "value": "e3a7b8248a32e3ab37bc1f1f9c53879255b14f2e",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-7a869f18c1c64dce9687d840"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-66e0d62e93a6bf28bb39d426"
     },
     "default_branch_commit_at": {
       "value": "2024-10-30T22:35:01Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-7a869f18c1c64dce9687d840"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-66e0d62e93a6bf28bb39d426"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Wieku/rplpa",
-      "etag": null,
+      "etag": "\"7ad982373b048d693f05357b1338dfdadb7dd5b3d0e929cf64f6281f85d70cec\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Wieku/rplpa/releases/latest",
-      "etag": "\"b74ad0fb005f14c4d3139067e9eb9a365664c8bde8516db4bf8b302a5eafc631\"",
+      "etag": "\"ed85870aaddd571bb34712735cc283c82d465399a19a59d4b27f3dc6097312c4\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Wieku/rplpa/commits/master",
-      "etag": "\"13b5849904ef5f0bca0d9ee33936724bcafee3874f19b52f81879bd4fa2f1c86\"",
+      "etag": "\"67d957420152636d202ef60983499c6d2e2b12bd328a0320916fb75c8860b73b\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

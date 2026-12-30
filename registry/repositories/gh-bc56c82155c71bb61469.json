@@ -9,62 +9,62 @@
   "fork_of": null,
   "observations": {
     "stars": {
-      "value": 874,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bd2a217bc5db7b5fdaa97e95"
+      "value": 888,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3364b6b83d0404d00ae7d6c7"
     },
     "forks": {
-      "value": 35,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bd2a217bc5db7b5fdaa97e95"
+      "value": 37,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3364b6b83d0404d00ae7d6c7"
     },
     "created_at": {
       "value": "2022-01-20T17:20:34Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bd2a217bc5db7b5fdaa97e95"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3364b6b83d0404d00ae7d6c7"
     },
     "pushed_at": {
-      "value": "2026-11-15T16:03:23Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bd2a217bc5db7b5fdaa97e95"
+      "value": "2026-12-26T14:41:45Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3364b6b83d0404d00ae7d6c7"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bd2a217bc5db7b5fdaa97e95"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3364b6b83d0404d00ae7d6c7"
     },
     "language": {
       "value": "Shell",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bd2a217bc5db7b5fdaa97e95"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3364b6b83d0404d00ae7d6c7"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bd2a217bc5db7b5fdaa97e95"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3364b6b83d0404d00ae7d6c7"
     },
     "detected_license": {
       "value": "GPL-3.0",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bd2a217bc5db7b5fdaa97e95"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3364b6b83d0404d00ae7d6c7"
     },
     "default_branch_head": {
-      "value": "498fc6cecf8aafb0af959352577af83e36d8bcbe",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-939b77d48594795ccfe0d381"
+      "value": "78031cab9d4f7d713e1b2e8bcebb95b70c5afd40",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-12b6fe9c4f2acbbab535a9c0"
     },
     "default_branch_commit_at": {
-      "value": "2026-11-15T16:03:03Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-939b77d48594795ccfe0d381"
+      "value": "2026-12-26T14:40:17Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-12b6fe9c4f2acbbab535a9c0"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/NelloKudo/osu-winello",
-      "etag": null,
+      "etag": "\"bd265b1030ebb2392c8b709e58b0b3bb389c62d1b0f9c5a3f72e2b183eb1a42f\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/NelloKudo/osu-winello/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/NelloKudo/osu-winello/commits/main",
-      "etag": "\"7a8997b13f1855e1cd65ef57aeec70fcc9abbadb9fcdb32772949cf0eb3a8b41\"",
+      "etag": "\"62f6927d47ac1a9c552bbb78bf87b2abd2b4095019790124c82bebf9146f2fb6\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

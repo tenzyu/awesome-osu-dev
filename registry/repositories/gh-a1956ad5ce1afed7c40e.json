@@ -9,70 +9,70 @@
   "fork_of": null,
   "observations": {
     "stars": {
-      "value": 415,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-28c2884cb3fae63e021b2c0e"
+      "value": 418,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f23aabe02d85d753f235c827"
     },
     "forks": {
       "value": 62,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-28c2884cb3fae63e021b2c0e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f23aabe02d85d753f235c827"
     },
     "created_at": {
       "value": "2016-04-07T14:22:24Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-28c2884cb3fae63e021b2c0e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f23aabe02d85d753f235c827"
     },
     "pushed_at": {
       "value": "2026-11-05T18:00:54Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-28c2884cb3fae63e021b2c0e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f23aabe02d85d753f235c827"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-28c2884cb3fae63e021b2c0e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f23aabe02d85d753f235c827"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-28c2884cb3fae63e021b2c0e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f23aabe02d85d753f235c827"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-28c2884cb3fae63e021b2c0e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f23aabe02d85d753f235c827"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-28c2884cb3fae63e021b2c0e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f23aabe02d85d753f235c827"
     },
     "latest_release": {
       "value": {
         "tag": "v261105.18",
         "published_at": "2026-11-05T18:06:24Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-0f61fbdb5c22b523ce95cec3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5acea2b6f6c2beaec0e70604"
     },
     "default_branch_head": {
       "value": "0602d429bcd253450ab03bb4266780856a30ce2c",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-d194ecd38ae4ce0319118a0b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4b321ed8dc906ddf44b8b711"
     },
     "default_branch_commit_at": {
       "value": "2026-11-05T17:36:00Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-d194ecd38ae4ce0319118a0b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4b321ed8dc906ddf44b8b711"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Piotrekol/StreamCompanion",
-      "etag": null,
+      "etag": "\"eb3e0e1b6b385e4b73e99dd5d34815c6275e409f67014c5ff0ad9f15f4145098\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Piotrekol/StreamCompanion/releases/latest",
-      "etag": "\"52e0f1ddba62f3e2b36199187b47c6d75e5e53290d3214cc12f1abac3135258c\"",
+      "etag": "\"ec298bbca71d9628df0848195e6e0c0ff585790196fe3eba739ae08aec9707d9\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Piotrekol/StreamCompanion/commits/master",
-      "etag": "\"fbf2edd45f55a6bce5948182fe2afe4ac2e4d88f33c4dadf3850ac1d96bd9e45\"",
+      "etag": "\"b77558d3cc5306bcc82ba6d03b32b9eb8fd65d8df70b8cf1890212a3f2bbb57f\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

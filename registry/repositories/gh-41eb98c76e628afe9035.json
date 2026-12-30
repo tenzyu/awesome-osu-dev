@@ -9,70 +9,70 @@
   "fork_of": null,
   "observations": {
     "stars": {
-      "value": 428,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d4d792410bf14a0112268a59"
+      "value": 440,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b446cfb64597cf4b6030d45d"
     },
     "forks": {
-      "value": 20,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d4d792410bf14a0112268a59"
+      "value": 21,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b446cfb64597cf4b6030d45d"
     },
     "created_at": {
       "value": "2022-06-18T04:13:59Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d4d792410bf14a0112268a59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b446cfb64597cf4b6030d45d"
     },
     "pushed_at": {
-      "value": "2026-12-02T04:14:47Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d4d792410bf14a0112268a59"
+      "value": "2026-12-16T04:06:46Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b446cfb64597cf4b6030d45d"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d4d792410bf14a0112268a59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b446cfb64597cf4b6030d45d"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d4d792410bf14a0112268a59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b446cfb64597cf4b6030d45d"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d4d792410bf14a0112268a59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b446cfb64597cf4b6030d45d"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d4d792410bf14a0112268a59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b446cfb64597cf4b6030d45d"
     },
     "latest_release": {
       "value": {
-        "tag": "v2.8.0",
-        "published_at": "2026-09-20T08:29:41Z"
+        "tag": "v2.8.1",
+        "published_at": "2026-12-16T04:06:46Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-d93b3e5b3fe2855234bce61e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3b7f225176edae11416f288b"
     },
     "default_branch_head": {
-      "value": "718acc03c9a63232be6c943eb87e1212e3454b88",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-4c8d06ef42f51f624e01fdbf"
+      "value": "56f75ffefe2db2be6fcb2f6ba18cb221dc20af33",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f868c01fd99e2cb348d5190d"
     },
     "default_branch_commit_at": {
-      "value": "2026-09-20T07:56:16Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-4c8d06ef42f51f624e01fdbf"
+      "value": "2026-12-16T03:31:50Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f868c01fd99e2cb348d5190d"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/kabiiQ/BeatmapExporter",
-      "etag": null,
+      "etag": "\"1998307d185b825581e444d0978bbed3873920d4d5c3b8a57710c9f707b43b0c\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/kabiiQ/BeatmapExporter/releases/latest",
-      "etag": "\"83955d24dea1c30fc9d9d37f98bdf264aa687b1b42a28602c39f15cf466974cd\"",
+      "etag": "\"f365cf805d2d083cc4c241ea9f3d2ba31cb67fc79bacbbc58c5130c60eaa84bf\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/kabiiQ/BeatmapExporter/commits/main",
-      "etag": "\"40be58002528070e2d05092ecb24e563aa30e41eb2b4b1f830c31bfcda791f35\"",
+      "etag": "\"517d0ed230d4d1a7245625875bf273faafc77ed757e7448b3fe2c0237c73dacf\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

@@ -10,51 +10,51 @@
   "observations": {
     "stars": {
       "value": 1,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-f4612b1a9f5c0bd048d0e37c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-c34fad251758337d008e9de1"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-f4612b1a9f5c0bd048d0e37c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-c34fad251758337d008e9de1"
     },
     "created_at": {
       "value": "2026-03-08T01:11:39Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-f4612b1a9f5c0bd048d0e37c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-c34fad251758337d008e9de1"
     },
     "pushed_at": {
       "value": "2026-03-08T01:17:42Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-f4612b1a9f5c0bd048d0e37c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-c34fad251758337d008e9de1"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-f4612b1a9f5c0bd048d0e37c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-c34fad251758337d008e9de1"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-f4612b1a9f5c0bd048d0e37c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-c34fad251758337d008e9de1"
     },
     "default_branch_head": {
       "value": "d5ee5df167b6a0259a6836626bbd926a5840b320",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-c2931a248b45232118480dec"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-fb039ca5f10ca76b5b369649"
     },
     "default_branch_commit_at": {
       "value": "2026-03-08T01:17:41Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-c2931a248b45232118480dec"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-fb039ca5f10ca76b5b369649"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/catears124/osu-3k",
-      "etag": null,
+      "etag": "\"45a4aa054e3db94f6f678fb7a97ebfa05f0409f3131a86aef8b065663ed53185\"",
       "detail": null,
       "fields": [
         "archived",
@@ -67,7 +67,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/catears124/osu-3k/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -75,9 +75,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/catears124/osu-3k/commits/main",
-      "etag": "\"8321b31d002488f970943c0d3cdfc05bb205f58e667a01f4825ce262cab829d8\"",
+      "etag": "\"4948379ed5a303d393e0bff5c631920dd65318957c2f09cd9339c8dc19b4c808\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

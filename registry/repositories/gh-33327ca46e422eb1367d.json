@@ -10,61 +10,61 @@
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bedc56f23e4c2a49366e889e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-00467d10733ff5516b6a6e75"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bedc56f23e4c2a49366e889e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-00467d10733ff5516b6a6e75"
     },
     "pushed_at": {
       "value": "2026-12-03T03:32:08Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bedc56f23e4c2a49366e889e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-00467d10733ff5516b6a6e75"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bedc56f23e4c2a49366e889e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-00467d10733ff5516b6a6e75"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bedc56f23e4c2a49366e889e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-00467d10733ff5516b6a6e75"
     },
     "stars": {
       "value": 84,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bedc56f23e4c2a49366e889e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-00467d10733ff5516b6a6e75"
     },
     "forks": {
       "value": 33,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bedc56f23e4c2a49366e889e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-00467d10733ff5516b6a6e75"
     },
     "created_at": {
       "value": "2020-10-20T08:04:23Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bedc56f23e4c2a49366e889e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-00467d10733ff5516b6a6e75"
     },
     "default_branch_head": {
       "value": "69129ddb2fc035730e394430f2c4e1e6f13c5be6",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-dc08a1c71485a46a3f3ce79c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b5bef531f1d55e07bb7ddc4f"
     },
     "default_branch_commit_at": {
       "value": "2026-12-03T03:20:32Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-dc08a1c71485a46a3f3ce79c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b5bef531f1d55e07bb7ddc4f"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-server-spectator",
-      "etag": null,
+      "etag": "\"7f17fdd32221f47ad73d39b1aa4c833e547455ea9751c6d130399d2d99e3760f\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-server-spectator/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-server-spectator/commits/master",
-      "etag": "\"930de125da6bceba6714b6039905450ca7fb7aa907b2c056be36cd4d1d24c7ec\"",
+      "etag": "\"ab3dd7c4383f34224066951e995d25f23e5e6bc0d41009afd42b20cd5c212495\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

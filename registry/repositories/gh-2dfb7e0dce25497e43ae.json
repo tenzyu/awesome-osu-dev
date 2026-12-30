@@ -10,61 +10,61 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-43dbe8a13b5a81da287fdf59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-349546d80b73e064b847c228"
     },
     "pushed_at": {
       "value": "2025-12-13T10:22:56Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-43dbe8a13b5a81da287fdf59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-349546d80b73e064b847c228"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-43dbe8a13b5a81da287fdf59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-349546d80b73e064b847c228"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-43dbe8a13b5a81da287fdf59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-349546d80b73e064b847c228"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-43dbe8a13b5a81da287fdf59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-349546d80b73e064b847c228"
     },
     "created_at": {
       "value": "2025-12-13T10:22:27Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-43dbe8a13b5a81da287fdf59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-349546d80b73e064b847c228"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-43dbe8a13b5a81da287fdf59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-349546d80b73e064b847c228"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-43dbe8a13b5a81da287fdf59"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-349546d80b73e064b847c228"
     },
     "default_branch_head": {
       "value": "c8405f1d38451884e020566752d7dab4279593ba",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-6694e7cce8b067a4ebceaf8d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-43d7bc1a4cb908ff6fb74794"
     },
     "default_branch_commit_at": {
       "value": "2025-12-13T10:21:55Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-6694e7cce8b067a4ebceaf8d"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-43d7bc1a4cb908ff6fb74794"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Ohdmire/osu_lazer_dedupe",
-      "etag": null,
+      "etag": "\"bf814234cc5bd0ab6f3ca8f91b55a23466e37d0bfc4fc64f7a3ba3f77e24cf4b\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Ohdmire/osu_lazer_dedupe/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Ohdmire/osu_lazer_dedupe/commits/main",
-      "etag": "\"a87df5ba030bca461c2a3e4d55d98a65a337ed6762fe83c3b0f6efb0444bf5ee\"",
+      "etag": "\"2f8cbbeb228afb3a69a2f8e7ee35f584284cdea45daf3379de5b22d1af33158b\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

@@ -10,61 +10,61 @@
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bc530881d335141689cc9b5e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-a6871dc7b15459939db1b70a"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bc530881d335141689cc9b5e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-a6871dc7b15459939db1b70a"
     },
     "pushed_at": {
       "value": "2026-09-23T13:58:19Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bc530881d335141689cc9b5e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-a6871dc7b15459939db1b70a"
     },
     "language": {
       "value": "JavaScript",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bc530881d335141689cc9b5e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-a6871dc7b15459939db1b70a"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bc530881d335141689cc9b5e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-a6871dc7b15459939db1b70a"
     },
     "stars": {
       "value": 1,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bc530881d335141689cc9b5e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-a6871dc7b15459939db1b70a"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bc530881d335141689cc9b5e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-a6871dc7b15459939db1b70a"
     },
     "created_at": {
       "value": "2026-09-11T13:39:19Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-bc530881d335141689cc9b5e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-a6871dc7b15459939db1b70a"
     },
     "default_branch_head": {
       "value": "1128fa4335fe61d81813045868ee8f8fa0fc0bd4",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-25cbddc840329e98d6b015d7"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-a2247b18375fbed9ede23a05"
     },
     "default_branch_commit_at": {
       "value": "2026-09-23T13:58:16Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-25cbddc840329e98d6b015d7"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-a2247b18375fbed9ede23a05"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Martin-Karsten/tapweave",
-      "etag": null,
+      "etag": "\"3e54185df774895121c94790d55d81e24f6e470c35b83807f3353dc25900760b\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Martin-Karsten/tapweave/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Martin-Karsten/tapweave/commits/main",
-      "etag": "\"b217aed1ba3737e4a88628ede7cb471622797b267998a360569f256ec910ccbe\"",
+      "etag": "\"923e31d07ca4ae4a53256490320c87c8951279884c92ef8c8e9714b38c88e327\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

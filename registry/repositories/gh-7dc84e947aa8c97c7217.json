@@ -10,67 +10,73 @@
   "observations": {
     "stars": {
       "value": 25,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be077be2a2009e42a63aa6f6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9b9fffc1be49aaeed16a4ce2"
     },
     "forks": {
       "value": 1,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be077be2a2009e42a63aa6f6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9b9fffc1be49aaeed16a4ce2"
     },
     "pushed_at": {
       "value": "2024-02-13T00:04:48Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be077be2a2009e42a63aa6f6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9b9fffc1be49aaeed16a4ce2"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be077be2a2009e42a63aa6f6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9b9fffc1be49aaeed16a4ce2"
     },
     "language": {
       "value": "Java",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be077be2a2009e42a63aa6f6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9b9fffc1be49aaeed16a4ce2"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be077be2a2009e42a63aa6f6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9b9fffc1be49aaeed16a4ce2"
     },
     "detected_license": {
       "value": "GPL-3.0",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be077be2a2009e42a63aa6f6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9b9fffc1be49aaeed16a4ce2"
     },
     "latest_release": {
       "value": {
         "tag": "v3.4",
         "published_at": "2022-04-27T15:28:28Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-df44cc50c7b24be691ee5546"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d1d0ccfc350dd4ca507ec06f"
     },
     "default_branch_head": {
       "value": "85beb958681ba46fb93edc1e7498b656c640aab7",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-94fa801f99bf376a1737688c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9acd76f1e146d6529a9c9cc6"
     },
     "default_branch_commit_at": {
       "value": "2024-02-13T00:04:44Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-94fa801f99bf376a1737688c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9acd76f1e146d6529a9c9cc6"
+    },
+    "created_at": {
+      "value": "2017-07-13T18:46:34Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9b9fffc1be49aaeed16a4ce2"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/RoanH/osuSkinChecker",
-      "etag": null,
+      "etag": "\"c5e18d36ad9ccabb4d5fcb540bf76395b0f29b78c48e5895d9ce86ff25bc6aa2\"",
       "detail": null,
       "fields": [
         "archived",
+        "created_at",
         "default_branch",
         "detected_license",
         "forks",
@@ -81,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/RoanH/osuSkinChecker/releases/latest",
-      "etag": "\"25ad3c8b8719aa3955c5127713be9256223c1137de7ce2a1a2a7b87a1e983290\"",
+      "etag": "\"da5dd0e0b99a67fb14de79838399a9aa5d1bb613536774799818345c86660302\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -91,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/RoanH/osuSkinChecker/commits/master",
-      "etag": "\"bf067fd3265173fe8b945cbb941b524d3a6c68689a2299048d12faa3cd0d932e\"",
+      "etag": "\"284a6295eb4bf0954e44331aed4f201deafa117704b88ab3535cd75405250bd6\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

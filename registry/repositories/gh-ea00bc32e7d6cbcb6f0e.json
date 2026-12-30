@@ -10,56 +10,56 @@
   "observations": {
     "stars": {
       "value": 64,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-645c5b4c210b557d9cd78ca8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d41bd9b7f028f17c4bc033ea"
     },
     "forks": {
       "value": 7,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-645c5b4c210b557d9cd78ca8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d41bd9b7f028f17c4bc033ea"
     },
     "created_at": {
       "value": "2022-02-17T10:42:07Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-645c5b4c210b557d9cd78ca8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d41bd9b7f028f17c4bc033ea"
     },
     "pushed_at": {
-      "value": "2026-09-09T17:24:25Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-645c5b4c210b557d9cd78ca8"
+      "value": "2026-12-29T23:51:03Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d41bd9b7f028f17c4bc033ea"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-645c5b4c210b557d9cd78ca8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d41bd9b7f028f17c4bc033ea"
     },
     "language": {
       "value": "TypeScript",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-645c5b4c210b557d9cd78ca8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d41bd9b7f028f17c4bc033ea"
     },
     "default_branch": {
       "value": "dev",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-645c5b4c210b557d9cd78ca8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d41bd9b7f028f17c4bc033ea"
     },
     "default_branch_head": {
       "value": "cd7736cceca7ca979436093416203f8a4e166866",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-3f98a7476b29fc4f2ee90a20"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4befc1d8d9dfd871205c0e54"
     },
     "default_branch_commit_at": {
       "value": "2026-06-01T08:40:06Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-3f98a7476b29fc4f2ee90a20"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4befc1d8d9dfd871205c0e54"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/minetoblend/osucad",
-      "etag": null,
+      "etag": "\"52e6967fafbbd0c8f24e577d7c2114a201f412b2bc8ab6707ef7b6a669cf77dd\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/minetoblend/osucad/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/minetoblend/osucad/commits/dev",
-      "etag": "\"9e444abbd98a78573801471cb4841fcfe4c4d1cec87d0c039a86bcbe98dcf75a\"",
+      "etag": "\"a7653e43ba43a5a0744ab961e1b860bdea42d7ca677c907c214cccba8344cf24\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

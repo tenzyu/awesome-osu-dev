@@ -10,69 +10,69 @@
   "observations": {
     "detected_license": {
       "value": "Unlicense",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e9ddc9a719ddd3ebee90defe"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e9ddc9a719ddd3ebee90defe"
     },
     "pushed_at": {
       "value": "2022-03-08T19:14:39Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e9ddc9a719ddd3ebee90defe"
     },
     "language": {
       "value": "C",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e9ddc9a719ddd3ebee90defe"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e9ddc9a719ddd3ebee90defe"
     },
     "stars": {
       "value": 154,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e9ddc9a719ddd3ebee90defe"
     },
     "forks": {
       "value": 34,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e9ddc9a719ddd3ebee90defe"
     },
     "created_at": {
       "value": "2017-08-15T16:26:31Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-c763a61a00d2f7b34a9074f9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e9ddc9a719ddd3ebee90defe"
     },
     "latest_release": {
       "value": {
         "tag": "4.1.0",
         "published_at": "2021-03-05T09:07:00Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-cf479a7dd77d702fbe350461"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dc86257e3c7e20f8d74a70ab"
     },
     "default_branch_head": {
       "value": "bc12393212366237ce8bea2aebf9e834b4bff3a7",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-f1b2f29839941dd171d3d07f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3e26ee30a8d885d4f380600a"
     },
     "default_branch_commit_at": {
       "value": "2021-03-29T08:34:33Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-f1b2f29839941dd171d3d07f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3e26ee30a8d885d4f380600a"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Francesco149/oppai-ng",
-      "etag": null,
+      "etag": "\"5b2e40aeeb2f16660f05e57ee9263515e54e4b8cf1d889227726762ef07bb5ab\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Francesco149/oppai-ng/releases/latest",
-      "etag": "\"8c169e4b6e01f65cee73a6d4f3166e25bde0e8c1c65c98613cd6ce2601bd358c\"",
+      "etag": "\"1e5a27dc5b4fce00840bd241c99ca688eeebb703da1c8be5f47af81b52341ce7\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Francesco149/oppai-ng/commits/master",
-      "etag": "\"2a6322c19574a45b922d2f79dfb3b4c2ae44f81c25f15a8805d3bfed0554bf0d\"",
+      "etag": "\"097d9d03b5207b2f5c0f09938c19f84827614a6ee2b54ec84c57a6d8e83c4ba9\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

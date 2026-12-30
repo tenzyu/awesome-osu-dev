@@ -10,61 +10,61 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0127dcd636a04909f9245b30"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0127dcd636a04909f9245b30"
     },
     "created_at": {
       "value": "2024-06-13T10:38:56Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0127dcd636a04909f9245b30"
     },
     "pushed_at": {
       "value": "2024-12-12T03:56:22Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0127dcd636a04909f9245b30"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0127dcd636a04909f9245b30"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0127dcd636a04909f9245b30"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0127dcd636a04909f9245b30"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b7b5dd5f9ddb752aa00e8b19"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0127dcd636a04909f9245b30"
     },
     "default_branch_head": {
       "value": "f07a70a805bd851b84f95b6a65582a5c1b6687b7",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-516dcf6ff25a7e3728c045e9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-feecc15c1bb53f36871f7756"
     },
     "default_branch_commit_at": {
       "value": "2024-12-12T03:56:17Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-516dcf6ff25a7e3728c045e9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-feecc15c1bb53f36871f7756"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/epsilorne/OsuReplayParser",
-      "etag": null,
+      "etag": "\"651bc600dc154ae0b065be6084fa65aff81842a1612f6aec6911c6eb53ed56ec\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/epsilorne/OsuReplayParser/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/epsilorne/OsuReplayParser/commits/master",
-      "etag": "\"f88e0f6335be20ba79d98b0c1f586e35814c59392fa41ab8eeb93675b697a790\"",
+      "etag": "\"8e6fa1da3bfa58137846e895b7e485f4ae9ac97d57902512781820e43f6120af\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

@@ -10,64 +10,64 @@
   "observations": {
     "stars": {
       "value": 2,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a82bc7f3b43e426680752273"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-adb919306b8782f5c70a3803"
     },
     "forks": {
       "value": 1,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a82bc7f3b43e426680752273"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-adb919306b8782f5c70a3803"
     },
     "created_at": {
       "value": "2026-07-01T10:05:59Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a82bc7f3b43e426680752273"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-adb919306b8782f5c70a3803"
     },
     "pushed_at": {
-      "value": "2026-12-13T09:59:53Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a82bc7f3b43e426680752273"
+      "value": "2026-12-23T19:16:53Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-adb919306b8782f5c70a3803"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a82bc7f3b43e426680752273"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-adb919306b8782f5c70a3803"
     },
     "language": {
       "value": "TypeScript",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a82bc7f3b43e426680752273"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-adb919306b8782f5c70a3803"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-a82bc7f3b43e426680752273"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-adb919306b8782f5c70a3803"
     },
     "latest_release": {
       "value": {
-        "tag": "v0.1.25",
-        "published_at": "2026-12-13T10:15:25Z"
+        "tag": "v0.1.27",
+        "published_at": "2026-12-23T19:15:29Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-7444fd880d1ea11377921072"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-aee6b0d006bc9cd68f9aefab"
     },
     "default_branch_head": {
-      "value": "8df12d515a61c2849a082268b7e4f0bc25def0fa",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-607fc61cdbc87f62873b0e04"
+      "value": "1983e319e43bf8c72655e620659e1ca078010c77",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9b49559e1ba775a253c7b9af"
     },
     "default_branch_commit_at": {
-      "value": "2026-12-13T10:16:40Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-607fc61cdbc87f62873b0e04"
+      "value": "2026-12-23T19:16:50Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9b49559e1ba775a253c7b9af"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Yon-Luc/Roxysu",
-      "etag": null,
+      "etag": "\"de116d70e6f7f58b3cd38af5d3888d2ab9b4685fc8dd20bc2966b2b3c41afe60\"",
       "detail": null,
       "fields": [
         "archived",
@@ -81,9 +81,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Yon-Luc/Roxysu/releases/latest",
-      "etag": "\"8784a491e447bde489479ee9f5fda011be7bd6689a1940103f4b9595bce4f93b\"",
+      "etag": "\"1f7e159fcd060058bec621a59c8a43af5fadf860f4a91dd684d2facff26f637c\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -91,9 +91,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Yon-Luc/Roxysu/commits/master",
-      "etag": "\"19d4038bae15784373a5a21144f5ff143eef2a1b0320342273598e6b29bb7589\"",
+      "etag": "\"12132f09947a394414332335f53f9d97fc460670a100352fef77050de76f9761\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

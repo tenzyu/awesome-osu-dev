@@ -10,56 +10,56 @@
   "observations": {
     "stars": {
       "value": 33,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1d6d369f8231cb4a29706815"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ebe66f5ab19841959addbf48"
     },
     "forks": {
       "value": 1,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1d6d369f8231cb4a29706815"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ebe66f5ab19841959addbf48"
     },
     "created_at": {
       "value": "2024-04-24T02:57:26Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1d6d369f8231cb4a29706815"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ebe66f5ab19841959addbf48"
     },
     "pushed_at": {
       "value": "2026-09-11T02:34:13Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1d6d369f8231cb4a29706815"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ebe66f5ab19841959addbf48"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1d6d369f8231cb4a29706815"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ebe66f5ab19841959addbf48"
     },
     "language": {
       "value": "TypeScript",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1d6d369f8231cb4a29706815"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ebe66f5ab19841959addbf48"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-1d6d369f8231cb4a29706815"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ebe66f5ab19841959addbf48"
     },
     "default_branch_head": {
       "value": "3847dc369ddb68856218f4a60b3602d1d4e5a915",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-1a318ac539fa3e7351f85af9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-95bf28195d79f878522643e7"
     },
     "default_branch_commit_at": {
       "value": "2026-09-11T02:34:04Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-1a318ac539fa3e7351f85af9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-95bf28195d79f878522643e7"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Ameobea/osu-beatmap-atlas",
-      "etag": null,
+      "etag": "\"ea495a3b2f4e0abcb5f9f7e104f014ce4ecff770ee554e7570fd2edc7041ed7d\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Ameobea/osu-beatmap-atlas/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Ameobea/osu-beatmap-atlas/commits/main",
-      "etag": "\"4a2172624c087ef402229e19782a8294260e441bd2acb49fef261125550b4529\"",
+      "etag": "\"367031fd67e366b6da98ce9a098867ce87e9fede50a0eaf81f1835a58c7970e6\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

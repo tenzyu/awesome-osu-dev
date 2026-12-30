@@ -10,64 +10,64 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-e666f4ea5e57465a2479f844"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0188b0ffba5761ffdf9e2501"
     },
     "pushed_at": {
       "value": "2026-09-10T15:24:12Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-e666f4ea5e57465a2479f844"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0188b0ffba5761ffdf9e2501"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-e666f4ea5e57465a2479f844"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0188b0ffba5761ffdf9e2501"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-e666f4ea5e57465a2479f844"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0188b0ffba5761ffdf9e2501"
     },
     "created_at": {
       "value": "2026-09-10T15:00:57Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-e666f4ea5e57465a2479f844"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0188b0ffba5761ffdf9e2501"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-e666f4ea5e57465a2479f844"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0188b0ffba5761ffdf9e2501"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-e666f4ea5e57465a2479f844"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0188b0ffba5761ffdf9e2501"
     },
     "latest_release": {
       "value": {
         "tag": "v0.1.0",
         "published_at": "2026-09-10T15:22:20Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-5c2d4f9217c1dc17b3e067f5"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e88c5ff3e0bb123902a5fb90"
     },
     "default_branch_head": {
       "value": "ed04bc6a21fef6a6bab910e749e136a0cf794d3c",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-dfbf6d07d188abf77a0601ba"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-fc5f754b4fd8fd43e03e21cd"
     },
     "default_branch_commit_at": {
       "value": "2026-09-10T15:24:11Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-dfbf6d07d188abf77a0601ba"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-fc5f754b4fd8fd43e03e21cd"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/useruuuu925/osu-song-manager",
-      "etag": null,
+      "etag": "\"5dc4d83e4315e972adf7a9018b98b386f711648345718ac94a0f1d327274be70\"",
       "detail": null,
       "fields": [
         "archived",
@@ -81,9 +81,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/useruuuu925/osu-song-manager/releases/latest",
-      "etag": "\"58dee08bdc419d4caaa60214d9b2550785b76c5c5c37d00869110014961a19da\"",
+      "etag": "\"6b42835df3d37361618654bfcfcfe9a25bf770d274b328eaaeb55ebbe3f998e0\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -91,9 +91,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/useruuuu925/osu-song-manager/commits/main",
-      "etag": "\"997053e3beb67d3311e7f3bd9d2768b6f0611ea647880bf8a7b918523278dc89\"",
+      "etag": "\"a771c608fbd0db5b519e901e493f9045d2a4463922d08c3af1edfdf14948d9df\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

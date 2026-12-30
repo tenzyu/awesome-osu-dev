@@ -10,69 +10,69 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ad2675b88002f2880dd772fb"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-cd7d32632960cadc7f773ef7"
     },
     "pushed_at": {
       "value": "2026-10-18T11:11:33Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ad2675b88002f2880dd772fb"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-cd7d32632960cadc7f773ef7"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ad2675b88002f2880dd772fb"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-cd7d32632960cadc7f773ef7"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ad2675b88002f2880dd772fb"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-cd7d32632960cadc7f773ef7"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ad2675b88002f2880dd772fb"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-cd7d32632960cadc7f773ef7"
     },
     "created_at": {
       "value": "2026-10-17T17:10:50Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ad2675b88002f2880dd772fb"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-cd7d32632960cadc7f773ef7"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ad2675b88002f2880dd772fb"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-cd7d32632960cadc7f773ef7"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-ad2675b88002f2880dd772fb"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-cd7d32632960cadc7f773ef7"
     },
     "latest_release": {
       "value": {
         "tag": "v0.1.1",
         "published_at": "2026-10-18T11:19:59Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-63b0e072b825ff88c2f8ed6b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2715cbaf6f5587e1ec3d522a"
     },
     "default_branch_head": {
       "value": "a712b95f41fe27ca03482c006f5b0ce7dea05998",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-f35ce4dff4f60ec939ef51d0"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5ff102dc9df4e6a50bab898f"
     },
     "default_branch_commit_at": {
       "value": "2026-10-18T11:08:58Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-f35ce4dff4f60ec939ef51d0"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5ff102dc9df4e6a50bab898f"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/X4vi3/osu-collector-lazer",
-      "etag": null,
+      "etag": "\"10d829ce992826128d5841523c1eeeb714b3651b057ad896caa7f65fdba72bea\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/X4vi3/osu-collector-lazer/releases/latest",
-      "etag": "\"95d4252d5185893a56309b193507c8d444277120a6f62355f1a8938ca26175a7\"",
+      "etag": "\"60025bf83cb97f1d02b7736f546059ed75a70022be8d1b44c52c9a46052d97d0\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/X4vi3/osu-collector-lazer/commits/main",
-      "etag": "\"90e99160fadc20a692cf44a596a30fd1a94dde1eb6f259e4f1f681c2df10aadf\"",
+      "etag": "\"edc9df09fec4423d39d201cbb3dd4243a811b2ddf5e18566bd9f3e14b64cdaa1\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

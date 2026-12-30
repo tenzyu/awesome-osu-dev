@@ -10,61 +10,61 @@
   "observations": {
     "detected_license": {
       "value": "AGPL-3.0",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e54dfe098b0ac6e2e2fc87"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-320951f89251e2357262a6bc"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e54dfe098b0ac6e2e2fc87"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-320951f89251e2357262a6bc"
     },
     "pushed_at": {
-      "value": "2026-12-12T13:24:24Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e54dfe098b0ac6e2e2fc87"
+      "value": "2026-12-29T10:08:23Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-320951f89251e2357262a6bc"
     },
     "language": {
       "value": "PHP",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e54dfe098b0ac6e2e2fc87"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-320951f89251e2357262a6bc"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e54dfe098b0ac6e2e2fc87"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-320951f89251e2357262a6bc"
     },
     "stars": {
-      "value": 1174,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e54dfe098b0ac6e2e2fc87"
+      "value": 1184,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-320951f89251e2357262a6bc"
     },
     "forks": {
-      "value": 447,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e54dfe098b0ac6e2e2fc87"
+      "value": 449,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-320951f89251e2357262a6bc"
     },
     "created_at": {
       "value": "2015-08-26T07:14:32Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e54dfe098b0ac6e2e2fc87"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-320951f89251e2357262a6bc"
     },
     "default_branch_head": {
-      "value": "d003289eba0a2164e1f71f7e4961ec3f78e526cf",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-edd21c8ca22bec85869fa959"
+      "value": "2f3d85deceedc5abcbca1e6c4f8620b18af99073",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dbd37d7812a156987811dfaf"
     },
     "default_branch_commit_at": {
-      "value": "2026-12-12T13:23:50Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-edd21c8ca22bec85869fa959"
+      "value": "2026-12-29T09:42:28Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dbd37d7812a156987811dfaf"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-web",
-      "etag": null,
+      "etag": "\"4169d9e7e7a70e242d378af80893f7ecaefacf30ebea03142a4175956d3829c0\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-web/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-web/commits/master",
-      "etag": "\"3cbda82d2d2bc6bdb627a3fd0813a9a8fa4707acf6010d0a53c15dd1f797f8d6\"",
+      "etag": "\"e15d597c356e589e193faee5196a960f5a9f7508ca35daa9199f6e82ff2c19ba\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

@@ -10,69 +10,69 @@
   "observations": {
     "stars": {
       "value": 54,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-aa292166ae1cb984fdebc078"
     },
     "forks": {
       "value": 10,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-aa292166ae1cb984fdebc078"
     },
     "created_at": {
       "value": "2021-10-06T16:30:35Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-aa292166ae1cb984fdebc078"
     },
     "pushed_at": {
       "value": "2025-06-14T00:43:14Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-aa292166ae1cb984fdebc078"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-aa292166ae1cb984fdebc078"
     },
     "language": {
       "value": "TypeScript",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-aa292166ae1cb984fdebc078"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-aa292166ae1cb984fdebc078"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-07b26ca8c9e3ce783627fe80"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-aa292166ae1cb984fdebc078"
     },
     "latest_release": {
       "value": {
         "tag": "4.1.7",
         "published_at": "2024-04-27T05:47:52Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-524a612becbcb6c5556e78b7"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-84629969f55317f35359352e"
     },
     "default_branch_head": {
       "value": "4e6f37b9cf5c3d3ccfc20d1b3e0fe107ea5466a5",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-adaa2f699350ce382dfb26b3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d7b72b13654f1c078c5e8c0e"
     },
     "default_branch_commit_at": {
       "value": "2025-06-14T00:40:04Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-adaa2f699350ce382dfb26b3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d7b72b13654f1c078c5e8c0e"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/kionell/osu-parsers",
-      "etag": null,
+      "etag": "\"1f6b9e8a584c73406625d35f34a696a33524ddd205885f374d490fe20729f182\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/kionell/osu-parsers/releases/latest",
-      "etag": "\"b588198c3b002806f9874545eb7c136f261722bb74aca82bacdf6bb40489bf24\"",
+      "etag": "\"d35a0068b108db3a4892a631ab5d34187c7cffa042708eb6cd67216619ae9518\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/kionell/osu-parsers/commits/master",
-      "etag": "\"5c730a9d8e3ab0b4c08c6808d01ba7ac786595510759b3652bb325ee52971730\"",
+      "etag": "\"7022a1796a3927c0986ae91d3297052b3d5a6a491e073e68e32d8dd03e0de501\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

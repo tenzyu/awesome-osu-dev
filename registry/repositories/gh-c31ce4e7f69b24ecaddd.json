@@ -10,69 +10,69 @@
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3b31be53d2cf9a999eaba37a"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3b31be53d2cf9a999eaba37a"
     },
     "pushed_at": {
-      "value": "2026-12-12T11:36:41Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+      "value": "2026-12-30T08:44:43Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3b31be53d2cf9a999eaba37a"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3b31be53d2cf9a999eaba37a"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3b31be53d2cf9a999eaba37a"
     },
     "stars": {
       "value": 3,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3b31be53d2cf9a999eaba37a"
     },
     "forks": {
       "value": 2,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3b31be53d2cf9a999eaba37a"
     },
     "created_at": {
       "value": "2026-10-13T09:39:15Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0c6a363e82a69fd370a7ab90"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3b31be53d2cf9a999eaba37a"
     },
     "latest_release": {
       "value": {
-        "tag": "v0.10.3",
-        "published_at": "2026-11-19T16:35:06Z"
+        "tag": "v0.10.4",
+        "published_at": "2026-12-13T21:04:57Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-b2be49f89c3be7aa8b54639c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-e7c032449ddae71817562b80"
     },
     "default_branch_head": {
-      "value": "027dd2614c5ccdaf05e43efa1dd7333e8f660983",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-ec31958a940b1bbe7b42622f"
+      "value": "c418d3fbaea3711222d54628bfa37d7cfe8c1c73",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-8511bc0b159bd30990dd79e1"
     },
     "default_branch_commit_at": {
-      "value": "2026-12-13T16:43:46Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-ec31958a940b1bbe7b42622f"
+      "value": "2026-12-29T23:59:06Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-8511bc0b159bd30990dd79e1"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/DeMotione/osu-coach",
-      "etag": null,
+      "etag": "\"095ca626cb13f20c1f215a4b657417e6f8c0de65acd5a8a9b79e4c2cf3026a49\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/DeMotione/osu-coach/releases/latest",
-      "etag": "\"e63b31fbfc2f3dd329e665f33ba345f56e0c548717d9df24dc199529e478eae2\"",
+      "etag": "\"d4ec61452b702cc46d4d28e23bc844e8201c8194c963e7ba27968deaa05e44f7\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/DeMotione/osu-coach/commits/main",
-      "etag": "\"2694831017e2b146486893ba9991a9c8dd3a805d2ab1b24ddf4c487337668a3c\"",
+      "etag": "\"debdd3f2385ab5fd6cbfac9171a878839b1391f27048e248591b23031edd0c81\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

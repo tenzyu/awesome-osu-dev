@@ -10,56 +10,56 @@
   "observations": {
     "stars": {
       "value": 21,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-464073a9cbe0076f7576f13e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3a62175acbd2f6fb158d55e1"
     },
     "forks": {
       "value": 3,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-464073a9cbe0076f7576f13e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3a62175acbd2f6fb158d55e1"
     },
     "created_at": {
       "value": "2025-05-03T21:49:54Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-464073a9cbe0076f7576f13e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3a62175acbd2f6fb158d55e1"
     },
     "pushed_at": {
       "value": "2025-10-06T19:38:11Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-464073a9cbe0076f7576f13e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3a62175acbd2f6fb158d55e1"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-464073a9cbe0076f7576f13e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3a62175acbd2f6fb158d55e1"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-464073a9cbe0076f7576f13e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3a62175acbd2f6fb158d55e1"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-464073a9cbe0076f7576f13e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3a62175acbd2f6fb158d55e1"
     },
     "default_branch_head": {
       "value": "329f4ac3c05cbbee3e5ed4a7bdda5a60ad74254a",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-4ab6beb24cef524469aeacab"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5966abe682143d85f90c5b91"
     },
     "default_branch_commit_at": {
       "value": "2025-10-06T19:38:11Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-4ab6beb24cef524469aeacab"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5966abe682143d85f90c5b91"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ziyunliu4444/osu2mir",
-      "etag": null,
+      "etag": "\"95b4d276c79b32794d76a4599462319ed4b8f971df0573b9e7c274b7c0369735\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ziyunliu4444/osu2mir/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ziyunliu4444/osu2mir/commits/main",
-      "etag": "\"a957b7149d95403f5b0bc3f37433e232fa182d787873bc1bc7b582741b947392\"",
+      "etag": "\"9aa48e53d32e374d70d2500ddd9ed3f91aa5e478ea9ec3cbea9265c9c36438ae\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

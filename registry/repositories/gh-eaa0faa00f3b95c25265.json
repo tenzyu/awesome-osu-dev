@@ -9,65 +9,65 @@
   "fork_of": null,
   "observations": {
     "stars": {
-      "value": 271,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d6196fbb075b814247eebec8"
+      "value": 274,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dbf57a0f9d4aec5a6265ebb7"
     },
     "forks": {
       "value": 127,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d6196fbb075b814247eebec8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dbf57a0f9d4aec5a6265ebb7"
     },
     "created_at": {
       "value": "2016-08-26T03:47:46Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d6196fbb075b814247eebec8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dbf57a0f9d4aec5a6265ebb7"
     },
     "pushed_at": {
-      "value": "2026-12-04T13:27:36Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d6196fbb075b814247eebec8"
+      "value": "2026-12-22T12:20:25Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dbf57a0f9d4aec5a6265ebb7"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d6196fbb075b814247eebec8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dbf57a0f9d4aec5a6265ebb7"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d6196fbb075b814247eebec8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dbf57a0f9d4aec5a6265ebb7"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-d6196fbb075b814247eebec8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dbf57a0f9d4aec5a6265ebb7"
     },
     "latest_release": {
       "value": {
-        "tag": "2026.1203.0",
-        "published_at": "2026-12-03T05:47:25Z"
+        "tag": "2026.1222.0",
+        "published_at": "2026-12-22T13:01:29Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-36aa90efab7e245a92a118a0"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5ea1d2b89959c32b68837f0f"
     },
     "default_branch_head": {
-      "value": "d59e825576c8458869f6d936f488916006f4cce8",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-dc0c3e4343da6e5997ed5d1e"
+      "value": "1559a7073c54fefd127cd12a730562ac0ad851f0",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ea3da1953e5a9c6403183cb3"
     },
     "default_branch_commit_at": {
-      "value": "2026-12-04T13:27:36Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-dc0c3e4343da6e5997ed5d1e"
+      "value": "2026-12-22T12:20:00Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ea3da1953e5a9c6403183cb3"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-resources",
-      "etag": null,
+      "etag": "\"244d8209bf536e9f9858a4d33c98b6bbf486d24d0080e4a86241cadf152c6661\"",
       "detail": null,
       "fields": [
         "archived",
@@ -81,9 +81,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-resources/releases/latest",
-      "etag": "\"521b4f8b2a2b69ab30e7b8fa0556919e096aa355948ed6dfef5b7c8ae242fd7f\"",
+      "etag": "\"3c7d7955c96b1da10429657e5be303650e00f96dc23b1c15ae5b84a80f4c82e4\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -91,9 +91,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ppy/osu-resources/commits/master",
-      "etag": "\"e6bdd0a2fb472e480a5758017c537a0615aa9ef9e4441d13ac57e32e7c2a2cc1\"",
+      "etag": "\"a9296a5ed2a6cd6f6b62b1ffbeba743ab4cb327bfb1493dc0b05b9a98f15a663\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

@@ -10,61 +10,61 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-841a9ab2b69a3062fa9681fa"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-841a9ab2b69a3062fa9681fa"
     },
     "created_at": {
       "value": "2026-07-18T13:06:06Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-841a9ab2b69a3062fa9681fa"
     },
     "pushed_at": {
       "value": "2026-07-18T13:20:10Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-841a9ab2b69a3062fa9681fa"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-841a9ab2b69a3062fa9681fa"
     },
     "language": {
       "value": "JavaScript",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-841a9ab2b69a3062fa9681fa"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-841a9ab2b69a3062fa9681fa"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7261d1c5dc8ee8b7ea16b236"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-841a9ab2b69a3062fa9681fa"
     },
     "default_branch_head": {
       "value": "a99cfdf70be32994d2923dc6dba085dc9ecb1fcc",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-0d38f60dca03b8e9e3c5f420"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-32101356f6108ef39403f04a"
     },
     "default_branch_commit_at": {
       "value": "2026-07-18T13:19:59Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-0d38f60dca03b8e9e3c5f420"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-32101356f6108ef39403f04a"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ZHAO20060708/osu-preview-renderer",
-      "etag": null,
+      "etag": "\"b38673ed8ad68e3ddbeb862acc6ea289613dd0b261db036528cf88d22018d3da\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ZHAO20060708/osu-preview-renderer/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/ZHAO20060708/osu-preview-renderer/commits/main",
-      "etag": "\"fc9b9cd2dee9239dd7d5325a3989199468d5593ef1953984b0aa72e6ba31e460\"",
+      "etag": "\"31c7d241826d51590d50e6ff8f491e49577d11484871834a455505d4fc86db83\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

@@ -10,64 +10,64 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6c3f61a75f7c164e44186633"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-19a9efb96383e2e502576b55"
     },
     "pushed_at": {
       "value": "2026-09-02T12:14:35Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6c3f61a75f7c164e44186633"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-19a9efb96383e2e502576b55"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6c3f61a75f7c164e44186633"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-19a9efb96383e2e502576b55"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6c3f61a75f7c164e44186633"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-19a9efb96383e2e502576b55"
     },
     "created_at": {
       "value": "2026-09-02T10:41:52Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6c3f61a75f7c164e44186633"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-19a9efb96383e2e502576b55"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6c3f61a75f7c164e44186633"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-19a9efb96383e2e502576b55"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6c3f61a75f7c164e44186633"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-19a9efb96383e2e502576b55"
     },
     "latest_release": {
       "value": {
         "tag": "v2.0.0",
         "published_at": "2026-09-02T10:51:27Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-f36d3339f0aa6ce420f1a562"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2f5b8bd5c177215efa213bc2"
     },
     "default_branch_head": {
       "value": "a7159195009f6efeb829ee05f32493dc524199f9",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-4956d9de1ce647f16da91cd3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-72c6eeccc66a790a59e45904"
     },
     "default_branch_commit_at": {
       "value": "2026-09-02T12:07:16Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-4956d9de1ce647f16da91cd3"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-72c6eeccc66a790a59e45904"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/xuan-yuan159/osulazer-collection-view",
-      "etag": null,
+      "etag": "\"aba76860725b13032bedc98db066880bf34a8b45f4e87e69b3446f994bcd26c4\"",
       "detail": null,
       "fields": [
         "archived",
@@ -81,9 +81,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/xuan-yuan159/osulazer-collection-view/releases/latest",
-      "etag": "\"19a5438aed3f092ac6a412072e6048f2fa3a416190cd552b7d4c0b621105ee5f\"",
+      "etag": "\"dac498a46880bbbe7b2760bfb585524685fdc7cd70ebb37e41f905ced29b4751\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -91,9 +91,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/xuan-yuan159/osulazer-collection-view/commits/main",
-      "etag": "\"7a6f4d4b363059d0b33f978c9b13685ae0369a14f729a2f83c53a6202ee0daf6\"",
+      "etag": "\"e8bb00d238b6e1aed4612ed094661ee0f70e87c758e615d26b5b949e5e6a7002\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

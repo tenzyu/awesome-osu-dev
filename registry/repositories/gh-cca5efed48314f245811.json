@@ -10,69 +10,69 @@
   "observations": {
     "detected_license": {
       "value": "GPL-3.0",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-019ce721c3b139604e01406b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-665f324ef0c7d88e7aaa76fc"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-019ce721c3b139604e01406b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-665f324ef0c7d88e7aaa76fc"
     },
     "pushed_at": {
-      "value": "2026-12-09T20:34:46Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-019ce721c3b139604e01406b"
+      "value": "2026-12-29T21:21:26Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-665f324ef0c7d88e7aaa76fc"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-019ce721c3b139604e01406b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-665f324ef0c7d88e7aaa76fc"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-019ce721c3b139604e01406b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-665f324ef0c7d88e7aaa76fc"
     },
     "stars": {
       "value": 142,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-019ce721c3b139604e01406b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-665f324ef0c7d88e7aaa76fc"
     },
     "forks": {
       "value": 19,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-019ce721c3b139604e01406b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-665f324ef0c7d88e7aaa76fc"
     },
     "created_at": {
       "value": "2019-08-03T13:30:35Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-019ce721c3b139604e01406b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-665f324ef0c7d88e7aaa76fc"
     },
     "latest_release": {
       "value": {
         "tag": "v2.2.0",
         "published_at": "2026-11-22T21:21:16Z"
       },
-      "observed_at": "2026-12-13",
-      "receipt": "ev-3b9daeddeb470641bc7a6b0a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-237c924d3265be07a8d95814"
     },
     "default_branch_head": {
-      "value": "61bd8e47bf9120f374b6ecdec6a800e5759003be",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-fdf911ecc0679f0c5261a222"
+      "value": "8ad7e5225d8da0b77df301b22c68c52fe8624ef4",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ebcc4bdcb3b37f083054e686"
     },
     "default_branch_commit_at": {
-      "value": "2026-12-09T20:33:52Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-fdf911ecc0679f0c5261a222"
+      "value": "2026-12-29T21:21:22Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-ebcc4bdcb3b37f083054e686"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Naxesss/MapsetVerifier",
-      "etag": null,
+      "etag": "\"ce3bf1f4f9d68b8aaa53a6e133459147afa83e6b0964a17a80e8ac5ba7f6c3aa\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Naxesss/MapsetVerifier/releases/latest",
-      "etag": null,
+      "etag": "\"b4fa78494a0d8179164caeb4949389796af61bd6f74cc2b7018b955d5d54d285\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Naxesss/MapsetVerifier/commits/main",
-      "etag": "\"7a47f18e4c15c1cff75d76f5a7e4ddf2a5b4c9fb8ec8e460568b1378d3e1b887\"",
+      "etag": "\"eb50f41f657be44416820d1d420cd9b5db17a8a93aa6f68f30e14a4bd14350ec\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

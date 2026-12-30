@@ -10,64 +10,64 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-42b6b3ccb9112537c79b93a3"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-42b6b3ccb9112537c79b93a3"
     },
     "created_at": {
       "value": "2023-09-27T06:44:56Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-42b6b3ccb9112537c79b93a3"
     },
     "pushed_at": {
       "value": "2024-01-30T13:17:34Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-42b6b3ccb9112537c79b93a3"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-42b6b3ccb9112537c79b93a3"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-42b6b3ccb9112537c79b93a3"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-16cac9e0228bd86e769a8aa8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-42b6b3ccb9112537c79b93a3"
     },
     "latest_release": {
       "value": {
         "tag": "v0.1.7",
         "published_at": "2024-01-30T13:13:41Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-5ebad63fbf2af9e4826ec99b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-de8a09a04313a8165e074f7e"
     },
     "default_branch_head": {
       "value": "0af3ca80545d368aab66c54af291a0ae04f05e5f",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-35778475f7210ecce77d2ae9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b0fad3c90b5bd484c6fb6a29"
     },
     "default_branch_commit_at": {
       "value": "2024-01-30T13:17:29Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-35778475f7210ecce77d2ae9"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b0fad3c90b5bd484c6fb6a29"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Curstantine/osu_helper_script",
-      "etag": null,
+      "etag": "\"85b873de954d16745e6e7d36c94fdf4d126edbdfbeb6c344c421e6fb47c1a8cc\"",
       "detail": null,
       "fields": [
         "archived",
@@ -81,9 +81,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Curstantine/osu_helper_script/releases/latest",
-      "etag": "\"1aa10a8363b727caf77e5aaead81ea475ac1b28604911ee71851568dd83deb99\"",
+      "etag": "\"6d720c26c6c9071736054598a1f6e5d0648530a9e25d2e734238879274fdd004\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -91,9 +91,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Curstantine/osu_helper_script/commits/master",
-      "etag": "\"64b9979959150174f8e38fa905b0084ce54c001ac55d3997351c2e2a04d7fd3e\"",
+      "etag": "\"68bb3b4c149cda214b50ec07603952019144dd5a2949946ece21ce7fc7119133\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

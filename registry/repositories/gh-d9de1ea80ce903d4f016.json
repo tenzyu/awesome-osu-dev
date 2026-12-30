@@ -10,61 +10,61 @@
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-73ca1a287b2ad11d3360655c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-76010a50165268bf78096142"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-73ca1a287b2ad11d3360655c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-76010a50165268bf78096142"
     },
     "pushed_at": {
       "value": "2024-12-15T22:47:39Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-73ca1a287b2ad11d3360655c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-76010a50165268bf78096142"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-73ca1a287b2ad11d3360655c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-76010a50165268bf78096142"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-73ca1a287b2ad11d3360655c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-76010a50165268bf78096142"
     },
     "stars": {
-      "value": 2,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-73ca1a287b2ad11d3360655c"
+      "value": 3,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-76010a50165268bf78096142"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-73ca1a287b2ad11d3360655c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-76010a50165268bf78096142"
     },
     "created_at": {
       "value": "2021-02-02T05:01:02Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-73ca1a287b2ad11d3360655c"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-76010a50165268bf78096142"
     },
     "default_branch_head": {
       "value": "d4b7a2dd43efc2dab6500c55b1fdee55d257e6da",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-146572d5bf610f8b272e08c6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-8f926022fb32158f29588108"
     },
     "default_branch_commit_at": {
       "value": "2024-12-15T22:47:39Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-146572d5bf610f8b272e08c6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-8f926022fb32158f29588108"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/abraker-osu/osu_analysis",
-      "etag": null,
+      "etag": "\"5dbc3d1e24035852300629acd378374ecd1e6325700d1f7a1976c31cbd745ee6\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/abraker-osu/osu_analysis/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/abraker-osu/osu_analysis/commits/main",
-      "etag": "\"9f11b3a97a8c88a7da3d5e51c49d2a670d0da28e830ed6a1dc4809ca96dd5ece\"",
+      "etag": "\"dc71018674d0df960dbaf85e2da5a37d7db132390ae9fd1c7d16103a8eff0c30\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

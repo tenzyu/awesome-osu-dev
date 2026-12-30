@@ -10,43 +10,43 @@
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e522ba2bbba67098bef228"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2ff7ea91dfee29a47d3e1ad6"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e522ba2bbba67098bef228"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2ff7ea91dfee29a47d3e1ad6"
     },
     "pushed_at": {
-      "value": "2026-12-10T00:46:48Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e522ba2bbba67098bef228"
+      "value": "2026-12-24T06:30:52Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2ff7ea91dfee29a47d3e1ad6"
     },
     "language": {
       "value": "Python",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e522ba2bbba67098bef228"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2ff7ea91dfee29a47d3e1ad6"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e522ba2bbba67098bef228"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2ff7ea91dfee29a47d3e1ad6"
     },
     "stars": {
-      "value": 17,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e522ba2bbba67098bef228"
+      "value": 19,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2ff7ea91dfee29a47d3e1ad6"
     },
     "forks": {
-      "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e522ba2bbba67098bef228"
+      "value": 1,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2ff7ea91dfee29a47d3e1ad6"
     },
     "created_at": {
       "value": "2025-09-13T01:43:19Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-84e522ba2bbba67098bef228"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2ff7ea91dfee29a47d3e1ad6"
     },
     "latest_release": {
       "value": {
@@ -57,22 +57,22 @@
       "receipt": "ev-7da77d52ade15874d6c656f6"
     },
     "default_branch_head": {
-      "value": "b0296b5a11282e1a29b9275e59170789982a9399",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-d1b4d06d9432aac75f82105d"
+      "value": "b9986695fce872245107551afc035a6f0e6a7639",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-683c4a6494e176eae991099b"
     },
     "default_branch_commit_at": {
-      "value": "2026-12-10T00:46:46Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-d1b4d06d9432aac75f82105d"
+      "value": "2026-12-18T02:19:25Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-683c4a6494e176eae991099b"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/token03/bobert",
-      "etag": null,
+      "etag": "\"c1100a19176fb15f5b1941269ba79fea6e7b243cfab02bf35cf605de52a42666\"",
       "detail": null,
       "fields": [
         "archived",
@@ -86,20 +86,18 @@
       ]
     },
     "release": {
-      "state": "ok",
-      "at": "2026-12-13",
+      "state": "not-found-or-hidden",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/token03/bobert/releases/latest",
       "etag": null,
-      "detail": null,
-      "fields": [
-        "latest_release"
-      ]
+      "detail": "HTTP 404",
+      "fields": []
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/token03/bobert/commits/master",
-      "etag": "\"ae8e96ddf3c2b920c7e6a0cc81810717d95b17856747926262b209ccce5fcd01\"",
+      "etag": "\"c1b08b68341056c25d89b9efa341cd4f8ac5e07eb7c5cbf01db4de9e5a50b1c2\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

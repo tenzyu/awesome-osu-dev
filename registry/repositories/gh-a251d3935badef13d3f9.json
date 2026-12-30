@@ -10,69 +10,69 @@
   "observations": {
     "stars": {
       "value": 358,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6d4703d9079aaeb6ec5711c4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-689071dc7a6fc2c3584bb150"
     },
     "forks": {
       "value": 27,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6d4703d9079aaeb6ec5711c4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-689071dc7a6fc2c3584bb150"
     },
     "created_at": {
       "value": "2021-09-12T08:11:00Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6d4703d9079aaeb6ec5711c4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-689071dc7a6fc2c3584bb150"
     },
     "pushed_at": {
       "value": "2025-02-22T16:42:07Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6d4703d9079aaeb6ec5711c4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-689071dc7a6fc2c3584bb150"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6d4703d9079aaeb6ec5711c4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-689071dc7a6fc2c3584bb150"
     },
     "language": {
       "value": "TypeScript",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6d4703d9079aaeb6ec5711c4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-689071dc7a6fc2c3584bb150"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6d4703d9079aaeb6ec5711c4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-689071dc7a6fc2c3584bb150"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-6d4703d9079aaeb6ec5711c4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-689071dc7a6fc2c3584bb150"
     },
     "latest_release": {
       "value": {
         "tag": "v0.2.2",
         "published_at": "2025-02-22T16:58:59Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-27d9d2b819335bd6358d6e26"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6cbdd378debee4566e5af064"
     },
     "default_branch_head": {
       "value": "d9d24182c893c192aba207ce088f55b543efec9e",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-86e17929399d45ad0fdbc323"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1558d80c4f6373824470ebac"
     },
     "default_branch_commit_at": {
       "value": "2025-02-22T16:41:35Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-86e17929399d45ad0fdbc323"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-1558d80c4f6373824470ebac"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/abstrakt8/rewind",
-      "etag": null,
+      "etag": "\"4b5cc9111f75c2ae336f7cb65284c0124bf3cf36377d2b3b65fedd0906ba2b60\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/abstrakt8/rewind/releases/latest",
-      "etag": "\"255f75c82060987947c760ae19c749afeb1585d8a6a3fa5cba60a76b3e658a18\"",
+      "etag": "\"7b23a3f2cf4d30a3a1696b9e3fae55153581e2bd1976be70a46882ed5a308fc6\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/abstrakt8/rewind/commits/master",
-      "etag": "\"060b1a9f5b493f353feb6f88294adfeaa667108bd9d698d511097d201b14da18\"",
+      "etag": "\"9ee5ffb10249a9ccf5cd56daec38b2810635ab25e404c01ab4baf14c6002dd78\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

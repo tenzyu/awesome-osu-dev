@@ -10,61 +10,61 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7cb17632ce419d5f40cf93f0"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7cb17632ce419d5f40cf93f0"
     },
     "created_at": {
       "value": "2018-10-25T19:26:53Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7cb17632ce419d5f40cf93f0"
     },
     "pushed_at": {
       "value": "2020-05-20T19:09:03Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7cb17632ce419d5f40cf93f0"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7cb17632ce419d5f40cf93f0"
     },
     "language": {
       "value": "C",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7cb17632ce419d5f40cf93f0"
     },
     "default_branch": {
       "value": "master",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7cb17632ce419d5f40cf93f0"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff80b0da1384c74b04bc05b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-7cb17632ce419d5f40cf93f0"
     },
     "default_branch_head": {
       "value": "f07fd0dae7fc3fef2655a9bb6cdb1251ed3ceaab",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-10beed4ac5de416f66fdce07"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9f2f20777240462825724700"
     },
     "default_branch_commit_at": {
       "value": "2020-05-18T20:44:38Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-10beed4ac5de416f66fdce07"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-9f2f20777240462825724700"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/PinkySmile/osureplay-parser",
-      "etag": null,
+      "etag": "\"d84ae70ba83ff73a4edb6289445d803961a8fefbf0ceae50988aea565c7d26db\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/PinkySmile/osureplay-parser/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/PinkySmile/osureplay-parser/commits/master",
-      "etag": "\"a23310557836d88fd1d7582ccb14e67de2d0fa229adaf5cbe00e3af60d95c5fc\"",
+      "etag": "\"80ca1cf7430906a4ced4b11c76bde1d6d0ec744c584e79c87bfe3e9988064e7c\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

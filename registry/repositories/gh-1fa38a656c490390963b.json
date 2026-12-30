@@ -10,69 +10,69 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7a6a4b1788a9652038a31180"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3816f929fbc51d3c4c2dd6a2"
     },
     "pushed_at": {
       "value": "2026-11-16T16:34:39Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7a6a4b1788a9652038a31180"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3816f929fbc51d3c4c2dd6a2"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7a6a4b1788a9652038a31180"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3816f929fbc51d3c4c2dd6a2"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7a6a4b1788a9652038a31180"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3816f929fbc51d3c4c2dd6a2"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7a6a4b1788a9652038a31180"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3816f929fbc51d3c4c2dd6a2"
     },
     "created_at": {
       "value": "2026-11-15T16:54:52Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7a6a4b1788a9652038a31180"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3816f929fbc51d3c4c2dd6a2"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7a6a4b1788a9652038a31180"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3816f929fbc51d3c4c2dd6a2"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7a6a4b1788a9652038a31180"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3816f929fbc51d3c4c2dd6a2"
     },
     "latest_release": {
       "value": {
         "tag": "v0.1.1",
         "published_at": "2026-11-16T16:34:39Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-76fe4a332f67f0bd46e7734b"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-3294b92fd2d4fb66ebd2c225"
     },
     "default_branch_head": {
       "value": "820b5a926f1a55e554acc9e6ba47b234715c573b",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-9a601b468173aad39b096fee"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-516f4b22e6f3b2d39a779dbd"
     },
     "default_branch_commit_at": {
       "value": "2026-11-16T16:34:23Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-9a601b468173aad39b096fee"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-516f4b22e6f3b2d39a779dbd"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/nkzwsn/hitsmith",
-      "etag": null,
+      "etag": "\"fdb33b09f65a4c580cf7ad2ebea069eaa30960ad066b4eb5a6a8dece690cf678\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/nkzwsn/hitsmith/releases/latest",
-      "etag": "\"bc089f7ae334a83c9f7ebac1ed55d99ada5bc7021a1c5a0267c13c2cce90f364\"",
+      "etag": "\"f90c6cf4c2d26daca983c1c673ac51421dee9001507ece0400fd57ee2ddbcb04\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/nkzwsn/hitsmith/commits/main",
-      "etag": "\"dc52576d5982e4fa1ee2fae8da7abd8ff17a3c5c5725a688ff8903459968c106\"",
+      "etag": "\"c2c739db3d3e5f541c0bc2f869c250f22baadaf3088f90ad7022cd9989388cf5\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

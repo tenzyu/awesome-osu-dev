@@ -10,56 +10,56 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d5060e9b0c9ca8bbab204539"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d5060e9b0c9ca8bbab204539"
     },
     "created_at": {
       "value": "2022-05-10T09:49:45Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d5060e9b0c9ca8bbab204539"
     },
     "pushed_at": {
       "value": "2022-05-10T13:44:08Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d5060e9b0c9ca8bbab204539"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d5060e9b0c9ca8bbab204539"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d5060e9b0c9ca8bbab204539"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-0a01e8f084b820bd8f437fe6"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-d5060e9b0c9ca8bbab204539"
     },
     "default_branch_head": {
       "value": "07a2dfe50991aa6bf4e87f796d9c97e27c73c191",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-d9dc0512efa828b8a04999e5"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4e190f77b746f5b1ea274344"
     },
     "default_branch_commit_at": {
       "value": "2022-05-10T13:44:08Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-d9dc0512efa828b8a04999e5"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4e190f77b746f5b1ea274344"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/tmokenc/osu-linux-launcher",
-      "etag": null,
+      "etag": "\"086296fd571b1805a590ccd309d7bc7b1e540c2f1a82f3ca84592850b34b1ed0\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/tmokenc/osu-linux-launcher/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/tmokenc/osu-linux-launcher/commits/main",
-      "etag": "\"5ddbe75fc91bdff22f0240ce069b1f8d0517c2732dba6e5744b63747ba44ca8b\"",
+      "etag": "\"439ff65b49374f6f7e4ac84de2b2f581ab8ea3aaccf6c0f78e226ce2c90b8693\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

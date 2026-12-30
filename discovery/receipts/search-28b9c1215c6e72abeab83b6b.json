@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2025-10-07..2026-05-10",
+  "page": 1,
+  "observed_at": "2026-12-30T10:57:07Z",
+  "status": 200,
+  "total_count": 12540,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "Darkkal44/qylock",
+      "id": "1173234772",
+      "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
+      "stars": 3402,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "inix1257/osu_expertplus",
+      "id": "1201588279",
+      "description": null,
+      "stars": 58,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "fam-emu/OCEAN",
+      "id": "1086853362",
+      "description": "OCEAN – Open-source CXL Emulation at Hyperscale Architecture and Networking. ",
+      "stars": 41,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "fishiatee/awesome-privateserver",
+      "id": "1131549899",
+      "description": "A non-exhaustive list of free custom server backend implementations for various games",
+      "stars": 385,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "TheBagelOfMan/Daniel",
+      "id": "1194746872",
+      "description": "A real-time rice difficulty calculator and streaming overlay for 4 key osu!mania estimating dan levels from Alpha through to Kappa.",
+      "stars": 15,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "LeoBlackMT/osumania_map_analyser",
+      "id": "1198257912",
+      "description": "Real-time VSRG overlay with difficulty estimation, RC/LN pattern analysis, multi-version MSD calculation, difficulty distribution and more, for 4K, 6K and 7K maps.",
+      "stars": 181,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Yonokid/YataiDON",
+      "id": "1142188516",
+      "description": "TJA player written in C++ and raylib",
+      "stars": 110,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Cam-VSRG/VSCam-2.75",
+      "id": "1091398552",
+      "description": null,
+      "stars": 25,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "leyna64/companella",
+      "id": "1116455753",
+      "description": "osu!mania companion program made to enhance song-selection and mapping experiences!",
+      "stars": 28,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ShikkesoraSIM/torii",
+      "id": "1165537931",
+      "description": "Torii client.",
+      "stars": 33,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "michioxd/osu-space",
+      "id": "1112817551",
+      "description": "Custom game mode for osu!(lazer) based on Sound Space (Roblox) and Rhythia game.",
+      "stars": 29,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kaysting/osucomplete",
+      "id": "1100960319",
+      "description": "A modern, feature-rich osu! completionist tracker and leaderboard.",
+      "stars": 25,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nasa-ai-ml-stig/NASA_AI_ML_STIG",
+      "id": "1079006726",
+      "description": null,
+      "stars": 42,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "uwuclxdy/osu-collect",
+      "id": "1094168413",
+      "description": "osu!collector downloader & updater with multiple mirrors, collection.db generation, BBD search and more",
+      "stars": 126,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "2710165659/osu-beatmap-preview",
+      "id": "1214477705",
+      "description": "Beatmap and replay previews for all four osu! game modes, with beatmap conversion, mods, MP4/PNG/GIF export, and a WASM-powered web viewer.",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "asteria121/HalPrivateDispatchTableHook",
+      "id": "1085824554",
+      "description": "Hook syscalls from ring0 without triggering PatchGuard",
+      "stars": 33,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "veryCrunchy/aimmod",
+      "id": "1166491036",
+      "description": "Kovaak's Aim Mod. Deep dive through your in depth statistics, view your replays in game, get detailed personalised coaching, and much more!",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SlowDogged/SongSwapper",
+      "id": "1220538438",
+      "description": "An osu Songs Swapper that helps remove mindblock on maps!",
+      "stars": 29,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-NLP-Group/QUEST",
+      "id": "1232464132",
+      "description": "[NeurIPS'26] \"QUEST: Training Frontier Deep Research Agents with Fully Synthetic Tasks\"",
+      "stars": 263,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "aleju03/mania-tracker",
+      "id": "1196525257",
+      "description": "Live osu!mania rankings, score tracking, map stats, player profiles, and numerous other tools for the community",
+      "stars": 28,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "applearon/apl-ref",
+      "id": "1179556203",
+      "description": "apl!ref: an osu!lazer referee client",
+      "stars": 13,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "openQSE/QFw-SLURM-Cluster",
+      "id": "1220483992",
+      "description": null,
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MilosSubotic/OSuRV_2025",
+      "id": "1144961331",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bingreeky/MemEvolve",
+      "id": "1120425383",
+      "description": "[ICML'26] MemEvolve & EvolveLab",
+      "stars": 302,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "samvictordr/ritsu",
+      "id": "1181398665",
+      "description": "releases and issue tracking for ritsu!. ritsu! is a free, adless companion app for osu!, currently under active development.",
+      "stars": 79,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "deltalazer/delta",
+      "id": "1192586814",
+      "description": "unofficial osu!lazer client with gimmicks like variable cs/ar/od, and hp gimmicks",
+      "stars": 25,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "YakumoZn/nonebot-plugin-osugreek",
+      "id": "1136408028",
+      "description": "Nonebot 奇异搞笑4k希腊字母图片生成器",
+      "stars": 13,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lunashia/o-m_beatmap_trainer",
+      "id": "1223359837",
+      "description": "Training pipeline for an osu!mania 7k next-event model, designed as the upstream predictor for audio-driven 7k map generation systems.",
+      "stars": 27,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SimplyAe/osu-rise-leak",
+      "id": "1228138997",
+      "description": "Protect your shit next time please.",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SisypheOvO/MOBE",
+      "id": "1087713860",
+      "description": "Better osu! BBCode Editor",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "khale/mem-systems-w26",
+      "id": "1126902993",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "7mochi/banchus",
+      "id": "1138501883",
+      "description": "A very WIP osu! server",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hitorisu39/gurabot",
+      "id": "1201606152",
+      "description": "A simple osu! Discord bot with a bunch of features",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "2710165659/osu-beatmap-accel",
+      "id": "1182908897",
+      "description": "osu!lazer beatmap download acceleration",
+      "stars": 33,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "es3n1n/tiny-instancer",
+      "id": "1081687931",
+      "description": "A tiny CTF challenge instancer (with docker backend)",
+      "stars": 30,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ktn0721/osu-frequency",
+      "id": "1233015983",
+      "description": null,
+      "stars": 49,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Vudek/osu-on-linux",
+      "id": "1076691472",
+      "description": "osu! low latency guide",
+      "stars": 31,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "LeoBlackMT/nonebot-plugin-osumania-toolkit",
+      "id": "1173342309",
+      "description": "a nonebot plugin with some useful osu!mania utilities",
+      "stars": 13,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ILW8/osu-api-proxy",
+      "id": "1206557504",
+      "description": null,
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lchen1019/awesome-mllm-benchmarks",
+      "id": "1187956193",
+      "description": "A curated list of multimodal LLM benchmarks and papers, with an interactive visualization dashboard.",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SunriseCommunity/Solar-System",
+      "id": "1122975086",
+      "description": "🚀 Solar System - The Sunrise server orchestrator",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "NelloKudo/lazer-tweaks",
+      "id": "1102687079",
+      "description": "osu!lazer installer for Linux, with additional tweaks",
+      "stars": 22,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "HowieHz/howiehz-misc",
+      "id": "1187868734",
+      "description": "Howie Xie's Projects",
+      "stars": 16,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SlowDogged/Osu-To-Rhythia",
+      "id": "1164397336",
+      "description": "This is a .osu/osz to .sspm file convertor.",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RedcXca/osu-atlas",
+      "id": "1175807963",
+      "description": null,
+      "stars": 16,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "amagurenuchi/Holographic-Void",
+      "id": "1165967268",
+      "description": "There is never a promised land.",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bai-caiye/godot-osu-mania",
+      "id": "1128318025",
+      "description": "用godot做的osu!mania",
+      "stars": 20,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Kitty-Hivens/linux-osu-stable-installer",
+      "id": "1111476609",
+      "description": "Play osu! (stable) on Linux with zero latency. Automates everything: fonts, audio buffers, and even Discord RPC. Just run and play.",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rai-osu/connect",
+      "id": "1155852696",
+      "description": "Desktop client for rai.moe beatmap mirror. Download beatmaps in-game with osu!direct, no supporter tag required.",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-NLP-Group/Loop-Think-Generalize",
+      "id": "1203451858",
+      "description": "Code for COLM '26 paper 'Loop, Think, & Generalize: Implicit Reasoning in Recurrent-Depth Transformers'",
+      "stars": 109,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-NLP-Group/ACuRL",
+      "id": "1150779200",
+      "description": "[NeurIPS'26] \"Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents\"",
+      "stars": 50,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rupleide/NetFix",
+      "id": "1185393995",
+      "description": "⚡️ NetFix - Лучшее GUI приложение для обходов. Оживляет Telegram и Discord за 2 секунды. Забудь про консоль и батники навсегда! 🚀",
+      "stars": 689,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "henrique117/fubika",
+      "id": "1117949699",
+      "description": null,
+      "stars": 13,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mcdc-project/mcdc-builder",
+      "id": "1155363444",
+      "description": "A collection of machine-specific MC/DC builder scripts",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ZDaMexy/oms",
+      "id": "1205513616",
+      "description": null,
+      "stars": 13,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "maotovisk/mappingfeed",
+      "id": "1201558766",
+      "description": "Discord bot for mapping-related feeds",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "saddexed/osu-stats-card",
+      "id": "1130365843",
+      "description": "Embed your osu stats in your github!",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kaanreal/osu-tag",
+      "id": "1126480455",
+      "description": "An simple beatmap mp3 tagger.",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "1skyyks1/osu-mappack-creator-v2",
+      "id": "1104396245",
+      "description": "Map pack creator tool for osu!",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "stepbrobd/osync",
+      "id": "1195263627",
+      "description": "osu!lazer maps/scores/settings bidirectional diff/export/sync tool",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "adofaiex/vsc-rg-highlight",
+      "id": "1072307010",
+      "description": "A highlight extension for rhythm games",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSUDS231/osu-ds231-classroom-s2026-assignment-1-DS231-assignment-1",
+      "id": "1201059311",
+      "description": "osu-ds231-classroom-s2026-assignment-1-DS231-assignment-1 created by GitHub Classroom",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "acarranzao1a-png/Dan-Overlay",
+      "id": "1201741218",
+      "description": "Real-time Dan rank & Star Rating overlay HUD for osu!mania 4K & 7K. Features live Sunny SR strain analysis, multi-mode Dan estimation (Reform, Celestial, Signicial, Shoegazer, LN), and 8 customizable HTML5 skins.",
+      "stars": 17,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "K4zoku/tosu-overlay-qt",
+      "id": "1073165608",
+      "description": "An overlay for osu!. Powered by Tosu, Qt 6, and Qt 6 WebEngine.",
+      "stars": 13,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Glubus/Rhythm-Open-Exchange",
+      "id": "1114066792",
+      "description": null,
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "buckai-observatory/geoai-datacubes",
+      "id": "1114013233",
+      "description": "Acquisition, harmonization, and pre-processing of AI-ready multimodal satellite data cubes. ",
+      "stars": 25,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "7mochi/osu-native-py",
+      "id": "1155578342",
+      "description": "Python wrapper for osu-native, providing difficulty and performance calculation for all osu! modes.",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Doruat/Lazer-Beatmap-Downloader",
+      "id": "1234663571",
+      "description": "Lazer fork of our beloved BBD",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ASLP-lab/OSUM-Pangu",
+      "id": "1170040292",
+      "description": "An Open-Source Multidimension Speech Understanding Foundation Model Built upon OpenPangu on Ascend NPUs",
+      "stars": 42,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rioka/NixOSUnreal",
+      "id": "1115868999",
+      "description": "My NixOS Flake to run UnrealEngine Linux Binary & JetBrain Rider",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ErikGXDev/UnbeatableOsuEditor",
+      "id": "1076309374",
+      "description": "🟣 A custom osu!(lazer) ruleset for creating UNBEATABLE beatmaps.",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "LeoBlackMT/percy_skin_editor",
+      "id": "1184482791",
+      "description": "a utility for editing osu!mania percy skin",
+      "stars": 14,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Thearthman/mosu",
+      "id": "1112730471",
+      "description": "Android osu! beatmap library — download beatmaps you've played and keep your collection offline.",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "feelvm/osu-map-manager",
+      "id": "1227906686",
+      "description": null,
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Finesssee/osu-sync",
+      "id": "1123409543",
+      "description": "Rust TUI app for syncing beatmaps between osu!stable and osu!lazer",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "heyngra/osufm",
+      "id": "1193155123",
+      "description": "Scrobble your osu! plays live to Last.fm",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "HelloWorldLTY/SciAgentArena",
+      "id": "1155896563",
+      "description": null,
+      "stars": 12,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DaInfLoop/slack-osu-bot",
+      "id": "1080619270",
+      "description": "Slack osu! bot. Version 2.",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "NSF-Simons-CosmicAI-Institute/KIDApy",
+      "id": "1219566817",
+      "description": "Python package for parsing KIDA-format astrochemical reaction networks and solving the resulting quadratic ODE systems using analytic Jacobians.",
+      "stars": 16,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ErikGXDev/UnbeatableStandaloneEditor",
+      "id": "1180232313",
+      "description": "🟣 A custom map editor for creating UNBEATABLE beatmaps.",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Next-Tablet-Driver/NextTabletDriver",
+      "id": "1170904347",
+      "description": "A high-performance user-mode drawing tablet driver written in Rust, designed to minimize input lag. A modern alternative to OpenTabletDriver.",
+      "stars": 24,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "grish11/osutop",
+      "id": "1208888854",
+      "description": "latency checker for osu!lazer on linux",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SakkiWakki/vsrg-analysis",
+      "id": "1216472553",
+      "description": null,
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSUDS231/osu-ds231-classroom-s2026-assignment-2-DS231-assignment-2",
+      "id": "1213960937",
+      "description": "osu-ds231-classroom-s2026-assignment-2-DS231-assignment-2 created by GitHub Classroom",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lennmoe/osu-radio",
+      "id": "1073976300",
+      "description": "a web radio with your osu folder songs :3",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSUDS231/osu-ds231-classroom-s2026-assignment-3-DS231-assignment-3",
+      "id": "1227065918",
+      "description": "osu-ds231-classroom-s2026-assignment-3-DS231-assignment-3 created by GitHub Classroom",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Sekaidee/Zanshin",
+      "id": "1182066110",
+      "description": "Zanshin — Render your best osu!mania gameplays into beautiful videos.",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kayrapamukcu/cppsu",
+      "id": "1071868549",
+      "description": "osu! c++ rewrite that's optimized to run on super old computers",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "XiaoLan9999/OsuSkinEditor",
+      "id": "1075158251",
+      "description": null,
+      "stars": 11,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "arewelazeryet/apollo",
+      "id": "1179606493",
+      "description": "osu! stable/lazer user ratio tracker",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Speechless-10308/osb-render",
+      "id": "1101776731",
+      "description": "A simple osb render which convert the osu! storyboard into video.",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Scottcjn/llama-cpp-power8",
+      "id": "1122433720",
+      "description": "llama.cpp optimizations for IBM POWER8: vec_perm non-bijunctive collapse, PSE hardware entropy, DCBT prefetch. Sovereign inference. Part of the Proof of Physical AI stack.",
+      "stars": 123,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SunriseCommunity/osu-patcher",
+      "id": "1179195620",
+      "description": "osu!stable patcher for adding extra features",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "lennmoe/osu-song-downloader",
+      "id": "1145812329",
+      "description": "small program to download osu songs :p",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Lekuruu/osz2.py",
+      "id": "1072155040",
+      "description": "A python library for working with osz2 & osf2 files",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "medylme/osu-twitchbot",
+      "id": "1131498841",
+      "description": "A standalone Twitch chatbot that can display osu! beatmap information",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "eiewm/Miru-Renderer",
+      "id": "1227427506",
+      "description": null,
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SuRoryz/osu-replay-view",
+      "id": "1181331152",
+      "description": null,
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "fuyukiSmkw/osu-chat-notifier",
+      "id": "1075129636",
+      "description": "An osu!lazer custom ruleset that sends you notifications at startup if you have unread private messages!",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kaysting/osu-score-cache",
+      "id": "1107588137",
+      "description": "A JSON API and real-time WebSocket that provides access to recent passing scores submitted to the osu! servers",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

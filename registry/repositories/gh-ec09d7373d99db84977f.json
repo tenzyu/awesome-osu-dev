@@ -10,69 +10,69 @@
   "observations": {
     "detected_license": {
       "value": "AGPL-3.0",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-041f1fba3a4570a62b731e6e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b4bc7d7f9965f363cf0a66cc"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-041f1fba3a4570a62b731e6e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b4bc7d7f9965f363cf0a66cc"
     },
     "pushed_at": {
-      "value": "2026-12-11T05:04:29Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-041f1fba3a4570a62b731e6e"
+      "value": "2026-12-24T16:52:10Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b4bc7d7f9965f363cf0a66cc"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-041f1fba3a4570a62b731e6e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b4bc7d7f9965f363cf0a66cc"
     },
     "default_branch": {
       "value": "dev",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-041f1fba3a4570a62b731e6e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b4bc7d7f9965f363cf0a66cc"
     },
     "stars": {
       "value": 29,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-041f1fba3a4570a62b731e6e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b4bc7d7f9965f363cf0a66cc"
     },
     "forks": {
       "value": 2,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-041f1fba3a4570a62b731e6e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b4bc7d7f9965f363cf0a66cc"
     },
     "created_at": {
       "value": "2026-05-22T13:09:53Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-041f1fba3a4570a62b731e6e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b4bc7d7f9965f363cf0a66cc"
     },
     "latest_release": {
       "value": {
-        "tag": "2026.1117.0-1",
-        "published_at": "2026-12-09T01:53:13Z"
+        "tag": "2026.1223.1-0",
+        "published_at": "2026-12-24T08:31:06Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-959f2c4b8f712f7a707bd64a"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-5aa4bbd80b42df097f06917c"
     },
     "default_branch_head": {
-      "value": "6349226d8cf53a310111b5f4e0fb4b404f7386aa",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-7484c4359f3e9ca4738a30c9"
+      "value": "c3bfc602946eccce5096e4bc04bd16ebbab54a77",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4a83d36b8186d17b578f06d4"
     },
     "default_branch_commit_at": {
-      "value": "2026-12-11T05:02:32Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-7484c4359f3e9ca4738a30c9"
+      "value": "2026-12-24T16:02:03Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-4a83d36b8186d17b578f06d4"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/QingQiz/BmsRuleset",
-      "etag": null,
+      "etag": "\"e8af23d65ab0179a6e264479c511e3e11fef7b7e9fac0bc8e45d22a32ce3862d\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/QingQiz/BmsRuleset/releases/latest",
-      "etag": "\"96d8e574e94c352ea955fbc45a26eabcded71a07b2d92ddcfd9f0c84553d5dc4\"",
+      "etag": "\"fa7b19035251de65efa28fc164c2c6bd115c838e080f1ca54655efaf3bfa2bab\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/QingQiz/BmsRuleset/commits/dev",
-      "etag": "\"ea80b9dfae88536e78c8c961fbfa312c39b074367aae4c7b52f7c9874ae1215a\"",
+      "etag": "\"5dd220679159cd0b560f40d99e164c0a3e4bd3ff99fe238f599ca7cb7a718015\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

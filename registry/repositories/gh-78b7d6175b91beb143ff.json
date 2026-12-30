@@ -10,56 +10,56 @@
   "observations": {
     "stars": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7091bc92d24b20576d116c3f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2aab23e30b7c68618a9324d8"
     },
     "forks": {
       "value": 0,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7091bc92d24b20576d116c3f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2aab23e30b7c68618a9324d8"
     },
     "created_at": {
       "value": "2024-08-22T01:43:32Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7091bc92d24b20576d116c3f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2aab23e30b7c68618a9324d8"
     },
     "pushed_at": {
       "value": "2024-08-22T01:44:26Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7091bc92d24b20576d116c3f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2aab23e30b7c68618a9324d8"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7091bc92d24b20576d116c3f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2aab23e30b7c68618a9324d8"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7091bc92d24b20576d116c3f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2aab23e30b7c68618a9324d8"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-7091bc92d24b20576d116c3f"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-2aab23e30b7c68618a9324d8"
     },
     "default_branch_head": {
       "value": "a9b49fca8ab0a240488d9abecaeff9ac296cc7fb",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-8f52f154d425142c5882edb8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0bacc5fef16d6ad11651670d"
     },
     "default_branch_commit_at": {
       "value": "2024-05-19T09:53:22Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-8f52f154d425142c5882edb8"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-0bacc5fef16d6ad11651670d"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/IceDynamix/CollectionDowngrader",
-      "etag": null,
+      "etag": "\"518197b7868a63b01cf00e3652c2612954dacaada35f2a556a9efee6ca5398fc\"",
       "detail": null,
       "fields": [
         "archived",
@@ -73,7 +73,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/IceDynamix/CollectionDowngrader/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -81,9 +81,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/IceDynamix/CollectionDowngrader/commits/main",
-      "etag": "\"9b8e452974cd3add4c55ccbd315de6c1ed77be87995c494b85df25bffce84a07\"",
+      "etag": "\"d489d6349272683cbf63cff4c90bb3e58791611d05b9b456de554c144bf72f2a\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

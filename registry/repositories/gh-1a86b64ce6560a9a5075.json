@@ -10,69 +10,69 @@
   "observations": {
     "detected_license": {
       "value": "AGPL-3.0",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6c08fbf30f92e974834a19a6"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6c08fbf30f92e974834a19a6"
     },
     "pushed_at": {
-      "value": "2026-12-13T06:43:35Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+      "value": "2026-12-27T12:06:16Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6c08fbf30f92e974834a19a6"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6c08fbf30f92e974834a19a6"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6c08fbf30f92e974834a19a6"
     },
     "stars": {
       "value": 11,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6c08fbf30f92e974834a19a6"
     },
     "forks": {
       "value": 4,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6c08fbf30f92e974834a19a6"
     },
     "created_at": {
       "value": "2026-09-09T21:09:33Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-be3b153b9ddf257d39bc9d10"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-6c08fbf30f92e974834a19a6"
     },
     "latest_release": {
       "value": {
-        "tag": "v1.38.1",
-        "published_at": "2026-12-03T07:59:57Z"
+        "tag": "v1.39.0",
+        "published_at": "2026-12-20T23:27:59Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-1835d7967d1389bb203c9b09"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b3648133999085a253c491f5"
     },
     "default_branch_head": {
-      "value": "25f77b2b44f189437afbdf0d8e2afa776bb9499c",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-901236d2e60165fa15893b7f"
+      "value": "0dc6c8dcfdf3660e7ed0a6c4470a5887c4ace8fa",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b48ce3c6a45d376d2aac561c"
     },
     "default_branch_commit_at": {
-      "value": "2026-12-13T11:55:07Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-901236d2e60165fa15893b7f"
+      "value": "2026-12-27T12:05:21Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-b48ce3c6a45d376d2aac561c"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/jonathant09/osu-local-profiles",
-      "etag": null,
+      "etag": "\"b9b14caa23a66c6106eaa1612416f51e4cc880c177e889cbe9aa727924c1df2f\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +87,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/jonathant09/osu-local-profiles/releases/latest",
-      "etag": "\"a27cdf52b7285122c0aebc542781d1361efeb342fd2aaac6afd3d484226af47c\"",
+      "etag": "\"cc48469a5629028718006c1426e7944590c6898f25a532c4c63d34249eca451a\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +97,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/jonathant09/osu-local-profiles/commits/main",
-      "etag": "\"2bee8b38931e1edb5dc1bb27074cf700b12f9d7ad3f0b329fb5fafb6b3a12f50\"",
+      "etag": "\"8a446e80646a626b32384ad23d9c2a7454e6d62d0d331cfd4a18a1be2392246d\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

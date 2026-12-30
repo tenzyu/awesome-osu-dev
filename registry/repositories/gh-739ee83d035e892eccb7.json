@@ -3,76 +3,78 @@
   "provider": "github",
   "host": "github.com",
   "provider_id": "1434868383",
-  "path": "Azuuryy/ritsu",
-  "aliases": [],
+  "path": "ritsuniverse/ritsu",
+  "aliases": [
+    "Azuuryy/ritsu"
+  ],
   "resolution": "resolved",
   "fork_of": null,
   "observations": {
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff7dd150e7aace933163de4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-52b99919765c021931855330"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff7dd150e7aace933163de4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-52b99919765c021931855330"
     },
     "pushed_at": {
-      "value": "2026-12-04T19:40:19Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff7dd150e7aace933163de4"
+      "value": "2026-12-20T02:50:28Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-52b99919765c021931855330"
     },
     "language": {
       "value": "C#",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff7dd150e7aace933163de4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-52b99919765c021931855330"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff7dd150e7aace933163de4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-52b99919765c021931855330"
     },
     "stars": {
-      "value": 4,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff7dd150e7aace933163de4"
+      "value": 6,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-52b99919765c021931855330"
     },
     "forks": {
-      "value": 1,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff7dd150e7aace933163de4"
+      "value": 2,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-52b99919765c021931855330"
     },
     "created_at": {
       "value": "2026-10-26T19:57:43Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-5ff7dd150e7aace933163de4"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-52b99919765c021931855330"
     },
     "latest_release": {
       "value": {
-        "tag": "v0.6.0",
-        "published_at": "2026-12-01T07:51:04Z"
+        "tag": "v0.7.0",
+        "published_at": "2026-12-14T12:30:20Z"
       },
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-43190b9fe5f5547e0afdcafa"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-f4b9980d571b6367d06efded"
     },
     "default_branch_head": {
-      "value": "7e1d6c43a7054e06698840668ed01173fd064f1c",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-57f07386fd5c05c81ccc541c"
+      "value": "83f655855a27952855ad79daaa86833c67ce76f5",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-50909cf4c4620422c57c53fa"
     },
     "default_branch_commit_at": {
-      "value": "2026-12-04T01:41:48Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-57f07386fd5c05c81ccc541c"
+      "value": "2026-12-14T12:26:27Z",
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-50909cf4c4620422c57c53fa"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/Azuuryy/ritsu",
-      "etag": null,
+      "etag": "\"e79c58a5417a8260fc0f2874ec96ae90e608d975341db2136423200a8e43bff6\"",
       "detail": null,
       "fields": [
         "archived",
@@ -87,9 +89,9 @@
     },
     "release": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
-      "source": "https://api.github.com/repos/Azuuryy/ritsu/releases/latest",
-      "etag": "\"8b7310c2885a295f7847f9aa64642e1f86f485c45768d266586d934cb9133aff\"",
+      "at": "2026-12-30T10:58:02Z",
+      "source": "https://api.github.com/repos/ritsuniverse/ritsu/releases/latest",
+      "etag": "\"50e2b3fefe51caa9e4fc7165762a453ee5df37069a4b6df8375e7768db2a0878\"",
       "detail": null,
       "fields": [
         "latest_release"
@@ -97,9 +99,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
-      "source": "https://api.github.com/repos/Azuuryy/ritsu/commits/main",
-      "etag": "\"22b6267a834f04ee28fc6d6aa42b48c638b79d16bf4dd04e88c9b4688e61580e\"",
+      "at": "2026-12-30T10:58:02Z",
+      "source": "https://api.github.com/repos/ritsuniverse/ritsu/commits/main",
+      "etag": "\"2d0046372cad999b91190ee411f3a7f091bc88607b366931f3f20152c50336da\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",

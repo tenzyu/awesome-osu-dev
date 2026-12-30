@@ -167,7 +167,7 @@ Full returned lists, baseline identities, retrieval failures and reconciled IDs:
 
 ## Registry operational coverage
 
-Snapshot ID: `c7cdbe1a57bdfd7d4481a0345d538017719743928082ef4bf5bbf4e2e3f64f48`
+Snapshot ID: `c80a12aac18798c2e08c084089c3d90688e27392ae8271a8f3906204601beab8`
 
 Resolved repository identities: 317/319. Confirmed zero-star repositories: 108. Scoped assertions: 179 across 127 resources.
 
@@ -175,7 +175,7 @@ Resolved repository identities: 317/319. Confirmed zero-star repositories: 108. 
 | --- | ---: | ---: |
 | stars | 317 | 319 |
 | forks | 317 | 319 |
-| created_at | 316 | 319 |
+| created_at | 317 | 319 |
 | pushed_at | 317 | 319 |
 | archived | 317 | 319 |
 | language | 303 | 319 |
@@ -185,24 +185,24 @@ Resolved repository identities: 317/319. Confirmed zero-star repositories: 108. 
 | default_branch_head | 317 | 319 |
 | default_branch_commit_at | 317 | 319 |
 
-Freshness evaluated at the stored snapshot cutoff `2026-12-19T09:28:22Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
+Freshness evaluated at the stored snapshot cutoff `2026-12-30T10:58:02Z` (not a live service). Failed attempts do not erase observations. Browser/CLI show individual field age relative to the current date.
 
 | Field | Fresh | Stale | Unknown |
 | --- | ---: | ---: | ---: |
-| stars | 317 | 0 | 2 |
-| forks | 317 | 0 | 2 |
-| created_at | 316 | 0 | 3 |
-| pushed_at | 317 | 0 | 2 |
-| archived | 317 | 0 | 2 |
-| language | 303 | 0 | 16 |
-| default_branch | 317 | 0 | 2 |
-| detected_license | 213 | 0 | 106 |
-| latest_release | 146 | 0 | 173 |
-| default_branch_head | 317 | 0 | 2 |
-| default_branch_commit_at | 317 | 0 | 2 |
+| stars | 99 | 218 | 2 |
+| forks | 99 | 218 | 2 |
+| created_at | 99 | 218 | 2 |
+| pushed_at | 99 | 218 | 2 |
+| archived | 99 | 218 | 2 |
+| language | 97 | 206 | 16 |
+| default_branch | 99 | 218 | 2 |
+| detected_license | 70 | 143 | 106 |
+| latest_release | 54 | 92 | 173 |
+| default_branch_head | 99 | 218 | 2 |
+| default_branch_commit_at | 99 | 218 | 2 |
 
-Candidate decision states: `{"accepted": 233, "rejected": 27, "unresolved": 7659}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
+Candidate decision states: `{"accepted": 238, "rejected": 27, "unresolved": 8649}`. These are bounded discovery receipts, not a global recall estimate. Compatibility is assertion-level; legacy client hints are not positive assertions.
 
-Pending candidate evidence preparation: {"prepared": 281, "unattempted": 7350, "unresolved": 28}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
+Pending candidate evidence preparation: {"prepared": 328, "unattempted": 8290, "unresolved": 31}. Prepared means a commit-pinned public README was retrieved and verified, not that the candidate is relevant or admitted. See [triage](triage.md).
 Prepared candidates with recorded semantic review blockers: 89.
 Pending fork comparisons at captured child/parent revisions: {"different-tree": 22, "same-tree": 2}. Equal tracked trees are not a decision; different trees are not a functional difference claim.

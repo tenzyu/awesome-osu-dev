@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description stars:0 fork:true created:2016-04-17..2016-11-18",
+  "page": 5,
+  "observed_at": "2026-12-30T10:57:07Z",
+  "status": 200,
+  "total_count": 614,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "chawanagorn/osu-wiki",
+      "id": "70816413",
+      "description": "future home of osu! wiki",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ws1227/iOSUtility",
+      "id": "73662811",
+      "description": "分页控制器 CCZSegementController",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Nabile-Rahmani/osu-framework",
+      "id": "70330743",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Alejandro67/osu-web",
+      "id": "67309360",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "runt18/osu-web",
+      "id": "71663525",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "palmerts/osu-transport",
+      "id": "66219869",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "lle0x/osu-web",
+      "id": "67309238",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ko-tori/osu-parser",
+      "id": "62114248",
+      "description": "converts osu files into javascript objects",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "naoey/osu-framework",
+      "id": "68795464",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "TPGPL/osu-framework",
+      "id": "70392322",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "harterj/osu-transport",
+      "id": "65495539",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "guusw/osu-framework",
+      "id": "66715973",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "goorooo/osu-rank",
+      "id": "68535195",
+      "description": "Small utility to show your rank or compare two players without the need to open the website",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Tom94/osu-framework",
+      "id": "67337349",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "itsMapleLeaf/osu-web",
+      "id": "70662439",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "inb4ohnoes/MyOsuPadCode",
+      "id": "58352721",
+      "description": "code for capacitive osu pad",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "RemieRichards/osu-framework",
+      "id": "68211176",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gitter-badger/osu-web",
+      "id": "59434038",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "yheno/osu-1",
+      "id": "65917503",
+      "description": "a version of osu ... because why not?",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bytes256/osu-web",
+      "id": "66718567",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "m-m-0-0/osu-apy",
+      "id": "72314426",
+      "description": "A simple Python wrapper around osu!api",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "RedNesto/osu-framework",
+      "id": "70417517",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "NaufalAlv/osu-rank",
+      "id": "68538062",
+      "description": "Small utility to show your rank or compare two players without the need to open the website",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "dougwoods3/osu-transport",
+      "id": "70024062",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ivan94/osu-web",
+      "id": "71504654",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "lukabot/osu-web",
+      "id": "60252760",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "vistafan12/osu-wiki",
+      "id": "70615612",
+      "description": "future home of osu! wiki",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Max59/osu-web",
+      "id": "67309551",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jacketsj/opsu",
+      "id": "66179493",
+      "description": "an open-source osu! client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "naoey/osu-web",
+      "id": "65797284",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cboseak/cs344",
+      "id": "62583573",
+      "description": "Assignments for OSU CS 344",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "NeoAdonis/osu-web",
+      "id": "68648750",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ryan-duve/OSU-DAQ",
+      "id": "67425758",
+      "description": "CAEN V1743 DAQ software written by OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "themeaningofliff/osu-wine",
+      "id": "59035443",
+      "description": "Wine container for running osu! on OS X. http://osx.ppy.sh",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ChongChongS/osu-api",
+      "id": "59901172",
+      "description": "Public API for accessing osu! related data.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bytes256/osu-resources",
+      "id": "66718559",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Artoria2e5/osu-wine",
+      "id": "56995888",
+      "description": "Wine container for running osu! on OS X. http://osx.ppy.sh",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Jonasrems/osu-framework",
+      "id": "73501020",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "aniknaemmm/osu-framework",
+      "id": "72891512",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "micajoeh/osu-mac",
+      "id": "69620376",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Weikardzaena/osu-performance",
+      "id": "57008293",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "skymovies/osu-wine",
+      "id": "65732816",
+      "description": "Wine container for running osu! on OS X. http://osx.ppy.sh",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Alipoodle/osu-info",
+      "id": "62248101",
+      "description": ":notes: Windows program to get available osu! information using some elements of Material Design",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "DMD37564/osu-sdk",
+      "id": "59185813",
+      "description": "Open source framework to allow extensibility of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "cl8n/osu-wiki",
+      "id": "67314472",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ddevault/osu-framework",
+      "id": "67076823",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "albeanth/osu-transport",
+      "id": "65434315",
+      "description": null,
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "megasha/osu-framework",
+      "id": "70630318",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "witmilk/McOsu",
+      "id": "66665044",
+      "description": "Quick tutorial by Omgforz: https://www.youtube.com/watch?v=PCLpOdcMQuc",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "sasakura-sora/osu-framework",
+      "id": "66642965",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bytes256/osu-framework",
+      "id": "66718548",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "FujimotoAiko/osu-framework",
+      "id": "68569231",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "lilleybe/osu-transport",
+      "id": "71179296",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pharnb/osu-transport",
+      "id": "74074355",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "oralekin/osu-rank",
+      "id": "68213975",
+      "description": "Small utility to show your rank or compare two players without the need to open the website",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "andyvrc/osu-api",
+      "id": "64058652",
+      "description": "Public API for accessing osu! related data.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hayleyxyz/osu-performance",
+      "id": "57082662",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "BlueZenithAm/osu-framework",
+      "id": "74130092",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "devlomo/DSpaceOSUKB",
+      "id": "66520624",
+      "description": "The Knowledge Bank at The Ohio State University - Customizations and New Features to the DSpace Institutional Repository Software",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "98016071/McOsu",
+      "id": "66781265",
+      "description": "Quick tutorial by Omgforz: https://www.youtube.com/watch?v=PCLpOdcMQuc",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "rtrpTeacher/osu-transport",
+      "id": "65521354",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "vendethiel/osu-performance",
+      "id": "62375311",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "magaesmeralda/osu-web",
+      "id": "67309350",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "VelocityRa/McOsu",
+      "id": "74174447",
+      "description": "Custom unofficial osu! practice client",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "dgrocki/OSULUG-Website",
+      "id": "72395751",
+      "description": "Website for the Linux User's Group of Oregon State University",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Simonas1122/McOsu",
+      "id": "64650292",
+      "description": "The future of osu! is right here: https://www.youtube.com/watch?v=GSlwhIA0iIw  /s",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "5aji/osu-web",
+      "id": "56798668",
+      "description": "the future face of osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "iOSZJH/iOSUtility",
+      "id": "68779060",
+      "description": "iOS 实用",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "MillhioreF/osu-framework",
+      "id": "70202559",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "XDER44/osu-performance",
+      "id": "66715603",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "weimingtom/osu-framework",
+      "id": "66777454",
+      "description": "A game framework written with osu! in mind.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jpan2014/osu-PPWatcher",
+      "id": "58785907",
+      "description": "A tool combining modules used to watch changes in PP via latest replay saved",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Enkrypton/McOsu",
+      "id": "65307021",
+      "description": "Quick tutorial by Omgforz: https://www.youtube.com/watch?v=PCLpOdcMQuc",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "iOSgao/iOSUrlRoute",
+      "id": "66045267",
+      "description": "UrlRoute in iOS make view-jumping actions easier and more dynamically.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "kmmceachern/iOSUnitTests",
+      "id": "68043147",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "mofumofu3n/osushi_framework_example",
+      "id": "65987273",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "blolo/iOSUnitTests",
+      "id": "69693932",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "CloudMax94/osu-pp-calculator",
+      "id": "73272678",
+      "description": "npm package for calculating pp.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "pombredanne/osuosl-mirror-sync",
+      "id": "65373404",
+      "description": "OSUOSL Mirror Syncing scripts",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "minacle/osu-iPhone",
+      "id": "59932169",
+      "description": "A dated iPhone port by nuudles",
+      "stars": 0,
+      "archived": true,
+      "fork": true
+    },
+    {
+      "name": "mob-jen/iOSUnitTests",
+      "id": "68040660",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Francesco149/ripple",
+      "id": "56717962",
+      "description": "Ripple is a custom osu! server.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "ldinatale1182/iOSUnitTests",
+      "id": "68942964",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "bdebuys/osucaplab.github.io",
+      "id": "65093892",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Tracreed/osu-node-api",
+      "id": "60926376",
+      "description": "A node-wrapper around the osu! api",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Dereku/osu-auto-host",
+      "id": "72765494",
+      "description": "A bot for osu! to create a multiplayer room and automatically play songs from a queue.",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "PatrickKwong/CS290-OSU",
+      "id": "58834718",
+      "description": "Repo for class",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "davidaugustmoon/cs361_project_2",
+      "id": "63710479",
+      "description": "This is a project for CS 361 - Software Engineering I at OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JasonAn/daily-coding",
+      "id": "63020703",
+      "description": "It's a log of builing a new habit \"Daily Coding\" ! OSU!!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "vcamvr/iOSUnityVuforiaGuide",
+      "id": "62355911",
+      "description": "Integration of Unity + Vuforia into native iOS application",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "nonamesmallkid/iOSUnityVuforiaGuide",
+      "id": "62912585",
+      "description": "Integration of Unity + Vuforia into native iOS application",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "jupitermandy/iOSUnityVuforiaGuide",
+      "id": "63814411",
+      "description": "Integration of Unity + Vuforia into native iOS application",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "fdiaz/iOSUnityVuforiaGuide",
+      "id": "69391097",
+      "description": "Integration of Unity + Vuforia into native iOS application",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "gbaladi/iOSUnityVuforiaGuide",
+      "id": "66708825",
+      "description": "Integration of Unity + Vuforia into native iOS application",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-meme-team/bannedcho",
+      "id": "64795770",
+      "description": "bannedcho is an alternative osu! server written in python with django and construct",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "oamaok/oppai",
+      "id": "60960978",
+      "description": "A difficulty and pp calculator for osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osuripple/oppai",
+      "id": "59958116",
+      "description": "A difficulty and pp calculator for osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "omkelderman/oppai",
+      "id": "60418269",
+      "description": "A difficulty and pp calculator for osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "keweilu/ITL",
+      "id": "72789430",
+      "description": "Information Theory Library by OSU GRAVITY Lab",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Jasohe/2016-05-23-okstate",
+      "id": "68643205",
+      "description": "2016-05-23 OSU-SWC workshop page",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    }
+  ],
+  "error": null
+}

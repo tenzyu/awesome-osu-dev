@@ -9,62 +9,62 @@
   "fork_of": null,
   "observations": {
     "stars": {
-      "value": 44,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b1af6e54a1109cd91e42064e"
+      "value": 43,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-361f03c7ef44cafe3f2ca7a5"
     },
     "forks": {
-      "value": 26,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b1af6e54a1109cd91e42064e"
+      "value": 27,
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-361f03c7ef44cafe3f2ca7a5"
     },
     "created_at": {
       "value": "2021-12-28T13:01:40Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b1af6e54a1109cd91e42064e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-361f03c7ef44cafe3f2ca7a5"
     },
     "pushed_at": {
       "value": "2026-04-22T22:09:36Z",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b1af6e54a1109cd91e42064e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-361f03c7ef44cafe3f2ca7a5"
     },
     "archived": {
       "value": false,
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b1af6e54a1109cd91e42064e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-361f03c7ef44cafe3f2ca7a5"
     },
     "language": {
       "value": "Rust",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b1af6e54a1109cd91e42064e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-361f03c7ef44cafe3f2ca7a5"
     },
     "default_branch": {
       "value": "main",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b1af6e54a1109cd91e42064e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-361f03c7ef44cafe3f2ca7a5"
     },
     "detected_license": {
       "value": "MIT",
-      "observed_at": "2026-12-13",
-      "receipt": "ev-b1af6e54a1109cd91e42064e"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-361f03c7ef44cafe3f2ca7a5"
     },
     "default_branch_head": {
       "value": "c7e1fb2bc365d52786703083c45f4c1b0b671d43",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-e7ab950d44853a9d655d9fbc"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dc6294a9a9182978a22a1a90"
     },
     "default_branch_commit_at": {
       "value": "2026-04-22T22:05:24Z",
-      "observed_at": "2026-12-13T17:00:30Z",
-      "receipt": "ev-e7ab950d44853a9d655d9fbc"
+      "observed_at": "2026-12-30T10:58:02Z",
+      "receipt": "ev-dc6294a9a9182978a22a1a90"
     }
   },
   "attempts": {
     "repository": {
       "state": "ok",
-      "at": "2026-12-13",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/MaxOhn/rosu-pp-py",
-      "etag": null,
+      "etag": "\"22afe246e51a7b19c7cc0f5049a274f8341aaafb8a3abd25a51cee02746910aa\"",
       "detail": null,
       "fields": [
         "archived",
@@ -79,7 +79,7 @@
     },
     "release": {
       "state": "not-found-or-hidden",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/MaxOhn/rosu-pp-py/releases/latest",
       "etag": null,
       "detail": "HTTP 404",
@@ -87,9 +87,9 @@
     },
     "commit": {
       "state": "ok",
-      "at": "2026-12-13T17:00:30Z",
+      "at": "2026-12-30T10:58:02Z",
       "source": "https://api.github.com/repos/MaxOhn/rosu-pp-py/commits/main",
-      "etag": "\"5e0646362636495219fa6042ce7544325f90be134ee94c784912992a3b22cc46\"",
+      "etag": "\"7a9e8b07809c5b48ad8eec4b77df7ce6329e6e1d4100923a0685d5b3d2c6974a\"",
       "detail": null,
       "fields": [
         "default_branch_commit_at",
