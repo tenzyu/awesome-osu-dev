@@ -1,5 +1,5 @@
 {
-  "snapshot_id": "b2621c3c220f750bf201d94ef182db48e795a52f123b4fec30837ffb7735e8d7",
+  "snapshot_id": "c7cdbe1a57bdfd7d4481a0345d538017719743928082ef4bf5bbf4e2e3f64f48",
   "schema_version": 3,
   "query_engine_sha256": "2c1bada8da9a40c946676b9abebd3b99037434f392ab12078ef7bf218e493fbf",
   "taxonomy": {
@@ -45007,7 +45007,7 @@
         "attempts": {
           "repository": {
             "state": "not-found-or-hidden",
-            "at": "2026-12-15T23:30:22Z",
+            "at": "2026-12-19T09:28:22Z",
             "source": "https://api.github.com/repos/sawshadev/osu.py",
             "etag": null,
             "detail": "HTTP 404",
@@ -45482,7 +45482,7 @@
         "attempts": {
           "repository": {
             "state": "not-found-or-hidden",
-            "at": "2026-12-15T23:30:22Z",
+            "at": "2026-12-19T09:28:22Z",
             "source": "https://api.github.com/repos/shockpast/akatsuki-pp-js",
             "etag": null,
             "detail": "HTTP 404",
@@ -85552,7 +85552,7 @@
       "attempts": {
         "repository": {
           "state": "not-found-or-hidden",
-          "at": "2026-12-15T23:30:22Z",
+          "at": "2026-12-19T09:28:22Z",
           "source": "https://api.github.com/repos/shockpast/akatsuki-pp-js",
           "etag": null,
           "detail": "HTTP 404",
@@ -85581,7 +85581,7 @@
       "attempts": {
         "repository": {
           "state": "not-found-or-hidden",
-          "at": "2026-12-15T23:30:22Z",
+          "at": "2026-12-19T09:28:22Z",
           "source": "https://api.github.com/repos/sawshadev/osu.py",
           "etag": null,
           "detail": "HTTP 404",
@@ -107667,7 +107667,7 @@
       "default_branch_commit_at": 317
     },
     "metadata_quality": {
-      "as_of": "2026-12-15T23:30:22Z",
+      "as_of": "2026-12-19T09:28:22Z",
       "fields": {
         "stars": {
           "fresh": 317,
@@ -107731,8 +107731,8 @@
     "compatibility_asserted_resources": 127,
     "assertions": 179,
     "candidate_states": {
-      "accepted": 224,
-      "unresolved": 7032,
+      "accepted": 233,
+      "unresolved": 7659,
       "rejected": 27
     },
     "coverage_limit": "Bounded sources; unresolved and unseen resources may exist. No global absence or saturation claim."

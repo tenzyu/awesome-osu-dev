@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2016-11-19..2017-06-22",
+  "page": 1,
+  "observed_at": "2026-12-19T09:27:31Z",
+  "status": 200,
+  "total_count": 2626,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "Piotrekol/CollectionManager",
+      "id": "87834231",
+      "description": "An extensive tool for creating, editing, and exporting of osu! collections.",
+      "stars": 326,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuripple/lets",
+      "id": "75098964",
+      "description": "ripple's score server. mirror of https://zxq.co/ripple/lets",
+      "stars": 11,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kc9wwh/macOSUpgrade",
+      "id": "80559208",
+      "description": "Workflow for doing in-place upgrades.",
+      "stars": 414,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "llllllllll/slider",
+      "id": "88325531",
+      "description": "Utilities for working with osu! files and data",
+      "stars": 42,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RoanH/KeysPerSecond",
+      "id": "80641226",
+      "description": "A keys-per-second meter & counter. Written for osu! but should work for other rhythm games too.",
+      "stars": 432,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "39M/M",
+      "id": "87626819",
+      "description": "A somatosensory rhythm game. Play with Leap Motion. Support VR.",
+      "stars": 34,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS361-W17/project0",
+      "id": "78577714",
+      "description": "Repository for Project Stage 0 assignment",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "TGSAN/OSU-Desktop",
+      "id": "77377502",
+      "description": "将OSU!设置成动态桌面壁纸的简单启动器程序",
+      "stars": 53,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "XimeraProject/OLDxake",
+      "id": "91115942",
+      "description": "The new build system for Ximera content written in Go",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "robwhess/legacy-osu-website",
+      "id": "86885563",
+      "description": "Legacy version of my OSU website",
+      "stars": 17,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "HyperBCS/osu-calc",
+      "id": "78393722",
+      "description": "A version of osu! PP calculator written in python",
+      "stars": 14,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "grumd/osu-pps",
+      "id": "81727324",
+      "description": "osu farm maps extensive list",
+      "stars": 35,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wille/osutil",
+      "id": "80631741",
+      "description": "Go library to easily detect current operating system, current Linux distribution, macOS version and more...",
+      "stars": 30,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuripple/cheesegull",
+      "id": "77707149",
+      "description": "CheeseGull is an osu! mirror developed for Ripple.",
+      "stars": 14,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Awlexus/python-osu-parser",
+      "id": "93313094",
+      "description": "A Python-library to parse .osu-files",
+      "stars": 13,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cascades/ecotone-web",
+      "id": "87484895",
+      "description": "Monitoring native plants & biodiversity at OSU Cascades.",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "imxieyi/iosu",
+      "id": "86838656",
+      "description": "A proof-of-concept iOS port of osu!",
+      "stars": 36,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "BilliumMoto/OMiSM",
+      "id": "76991011",
+      "description": "An osu!mania to Stepmania beatmap converter, as well as an osu!mania keysound copier.",
+      "stars": 11,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "setsmdeveloper/SETSM",
+      "id": "82719142",
+      "description": "The Surface Extraction from TIN-based Searchspace Minimization (SETSM) software is a fully automatic algorithm for deriving Digital Terrain Models (DTM) from pairs of satellite imagery.",
+      "stars": 77,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cascades/hackbot",
+      "id": "75887604",
+      "description": "Discord bot for the Cascades Tech Club Discord server",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Coastal-Imaging-Research-Network/cBathy-Toolbox",
+      "id": "78900811",
+      "description": "Routines needed to run cBathy + demos",
+      "stars": 30,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "manderly/osu-cs-class-explorer",
+      "id": "94956403",
+      "description": "Angular-based web app allows OSU eCampus CS students to view candid class reviews from past students. Data scraped from OSU subreddit survey.",
+      "stars": 32,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "instr3/MIRDataManager",
+      "id": "79998484",
+      "description": null,
+      "stars": 16,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "llnl/dataracebench",
+      "id": "92494521",
+      "description": "Data race benchmark suite for evaluating OpenMP correctness tools aimed to detect data races.",
+      "stars": 81,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Marilyth/MopsBot-2.0",
+      "id": "87949318",
+      "description": "A tracking bot written in Discord.Net. Notifying you of any changes you are interested in, happening anywhere on the Web.",
+      "stars": 13,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Itsyuka/osu-buffer",
+      "id": "94667056",
+      "description": "Allows you to read and write packets/files for the game osu!",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ExCellRaD/awesome-osu",
+      "id": "83092194",
+      "description": "A list of awesome osu! links",
+      "stars": 16,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ywdonga/iOSUITestsDemo",
+      "id": "85262790",
+      "description": "iOS UI自动化测试Demo",
+      "stars": 18,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Miguelangel-g/Osu-Masive-Beatmap-Downloader",
+      "id": "76486751",
+      "description": "Download Massively Beatmaps for the Osu! Game, using Filters for better Searching, using various servers.",
+      "stars": 12,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SandeshS/Twitter-Veridicality",
+      "id": "94215653",
+      "description": "Code and data for Veridicality classifier on Twitter",
+      "stars": 12,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Yonaba/awesome-one-person-games",
+      "id": "88600878",
+      "description": ":video_game: A curated list of successul games, made (quite) entirely by a lone gamedev.",
+      "stars": 424,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mooculus/linearAlgebra",
+      "id": "78384357",
+      "description": "Linear algebra activities by Crichton Ogle, also incorporating content from Beezer's FCLA textbook.",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MikiraSora/ReOsuStoryboardPlayer",
+      "id": "82095092",
+      "description": "屙屎沙皮播放器 Just a osu!storyboard player.",
+      "stars": 27,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ricedsp/D-AMP_Toolbox",
+      "id": "81481390",
+      "description": "This package contains the code to run Learned D-AMP, D-AMP, D-VAMP, D-prGAMP, and DnCNN algorithms. It also includes code to train Learned D-AMP, DnCNN, and Deep Image Prior U-net using the SURE loss.",
+      "stars": 215,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rdragos/awesome-mpc",
+      "id": "88106598",
+      "description": " A curated list of multi party computation resources and links.",
+      "stars": 1998,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "de-odex/FruityBot",
+      "id": "87534628",
+      "description": "An irc robot which determine pp values from osu!catch, osu!mania and osu!taiko beatmaps",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chelexa/tensorflow-on-android",
+      "id": "83244150",
+      "description": "OSU CSE 5523 - Machine Learning Project",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lemonnight/Awesome-Deep-Learning-for-Chinese",
+      "id": "88949363",
+      "description": "最全的中文版深度学习资源索引，包括论文，慕课，开源框架，数据集等等",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tsbreuer/IRCAutoHost",
+      "id": "74913103",
+      "description": "IRC Version of osu-auto-host. It will be usable by anyone and will host multiple lobbies. ",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "MaT1g3R/YasenBaka",
+      "id": "81131862",
+      "description": "A multipurpose discord bot with special world of warships and osu commands",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cascadeth/OSU-IT-Tool-Mods",
+      "id": "81586960",
+      "description": "Provides user customization for multiple sites that OSU IT services use",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Naamloos/Rizumu",
+      "id": "79609026",
+      "description": "Rizumu, an open source rhythm game inspired by games like Osu!, Taiko and DDR",
+      "stars": 14,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-RP/osu-RP",
+      "id": "81972480",
+      "description": "rhythm is just a *click* away!",
+      "stars": 3,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "SudalaiRajkumar/awesome-public-datasets",
+      "id": "85534690",
+      "description": "An awesome list of high-quality open datasets in public domains (on-going). By everyone, for everyone!",
+      "stars": 34,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "OSU-CS361-W17/group13_project4",
+      "id": "84366284",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "shirp83/DMREF-Accelerated-Development-of-Next-Generation-of-Ti-Alloys",
+      "id": "86291233",
+      "description": "Microstructure Simulator",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jclarke0000/MMM-MyScoreboard",
+      "id": "92885200",
+      "description": "Module for MagicMirror to display today's scores for your favourite teams across multiple sports.",
+      "stars": 76,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "thomastanck/osu",
+      "id": "88994538",
+      "description": "rhythm is just a *click* away!",
+      "stars": 0,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "barnesda/ECE-375-Lab",
+      "id": "82652273",
+      "description": "Repository for Labwork from ECE 375 at OSU",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "instr3/osu-dataset",
+      "id": "79452501",
+      "description": "A public dataset containing chord/beat annotation from a music game named 'osu!'.",
+      "stars": 15,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zhwhong/DeepLearning_Summary",
+      "id": "84184372",
+      "description": "A list of awesome Deep Learning tutorials, projects and communities.  Forked from other github repositories.",
+      "stars": 27,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osu-cass/DotNetCoreTraining",
+      "id": "74514294",
+      "description": null,
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS361-W17/group13_project2",
+      "id": "81294023",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-CS361-W17/group13_project3",
+      "id": "82863907",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DesignInformaticsLab/Material-Design-CDBN",
+      "id": "82497433",
+      "description": "code for paper: Microstructure Representation and Reconstruction of Heterogeneous Materials via Deep Belief Network for Computational Material Design",
+      "stars": 11,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "natsukagami/go-osu-parser",
+      "id": "81630123",
+      "description": "A .osu file parser for Golang. A direct port of https://github.com/nojhamster/osu-parser.",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "korolr/osu",
+      "id": "85218769",
+      "description": "rhythm is just a *click* away!",
+      "stars": 3,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "hardergeorge/CS290",
+      "id": "78962856",
+      "description": "Repository for OSU CS290 Web Development",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Texnikoi/texnikoi.github.io",
+      "id": "80249323",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OPEnSLab-OSU/Evaporometer",
+      "id": "86111481",
+      "description": "OPEnS Lab: Evaporimeter using strain gauge and wick",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "macroevolution/workshop-OSU",
+      "id": "94931335",
+      "description": "Materials for short course on diversification rates at Oregon State University, June 21-23",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-cass/GitTraining",
+      "id": "91487126",
+      "description": "Git Training",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RoanH/osu-BonusPP",
+      "id": "77473482",
+      "description": "Simple program to calculate how much bonus pp & ranked scores a player in osu! has.",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wodby/mariadb",
+      "id": "82270699",
+      "description": "MariaDB docker container image",
+      "stars": 50,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "emersion/rust-osu-format",
+      "id": "86720166",
+      "description": "A Rust library to parse .osu files",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Icewolf655/osu-miniparse",
+      "id": "79726137",
+      "description": "A RainbowMage OverlayPlugin skin based on osu!'s scoreboard design",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "EVAST9919/osu",
+      "id": "75373923",
+      "description": "rhythm is just a *click* away!",
+      "stars": 2,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "vicsufer/SpotOsu",
+      "id": "92783691",
+      "description": "Desktop application to create spotify playlists from osu!",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "paulomur/HJAndrews",
+      "id": "94158210",
+      "description": "My first TERRIA.IO implementation for HJ Andrews experimental station.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kamperh/bucktsong_segmentalist",
+      "id": "74852072",
+      "description": "Unsupervised segmentation and clustering of Buckeye English and NCHLT Xitsonga corpora.",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "vignedev/node-osr",
+      "id": "94624172",
+      "description": "NodeJS library for serialization and deserialization of osu replay files ",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zainkai/CS344",
+      "id": "78880124",
+      "description": "Backup Files for my assignments WINTER 2016 OSU",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "suryouta/OSU",
+      "id": "80382930",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ameobea/osutrack2",
+      "id": "87259342",
+      "description": "New and improved, open source osu!track built using Rust/Rocket, React, and DvaJS",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Poussinou/FLOSS-Games-on-Steam",
+      "id": "92621889",
+      "description": "A list of FLOSS games, mods and software available on Steam (86 so far)",
+      "stars": 355,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "TheSkorm/osu-soundboxing-importer",
+      "id": "84562898",
+      "description": "A tool to allow importing osu maps into soundboxing",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "szzeth/osu",
+      "id": "92768792",
+      "description": "Open Source University",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Polski-Bartek/osu",
+      "id": "90409586",
+      "description": "My osu skin, avatar, configuration , hardware and pc specs",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuzhang/OSU",
+      "id": "84335360",
+      "description": "first repo",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "InCorCadit/OSU",
+      "id": "94979439",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DARKSTARMARKS/osu",
+      "id": "82355964",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "diablosoul/osu",
+      "id": "74878516",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-slatelab/specGAN",
+      "id": "93198028",
+      "description": "Noisy to clean spectral mapping of speech using adversarial training",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "nalindissa/osu",
+      "id": "94225567",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pLyXoL/osu",
+      "id": "83207381",
+      "description": "osu",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tiffanysmalley/OSU",
+      "id": "78249207",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ryanpream/osu",
+      "id": "75417046",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "channan/OSU",
+      "id": "88598602",
+      "description": "Programming projects from school.",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "arcanae/osu",
+      "id": "90389351",
+      "description": "Recreating a little JavaScript game inspired by osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Vectis42/Osu",
+      "id": "87166819",
+      "description": "OSU-APP-test",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Vanilagy/osuweb",
+      "id": "92760899",
+      "description": "Y'all know what this is. It's osu!next bby",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "d4rkd0s/osu",
+      "id": "90985364",
+      "description": "Beatmaps, resources and my theme for the game Osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RoanH/ManiaColumnCentering",
+      "id": "88283005",
+      "description": "Simple program to calculate the ColumnStart value for which the stage is centered in osu!mania.",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ehaschia/osu-mapper",
+      "id": "74976697",
+      "description": "An automatic osu! map generator using deep learning method",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kun-shang/Satellite-Viewer",
+      "id": "77864279",
+      "description": "satellite orbit visualization toolbox",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-STARLAB/lab_config",
+      "id": "91389645",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Huwei1993/momo-2",
+      "id": "93379682",
+      "description": "Repository & info for the JDA based Discord bot Momo",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jordansgrant/CS344",
+      "id": "79592347",
+      "description": "repo for storing my work in OSU's CS344 Operating Systems I class",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "swt369/Osu-BeatmapDownloader",
+      "id": "91219633",
+      "description": "a simple tool for downloading Osu! Beatmaps",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "llllllllll/combine",
+      "id": "92913964",
+      "description": "farm that pp!",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}

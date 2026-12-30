@@ -1,0 +1,811 @@
+{
+  "query": "osu in:name,description,readme fork:true archived:false created:2022-10-22..2023-05-25",
+  "page": 1,
+  "observed_at": "2026-12-19T09:27:31Z",
+  "status": 200,
+  "total_count": 7315,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "tosuapp/tosu",
+      "id": "610363667",
+      "description": "osu! Stable and Lazer memory reader and PP counters provider",
+      "stars": 612,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "end-4/dots-hyprland",
+      "id": "583820372",
+      "description": "Usability-first dotfiles",
+      "stars": 16915,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RQNG/WouoUI",
+      "id": "622430992",
+      "description": "模仿稚晖君MonoUI风格的超丝滑菜单，使用EC11旋转编码器控制。",
+      "stars": 1237,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ryancranie/skinhub",
+      "id": "587502374",
+      "description": "archive and showcase of osu! skins, preserving skinhub history as much as I can.",
+      "stars": 83,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Keytoyze/Mug-Diffusion",
+      "id": "617471276",
+      "description": "High-quality and controllable charting AI for rhythm games, modifed from stable diffusion",
+      "stars": 323,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jaswon/osu-dreamer",
+      "id": "568192153",
+      "description": "a diffusion-based ML model for generating osu! maps from raw audio",
+      "stars": 147,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rushiiMachine/osu-patcher",
+      "id": "643669591",
+      "description": "osu!stable patcher for adding extra features",
+      "stars": 35,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuxrq/osuxrq.com",
+      "id": "614976901",
+      "description": "osu! 新人群的网站内容",
+      "stars": 12,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "matte-ek/BanchoMultiplayerBot",
+      "id": "565562706",
+      "description": "Auto host rotation multiplayer bot for osu! written in C#",
+      "stars": 35,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "CirclePeople/osu-list",
+      "id": "596364754",
+      "description": "A definitive list of osu! open source projects & libraries",
+      "stars": 37,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Yvesssn/DetectDee",
+      "id": "634086144",
+      "description": "DetectDee: Hunt down social media accounts by username, email or phone across social networks.",
+      "stars": 1847,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dbissell6/DFIR",
+      "id": "575529373",
+      "description": "This is a repository dedicated to the DFIR journey. Contains notes, reflections and links to tools.",
+      "stars": 127,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-NLP-Group/Mind2Web",
+      "id": "631014879",
+      "description": "[NeurIPS'23 Spotlight] \"Mind2Web: Towards a Generalist Agent for the Web\" -- the first LLM-based web agent and benchmark for generalist web agents",
+      "stars": 1040,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "L-Mario564/osu.js",
+      "id": "594807049",
+      "description": "osu.js is an unofficial Javascript and Typescript SDK for the browser-facing portion of osu! with type safety in mind.",
+      "stars": 29,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hanami-osu/bot",
+      "id": "596771449",
+      "description": "A Discord bot providing osu! statistics, utilities, tracking, and integrations for the Hanami ecosystem.",
+      "stars": 19,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Osekai/eclipse",
+      "id": "571153538",
+      "description": "Legacy repo for Osekai Eclipse - see the new codebase at https://github.com/osekai/inex",
+      "stars": 52,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lokxii/Mac-trackpad-mapper",
+      "id": "571638390",
+      "description": "A utility for Mac that maps finger position on trackpad to cursor location on screen",
+      "stars": 63,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DjCrqss/Woot-verlay",
+      "id": "556162076",
+      "description": "Pressure sensitive display for the analog values of your keyboard! Works with both Wooting and any standard or Hall Effect keyboards. Visit the page to mess around, or add it as a fully functional overlay to your streams.",
+      "stars": 94,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "WolfPlugs/vendetta-plugins",
+      "id": "612362088",
+      "description": null,
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "PinNaCode/CollectionDowngrader",
+      "id": "626652392",
+      "description": "downgrade your osu! (lazer) collection data to osu! (stable) format.",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "TTTaevas/osu-api-v2-js",
+      "id": "612206964",
+      "description": "Package to easily access the new api of osu!",
+      "stars": 35,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "TareHimself/osu-auto",
+      "id": "559734236",
+      "description": "An AI that plays osu!lazer from pixels only, trained by behaviour cloning on autoplay.",
+      "stars": 21,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "XetThe/osu-slate",
+      "id": "557709783",
+      "description": "Open Source Skin Template for osu!",
+      "stars": 28,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "apollo-dw/omdb",
+      "id": "581352368",
+      "description": "osu! map database",
+      "stars": 18,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "flazepe/osu-scrobbler",
+      "id": "592669418",
+      "description": "An osu! Last.fm and ListenBrainz scrobbler.",
+      "stars": 21,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuTitanic/anchor",
+      "id": "637878008",
+      "description": "A bancho game server that supports http & tcp client connections",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "r-ainbowroad/2023-minimap",
+      "id": "617366321",
+      "description": "Collaborative /r/place 2023 template userscript",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bitknox/OsuNP",
+      "id": "567942070",
+      "description": null,
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sssata/fluxpad",
+      "id": "566192131",
+      "description": "Analog keypad with hall effect switches and rapid trigger for osu!",
+      "stars": 45,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "AIoT-MLSys-Lab/Efficient-LLMs-Survey",
+      "id": "629520282",
+      "description": "[TMLR 2024] Efficient Large Language Models: A Survey",
+      "stars": 1260,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ZitongLu1996/EEG2EEG",
+      "id": "621631244",
+      "description": "[CogSci 23'] Generate your neural signals from mine: individual-to-individual EEG converters",
+      "stars": 31,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuAkatsuki/akatsuki-pp-py",
+      "id": "582797524",
+      "description": "osu! difficulty and pp calculation for all modes",
+      "stars": 3,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "minipadKB/minipad",
+      "id": "584419184",
+      "description": null,
+      "stars": 52,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DRCallaghan/osu-lazer-qualifier-results-bracket-generator",
+      "id": "592159495",
+      "description": null,
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DongKeon/Awesome-Speaker-Diarization",
+      "id": "644666432",
+      "description": "Some comprehensive papers about speaker diarization",
+      "stars": 376,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "minipadKB/minipad-firmware",
+      "id": "583645543",
+      "description": "The Firmware of the minipad, the first-ever Hall Effect keypad, with osu! and Rapid Trigger in mind.",
+      "stars": 76,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "002love/002love",
+      "id": "564904777",
+      "description": null,
+      "stars": 12,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wonderer0103/osu-skin-asdfasdfasdf",
+      "id": "587516561",
+      "description": null,
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ShallMate/OKVS",
+      "id": "581181271",
+      "description": null,
+      "stars": 17,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "beejjorgensen/osu-cs493-assignment-4",
+      "id": "630673490",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "raunak-agarwal/instruction-datasets",
+      "id": "621900912",
+      "description": "Datasets for Instruction Tuning of Large Language Models",
+      "stars": 262,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RQNG/Rapid-trigger-minipad",
+      "id": "591143780",
+      "description": "低成本实现Wooting键盘的Rapid trigger功能，不必为几个按键购买整个键盘，人人都能做，WouoUI例程。",
+      "stars": 201,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osuAkatsuki/performance-service",
+      "id": "561938473",
+      "description": "Multi-purpose microservice for all things performance, made for Akatsuki.",
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "natelannan-osu/dldspring2023",
+      "id": "589857790",
+      "description": "This repository contains information about Digital Logic Design (ecen 3233) labratory elements for Spring 2023",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hiderikzki/osu-difficulty-icons",
+      "id": "597110760",
+      "description": "osu! difficulty icons rendered using the difficulty color gradient",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osukhorukova/osukhorukova",
+      "id": "645170179",
+      "description": null,
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-BMBL/BMBL-analysis-notebooks",
+      "id": "572360537",
+      "description": "A collection of bioinformatics data analysis notebooks focused on providing examples of current best practices in sequencing data analysis.",
+      "stars": 20,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "beejjorgensen/osu-cs493-assignment-2",
+      "id": "630671960",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Ben-Schr/osu-most-played-downloader",
+      "id": "600459178",
+      "description": "A quickly thrown-together tool for downloading a user's most played maps on osu.",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "respektive/osualt-bot",
+      "id": "627423107",
+      "description": "The discord bot for osualt",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Azn9/MDAccuracyIndicatorMod",
+      "id": "603476007",
+      "description": "A MuseDash Mod that adds an accuracy bar ingame like in osu!",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "adryzz/midi-keypad",
+      "id": "624768297",
+      "description": "turn your android device into a keypad",
+      "stars": 15,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "GDAOSU/Transferability-Remote-Sensing",
+      "id": "616240691",
+      "description": "This is the repo for paper \"On the Transferability of Learning Models for Semantic Segmentation for Remote Sensing Images\"",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "baron6060/harder-to-find-osu-skins",
+      "id": "587512651",
+      "description": "these skins are even HARDER to find #lol #dmca",
+      "stars": 20,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hallbria-osu/cs361-final",
+      "id": "573597704",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "beejjorgensen/osu-cs493-assignment-3",
+      "id": "630673372",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ZackeryRSmith/bongocat-plus",
+      "id": "589854566",
+      "description": "An extensible and highly configurable Bongo Cat overlay ",
+      "stars": 18,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sunlab-osu/Understanding-CoT",
+      "id": "580276184",
+      "description": null,
+      "stars": 88,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Lekuruu/osu.py",
+      "id": "623855019",
+      "description": "A python library that emulates the osu! stable client",
+      "stars": 15,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JackTriton0901/tja2osu-GUI",
+      "id": "575210931",
+      "description": "Rebuild tja2osu for python3 with tkinter GUI",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ZedFm/RLKA-Net",
+      "id": "626837528",
+      "description": "Codes for Recurrent Large Kernel Attention Network （Designed for Infrared SR）",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "shuaichenchang/prompt-text-to-sql",
+      "id": "633991466",
+      "description": null,
+      "stars": 29,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "awslabs/diagnostic-robustness-text-to-sql",
+      "id": "591037743",
+      "description": "Data for paper \"Dr.Spider: A Diagnostic Evaluation Benchmark towards Text-to-SQL Robustness\"",
+      "stars": 35,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "codingwatching/Rit",
+      "id": "573971975",
+      "description": "A very WIP rhythm game made in LOVE2D!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ppy-sb/rosu-pp",
+      "id": "584040865",
+      "description": "PP and star calculation for ppysb",
+      "stars": 4,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "osuAkatsuki/akatsuki-pp-rs",
+      "id": "559557694",
+      "description": "PP and star calculation for all osu! gamemodes",
+      "stars": 1,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "CSE5544OSU/CSE5544OSU.github.io",
+      "id": "589837419",
+      "description": null,
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Xyn-Development-Team/Xyn",
+      "id": "593826330",
+      "description": "A bot that does a little bit of everything without being bloated.",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "roland31x/CircleClickingGame",
+      "id": "616709030",
+      "description": "osu! emulator in WPF",
+      "stars": 12,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hansonma21/OSU-Course-Search",
+      "id": "636910416",
+      "description": "Django Project, deployed on Hetzner VM, that allows OSU students to search for their classes and find out who their instructors might be (that would otherwise be hidden)",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "sea-mods/taiko-pp-calculator",
+      "id": "557334691",
+      "description": null,
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Chicken/aur-osu-bumper",
+      "id": "580976357",
+      "description": "Automatically bump osu-lazer-bin to the latest version.",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mbund/canvas-cli",
+      "id": "597954535",
+      "description": "Interact with Canvas LMS from the command line",
+      "stars": 12,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "iMoeAriaCG/hard-to-find-osu-skins",
+      "id": "562704272",
+      "description": "hard to find skins that we find and upload here.",
+      "stars": 3,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Oxygen1a1/Game-Cheating-Tutorial",
+      "id": "588900338",
+      "description": "热门网络游戏辅助开发教程",
+      "stars": 15,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "vbinudx/raytsujin",
+      "id": "591297003",
+      "description": "Taiko No Tatsujin clone that reads .osu files. Made with raylib.",
+      "stars": 16,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "OSU-NLP-Group/QA4RE",
+      "id": "639269285",
+      "description": "[ACL'23 Findings] \"Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors\"",
+      "stars": 38,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "open-source-uc/osuc.dev",
+      "id": "612376857",
+      "description": "La nueva página de Open Source UC",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "aazadxsrivastava/osu-Song-Collection",
+      "id": "557725030",
+      "description": "The repo contains song templates for the game osu!",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hashelq/osu-lazer-room-bot",
+      "id": "559488421",
+      "description": "Automatic public room bot for your osu lazer",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "lrbison/osu-micro-benchmarks",
+      "id": "585973227",
+      "description": null,
+      "stars": 1,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "solstice23/search-on-osu",
+      "id": "599041833",
+      "description": "BetterNCM Plugin",
+      "stars": 12,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SamLangTen/osz2tja",
+      "id": "619085627",
+      "description": "OSU! beatmap to Taiko Simulator chart Converter OSU!谱面到太鼓模拟器谱面转换器",
+      "stars": 12,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "FunkinCrew/awesome-funkin-resources",
+      "id": "592599489",
+      "description": "Community curated resources for Friday Night Funkin'",
+      "stars": 252,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "flben233/OsuToMalodyServer",
+      "id": "600355168",
+      "description": "An application that allow you to directly download osu!mania beatmaps from osu! mirror server in malody v.一个可以让你在malody v中直接从osu!镜像服务器下载osu!mania谱面的程序/服务端",
+      "stars": 9,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "marswen/OSU",
+      "id": "613676257",
+      "description": "An R shiny app for data analysis of observational clinical study",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "zach1502/Rhythm-Game",
+      "id": "567945876",
+      "description": "WOW! A Really Cool Rhythm Game in a web browser???",
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "TicClick/steel",
+      "id": "625678840",
+      "description": "an osu! chat client",
+      "stars": 16,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "dki-lab/Pangu",
+      "id": "580110921",
+      "description": "Code for reproducing the ACL'23 paper: Don't Generate, Discriminate: A Proposal for Grounding Language Models to Real-World Environments ",
+      "stars": 79,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tda-forks/omdb",
+      "id": "586485804",
+      "description": "osu! map database - rating website",
+      "stars": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Kuuuube/Misc_Scripts",
+      "id": "555629237",
+      "description": "Miscellaneous scripts, small programs, and notes for other programs I use. Everything uploaded here will have full documentation (unlike most repos of this kind).",
+      "stars": 2,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "seanmcbroom/osu-collector-downloader",
+      "id": "590782849",
+      "description": "client to download collections from osu!collector.",
+      "stars": 8,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "osu-Sakuru/sakuru-ui",
+      "id": "600698805",
+      "description": "Web-UI for Sakuru private osu! server.",
+      "stars": 4,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mymatsubara/osucraft",
+      "id": "595766134",
+      "description": "An implementation of the rhythm game osu! inside of minecraft using valence ",
+      "stars": 23,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Algebraic-Programming/pytorch-hccl-tests",
+      "id": "642029329",
+      "description": null,
+      "stars": 5,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "PrefectSol/osu-master",
+      "id": "591400640",
+      "description": "// Desktop application for osu!",
+      "stars": 6,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "downmute/deeposu",
+      "id": "565009666",
+      "description": "Reinforcement Learning with osu!",
+      "stars": 11,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "rumoi/osu_replay_zip",
+      "id": "640276948",
+      "description": "A small, lossless, extensible, safe alternative osu! replay format (.osr).",
+      "stars": 10,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "K1ko/osu",
+      "id": "573398433",
+      "description": "rhythm is just a *click* away!",
+      "stars": 3,
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "Chicken/osu-fm",
+      "id": "621998961",
+      "description": "Desktop software for tracking completed osu! (lazer) beatmap songs on Last.fm",
+      "stars": 7,
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "error": null
+}
