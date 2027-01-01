@@ -2,11 +2,12 @@
 """Canonical registry storage, migration-compatible views and validation."""
 from __future__ import annotations
 import copy, hashlib, json, re, os, tempfile
-from pathlib import Path
+from pathlib import Path, PurePosixPath
+from urllib.parse import quote, unquote, urlsplit
 from datetime import datetime, timezone
 from collections import Counter
 from jsonschema import Draft202012Validator, FormatChecker
-from identity import identity_errors, review_evidence, valid_path
+from identity import SHA, identity_errors, review_evidence, valid_path
 ROOT=Path(__file__).resolve().parents[1]
 LEVEL={'discovered':0,'documented':1,'source-verified':2,'execution-verified':3}
 ID=re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
@@ -43,6 +44,122 @@ def obs(repo,key): return repo.get('observations',{}).get(key,{}).get('value')
 def load_candidates(root):
     path = Path(root) / 'discovery/candidates.json'
     return read(path) if path.exists() else {}
+
+
+# Public state is a projection of the private packet, never the packet itself.
+PUBLIC_LEDGER = Path('discovery/triage-preparation.json')
+FAILURE_REASONS = frozenset({
+    'request-budget-or-transport-blocked', 'source-unavailable',
+    'identity-or-publicity-unconfirmed', 'canonical-name-changed-review-required',
+    'default-branch-unknown', 'invalid-commit-id', 'unsupported-readme-representation',
+    'invalid-readme-content', 'readme-blob-integrity-failure', 'readme-size-mismatch', 'source-validation-failed',
+})
+MAX_README = 128 * 1024
+
+
+def valid_readme_path(path):
+    return (isinstance(path, str) and bool(path) and not PurePosixPath(path).is_absolute()
+            and '..' not in PurePosixPath(path).parts and '\\' not in path
+            and all(ord(c) >= 32 and ord(c) != 127 for c in path))
+
+
+def validate_lineage(cid, candidate, source, observation):
+    """Historical exact-tree comparison, not a decision or semantic equivalence."""
+    if not isinstance(observation,dict) or set(observation)!={
+            'observed_at','parent','child_revision','parent_revision'}:
+        raise ValueError('invalid lineage receipt')
+    timestamp(observation['observed_at'])
+    parent=observation['parent']
+    if (not isinstance(parent,dict) or set(parent)!={'provider_id','name','branch'}
+            or not isinstance(parent['provider_id'],str)
+            or not re.fullmatch(r'[0-9]+',parent['provider_id'])
+            or cid=='github:'+parent['provider_id']
+            or not valid_path(parent['name'])
+            or parent['name'].casefold()==candidate['name'].casefold()
+            or not isinstance(parent['branch'],str) or not parent['branch']
+            or len(parent['branch'])>1024
+            or any(ord(c)<32 or ord(c)==127 for c in parent['branch'])):
+        raise ValueError('invalid public fork parent')
+    for k in ('child_revision','parent_revision'):
+        rev=observation[k]
+        if (not isinstance(rev,dict) or set(rev)!={'sha','tree'}
+                or any(not isinstance(v,str) or not SHA.fullmatch(v) for v in rev.values())):
+            raise ValueError('invalid lineage revision')
+    if observation['child_revision']['sha']!=source['commit_sha']:
+        raise ValueError('lineage does not bind prepared revision')
+    if (observation['child_revision']['sha']==observation['parent_revision']['sha']
+            and observation['child_revision']['tree']!=observation['parent_revision']['tree']):
+        raise ValueError('same commit has conflicting tree hashes')
+    return observation
+
+
+def tree_relation(observation):
+    return ('same-tree' if observation['child_revision']['tree']==observation['parent_revision']['tree']
+            else 'different-tree')
+
+
+def validate_public(ledger, candidates):
+    if (not isinstance(ledger, dict) or set(ledger) != {'schema_version', 'items'}
+            or ledger['schema_version'] != 1 or not isinstance(ledger['items'], dict)):
+        raise ValueError('invalid public triage ledger')
+    for cid, r in ledger['items'].items():
+        if cid not in candidates or not re.fullmatch(r'github:[0-9]+', cid):
+            raise ValueError('unknown public triage candidate: ' + cid)
+        if not isinstance(r, dict) or r.get('state') not in ('prepared', 'unresolved'):
+            raise ValueError('invalid public triage state')
+        expected = {'observed_at', 'state', 'statuses',
+                    'source' if r['state'] == 'prepared' else 'reason'}
+        if r['state']=='prepared' and 'lineage' in r:
+            expected.add('lineage')
+        if set(r) != expected:
+            raise ValueError('unexpected public triage fields')
+        timestamp(r['observed_at'])
+        statuses = r['statuses']
+        if (not isinstance(statuses, list) or not 1 <= len(statuses) <= 3
+                or any(v is not None and (type(v) is not int or
+                                          not (v == 0 or 100 <= v <= 599)) for v in statuses)):
+            raise ValueError('invalid triage request statuses')
+        if r['state'] == 'unresolved':
+            if r['reason'] not in FAILURE_REASONS:
+                raise ValueError('unrecognized public triage failure')
+            continue
+        src = r['source']
+        if (statuses != [200, 200, 200] or not isinstance(src, dict)
+                or set(src) != {'url', 'commit_sha', 'blob_sha', 'size', 'sha256'}
+                or not isinstance(src['commit_sha'], str) or not SHA.fullmatch(src['commit_sha'])
+                or not isinstance(src['blob_sha'], str) or not SHA.fullmatch(src['blob_sha'])
+                or not isinstance(src['sha256'], str) or not re.fullmatch(r'[0-9a-f]{64}', src['sha256'])
+                or type(src['size']) is not int or not 0 <= src['size'] <= MAX_README
+                or not isinstance(src['url'], str)):
+            raise ValueError('invalid public triage source')
+        url = urlsplit(src['url'])
+        parts = url.path.split('/', 5)
+        if (url.scheme != 'https' or url.netloc != 'github.com' or url.query or url.fragment
+                or len(parts) != 6 or parts[0] or not valid_path('/'.join(parts[1:3]))
+                or '/'.join(parts[1:3]).casefold() != candidates[cid]['name'].casefold()
+                or parts[3] != 'blob' or parts[4] != src['commit_sha']):
+            raise ValueError('invalid pinned triage URL')
+        path = unquote(parts[5])
+        if not valid_readme_path(path) or quote(path, safe='/') != parts[5]:
+            raise ValueError('invalid pinned triage path')
+        if 'lineage' in r:
+            validate_lineage(cid,candidates[cid],src,r['lineage'])
+    return ledger
+
+
+def load_public(root, candidates):
+    path = root / PUBLIC_LEDGER
+    return validate_public(read(path) if path.exists() else
+                           {'schema_version': 1, 'items': {}}, candidates)
+
+
+def public_counts(candidates, ledger):
+    items = ledger['items']
+    states = {'unattempted': 0, 'prepared': 0, 'unresolved': 0}
+    for cid, c in candidates.items():
+        if c['state'] == 'unresolved':
+            states[items[cid]['state'] if cid in items else 'unattempted'] += 1
+    return states
 
 
 def candidate_links(reg):
@@ -130,7 +247,6 @@ def candidate_errors(reg):
     # Preparation records are independently strict; bind new review provenance
     # to the captured bytes rather than asserting that a mutable URL is current.
     if not errors:
-        from triage import load_public
         try:
             ledger = load_public(reg.root, cs)['items']
             for cid, c in cs.items():

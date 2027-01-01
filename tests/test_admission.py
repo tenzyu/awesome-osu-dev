@@ -12,7 +12,6 @@ sys.path.insert(0, str(ROOT/'scripts'))
 import admission as A
 import catalog
 import registry as R
-import triage as T
 
 
 class AdmissionTest(unittest.TestCase):
@@ -39,7 +38,7 @@ class AdmissionTest(unittest.TestCase):
                                              'observed_at':stamp,'receipt':receipt}],
                             'decision':None}
         R.write(self.root/'discovery/candidates.json',self.cs)
-        ledger = T.load_public(self.root,self.cs)
+        ledger = R.load_public(self.root,self.cs)
         raw = b'Synthetic admission fixture README'
         commit = '1'*40
         ledger['items'][self.cid] = {
@@ -49,7 +48,7 @@ class AdmissionTest(unittest.TestCase):
                       'blob_sha':hashlib.sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest(),
                       'sha256':hashlib.sha256(raw).hexdigest()}}
         R.write(self.root/'discovery/triage-preparation.json',ledger)
-        self.ledger = T.load_public(self.root,self.cs)['items']
+        self.ledger = R.load_public(self.root,self.cs)['items']
 
     def fingerprint(self):
         return R.digest({str(p.relative_to(self.root)):hashlib.sha256(p.read_bytes()).hexdigest()

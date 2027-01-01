@@ -1,9 +1,13 @@
 import base64
 import hashlib
+import io
+import json
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
+from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import triage as T
@@ -165,10 +169,20 @@ class TriageTest(unittest.TestCase):
             self.assertEqual((a['selected'],a['prepared'],a['requests'],a['reused']),(2,2,1,1))
             p=read(out)
             self.assertNotEqual(p['items']['github:1'][-1]['source'],p['items']['github:2'][-1]['source'])
+            # Preview an ID outside the default first page before reopening its source.
+            write(root / 'discovery/candidates.json', self.cs)
+            stdout = io.StringIO()
+            args = ['triage.py', 'ready', '--candidate', 'github:2', '--limit', '1']
+            with patch.object(T, 'ROOT', root), patch.object(sys, 'argv', args), redirect_stdout(stdout):
+                self.assertEqual(T.main(), 0)
+            rows = json.loads(stdout.getvalue())['rows']
+            self.assertEqual([row['candidate_id'] for row in rows], ['github:2'])
+            self.assertEqual(rows[0]['preparation'], second)
             b=T.hydrate(root,self.cs,out,1,fetch=fetch,candidate_ids=['github:2'])
             self.assertEqual((b['selected'],b['requests'],b['reused'],len(calls)),(1,0,1,1))
-            self.assertEqual(read(out)['selection'],['github:2'])
+            self.assertEqual(read(out)['selection'], [row['candidate_id'] for row in rows])
             for ids in (['github:2','github:2'],['github:3'],['github:1','github:2']):
+                with self.assertRaises(ValueError):T.ready(root,self.cs,limit=1,candidate_ids=ids)
                 with self.assertRaises(ValueError):T.hydrate(root,self.cs,out,1,fetch=fetch,candidate_ids=ids)
 
     def test_hydration_hash_mismatch_is_unresolved(self):
@@ -190,7 +204,9 @@ class TriageTest(unittest.TestCase):
                      ('/repos/x/parser/commits/'+self.commit,200,{'sha':self.commit,'commit':{'tree':{'sha':tree}}})]
             result=T.collect_lineage(root,self.cs,API(replies),1,candidate_ids=['github:1'],at='2026-12-13')
             self.assertEqual(result['outcomes'],{'github:1':'same-tree'})
-            again=T.collect_lineage(root,self.cs,API([]),1,candidate_ids=['github:1'])
+            with patch.object(T, 'load_public', wraps=T.load_public) as load:
+                again=T.collect_lineage(root,self.cs,API([]),1,candidate_ids=['github:1'])
+                load.assert_called_once_with(root, self.cs)
             self.assertEqual((again['requests'],again['reused']),(0,1))
             ledger=T.load_public(root,self.cs);rec=ledger['items']['github:1']
             self.assertEqual(T.ready(root,self.cs)[0]['preparation']['lineage'],rec['lineage'])

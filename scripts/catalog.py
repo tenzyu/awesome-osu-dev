@@ -10,7 +10,8 @@ import sys
 from urllib.parse import urlsplit, urlunsplit
 from jsonschema import Draft202012Validator, FormatChecker
 from discovery_round import render_round
-from registry import Registry, obs, digest, dumps, read as read_json, LEVEL
+from registry import (LEVEL, Registry, digest, dumps, load_candidates, load_public,
+                      obs, public_counts, read as read_json, tree_relation)
 import hashlib, os, tempfile, base64
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -203,13 +204,10 @@ def offline_html(root,snap):
     return template
 
 def projections(t, entries, root=ROOT):
-    from maintenance import load_candidates
-    from triage import load_public, public_counts
     reg=Registry(root);snap=reg.snapshot();cov=snap['coverage']
     candidates=load_candidates(root)
     preparation=load_public(root,candidates)
     triage_counts=public_counts(candidates,preparation)
-    from triage import tree_relation
     lineage_counts={'same-tree':0,'different-tree':0}
     for cid,item in preparation['items'].items():
         if candidates[cid]['state']=='unresolved' and 'lineage' in item:

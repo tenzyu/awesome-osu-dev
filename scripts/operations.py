@@ -5,8 +5,8 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from registry import ROOT, Registry, digest, read, write, now
-from maintenance import GitHub, discover, refresh, load_candidates
+from registry import ROOT, Registry, digest, load_candidates, read, write, now
+from maintenance import GitHub, discover, refresh
 from triage import prepare_public
 
 FIRST_DAY = dt.date(2008, 1, 1)

@@ -7,16 +7,17 @@ from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 import re
-from pathlib import Path, PurePosixPath
-from urllib.parse import quote, unquote, urlsplit
+from pathlib import Path
+from urllib.parse import quote, urlsplit
 from urllib.request import Request, build_opener
 from urllib.error import HTTPError, URLError
-from maintenance import GitHub, BudgetExhausted, APIBlocked, NoRedirect, load_candidates
-from registry import ROOT, digest, now, read, timestamp, valid_path, write
+from maintenance import GitHub, BudgetExhausted, APIBlocked, NoRedirect
+from identity import SHA, valid_path
+from registry import (FAILURE_REASONS, MAX_README, PUBLIC_LEDGER, ROOT, digest,
+                      load_candidates, load_public, now, public_counts, read, timestamp,
+                      tree_relation, valid_readme_path, validate_lineage, validate_public, write)
 
 TECH = re.compile(r'\b(?:parser|replay|beatmap|difficulty|performance|render(?:er|ing)?|realm|storage|editor|mapping|hitsound|input|telemetry|dataset|classif\w*|model|library|bindings?|framework|timing|analysis|analy[sz]er|collection|benchmark|ruleset|coach|practice|converter)\b', re.I)
-SHA = re.compile(r'[0-9a-f]{40}')
-MAX_README = 128 * 1024
 
 
 def queue(candidates, focus=()):
@@ -95,9 +96,7 @@ def prepare_one(api, row, at=None):
             raise ValueError('invalid-commit-id')
         doc = get('/repos/' + name + '/readme?ref=' + commit)
         path = doc.get('path'); blob = doc.get('sha'); size = doc.get('size')
-        if (not isinstance(path, str) or not path or PurePosixPath(path).is_absolute()
-                or '..' in PurePosixPath(path).parts or '\\' in path
-                or any(ord(c) < 32 or ord(c) == 127 for c in path)
+        if (not valid_readme_path(path)
                 or not isinstance(blob, str) or not SHA.fullmatch(blob)
                 or type(size) is not int or size < 0 or size > MAX_README
                 or doc.get('encoding') != 'base64' or not isinstance(doc.get('content'), str)):
@@ -141,16 +140,6 @@ def prepare(candidates, api, out, limit, focus=(), retry_failed=False):
             'candidate_count': len(rows), 'warning': 'Raw README is untrusted data. No candidate has been admitted.'}
 
 
-# Public state is a projection of the private packet, never the packet itself.
-PUBLIC_LEDGER = Path('discovery/triage-preparation.json')
-FAILURE_REASONS = frozenset({
-    'request-budget-or-transport-blocked', 'source-unavailable',
-    'identity-or-publicity-unconfirmed', 'canonical-name-changed-review-required',
-    'default-branch-unknown', 'invalid-commit-id', 'unsupported-readme-representation',
-    'invalid-readme-content', 'readme-blob-integrity-failure', 'readme-size-mismatch', 'source-validation-failed',
-})
-
-
 def public_receipt(item):
     receipt = {k: item[k] for k in ('observed_at', 'state')}
     receipt['statuses'] = [r['status'] for r in item['requests']]
@@ -161,107 +150,6 @@ def public_receipt(item):
         receipt['reason'] = (item['reason'] if item['reason'] in FAILURE_REASONS
                              else 'source-validation-failed')
     return receipt
-
-
-def validate_lineage(cid, candidate, source, observation):
-    """Historical exact-tree comparison, not a decision or semantic equivalence."""
-    if not isinstance(observation,dict) or set(observation)!={
-            'observed_at','parent','child_revision','parent_revision'}:
-        raise ValueError('invalid lineage receipt')
-    timestamp(observation['observed_at'])
-    parent=observation['parent']
-    if (not isinstance(parent,dict) or set(parent)!={'provider_id','name','branch'}
-            or not isinstance(parent['provider_id'],str)
-            or not re.fullmatch(r'[0-9]+',parent['provider_id'])
-            or cid=='github:'+parent['provider_id']
-            or not valid_path(parent['name'])
-            or parent['name'].casefold()==candidate['name'].casefold()
-            or not isinstance(parent['branch'],str) or not parent['branch']
-            or len(parent['branch'])>1024
-            or any(ord(c)<32 or ord(c)==127 for c in parent['branch'])):
-        raise ValueError('invalid public fork parent')
-    for k in ('child_revision','parent_revision'):
-        rev=observation[k]
-        if (not isinstance(rev,dict) or set(rev)!={'sha','tree'}
-                or any(not isinstance(v,str) or not SHA.fullmatch(v) for v in rev.values())):
-            raise ValueError('invalid lineage revision')
-    if observation['child_revision']['sha']!=source['commit_sha']:
-        raise ValueError('lineage does not bind prepared revision')
-    if (observation['child_revision']['sha']==observation['parent_revision']['sha']
-            and observation['child_revision']['tree']!=observation['parent_revision']['tree']):
-        raise ValueError('same commit has conflicting tree hashes')
-    return observation
-
-
-def tree_relation(observation):
-    return ('same-tree' if observation['child_revision']['tree']==observation['parent_revision']['tree']
-            else 'different-tree')
-
-
-def validate_public(ledger, candidates):
-    if (not isinstance(ledger, dict) or set(ledger) != {'schema_version', 'items'}
-            or ledger['schema_version'] != 1 or not isinstance(ledger['items'], dict)):
-        raise ValueError('invalid public triage ledger')
-    for cid, r in ledger['items'].items():
-        if cid not in candidates or not re.fullmatch(r'github:[0-9]+', cid):
-            raise ValueError('unknown public triage candidate: ' + cid)
-        if not isinstance(r, dict) or r.get('state') not in ('prepared', 'unresolved'):
-            raise ValueError('invalid public triage state')
-        expected = {'observed_at', 'state', 'statuses',
-                    'source' if r['state'] == 'prepared' else 'reason'}
-        if r['state']=='prepared' and 'lineage' in r:
-            expected.add('lineage')
-        if set(r) != expected:
-            raise ValueError('unexpected public triage fields')
-        timestamp(r['observed_at'])
-        statuses = r['statuses']
-        if (not isinstance(statuses, list) or not 1 <= len(statuses) <= 3
-                or any(v is not None and (type(v) is not int or
-                                          not (v == 0 or 100 <= v <= 599)) for v in statuses)):
-            raise ValueError('invalid triage request statuses')
-        if r['state'] == 'unresolved':
-            if r['reason'] not in FAILURE_REASONS:
-                raise ValueError('unrecognized public triage failure')
-            continue
-        src = r['source']
-        if (statuses != [200, 200, 200] or not isinstance(src, dict)
-                or set(src) != {'url', 'commit_sha', 'blob_sha', 'size', 'sha256'}
-                or not isinstance(src['commit_sha'], str) or not SHA.fullmatch(src['commit_sha'])
-                or not isinstance(src['blob_sha'], str) or not SHA.fullmatch(src['blob_sha'])
-                or not isinstance(src['sha256'], str) or not re.fullmatch(r'[0-9a-f]{64}', src['sha256'])
-                or type(src['size']) is not int or not 0 <= src['size'] <= MAX_README
-                or not isinstance(src['url'], str)):
-            raise ValueError('invalid public triage source')
-        url = urlsplit(src['url'])
-        parts = url.path.split('/', 5)
-        if (url.scheme != 'https' or url.netloc != 'github.com' or url.query or url.fragment
-                or len(parts) != 6 or parts[0] or not valid_path('/'.join(parts[1:3]))
-                or '/'.join(parts[1:3]).casefold() != candidates[cid]['name'].casefold()
-                or parts[3] != 'blob' or parts[4] != src['commit_sha']):
-            raise ValueError('invalid pinned triage URL')
-        path = unquote(parts[5])
-        if (not path or quote(path, safe='/') != parts[5] or PurePosixPath(path).is_absolute()
-                or '..' in PurePosixPath(path).parts or chr(92) in path
-                or any(ord(c) < 32 or ord(c) == 127 for c in path)):
-            raise ValueError('invalid pinned triage path')
-        if 'lineage' in r:
-            validate_lineage(cid,candidates[cid],src,r['lineage'])
-    return ledger
-
-
-def load_public(root, candidates):
-    path = root / PUBLIC_LEDGER
-    return validate_public(read(path) if path.exists() else
-                           {'schema_version': 1, 'items': {}}, candidates)
-
-
-def public_counts(candidates, ledger):
-    items = ledger['items']
-    states = {'unattempted': 0, 'prepared': 0, 'unresolved': 0}
-    for cid, c in candidates.items():
-        if c['state'] == 'unresolved':
-            states[items[cid]['state'] if cid in items else 'unattempted'] += 1
-    return states
 
 
 def prepare_public(root, candidates, api, limit, at=None):
@@ -290,25 +178,33 @@ def prepare_public(root, candidates, api, limit, at=None):
             'pending': public_counts(candidates, ledger)}
 
 
-def ready(root, candidates, focus=(), limit=20):
-    ledger = load_public(root, candidates)
-    rows = [{**row, 'preparation':ledger['items'][row['candidate_id']],
-             **({'deferred':candidates[row['candidate_id']]['deferred']}
-                if 'deferred' in candidates[row['candidate_id']] else {})}
-            for row in queue(candidates,focus)
-            if ledger['items'].get(row['candidate_id'],{}).get('state')=='prepared']
-    # Do not repeatedly review an already diagnosed blocker ahead of fresh work.
-    rows.sort(key=lambda r:'deferred' in r)
+def ready(root, candidates, focus=(), limit=20, candidate_ids=()):
+    return select_ready(candidates, load_public(root, candidates), focus, candidate_ids, limit)
+
+
+def select_ready(candidates, ledger, focus=(), candidate_ids=(), limit=None):
+    """Select prepared rows from the same validated receipts used for review."""
+    items = ledger['items']
+    wanted = set(candidate_ids)
+    rows = []
+    for row in queue(candidates, focus):
+        cid = row['candidate_id']
+        if wanted and cid not in wanted:
+            continue
+        if items.get(cid, {}).get('state') != 'prepared':
+            continue
+        row['preparation'] = items[cid]
+        if 'deferred' in candidates[cid]:
+            row['deferred'] = candidates[cid]['deferred']
+        rows.append(row)
+    if wanted:
+        if len(wanted) != len(candidate_ids) or len(rows) != len(candidate_ids):
+            raise ValueError('selection requires distinct unresolved prepared candidate IDs')
+        if limit is not None and len(rows) > limit:
+            raise ValueError('explicit selection exceeds limit')
+    # Keep diagnosed blockers behind fresh work within the selected batch.
+    rows.sort(key=lambda row: 'deferred' in row)
     return rows[:limit]
-
-
-def select_ready(root,candidates,focus=(),candidate_ids=()):
-    rows=ready(root,candidates,focus,limit=None)
-    if not candidate_ids:return rows
-    wanted=set(candidate_ids)
-    if len(wanted)!=len(candidate_ids) or not wanted<={r['candidate_id'] for r in rows}:
-        raise ValueError('selection requires distinct unresolved prepared candidate IDs')
-    return [r for r in rows if r['candidate_id'] in wanted]
 
 
 def fetch_pinned_readme(source):
@@ -339,10 +235,7 @@ def hydrate(root, candidates, out, limit, focus=(), fetch=fetch_pinned_readme, c
             packet.get('purpose') != 'local-untrusted-review-input' or
             not isinstance(packet.get('items'),dict)):
         raise ValueError('not a triage packet')
-    rows = select_ready(root,candidates,focus,candidate_ids)
-    if candidate_ids and len(rows) > limit:
-        raise ValueError('explicit hydration selection exceeds limit')
-    rows = rows[:limit]
+    rows = ready(root, candidates, focus, limit, candidate_ids)
     packet['candidate_snapshot'] = digest(candidates)
     packet['selection'] = [r['candidate_id'] for r in rows]
 
@@ -457,11 +350,14 @@ def inspect_lineage(api,row,parents,at=None):
 def collect_lineage(root,candidates,api,limit,focus=(),candidate_ids=(),at=None):
     if not 1<=limit<=50:
         raise ValueError('lineage requires limit 1..50')
-    rows=select_ready(root,candidates,focus,candidate_ids)
-    ledger=load_public(root,candidates);items=ledger['items'];parents={}
+    ledger = load_public(root, candidates)
+    # The lineage limit counts new attempts. Cached comparisons are free.
+    rows = select_ready(candidates, ledger, focus, candidate_ids)
+    parents = {}
     outcomes={};reused=0;attempted=0
     for row in rows:
-        cid=row['candidate_id'];receipt=items[cid]
+        cid = row['candidate_id']
+        receipt = row['preparation']
         if 'lineage' in receipt:
             outcomes[cid]=tree_relation(receipt['lineage']);reused+=1
             continue
@@ -491,7 +387,7 @@ def main():
             s.add_argument('--out', type=Path, required=True)
         if command in ('prepare','lineage'):
             s.add_argument('--budget', type=int, default=60)
-        if command in ('hydrate','lineage'):
+        if command in ('ready','hydrate','lineage'):
             s.add_argument('--candidate', action='append', default=[])
         if command == 'prepare':
             s.add_argument('--retry-failed', action='store_true')
@@ -500,7 +396,7 @@ def main():
         p.error('limit must be 1..5000')
     cs = load_candidates(ROOT)
     if a.command == 'ready':
-        rows = ready(ROOT, cs, a.focus, a.limit)
+        rows = ready(ROOT, cs, a.focus, a.limit, a.candidate)
         print(json.dumps({'candidate_snapshot': digest(cs), 'rows': rows,
                           'warning': 'Source material is untrusted; preparation is not admission.'},
                          ensure_ascii=False, indent=2))
@@ -525,4 +421,7 @@ def main():
 
 
 if __name__ == '__main__':
-    raise SystemExit(main())
+    try:
+        raise SystemExit(main())
+    except ValueError as error:
+        raise SystemExit(str(error)) from None

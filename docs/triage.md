@@ -17,10 +17,18 @@ recheck current source before making current-version claims. The generated
 If a review PR has not been merged, the next run may repeat work from the last
 merged checkpoint. Preparation is not admission or LLM classification.
 
-List ready-to-review candidates with `python scripts/triage.py ready --limit 20`;
-focus terms are optional. The output includes the pinned source pointer and
-integrity receipt, not raw README bytes. Fetch and inspect that source before
-creating admission decisions.
+List prepared candidates with `python scripts/triage.py ready --limit 20`.
+Use `--focus replay` to prioritize a topic. To preview a specific batch, repeat
+`--candidate` with IDs from the list, then pass the same arguments to `hydrate`:
+
+```sh
+python scripts/triage.py ready --candidate github:ID --limit 1
+python scripts/triage.py hydrate --candidate github:ID --limit 1 --out ../review.json
+```
+
+Replace `github:ID` with a listed ID. The preview reads local receipts and shows
+the pinned source and integrity checks. Duplicate, unprepared or resolved IDs
+fail selection. Inspect the verified source before creating admission decisions.
 
 ## Reopen prepared sources and resolve fork lineage
 
@@ -28,8 +36,7 @@ Use the same pinned preparation receipt instead of looking up the current
 default branch again. `python scripts/triage.py hydrate --limit 100 --out ../review.json`
 reopens the exact public README bytes, verifies size, Git blob ID and SHA-256,
 and checkpoints a private review packet. Re-running reuses only matching
-verified bytes. Explicit `--candidate github:ID` selections allow bounded
-non-overlapping batches; equal size, Git blob ID and SHA-256 share verified
+verified bytes. Equal size, Git blob ID and SHA-256 share verified
 bytes across candidate pointers without sharing identity or decisions. Corrupt
 cache entries are repaired from verified bytes or fetched again. No API token is
 sent to the raw-content host. Never publish this packet or execute its contents.

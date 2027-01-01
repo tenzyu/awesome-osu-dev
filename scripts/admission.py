@@ -9,12 +9,11 @@ import copy
 import shutil
 import tempfile
 
-from registry import Registry, add_resource, digest, load_candidates, read, write, sync_candidate
+from registry import Registry, add_resource, digest, load_candidates, load_public, read, write, sync_candidate
 from identity import admission_evidence, candidate_binding, pinned_primary, resource_key
 
 
 def base(reg):
-    from triage import load_public
     cs = load_candidates(reg.root)
     return digest({'repos': reg.repos, 'resources': reg.resources,
                    'evidence': reg.evidence, 'candidates': cs,
@@ -175,7 +174,6 @@ def canonical_decision(reg, cs, d, preparations):
 
 
 def apply(reg, changeset):
-    from triage import load_public
     if not isinstance(changeset,dict) or set(changeset)!={'base','decisions'}:
         raise ValueError('expected a snapshot-bound canonical admission changeset; see docs/triage.md')
     decisions=changeset['decisions']
