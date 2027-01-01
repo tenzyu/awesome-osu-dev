@@ -3,6 +3,7 @@
 Discovery search hits are not products or compatibility assertions. The queue
 orders every unresolved candidate by explicit focus terms, technical keywords,
 then name and provider ID. It does not reject anything based on stars or rank.
+
 ## Scheduled preparation
 
 Registry maintenance prepares up to 50 candidates per run (150 requests), using
@@ -68,26 +69,35 @@ queue, and the collector accepts the existing optional `GITHUB_TOKEN`.
 
 ## Snapshot-bound admission
 
-Use `python scripts/maintenance.py admission-base` to obtain the canonical
-input digest before reviewing a batch. The input to `maintenance.py admit`
-is an object with `base` and `decisions`, not the historical array format.
+Run `python scripts/maintenance.py admission-base` before reviewing a batch.
+Save that digest as `base` in a JSON object with a nonempty `decisions` array.
+Each decision needs a unique `candidate_id` within the batch, a `decision`
+and a concrete `reason`. For multiple resources from one candidate, review
+one per batch and obtain a fresh base after each change.
 
-Each decision names `candidate_id`, `decision` and `reason`.
-A defer decision records a concrete blocker against the prepared digest
-without creating a negative claim. Accept/reject require a nonempty
-`evidence` array using the canonical evidence schema without `id`.
-At least one retrieved primary document must match the prepared URL and
-blob hash. For accept, `resource` follows the canonical resource schema
-except that `repository_id`, `evidence_ids` and `relevance` are
-owned by admission. Scoped assertions are supplied directly; reference
-evidence using `ev-` plus the first 24 hex characters of the canonical
-JSON digest (see `registry.digest`). Existing lead identities and evidence
-are preserved. Do not use legacy hints as support for assertions.
+Apply the reviewed file with `python scripts/maintenance.py admit ../review-decisions.json`.
+If the base is stale, inspect the intervening changes and recheck the decisions
+before updating the digest.
 
-When a published Cargo, PyPI or npm package already has a resource, use the
-**associate** decision with its existing resource_id instead of submitting
-a replacement resource. The evidence array must include the prepared
-README and these typed identity observations:
+Use `defer` to record a blocker against the prepared digest. Supply only
+the three decision fields above. Leave relevance unresolved.
+
+For `accept`, `reject` or `associate`, supply a nonempty `evidence` array of
+[observations](../schemas/evidence.json) without `id`. Cite each retrieved
+source by URL and locator. Include a primary document matching the prepared
+URL and blob hash. Pin each document by blob hash. For mutable identity APIs,
+use the typed observations below.
+
+For `accept`, supply a [resource](../schemas/resource.json) with scoped assertions.
+Omit `repository_id`, `evidence_ids` and `relevance`. Admission fills these fields
+and preserves existing lead identities and evidence. To cite an observation,
+compute [`registry.digest`](../scripts/registry.py) on it without `id` and prefix
+the first 24 hex characters with `ev-`. Never use legacy hints as evidence.
+
+When a published Cargo, PyPI or npm package already has a resource, use
+`associate` with its existing `resource_id`. Include the prepared README,
+the package registry and manifest observations for that ecosystem, and
+GitHub identity evidence. For Cargo, use these observations:
 
 - cargo-registry: package name and registry-declared repository from
   the crates.io package API.
@@ -110,10 +120,8 @@ of the same known package key, unproven package/repository links and
 conflicting observations. Different packages and components may share a
 repository; forks remain distinct provider identities.
 
-This is a bounded Cargo/PyPI/npm evidence contract, not a universal entity
-resolution oracle. Unrecognized URLs and unproved semantic duplicates
-remain subject to review. Typed observations are reviewed source facts;
-schema validation does not independently authenticate external claims.
+Review unfamiliar URLs and suspected duplicates manually. Check each
+observation against the primary source before relying on it.
 
 The command checks the entire proposed graph in an isolated temporary
 directory; invalid batches and stale bases make no live writes.

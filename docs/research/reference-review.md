@@ -27,4 +27,4 @@ The existing lists are real competitors and useful contributors to discovery. A 
 
 The canonical source is the JSON record set plus taxonomy. README, full catalog, merged JSON and coverage counts are generated. The small Python generator uses no network; the link checker is separate and optional. No dedicated search service, model or game client is built.
 
-License decision: CC0 is a proposed license for original annotations and maintenance code, inspired by the Awesome manifesto. It does not relicense source projects, linked content, third-party contributions, or the historical evidence ledger. The repository remains local pending user review and publication approval.
+License decision: CC0 is a proposed license for original annotations and maintenance code, inspired by the Awesome manifesto. It does not relicense source projects, linked content, third-party contributions, or the historical evidence ledger. At review time the repository was local pending publication approval. See the [adopted license](../../LICENSE) for current terms.

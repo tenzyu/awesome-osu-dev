@@ -10,9 +10,10 @@ not a proof of global nonexistence or an execution endorsement.
 2. Translate the request into controlled capabilities and explicit constraints;
    use `node scripts/osu-index.mjs search --plan-file plan.json` or start with
    `node scripts/osu-index.mjs search 'replay parser'` (Node 22+, no npm dependencies).
-3. Use `unknown_policy: "separate"` unless the request requires confirmed-only;
-   don't confuse possible matches with supported assertions. Follow the cursor
-   when enumerating. Prefer relevance sorting over stars for a technical question.
+3. Keep possible matches separate. For confirmed-only requests, set
+   `"unknown_policy": "exclude"`. To require full support, also set
+   `"allow_partial": false`. Follow [pagination](docs/usage.md) when enumerating.
+   Prefer relevance over stars for technical questions.
 4. Use `node scripts/osu-index.mjs get <resource-id>` to inspect evidence,
    revisions, limitations, related components and licenses. Repository stars,
    last push and detected code license are not compatibility or legal guarantees.
@@ -25,14 +26,18 @@ not a proof of global nonexistence or an execution endorsement.
 
 ## Maintaining the index
 
-Canonical data: `registry/`, reviewed discoveries: `discovery/`. README, site JSON,
-manifest, HTML and `docs/catalog*.{md,json}` are generated. Follow CONTRIBUTING.
-Start with [current status](docs/status.md), [operations](docs/operations.md) and
-[triage](docs/triage.md). Use `python scripts/triage.py ready` to select scheduled preparation receipts, inspect pinned
-primary sources via the resumable hydration and fork-lineage commands in the triage guide, and batch evidence-backed admission using the canonical changeset protocol in triage.md. Record concrete blockers as deferred decisions; do not turn uncertainty into rejection. Do not ask the maintainer
-to run routine collection when authorized tools can perform it. Keep raw review
-packets out of public commits and artifacts. Run `python scripts/verify.py`
-before proposing a change; update the generator rather than generated README.
-Do not execute indexed source code, expose credentials, or contribute externally
-without the maintainer's authorization. No third-party code or assets are granted
-CC0 merely by inclusion in this registry. Formal independent LLM QA is outstanding.
+Follow [CONTRIBUTING](CONTRIBUTING.md) for canonical data, generation and checks.
+Edit [scripts/catalog.py](scripts/catalog.py) to change the generated README,
+catalog, coverage report, site snapshot, offline HTML or manifest.
+Run `python scripts/verify.py` before proposing changes. See [release status](docs/status.md) and [operations](docs/operations.md).
+
+Use `python scripts/triage.py ready` to select prepared candidates. Follow
+[triage](docs/triage.md) to inspect pinned sources, compare fork lineage and
+submit evidence-backed decisions. Defer concrete blockers. Never reject a
+candidate solely because evidence is missing. Use authorized tools for routine
+collection before asking the maintainer for help. Keep raw review packets
+out of public commits and artifacts.
+
+Do not execute indexed code, expose credentials or contribute externally
+without maintainer authorization. Third-party code and assets retain their
+own terms. Formal independent LLM QA remains outstanding.

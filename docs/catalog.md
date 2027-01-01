@@ -1,6 +1,6 @@
 # Discovery catalog
 
-Generated from the canonical `registry/`. Unlike the README, this includes unverified leads, historical references, and resources with unresolved terms. Each record links its primary evidence, limitations, tags and relationships.
+This catalog includes unverified leads, historical references and resources with unresolved terms. Open a record for limitations, tags and relationships. Look up its `evidence_ids` in [registry/evidence](../registry/evidence/) or use `node scripts/osu-index.mjs get <resource-id>` from the repository root.
 
 Do not interpret a lead as an endorsement, or a missing entry as proof that no implementation exists.
 

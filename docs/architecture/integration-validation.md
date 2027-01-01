@@ -1,6 +1,6 @@
 # Integrated repository validation
 
-This repository combines the v2 operational catalog and the v3 architecture/design experiment in one directory. No v3 production migration or remote publication was performed.
+This record covers the integration of the v2 catalog and v3 design experiment, before production migration or publication. See [release status](../status.md) for subsequent work.
 
 Checks executed on the integrated tree:
 

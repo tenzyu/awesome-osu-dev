@@ -140,11 +140,11 @@ def markdown_readme(t, entries):
         for x in sorted((x for x in curated if x['category']==k), key=lambda x:(x['name'].casefold(),x['id'])):
             out.append(f'- {link(x["name"],x["url"])} - {sentence(inline(x["description"]))}{status_label(x)}')
         out.append('')
-    out += ['## Related Lists','']+[f'- {link(n,u)} - {d}' for n,u,d in RELATED]+['','## Contributing','','See [CONTRIBUTING.md](CONTRIBUTING.md). Edit the relevant source record in `registry/resources/` and referenced evidence, not this generated list.','','Original index annotations and maintenance code: [CC0 1.0](LICENSE). Third-party software, data, model weights, game assets and source documents retain their own terms. This is an unofficial research index and is not affiliated with ppy Pty Ltd.','']
+    out += ['## Related Lists','']+[f'- {link(n,u)} - {d}' for n,u,d in RELATED]+['','## Contributing','','Follow [CONTRIBUTING.md](CONTRIBUTING.md) to update a resource, add new evidence and regenerate this list.','','Original index annotations and maintenance code: [CC0 1.0](LICENSE). Third-party software, data, model weights, game assets and source documents retain their own terms. This is an unofficial research index and is not affiliated with ppy Pty Ltd.','']
     return '\n'.join(out)
 
 def markdown_catalog(t, entries):
-    out=['# Discovery catalog','','Generated from the canonical `registry/`. Unlike the README, this includes unverified leads, historical references, and resources with unresolved terms. Each record links its primary evidence, limitations, tags and relationships.','', 'Do not interpret a lead as an endorsement, or a missing entry as proof that no implementation exists.','']
+    out=['# Discovery catalog','','This catalog includes unverified leads, historical references and resources with unresolved terms. Open a record for limitations, tags and relationships. Look up its `evidence_ids` in [registry/evidence](../registry/evidence/) or use `node scripts/osu-index.mjs get <resource-id>` from the repository root.','', 'Do not interpret a lead as an endorsement, or a missing entry as proof that no implementation exists.','']
     for k,n in t.items():
         out += [f'## {n}', '', '| Resource | Verification | State | Rulesets / clients | Code license | Scope |', '| --- | --- | --- | --- | --- | --- |']
         for x in sorted((x for x in entries if x['category']==k),key=lambda x:(x['name'].casefold(),x['id'])):

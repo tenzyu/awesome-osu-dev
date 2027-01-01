@@ -301,6 +301,6 @@ Selection means documented technical relevance, not independent execution, endor
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Edit the relevant source record in `registry/resources/` and referenced evidence, not this generated list.
+Follow [CONTRIBUTING.md](CONTRIBUTING.md) to update a resource, add new evidence and regenerate this list.
 
 Original index annotations and maintenance code: [CC0 1.0](LICENSE). Third-party software, data, model weights, game assets and source documents retain their own terms. This is an unofficial research index and is not affiliated with ppy Pty Ltd.

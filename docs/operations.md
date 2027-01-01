@@ -14,28 +14,12 @@ unwanted local metadata from the working tree and Git history.
 
 ```sh
 python -m pip install -r requirements-dev.txt
-python scripts/publication.py audit
-python scripts/catalog.py check
-python -m unittest discover -s tests -v
-node --test tests/search.test.mjs
-node evals/retrieval.mjs /tmp/retrieval.json
+python scripts/verify.py
 ```
 
-Initialize a repository from the extracted directory if it is not already one.
-The following is an example for the intended owner/name; run only after you
-have personally approved public visibility and confirmed the name is available:
-
-```sh
-git init -b main
-git add .
-git commit -m 'Initial public registry release candidate'
-gh repo create tenzyu/awesome-osu-dev --public --source=. --remote=origin --push
-```
-
-Do not run `git init` inside a repository that already has a history you intend
-to preserve. If a repository already exists, configure the intended remote and
-review the diff rather than replacing it. Nothing in this distribution creates,
-pushes, merges or publishes a remote repository on its own.
+Preserve existing history. Check the remote and review the diff before publishing.
+For a fresh distribution, confirm the intended owner and repository name
+are available. Publish only after the maintainer approves public visibility.
 
 ## GitHub settings and optional automation
 
@@ -79,8 +63,8 @@ GitHub documentation: [Pages publishing source](https://docs.github.com/en/pages
 All `uses:` actions are pinned to resolved upstream commit IDs (see the workflow
 comments for major versions). Dependencies still require normal supply-chain
 review. Dependabot groups monthly version updates into at most one open PR
-per ecosystem (GitHub Actions or pip); security updates are not suppressed by
-that limit. Review combined changes and validate on the actual hosted runner.
+per ecosystem (GitHub Actions or pip). Security updates are exempt from
+that limit. Review combined changes on the hosted runner.
 After changing Actions, verify default-branch Pages deployment and dispatch
 maintenance; its artifact transfer and review-PR job cannot be certified by
 the PR's catalog tests alone. Python requirements and the Nix lock are separate, intentionally supported
@@ -124,23 +108,29 @@ after pushing, inspect the orphaned `automation/registry-*` branch and create a
 PR manually or remove that branch after review.
 
 Without PR automation, download the review artifact from the intended run and
-apply it locally from the recorded base on a new branch:
+apply it from a clean checkout at the recorded base. The checks stop at
+the first failure. Use the artifact directory in place of `/path/to/review`.
 
 ```sh
-# First inspect base.txt, operation.json and the patch.
-test "$(git rev-parse HEAD)" = "$(cat /path/to/review/base.txt)"
-git switch -c review/registry-update
-python scripts/publication.py check-patch /path/to/review/registry.patch
-git apply --check --index /path/to/review/registry.patch
-git apply --index /path/to/review/registry.patch
-python scripts/publication.py check-staged
-python scripts/publication.py audit
-python scripts/catalog.py check
+# Inspect base.txt, operation.json and the patch first.
+(
+  set -e
+  changes=$(git status --porcelain)
+  test -z "$changes"
+  base=$(cat /path/to/review/base.txt)
+  test "$(git rev-parse HEAD)" = "$base"
+  git switch -c review/registry-update
+  python scripts/publication.py check-patch /path/to/review/registry.patch
+  git apply --check --index /path/to/review/registry.patch
+  git apply --index /path/to/review/registry.patch
+  python scripts/publication.py check-staged
+  python scripts/verify.py
+)
 ```
 
-Run the normal regression checks; commit and open your own PR when satisfied.
-If the base is stale, rerun maintenance on the current default branch rather than
-forcing or blindly rebasing the generated snapshot.
+Inspect the staged diff after the checks pass. Commit the reviewed patch and
+open a PR. If the base is stale, rerun maintenance on the current default branch.
+Keep unrelated work separate from the generated snapshot.
 
 ## Public site and agent entry points
 

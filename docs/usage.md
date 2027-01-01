@@ -19,7 +19,20 @@ node scripts/osu-index.mjs explain osr-rs --plan '{"capabilities":["replay.decod
 node scripts/osu-index.mjs coverage
 ```
 
-The JSON query contract lives in `schemas/query.json`; use `--plan-file` for long queries. `matches` and `possible` are distinct; use `ordered_ids` to preserve page order. Supply `next_cursor` in the otherwise unchanged plan to continue (cursor is bound to the snapshot and plan). Exact alias collisions return ambiguity rather than choosing one. `get` returns detailed assertions and their cited evidence. Match scopes include subject/target version, ruleset, platform and capability facet. Unspecified versions never establish an exact version match. `allow_partial:false` prevents treating partial assertions as confirmed. The engine supports a curated bilingual vocabulary, not unrestricted natural-language understanding. For nuanced questions an agent should first translate the request into an explicit query plan, inspect sources, and state uncertainty. No matching resource in the snapshot is **not** proof of worldwide absence.
+Use `--plan-file` for long plans. The [query schema](../schemas/query.json)
+defines the available filters. Translate nuanced requests into explicit
+constraints using the [capability vocabulary](../registry/capabilities.json).
+
+- Merge `matches` and `possible` in `ordered_ids` order. For the next page,
+  set `cursor` to the returned `next_cursor`. Keep the rest of the plan and the
+  snapshot fixed. Stop when `next_cursor` is null.
+- Use `resolve` to check ambiguous names or URLs and `get` to inspect the resource's
+  assertions and cited evidence. Check the target, facet, versions, rulesets
+  and platforms before citing support. Unspecified versions cannot establish
+  an exact version match.
+- Set `"allow_partial": false` to keep partial support out of confirmed matches.
+  Add `"unknown_policy": "exclude"` to omit possible results. Report gaps
+  as limits of this snapshot.
 
 `site/data.json` is the self-contained machine snapshot. `docs/catalog-index.json` remains the generated legacy projection for existing consumers. Do not edit either directly.
 
@@ -48,16 +61,12 @@ python scripts/maintenance.py refresh --repo remeliah/osr-rs --force --budget 3
 
 A nonzero maintenance result may mean a partial run, budget exhaustion, transport failure or a rate limit; inspect the checkpoint and attempts. Never interpret a failed page as an empty page. Keep unsuccessful receipts. A successful refresh observes repository metadata, latest public non-prerelease release, and default-branch head; 404 is not proof of deletion or no releases. Last push is not the same as a code commit, release, or maintenance guarantee. Field-level freshness is derived from observation dates. API data is not license permission. Network-free builds use the stored observations.
 
-New raw candidates stay in the discovery ledger until reviewed. Use the
-[snapshot-bound canonical admission workflow](triage.md) for accept, reject or
-defer decisions. It stages and validates the entire graph before publishing
-local changes, including identity, scoped assertions and evidence. The legacy
-catalog JSON is a read-only compatibility projection, not the admission input.
-The older review-array format is intentionally rejected: it cannot carry a
-snapshot precondition or a bound decision receipt. For manually researched
-non-candidate resources, the existing `maintenance.py add-resource`
-compatibility command uses the same staged validation boundary. Other source
-families still require evidence-backed manual research.
+Review discovery candidates through [candidate triage](triage.md). For a
+manually researched resource outside the candidate ledger, use
+`python scripts/maintenance.py add-resource record.json` with a record that follows
+the [legacy schema](../schemas/legacy-projection.json). Both paths validate the
+proposed graph before writing local changes.
+Other source families require manual evidence review.
 
 ## Scheduled maintenance
 

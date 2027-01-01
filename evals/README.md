@@ -8,6 +8,19 @@
 python evals/run_llm.py --adapter 'python my_adapter.py' --model 'exact-model-version' --effort medium --repeats 3 --out eval-results.json
 ```
 
-The default conditions are no-index, README, full JSON, query engine, expert plan, and gold context. For saved interactive answers, `--score-file` checks the snapshot and recomputes structured scores without making model calls. Review the output trace, citations, exact scope, unresolved references and negative claims. The scorer does not prove semantic entailment or relevance of free-form answers; independent reviewers must assess those. No fake model adapter is included as evaluation evidence.
+By default the runner evaluates all six [conditions](run_llm.py).
+For one trial, append `--condition query-engine --limit 1 --repeats 1`.
+The adapter receives one planning request and, if the plan succeeds, one
+answer request. Use `--score-file` to check the snapshot and rescore saved
+trials offline. Review traces, citations, scope, unresolved references and
+absence claims. Independent reviewers must check free-form answers for
+relevance and source support.
 
-The formal RFC gate remains unchanged: independently authored and adjudicated holdout with at least 200 distinct intents, sufficient per-slice samples, source judgments independent of catalog wording, at least three actual model runs per condition, and the coverage, retrieval, citation, unsupported-claim and absence gates in `docs/architecture/registry-v3.md`. Freeze the holdout before tuning, group paraphrases by intent, record denominators, uncertainty and failures, and report provider/rate/budget errors separately. No formal model certification is issued by this development suite.
+## Formal evaluation
+
+The [architecture RFC](../docs/architecture/registry-v3.md) requires an
+independently authored and adjudicated holdout with at least 200 distinct
+intents, sufficient samples per slice and source judgments independent of
+catalog wording. Run each condition at least three times with actual models.
+Apply the RFC gates for coverage, retrieval, citation, unsupported claims and
+absence. Freeze the holdout before tuning, group paraphrases by intent, record denominators, uncertainty and failures, and report provider/rate/budget errors separately. No formal model certification is issued by this development suite.

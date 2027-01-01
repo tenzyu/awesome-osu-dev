@@ -1,6 +1,6 @@
 # RFC: awesome-osu-dev / Ecosystem Registry v3
 
-> Design RFC, not implemented v3. See the [reproduction instructions](../../experiments/registry-v3/README.md), [original metrics](../../experiments/registry-v3/reference/results.json), and [frozen input manifest](../../experiments/registry-v3/fixtures/manifest.json). All references below to experiment files are relative to `experiments/registry-v3/` (historical outputs under `reference/`).
+> For implementation and outstanding gates, consult [release status](../status.md). See the [reproduction instructions](../../experiments/registry-v3/README.md), [original metrics](../../experiments/registry-v3/reference/results.json), and [frozen input manifest](../../experiments/registry-v3/fixtures/manifest.json). All references below to experiment files are relative to `experiments/registry-v3/` (historical outputs under `reference/`).
 
 Status: proposed architecture freeze, 2026-12-13. Design only; no production repository changes or publication. Values marked **gate** are proposed acceptance criteria, not results. The accompanying probes read the existing v2 archive; they are disposable experiments, not a v3 implementation.
 
